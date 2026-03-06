@@ -1,0 +1,466 @@
+
+<!DOCTYPE html>
+<html ng-app="MCO">
+<head>
+	<title>Cache County</title>
+
+	<link href="//netdna.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.css" rel="stylesheet"/>
+<link href="//fonts.googleapis.com/css?family=Roboto+Slab:400,700" rel="stylesheet"/>
+
+
+	<script src="/Scripts/third/jquery/jquery.js?v=AACou2rCLUI1"></script>
+
+
+	<script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.5.6/angular.min.js"></script>
+
+	<script src="/Scripts/home/codenav.js?v=b420e59d915cd2b3edff6130bbcc13825637c966097c3f99aab3a1e1147c0b1a"></script>
+	<script src="/Scripts/home/Services/ordinanceService.js?v=0a8b53ebfcf7f9bc2bb0419686f3f721e525c08798997edeada1fd592d3e92c3"></script>
+	<script src="/Scripts/home/Ctrls/AocFormCtrl.js?v=5d99aa624b25892e7fd770e88416e4c3f68959211caf28cd09bae044f51f6c59"></script>
+	<script src="/Scripts/home/Ctrls/PassCtrl.js?v=3ae1d20edafe0c0dfa8d4416369845ecae59425a6220333c11b4a10c917b3e4e"></script>
+	<script src="/Scripts/home/Ctrls/RepCtrl.js?v=e06b08416a511f99ea78de469de7357699e16f1a8e529a50dd499788977d6b50"></script>
+	<script src="/Scripts/home/Ctrls/EditBookCtrl.js?v=1d43e2c5dde4e681105fc99e50bdede056f92601b59db508f366587aab34d8f5"></script>
+	<script src="/Scripts/home/Ctrls/ProposalCtrl.js?v=abed5e94f3337cb822faa63d39335ded224e666d0b32820908f1f9d65ff43ed1"></script>
+	<script src="/Scripts/home/Ctrls/TimeoutCtrl.js?v=f84d2bfa42e8f00f7c49cdb0255f0b44c64996c9f9896dbefb7c1a529000876b"></script>
+	<script src="/Scripts/home/Ctrls/VotesCtrl.js?v=377711e13eef2a298e3e66e39775aa571f0c4bf78c26b4aa692a94e774f9560c"></script>
+	<script src="/Scripts/home/Ctrls/ChangesCtrl.js?v=ab48435a3d9c2783defa3607130cd389493f40bf1450887c5b24a9850cc4457b"></script>
+	<script src="/Scripts/home/Directives/expand.js?v=15c0331fcf6c6ba660ff45558c3ce88226289de01af5788d76e7f64ce2dc7c5c"></script>
+	<script src="/Scripts/home/Directives/draggable.js?v=cfa46030c35831de2e7e79c29c501bf21c90985e5af48508876da1e158cd76e1"></script>
+	<script src="/Scripts/home/Directives/upload.js?v=f03f9cd53abd21e5004f22660f94c0490c6e8083d493622b00d433a0b8700a6a"></script>
+	<script src="/Scripts/home/Bootstrap-Datepicker.js?v=1c284ce8e7482ef76df3d1ce48dd02d3261357b6bce12c84418fb4f8bbcc49bf"></script>
+	<script src="/Scripts/sortable.js?v=2bde56e2eb69a576c1b9b474747079901a28659144c66fd51869e2414830f5c9"></script>
+	<script src="/Scripts/home/bootstrap.js?v=cbc24772b6a47012f38ca6eb7a84ff915cbae9675afc07de23dc5ea0288902f2"></script>
+
+	<link rel="stylesheet" href="/Bundles/home/codenav.css?v=7859a389fd62ea8840c30a10689fb3a9e8be39fdf847f5360ba19f412acdf12e" />
+	<link rel="stylesheet" href="/Bundles/home/bootstrap-datepicker.css?v=3b5b4e1686b1b07365726c37a5ef783384bbc7dd2f9e3474cf6ca9b8bfdbb6e9" />
+	<link rel="stylesheet" href="/Bundles/third/bootstrap-modalonly.css?v=a4d78692458c12c7b69bb6cf7d364fd30dd72d3277205e72697fd4d1b2af9d58" />
+	<link rel="stylesheet" href="/Bundles/home/codenav.css?v=7859a389fd62ea8840c30a10689fb3a9e8be39fdf847f5360ba19f412acdf12e" />
+
+	<link rel="stylesheet" href="/bundles/styles/common?v=c3fa46baba476b4dad832a0527b352aa21d69ed78d50836cdc2fa6c755a8e474" />
+	<link rel="stylesheet" href="/bundles/styles/common/desktop?v=23cc4676f609189b3a5d6df76ff58f8ccca7ed5ab7c20af160ec5e9620e9ef22" />
+	<link rel="stylesheet" href="/bundles/mco/lists/mco-listtypes?v=4d586c43fd63890d49e83f059ab459b1887ac21b392863ea2335fdb258dfd539" />
+	<link rel="stylesheet" href="/bundles/mco/mco.clientcustom?v=3ead52018242457cd1757da1f7a36f7a4de6e7e64ebd4d20ea8268c94ec01705" />
+	
+		<!--link rel="shortcut icon" href="/favicon.ico?v=c58d8d087241aebcd83bb4a94cb9d64cefe375f75345021587be6c46b4012d1d" /-->
+
+	<link rel="icon" type="image/png" href="../images/favicon-96x96.png" sizes="96x96" />
+	<link rel="icon" type="image/svg+xml" href="../images/favicon.svg" />
+	<link rel="shortcut icon" href="../images/favicon.ico" />
+	<link rel="apple-touch-icon" sizes="180x180" href="../images/apple-touch-icon.png" />
+	<meta name="apple-mobile-web-app-title" content="Self Publishing Software" />
+	<link rel="manifest" href="/site.webmanifest" />
+
+	
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/angularjs-toaster/3.0.0/toaster.min.css">
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/angularjs-toaster/3.0.0/toaster.min.js"></script>
+</head>
+<body style="overflow: hidden;" class="">
+	<style>
+
+
+		.left {
+
+		}
+	</style>
+	<div id="wrapper">
+				<header>
+					<div id="banner" >
+						<div class="left" style="background-color: rgba(82,89,119, 0.5);background-image: url(&#39;https://s3-us-west-2.amazonaws.com/municipalcodeonline.com-new/cachecounty/site/logo.png&#39;);">
+						</div>
+						<div class="right" style="background-color: rgb(82,89,119);">
+							<div class="content">
+
+									<a href="https://www.cachecounty.org/" class="k-link">Cache County Website</a>  |  								<a class="k-link" href="/">Books</a> |
+																								<a href="https://www.civicplus.help/codification/docs/submit-product-feedback" class="k-link" target="_blank">Feedback</a> <text> | </text>
+									<a class="k-link" href="/account/logon">Manage</a>
+
+								<div id="title">
+									<span class="mco-top">Cache County</span>
+									<br />
+									<span class="mco-bottom">179 N Main &amp; 199 N Main, Logan, UT 84321 / 435-755-1460</span>
+								</div>
+							</div>
+						</div>
+					</div>
+				</header>
+			<div id="disabled"></div>
+			<div id="searchnav">
+				<div class="horizontal" style="width:25%;float:left;">
+					<div id="horizontal-left">
+						<table style="width: 100%;">
+							<tr>
+								<td><a id="search-btn" title="Search"><i class="fa fa-search" style="margin-top: 3.5px;"></i></a></td>
+								<td>
+<form action="/" id="form_search" method="post">										<input id="app-wide-search-box" type="text" name="searchText" class="k-textbox" style="width:95%;font-size:0.9em;" />
+										<label style="display:none;" for="app-wide-search-box">Text Search</label>
+</form>								</td>
+								
+							</tr>
+						</table>
+					</div>
+				</div>
+				<div class="horizontal" style="width:100%;">
+					<div id="horizontal-right" style="margin-top: 2px;">
+						
+					</div>
+				</div>
+				<div class="updating-mode-block-overlay"></div>
+			</div>
+			<div id="middle">
+				
+
+<div ng-controller="EditBookCtrl" class="modal fade" id="edit-modal" tabindex="-1" role="dialog" aria-labelledby="modal-about-label" aria-hidden="true">
+	<div id="doc-modal" class="modal-dialog modal-lg wide">
+		<div class="modal-content modal-content-custom">
+			<div class="modal-header">
+				<button type="button" class="close" data-dismiss="modal" aria-hidden="true">&times;</button>
+				<h3 class="modal-title" >Edit Book: <span ng-bind="shortName"></span></h3>
+			</div>
+            <div class="modal-body" id="modal-slide" style="background-color: #E6E6E6;">
+                <div>
+                    <label>Name:</label> <br>
+                    <input ng-model="name" placeholder="Book Name Override">
+                </div>
+                 <div>
+                    <label>Default List Type:</label> <br>
+                     <select ng-model="selectedListType">
+                        <option ng-repeat="listtype in listTypes" id="{{listtype.Value}}" ng-if="listtype.Selected" selected value="{{listtype.Value}}">{{listtype.Text}}</option>
+                        <option ng-repeat="listtype in listTypes" id="{{listtype.Value}}" ng-if="!listtype.Selected" value="{{listtype.Value}}">{{listtype.Text}}</option>
+                    </select>
+                </div>
+                <div>
+                    <label>Description:</label><br>
+                    <textarea ng-model="description" placeholder="Book Description Override"></textarea>   
+                </div>
+                 <div>
+                    <label>Default Icon:</label> <br>
+                     <select ng-model="selectedIcon">
+                        <option ng-repeat="icon in allIcons" id="{{icon.Value}}" ng-if="icon.Selected" selected value="{{icon.Value}}">{{icon.Text}}</option>
+                        <option ng-repeat="icon in allIcons" id="{{icon.Value}}" ng-if="!icon.Selected" value="{{icon.Value}}">{{icon.Text}}</option>
+                    </select>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn" ng-click="cancel()" style="background-color: #d9534f; color: White;">Cancel</button>
+                <button type="button" class="btn" ng-click="reset()" style="background-color: #E6E6E6; color: Black;">Reset</button>
+                <button type="button" class="btn" style="background-color: #0053a7; color: White;" ng-click="save()">Save</button> 
+            </div>
+		</div>
+	</div>
+</div>
+
+
+<link href="/bundles/mco/mco.nobook.css" rel="stylesheet"/>
+
+<style scoped>
+	.bookContainer {
+		background: url('../../Images/book_sprite.png');
+		background-position: 0 -200px;
+		display: inline-block;
+		height: 200px;
+		width: 274px;
+		top: 50px;
+		margin: 35px;
+
+		padding-left: 12px;
+		padding-right: 12px;
+		padding-bottom: 25px;
+		box-sizing: border-box;
+	}
+
+	.bookContainer > div {
+		position: relative;
+		-webkit-user-select: none;
+		user-select: none;
+	}
+
+		.bookContainer:hover {
+			background: url('../../Images/book_sprite.png');
+			background-position: 0 0;
+			display: inline-block;
+			height: 200px;
+			width: 274px;
+			top: 50px;
+			margin: 35px;
+		}
+
+	.logo {
+		margin-top: 30px;
+		background: url('../../Images/icon-ordinances.png');
+		background-position: 0 -40px;
+		height: 40px;
+		width: 40px;
+	}
+	.bookContainer:not(.book-active) {
+		opacity: 0.5;
+	}
+	.book-status-icon {
+		position: absolute;
+		top: -10px;
+		right: -18px;
+		width: 110px;
+		height: 110px;
+		background-size: contain;
+		display: none;
+	}
+	.bookContainer.book-active:not(.book-published) .book-status-icon.book-status-private {
+		display: block;
+	}
+	.bookContainer.book-active.book-published .book-status-icon.book-status-public {
+		display: block;
+	}
+
+	#book-parent {
+		text-align:center;
+		overflow-y:auto;
+		
+		display: -webkit-flex;
+		display: flex;
+		
+		-webkit-flex-direction: row;
+		flex-direction: row;
+		
+		-webkit-flex-wrap: wrap;
+		flex-wrap: wrap;
+		
+		-webkit-justify-content: center;
+		justify-content: center;
+	}
+	#book-parent a {
+		display: inline-block;
+	}
+	#book-parent a h2 {
+		font-size: 1.4em;
+		line-height: 105%;
+		margin-top: -3px;
+		margin-bottom: 6px;
+	}
+</style>
+	<div id="nobook">
+		<div class="indexTitle">
+			Available Books
+		</div>
+		<div id="books" class="scrollable">
+			<div style="margin-left:5em;margin-right:5em;margin-top:2.5em;text-align:justify;">
+				<strong>Please Note: </strong>These books are supplemented from time-to-time with amendments and additions made by Cache County. The specific legal sources that comprise each book have been adapted during the codification process from the original formatting of the official hard copy. In the event of any discrepancies between the online content and the official hard copy, the official hard copy governs. The online codes are for informational and convenience purposes only.
+			</div>
+			<div id="book-parent" style="">
+					<a
+					   href=/book?type=ordinances
+					   style="color: #000; text-decoration: none;"
+					>
+						<div
+							 class="bookContainer book-active book-published"
+							 book-code="O"
+							 book-type="ordinances"
+						>
+							<div>
+								<div style="display:inline-block;background: url('../../Images/icon-ordinances.png') 0 -40px;" class="logo"></div>
+								<h2>County Code</h2>
+								<div style="width:100%;"><div style="vertical-align:middle;width:100%;">The most recent set of codified Ordinances that govern the County.</div></div>
+							</div>
+						</div>
+					</a>
+					<a
+					   href=/book?type=landadministrative
+					   style="color: #000; text-decoration: none;"
+					>
+						<div
+							 class="bookContainer book-active book-published"
+							 book-code="LA"
+							 book-type="landadministrative"
+						>
+							<div>
+								<div style="display:inline-block;background: url('../../Images/icon-exec.png') 0 -40px;" class="logo"></div>
+								<h2>Administrative Code</h2>
+								<div style="width:100%;"><div style="vertical-align:middle;width:100%;">County Administrative  Policies</div></div>
+							</div>
+						</div>
+					</a>
+					<a
+					   href=/book?type=rules
+					   style="color: #000; text-decoration: none;"
+					>
+						<div
+							 class="bookContainer book-active book-published"
+							 book-code="AR"
+							 book-type="rules"
+						>
+							<div>
+								<div style="display:inline-block;background: url('../../Images/icon-exec.png') 0 -40px;" class="logo"></div>
+								<h2>Cache County Optional Plan (Organic Act)</h2>
+								<div style="width:100%;"><div style="vertical-align:middle;width:100%;">County&#39;s Government Framework</div></div>
+							</div>
+						</div>
+					</a>
+			</div>
+		</div>
+	</div>
+
+
+				<toaster-container toaster-options="{'position-class': 'toast-top-left', 'close-button': true}"></toaster-container>
+			</div>
+	</div>
+	<div ng-controller="UserTimeoutCtrl" class="modal fade" id="login-timeout-modal" tabindex="-1" role="dialog" aria-labelledby="modal-about-label" aria-hidden="true">
+	<div id="doc-modal" class="modal-dialog modal-lg wide">
+		<div class="modal-content modal-content-custom">
+			<div class="modal-header">
+				<button type="button" class="close" data-dismiss="modal" aria-hidden="false">&times;</button>
+				<h3 class="modal-title" >Session Timeout...</h3>
+			</div>
+			<div class="modal-body" id="modal-slide">
+				<div>
+					<label>Your session will timeout in - </label> <span ng-bind="hoursLeft"></span> hours <span ng-bind="minutesLeft"></span> minutes <span ng-bind="secondsLeft"></span> seconds
+					<br />
+					Please save all of your changes, then refresh your page to refresh your session
+				</div>
+			</div>
+			<div class="modal-footer">
+				<button type="button" class="btn" ng-click="cancel()" style="background-color: #d9534f; color: White;">Ok</button>
+			</div>
+		</div>
+	</div>
+</div>
+<script src="/Scripts/third/kendo/kendo.custom.desktop.min.js?v=AACou2rCLUI1"></script>
+<script src="/Scripts/third/utilities/mco.utilities.hash.js?v=AACgu2rCLUI1"></script>
+<script src="/Scripts/third/utilities/mco.utilities.ajax.js?v=AACku2rCLUI1"></script>
+<script src="/Scripts/third/utilities/mco.utilities.modal.js?v=AACgu2rCLUI1"></script>
+<script src="/Scripts/mco.common.js?v=AACou2rCLUI1"></script>
+<script src="/Scripts/mco.common.desktop.js?v=AACou2rCLUI1"></script>
+<script src="/Scripts/mco.common.desktop.account.js?v=AACou2rCLUI1"></script>
+<script src="/Scripts/cursor-fix-fixer.js?v=AACou2rCLUI1"></script>
+<script src="/Scripts/mco.common.desktop.book.js?v=AACou2rCLUI1"></script>
+<script src="/Scripts/mco.common.desktop.home.js?v=AACou2rCLUI1"></script>
+
+<footer style="vertical-align: bottom;" class="">
+	<div style="text-align:center">
+			<div style="height:22px;">
+				All content maintained by Cache County - https://cachecounty.municipalcodeonline.com
+				
+			</div>
+		
+	</div>
+	<div style="float:right; display:inline-block; margin-left:10px;margin-right:10px; position:absolute; right:0;top:0">
+		<a href="https://www.civicplus.com/codification-software-services/" target="_blank">
+			<img src="../images/cp-municode-codification-logo-simple-light-text.svg" alt="Municode Codification"/>
+		</a>
+	</div>
+</footer>
+	<script>
+		function fileExists(file_url, true_callback, false_callback){
+			$.ajax({
+					type: "HEAD",
+					async: true,
+					url: file_url,
+					success: function(data) {
+						true_callback(data);
+					},
+					error: function(textStatus, errorThrown) {
+						false_callback(textStatus, errorThrown);
+					}
+			});
+		}
+
+		function imageFix() {
+			var im = new Image();
+			var logo1 = 'https://s3-us-west-2.amazonaws.com/municipalcodeonline.com-new/cachecounty/site/logo.png';
+			var logo2 = 'https://s3-us-west-2.amazonaws.com/municipalcodeonline.com-new/cachecounty/site/logo2.png';
+			if (false){
+				im.src = logo2;
+			} else {
+				//var logo = document.getElementsByClassName("left")[0];
+				//logo.style.backgroundImage = "url(" + original + ")";
+				im.src = logo1;
+			}
+		}
+		imageFix();
+
+		// uncomment break on alerts
+		//window.alert_ = window.alert;
+        //window.alert = function () {
+        //    debugger;
+        //    alert_.apply(window, arguments);
+		//};
+
+		// if something errored out we need to reload
+		var recentlyErroredAndRefreshing = false;
+		var doTheAlerts = true;
+		window.onerror = function(msg, url, line, column, error) {
+			if (recentlyErroredAndRefreshing) {
+				return;
+			}
+			// TODO: Maybe we should log something here....
+			var errorToSource = "";
+			var errorToString = "";
+			try {
+				//errorToSource = encodeURIComponent(error.toSource());
+				errorToSource = error.toSource();
+			} catch {
+				// we don't care if we can't
+			}
+			try {
+				//errorToString = encodeURIComponent(error.toString());
+				errorToString = error.toString();
+			} catch {
+				// we don't care if we can't
+			}
+			var notes = JSON.stringify({
+					msg: msg || "",
+					url: url || "",
+					line: line || "",
+					column: column || ""
+				});
+			var postObject = JSON.stringify({
+				message: error.message || "",
+				name: error.name || "",
+				fileName: error.fileName || "",
+				lineNumber: error.lineNumber || null,
+				columnNumber: error.columnNumber || null,
+				stack: error.stack || "",
+				description: error.description || "",
+				number: error.number || null,
+				errorSource: errorToSource || "",
+				toStringResult: errorToString || "",
+				notes: notes
+			});
+			//var postUrl = "Api/SubmitLog"
+			//		+ "?message=" + encodeURIComponent(error.message) + "&name=" + encodeURIComponent(error.name)
+			//		+ "&fileName=" + encodeURIComponent(error.fileName) + "&lineNumber=" + encodeURIComponent(error.lineNumber) + "&columnNumber=" + encodeURIComponent(error.columnNumber) + "&stack=" + encodeURIComponent(error.stack)
+			//		+ "&description=" + encodeURIComponent(error.description) + "&number=" + encodeURIComponent(error.number)
+			//		+ "&errorSource=" + errorToSource + "&toStringResult=" + errorToString
+			//		+ "&notes=" + encodeURIComponent(msg) + "-" + encodeURIComponent(url) + "-" + encodeURIComponent(line) + "-" + encodeURIComponent(column);
+			
+			console.log(postObject);
+		}
+		function setCookie(name,value,seconds) {
+			var expires = "";
+			if (seconds) {
+				var date = new Date();
+				date.setTime(date.getTime() + (seconds*1000));
+				expires = "; expires=" + date.toUTCString();
+			}
+			document.cookie = name + "=" + (value || "")  + expires + "; path=/";
+		}
+
+		function getCookie(name) {
+			var dc = document.cookie;
+			var prefix = name + "=";
+			var begin = dc.indexOf("; " + prefix);
+			if (begin == -1) {
+				begin = dc.indexOf(prefix);
+				if (begin != 0) return null;
+			}
+			else
+			{
+				begin += 2;
+				var end = document.cookie.indexOf(";", begin);
+				if (end == -1) {
+				end = dc.length;
+				}
+			}
+			// because unescape has been deprecated, replaced with decodeURI
+			//return unescape(dc.substring(begin + prefix.length, end));
+			return decodeURI(dc.substring(begin + prefix.length, end));
+		}
+	</script>
+</body>
+</html>

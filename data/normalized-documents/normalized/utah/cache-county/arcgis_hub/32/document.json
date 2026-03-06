@@ -1,0 +1,36 @@
+{
+  "title": "Official Site of Cache County, Utah - Parcel Viewer & Summary Tool",
+  "document_type": "arcgis_hub",
+  "metadata": {
+    "format": "html"
+  },
+  "sections": [
+    {
+      "heading": "Official Site of Cache County, Utah - Parcel Viewer & Summary Tool",
+      "heading_level": 1,
+      "body_text": "Development Services\nGIS - Mapping Home\nCache Drainage Districts\nCanal Maps\nFAQs\nGIS Data Downloads / Static Maps\nInteractive Web Maps\nOffline Trails Map\nPlats, Imagery, Topo Maps\nRapz Tax Projects Viewer\nRoad Maps\nStaff\nSurveyor's Office\nContact",
+      "section_path": "html/0",
+      "section_number": null,
+      "page_start": null,
+      "page_end": null
+    },
+    {
+      "heading": "Description",
+      "heading_level": 3,
+      "body_text": "The map below contains information about parcels, subdivisions, county zoning, city zoning, annexations, sensitive areas, and other county planning layers. The data contained in this map is updated on a monthly basis. \u00a0Questions about the map functionality or map data please contact the GIS staff .\nCurious where the GIS data comes from? Here are the most asked about GIS layers within the Parcel & Zoning Viewer.\nAll questions about CITY ZONING should be directed to the respective cities. All questions about COUNTY ZONING should be directed to County Planning and Zoning.\nClick on Map to Enter Parcel & Zoning Viewer",
+      "section_path": "html/1",
+      "section_number": null,
+      "page_start": null,
+      "page_end": null
+    },
+    {
+      "heading": "Clear Web Browsers Cache if you are getting errors",
+      "heading_level": null,
+      "body_text": "P A R CE L S U M M A R Y T OOL\nT he P a r ce l Summ a r y T ool a llo w s y ou t o q uickly a n d con s i s t e n t ly id e n t ify m any s en s i t i v e a r eas and o t h e r geog r ap h ic fea t u r es on a p r op e r t y . I t wa s c r ea t e d w ith Sec t i o ns 1 7. 1 0, 1 7. 1 7, and 1 7. 1 8 of the Cac he C oun t y L a nd U s e O r d i n a n c e in mind. I t mo s t l i k e ly d o es n o t in c lude a l l the topi c s r e qu i r e d by oth e r muni c ip a liti e s \u2019 o r d i n a n ce s .\nUS I N G T H E T O O L\nE nt e r a v alid pa r cel n u m b er in the box l a b e l e d \u201c P a r ce l\u201d a nd c li c k E xecu t e . T he tool s h ould s w it c h to the Ou t put t a b a nd s how the p r og r e s s a nim a ti o n w hile it w o r k s . P l ea s e be p a ti e nt; it\u2019s c h ec king ov e r 20 d i ff e r e nt d a ta s ou r ce s . I t s h o uldn \u2019 t ta k e m o r e than a bo u t half a m inute, u nl es s the s e r v e r is b e gging f or m e r cy .\nOn c e i t\u2019 s f i ni s h e d, it w ill d i s p l a y a m es s a ge a nd p r ovide a link to the P a r ce l Summ a r y P D F . C lick on t his li n k to op e n the f ile or r ig h t c li c k to do w nlo a d it.\nL I M I T A T I O N S\nA s not e d in o u r o ff i c i a l d i s c l a im e r on the P D F , w e don\u2019t ( a nd c a n\u2019 t ) g ua r a n t ee t he acc u r acy of t he da t a p r e s en t e d o n th i s s u m m a r y . W e obvio u s ly do our b e s t, but w e a r e not g e o t ec hni ca l ex p e r ts or f i r e di s t r i c t o ff i c i a l s . T he p r e s e n c e of a n a r e a in t he s umm a r y m ea ns m o r e i n ve s t iga t i on m ay be need e d .\nT he tool i s ov e r l y - ca ut i ou s : it checks f o r any t hi n g o n t he p a r cel i t s elf a n d w i t hin 1 00 fe e t of t he p a r cel . T his m a k e s s u r e y ou don \u2019 t m i s s a n y thing th a t m a y be imp o r t a nt to t he p r o p e r t y .\nT he tool c h ec ks t w o s o u r ce s f or pa r cel l e gal i t y . F i r s t, it c h ec ks to s e e if the p a r c e l\u2019s ce nt e r is i n s ide a n e s t a bl i s h e d s ubdi v i s i on b o un d a r y . S ec ond, it c h ec ks to s e e if the s i ze or conf i g u r a t i on h a s s igni f i ca ntly c h a ng e d s in c e 8 A ugu s t 2006. T h e s e c h ec ks a r e n o t pe r f ec t ; in p a r ti c ul a r , the s i z e or c o n f igu r a ti o n of a p a r ce l c ould h a ve c h a ng e d i n a wa y c on s i s t e nt w ith C ounty C o d e but the t o ol s till f l a gs the p a r ce l a s r e s t r i c t e d. Cac he C ounty pla n ni n g a n d zo n ing s ta f f ca n v e r i f y the l e g a lity s t a t u s .\nJ u r i s dic t ion i s d e t e r min e d by a ny ci t y b o und a r ies t h a t c r o s s t he p a r ce l \u2019s b o r d e rs . I f th i s r e s ult d o e s n\u2019t a p p ea r to be c o rr ec t, it is p o s s ible th a t th e r e is a s lig h t mi s m a t c h b e t wee n our p a r ce l l aye r a nd t he c ity bound a r y l aye r . P le a s e let us know (435 - 755 - 1 640) a n d we \u2019ll f ix it a s s oon a s w e ca n.\nT he tool w ill i d e nti f y a ny s o u r ce w a t e r p r o t e c t i o n zo n es 1 or 2 on t he p r o p e r ty b u t does n o t di s play t hem o n t h e m ap , nor a r e th e y a v a il a ble on the we b m a p. P l ea s e c o me to the D e v e lopm e nt S e r vi ce s o f f i c e o r c o n t ac t the Ut a h D e p a r tm e nt of E nv i r o n m e n t a l Qu a lity if y ou h a ve qu e s t i on s .\nERR O R S\nN a tu r a ll y , th i s t o ol w ill r u n p e rf ec tl y , e v e r y t i m e , f r om now to A r m a g e ddo n . I f c o s mic r ay s s t r ike a nd it s o m e how f a il s , it w ill give a n e rr or m e ss a ge in the Ou t put t a b. T he t w o m o s t c om m on e rr o r s c ome fr o m e nt e r i n g an i m p r op e r ly f o r m a t t ed P a r cel I D ( w hi c h s hould l o ok s om e th i ng like 06 - 019 - 0 00 9) or e nt e r ing a P a r cel I D t hat does n o t exi s t .\nReport Fraud\nHelp improve this site\nPrivacy Policy",
+      "section_path": "html/2",
+      "section_number": null,
+      "page_start": null,
+      "page_end": null
+    }
+  ]
+}

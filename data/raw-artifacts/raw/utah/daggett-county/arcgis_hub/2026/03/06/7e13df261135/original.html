@@ -1,0 +1,3175 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+	<meta http-equiv="Content-type" content="text/html; charset=UTF-8" />
+<!-- Google Tag Manager for GA4 -->
+				<script>(function(w,d,s,l,i){w.GAMeasurementID='G-C78ZHML1RZ';w[l]=w[l]||[];w[l].push({'gtm.start':
+				new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+				j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+				'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+				})(window,document,'script','cpDataLayerGA4','GTM-K73C5PS');</script>
+				<!-- End Google Tag Manager for GA4 -->
+				<script type='text/javascript'>
+					var enableTelemetry = 'false'
+					var aiConfig = {
+					instrumentationKey: '1cde048e-3185-4906-aa46-c92a7312b60f'						
+					}
+					var appInsights = window.appInsights || function (a) { function b(a) { c[a] = function () { var b = arguments; c.queue.push(function () { c[a].apply(c, b) }) } } var c = { config: a }, d = document, e = window; setTimeout(function () { var b = d.createElement('script'); b.src = a.url || 'https://js.monitor.azure.com/scripts/a/ai.0.js', d.getElementsByTagName('script')[0].parentNode.appendChild(b) }); try { c.cookie = d.cookie } catch (a) { } c.queue = []; for (var f = ['Event', 'Exception', 'Metric', 'PageView', 'Trace', 'Dependency']; f.length;)b('track' + f.pop()); if (b('setAuthenticatedUserContext'), b('clearAuthenticatedUserContext'), b('startTrackEvent'), b('stopTrackEvent'), b('startTrackPage'), b('stopTrackPage'), b('flush'), !a.disableExceptionTracking) { f = 'onerror', b('_' + f); var g = e[f]; e[f] = function (a, b, d, e, h) { var i = g && g(a, b, d, e, h); return !0 !== i && c['_' + f](a, b, d, e, h), i } } return c }(aiConfig);
+					window.appInsights = appInsights, appInsights.queue && 0 === appInsights.queue.length;
+					// Add telemetry initializer
+					appInsights.queue.push(function() {
+						appInsights.context.addTelemetryInitializer(function(envelope) {
+							var telemetryItem = envelope.data.baseData;
+							// To check the telemetry item’s type:
+							if (!false)
+							{
+								//If the telemetry is not enabled, we still want to capture Google map custom event, so only allow that
+								if (envelope.name.indexOf('.Event') == -1)
+									return false;
+							}
+						});
+					});						
+					appInsights.trackPageView();
+				</script>
+	<script>
+		function populateAntiForgery(token) {
+			var input = document.createElement("input");
+			input.name = "__RequestVerificationToken";
+			input.type = "hidden";
+			input.value = token;
+			var absPat = /^https?:\/\/|^\/\//i;
+			var forms = document.getElementsByTagName("form");
+			for (var i = 0; i < forms.length; i++) {
+				if (forms[i].method == "post" &&
+					!forms[i].querySelector('[name="__RequestVerificationToken"]') &&
+					!absPat.test(forms[i].getAttribute("action"))) {
+					forms[i].appendChild(input.cloneNode());
+				}
+			}
+		}
+
+		function getAntiForgeryToken(callback, error) {
+			var xhr = new XMLHttpRequest();
+			xhr.open("GET", "/antiforgery");
+			xhr.addEventListener("load", function() {
+				try {
+					if (this.status !== 200) {
+						throw Error("Invalid status. Could not retrieve antiforgery token.");
+		}
+					var obj = JSON.parse(this.responseText);
+					callback(obj.token);
+				} catch (e) {
+					typeof error === "function" && error(e);
+				}
+			});
+			xhr.send();
+		}
+
+		getAntiForgeryToken(function(token) {
+			if (document.readyState === "complete"
+				|| document.readyState === "loaded" 
+				|| document.readyState === "interactive") {
+				populateAntiForgery(token);
+				return;
+			}
+			document.addEventListener("DOMContentLoaded", function() {
+				populateAntiForgery(token);
+			}, false);
+		}, console.error);
+			</script>
+			
+
+	<script type="text/javascript">
+		window.departmentHeader = {};
+		window.pageSectionTracker = {};
+		window.isResponsiveEnabled = true;
+		window.isRemoveSetHeights= false;
+		if (window.isRemoveSetHeights) {
+			document.documentElement.className += ' removeSetHeights';
+		}
+		window.mainMenuMediaQuery = 'screen and (max-width: 63em)';
+		window.isMobileBrowserIncludingTablets = false;
+		window.fixedResponsiveMenu = false;
+		window.fullWidthResponsiveMenu = false;
+		window.responsiveMenuHeight = '';
+		window.responsiveMenuFontSize = '';
+		window.isContentAdvisor = false;
+		(function () {
+			window.setSizeCookie = function () {
+				document.cookie = "dpi=" + window.devicePixelRatio + "; path=/";
+				document.cookie = "viewportWidth=" + window.innerWidth + "; path=/";
+				document.cookie = "viewportHeight=" + window.innerHeight + "; path=/";
+				if (screen && screen.width && screen.height) {
+					document.cookie = "screenWidth=" + screen.width + "; path=/";
+					document.cookie = "screenHeight=" + screen.height + "; path=/";
+				}
+				document.cookie = "responsiveGhost=1; path=/";
+			};
+
+			setSizeCookie();
+		}());
+	</script>
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+
+	<script async src="https://docaccess.com/docbox.js"></script>
+	
+	<meta name="category0" content="Home" />
+<meta name="category1" content="Departments" />
+<meta name="category2" content="GIS Information" />
+
+	
+	<meta name="theme-color" content="#77323f">
+	<link rel="icon" href="/images/favicon.ico" type="image/x-icon" />
+	<link rel="shortcut icon" href="/images/favicon.ico" type="image/x-icon" />
+		<title>Geographic Information System (GIS) | Daggett County, UT - Official Website</title>
+
+		<meta name="description" content="Daggett County GIS Information">
+		<meta name="keywords" content="Daggett County Mapping GIS Geographic Information System Prices">
+			<script src="/Assets/Scripts/jQuery/jquery-3.7.1.min.js"></script>
+	<script src="/Assets/Scripts/jQuery/jquery-migrate-3.5.2.min.js" type="text/javascript"></script>
+	
+
+	<!--[if IE 6]><script language="JavaScript" type="text/javascript"> var isie6 = true; </script><![endif]-->
+	<!--[if IE 7]><script language="JavaScript" type="text/javascript"> var isie7 = true; </script><![endif]-->
+	<!--[if IE 8]><script language="JavaScript" type="text/javascript"> var isie8 = true; </script><![endif]-->
+	<!--[if IE 9]><script language="JavaScript" type="text/javascript"> var isie8 = true; </script><![endif]-->
+	<script type="text/javascript"><!--
+	var intCountryCode = 840;
+	var externalSiteDialogHeight = '350px';
+	var order = '';
+//--></script>
+	
+	<link href="/-1465647691.css" rel="stylesheet" type="text/css" />	<link href="/-244265227.css" rel="stylesheet" type="text/css" />
+
+	<link rel="stylesheet" type="text/css" href="/Assets/Styles/Print.css" media="print">
+	<script type="text/javascript">
+		window.Pages = window.Pages || {};
+		// FrontEnd RWD initialization
+		window.Pages.rwdReady = $.Deferred();
+		window.Pages.toolBarDeferred = $.Deferred();
+		window.Pages.rwdSetupComplete = $.Deferred();
+		window.Pages.megaMenuLoaded = $.Deferred();
+		window.Pages.angularToolbarComplete = $.Deferred();
+		window.Pages.frontEndToolbarComplete = $.Deferred();
+	</script>
+	<!--CPHeadContent-->
+	<script src="/739942322.js" type="text/javascript"></script>
+	
+	
+	
+	
+
+
+
+
+	<!--[if lte IE 8]><link rel="stylesheet" type="text/css" href="/App_Themes/ie8.css"><![endif]-->
+	<!--[if lte IE 7]><link rel="stylesheet" type="text/css" href="/App_Themes/ie7.css"><![endif]-->
+	<!--[if lte IE 6]><link rel="stylesheet" type="text/css" href="/App_Themes/ie6.css"><![endif]-->
+	<!--[if lt IE 9]><script type="text/javascript" src="/Scripts/html5.js"></script><![endif]-->
+
+	<script type="text/javascript">
+		setEditorVariables(true, 840);
+		function getPrintPreviewType() { return 0; } function printPreview() {pPreview(getPrintPreviewType()); }
+	</script>
+	<script src="/Assets/Scripts/AlpineJS/3.14.1/alpine.min.js" type="text/javascript" defer="defer"></script>
+</head>
+<body class="wide " >
+
+    <script>jQuery(document).click(function (event) {
+	var target = jQuery(event.target);
+	if (target.attr('src') && target.parents('.image').length && target.parents('.widget').length) {
+		var text = target.attr('title');
+		
+		if (!text.length) {
+			text = "N/A";
+		}
+		ga('send',
+			{
+				hitType: 'event',
+				eventCategory: 'Image',
+				eventAction: 'Image - ' + text,
+				eventLabel: window.location.href
+			});
+	}
+	if (target.is('button') || target.hasClass('button') || target.parents().hasClass('button')) {
+		var text = "";
+		if (target.parents('.button')[0]) {
+			text = target.parents('.button').first().text();
+		} else if (target.text().length) {
+			text = target.text();
+		} else if (target.attr('title').length) {
+			text = target.attr('title');
+		}
+		if (!text.length) {
+			text = "N/A";
+		}
+		ga('send',
+			{
+				hitType: 'event',
+				eventCategory: 'Button',
+				eventAction: 'Button - ' + text,
+				eventLabel: window.location.href
+			});
+	}
+	if (target.parents('.widgetCustomHtml').length) {
+		ga('send',
+			{
+				hitType: 'event',
+				eventCategory: 'Custom Html',
+				eventAction: 'Custom Html Clicked',
+				eventLabel: window.location.href
+			});
+	}
+	if (target.parents('.editor').length) {
+		ga('send',
+			{
+				hitType: 'event',
+				eventCategory: 'Editor',
+				eventAction: 'Editor Link Clicked',
+				eventLabel: window.location.href
+			});
+	}
+	if (target.parents('.GraphicLinks').length) {
+		var text = "";
+		var targetGraphicLink = target;
+		if (target.hasClass('widgetGraphicLinksLink')) {
+			targetGraphicLink = jQuery(target.children()[0]);
+		}
+		if (targetGraphicLink.hasClass('text')) {
+			text = targetGraphicLink.text();
+		} else if (targetGraphicLink.attr('src').length) {
+			if (targetGraphicLink.attr('alt').length) {
+				text = targetGraphicLink.attr('alt');
+			} else {
+				text = targetGraphicLink.attr('src');
+			}
+		} else {
+			text = "N/A";
+		}
+		ga('send',
+			{
+				hitType: 'event',
+				eventCategory: 'Graphic Links',
+				eventAction: 'Graphic Link - ' + text,
+				eventLabel: window.location.href
+			});
+	}
+	if (target.parents('.InfoAdvanced').length) {
+		ga('send',
+			{
+				hitType: 'event',
+				eventCategory: 'Info Advanced',
+				eventAction: 'Info Advanced Clicked',
+				eventLabel: window.location.href
+			});
+	}
+	if (target.parents('.list').length) {
+		ga('send',
+			{
+				hitType: 'event',
+				eventCategory: 'List',
+				eventAction: 'List Clicked',
+				eventLabel: window.location.href
+			});
+	}
+	if (target.parents('.megaMenuItem').length || target.parents('.topMenuItem').length) {
+		var megaMenuText = jQuery('.topMenuItem.mouseover').find('span').text();
+		var breadCrumbs = [];
+		jQuery('.breadCrumbs > li').each(function () {
+			 breadCrumbs.push(this.textContent);
+		});
+		var pageTitle = breadCrumbs.join('>');
+		var subTitleText = target.parents('.megaMenuItem').children('.widgetTitle').children().text();
+		var text = "";
+		if (pageTitle) {
+			text += pageTitle + " | ";
+		} else {
+			text += document.title + ' - ';
+		}
+		if (target.text() == "" && megaMenuText == "") {
+			text += "N/A";
+		} else if (target.text().length && megaMenuText.length) {
+			if (megaMenuText == target.text()) {
+				text += megaMenuText;
+			} else {
+				text += megaMenuText + " - " + subTitleText + " - " + target.text();
+			}
+		} else if (target.text() == "") {
+			text += megaMenuText;
+		} else {
+			text += target.text();
+		}
+		if (!text.length) {
+			text = "N/A";
+		}
+		ga('send',
+			{
+				hitType: 'event',
+				eventCategory: 'Mega Menu',
+				eventAction: 'Mega Menu : ' + text,
+				eventLabel: window.location.href
+			});
+	}
+	if (target.parents('.widgetNewsFlash').length && target.parents('.widgetItem').length) {
+		var text = jQuery(target.parents('.widgetItem')[0]).find('.widgetTitle').children().text();
+		if (!text.length) {
+			text = "N/A";
+		}
+		ga('send',
+			{
+				hitType: 'event',
+				eventCategory: 'News Flash',
+				eventAction: 'News Flash - ' + text,
+				eventLabel: window.location.href
+			});
+	}
+	if (target.hasClass('widgetQuickLinksLink') || target.find('.widgetQuickLinksLink').length) {
+		var text = target.text();
+		if (!text.length) {
+			text = "N/A";
+		}
+		ga('send',
+			{
+				hitType: 'event',
+				eventCategory: 'Quick Links',
+				eventAction: 'Quick Links - ' + text,
+				eventLabel: window.location.href
+			});
+	}
+	if (target.attr('src') && target.parents('.cpSlideshow').length) {
+		var text = target.attr('title');
+		if (!text.length) {
+			text = "N/A";
+		}
+		ga('send',
+			{
+				hitType: 'event',
+				eventCategory: 'Slideshow',
+				eventAction: 'Slideshow - ' + text,
+				eventLabel: window.location.href
+			});
+	}
+	if (target.parents('.widgetText').length) {
+		ga('send',
+			{
+				hitType: 'event',
+				eventCategory: 'Text',
+				eventAction: 'Text Link Clicked',
+				eventLabel: window.location.href
+			});
+	}
+});</script>
+	<div id="popoverModal" class="cp-PopOver cp-PopOver--modal cp-AdminWrap" style="position: fixed; display: none;">
+	<div class="cp-PopOver-header">
+		<h3 class="cp-PopOver-title"></h3>
+		<button class="cp-Btn cp-PopOver-close" onclick="closePopOverModal(event)">
+			<svg class="cp-Icon--close" alt="close" title="close">
+				<use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#iconClose"></use>
+			</svg>
+		</button>
+	</div>
+	<div id="cpPopOverBody" class="cp-PopOver-body">
+		<form id="cpPopOverForm" name="cpPopOverForm" novalidate></form>
+	</div>
+	<div id="cpPopOverFooter" class="cp-PopOver-footer">
+		<div class="cp-BtnGroup" id="actionButtons">
+			<!-- Action buttons will be dynamically added here -->
+		</div>
+	</div>
+</div>
+    <div id="fb-root"></div>
+<div id=skipToContentLinks>
+<a href="#cc0cee678f-dc5f-4a79-a3d6-fbbf1d321dfd" target="_self" class="skipToContentLink">Skip to Main Content</a>
+</div>
+    <form id="frmReferenceFormForTelerikEditorDialogs"></form>
+
+        <input type="hidden" id="GoogleMapsKey" value="AIzaSyDWUuE-ifkbhxblF920N8MjpBdTg1Wt784" />
+
+
+
+    <input type="hidden" id="cpcDomain" value="https://cp-civicplusuniversity2.civicplus.com">
+    <input type="hidden" id="hdnStructureID" value="5" />
+    <input type="hidden" id="hdnContentCollectionID" value="91f910ab-7cf0-43fc-9e90-77bb7a299ef4" />
+    <input type="hidden" id="hdnWorkingCopyID" value="00000000-0000-0000-0000-000000000000" />
+    <input type="hidden" id="hdnThemeID" value="5" />
+    <input type="hidden" id="pageIsFrontEnd" value="true" />
+    <input type="hidden" id="pageModuleID" />
+    <input type="hidden" id="pagePageID" value="19" />
+
+    <div id="stickyPlaceholder"></div>
+    <div id="outer-wrap" class="outer-wrap">
+        <div id="inner-wrap" class="inner-wrap">
+                <div id="divToolbars" class="cpToolbars newCP mui-fixed" style="">
+                    
+
+
+
+                </div>
+            <div id="bodyWrapper">
+                <div id="mainNavHolderMobile" class="mainNavHolderMobile"></div>
+                
+<!-- Parent structural container -->
+<div data-cpRole="structuralContainer" id="structuralContainer1">
+<!-- Header Container --><div data-cpRole="stickyStructuralContainer" id="stickyStructuralContainer2"><div id="stickyStructuralContainer_d272d3cf-c600-421e-8083-c2c195c1b9a4" class="stickyInnerDiv sticky  ">
+<div class="siteWrap"><!-- Logo/Site ID --><div data-cpRole="banner" id="banner2" class="logo empty">
+
+
+
+
+				<a id="banner2-9" style="			display: block; text-align: center;
+" class="bannerObject" href="/" target="_self"><img alt="Homepage" class="bannerObject" height="75" src="/ImageRepository/Document?documentID=10139" width="168" /></a>
+</div><!-- Search container --><div data-cpRole="contentContainer" id="contentContainer2a" class="search_ts">	<div id="cc2926f197-9977-4dfe-b201-f3c04efa5fb0" data-containerid="2926f197-9977-4dfe-b201-f3c04efa5fb0" class="pageContent cpGrid cpGrid24 isLockedContainer showInMobile">
+				                
+
+		<div class="row outer wide"><!--
+--><div class="outer col col24 first last" style="" data-widgetcontainerid="22249665-e7dc-43ba-95b9-fc6da8b07a4d">				
+	<div class="row nest first last wide">
+	
+	<div class="inner col col24 first last idcd0ca741-535e-4602-ae79-6e33dc824f32" style="" data-widgetcontainerid="cd0ca741-535e-4602-ae79-6e33dc824f32">	
+<div data-widget-id="0651cdb7-24d0-4f4e-9a61-7265d1c4a68c" data-widget-controller-path="/Layout/WidgetSearch">
+	
+	<script defer type="text/javascript" src="/Common/Controls/jquery-ui-1.14.1/jquery-ui.min.js"></script>
+	<script defer src="/Areas/Layout/Assets/Scripts/Search.js" type="text/javascript"></script>
+	<script defer type="text/javascript">
+
+		$(document).ready(function () {
+			try {
+				$(".widgetSearchButton.widgetSearchButton0651cdb7-24d0-4f4e-9a61-7265d1c4a68c").click(function (e) {
+				e.preventDefault();
+					if (false||$("#ysnSearchOnlyDept0651cdb7-24d0-4f4e-9a61-7265d1c4a68c").is(':checked'))
+					{
+						doWidgetSearch($(this).siblings(".widgetSearchBox").val(), Number(0));
+					}
+					else {
+						doWidgetSearch($(this).siblings(".widgetSearchBox").val(), 0);
+					}
+			});
+			$("#searchField0651cdb7-24d0-4f4e-9a61-7265d1c4a68c").keypress(function (e) {
+				if (window.clipboardData) {
+					if (e.keyCode === 13) {
+						if ($("#ysnSearchOnlyDept0651cdb7-24d0-4f4e-9a61-7265d1c4a68c").is(':checked') || false) {
+								doWidgetSearch($(this).val(), Number(0));
+							} else {
+								doWidgetSearch($(this).val(), 0);
+							}
+						return false;
+					}
+				} else {
+					if (e.which === 13) {
+						if ($("#ysnSearchOnlyDept0651cdb7-24d0-4f4e-9a61-7265d1c4a68c").is(':checked') || false) {
+								doWidgetSearch($(this).val(), Number(0));
+							} else {
+								doWidgetSearch($(this).val(), 0);
+							}
+						return false;
+					}
+				}
+				return true;
+			});
+
+				if (true) {
+					var currentRequest = null;
+					var $searchField = $("#searchField0651cdb7-24d0-4f4e-9a61-7265d1c4a68c").autocomplete({
+						source: function (request, response) {
+							currentRequest = $.ajax({
+								url: '/Search/AutoComplete' + ($("#ysnSearchOnlyDept0651cdb7-24d0-4f4e-9a61-7265d1c4a68c").is(':checked') || false? '?departmentId=0' : ''),
+								dataType: "json",
+								timeout: 10000,
+								beforeSend: function () {
+									if (currentRequest != null) {
+										currentRequest.abort();
+									}
+								},
+								data:
+								{
+									term: request.term,
+								},
+								success: function (data) {
+									response(data);
+									$('.autoCompleteError').remove();
+								},
+								error: function (xmlhttprequest, textstatus, message) {
+									if (textstatus === "timeout") {
+										if ($("#searchField0651cdb7-24d0-4f4e-9a61-7265d1c4a68c").siblings('.autoCompleteError').length == 0)
+											$('<span class="autoCompleteError"><p class="alert error">Search autocomplete is currently not responding. Please try again later.</p></span>').insertAfter($("#searchField0651cdb7-24d0-4f4e-9a61-7265d1c4a68c"));
+									}
+								}
+							});
+						},
+						html: true,
+						delay: 500,
+						select: function (event, ui) {
+							$(this).val(ui.item.value);
+							$(this).next().click();
+						}
+					});
+
+					$searchField.data("ui-autocomplete")._renderItem = function (ul, item) {
+						return $("<li class=\"itemList\"></li>")
+							.data("ui-autocomplete-item", item)
+							.append("<a>" + item.label + "</a>")
+							.appendTo(ul);
+					};
+}
+}
+			catch(e) {} //we're going to eat this error. Autocomplete won't work but we dont wan't to break anything else on the page.
+		});
+	</script>
+
+	<section id="widgetPreviewSearch" class="widget widgetSearch skin1 widgetOptionSet12" style="display: block;" aria-label="Search">
+				<!-- For the button right and inside -->
+		<div class="widgetBody buttonRightInside">
+			<input class="widgetSearchBox widgetSearchBox0651cdb7-24d0-4f4e-9a61-7265d1c4a68c" cp5ph="true" id="searchField0651cdb7-24d0-4f4e-9a61-7265d1c4a68c" name="searchField" onchange="searchBtnApplyQuery();" placeholder="Search..." title="Search..." type="text" value="" />
+						<a href="/Search/Results" id="btnSearchIcon" class="widgetSearchButton widgetSearchButton0651cdb7-24d0-4f4e-9a61-7265d1c4a68c" role="button"><img alt="Search" class="imageHover" data-hover="/ImageRepository/Document?documentID=10141" data-image="/ImageRepository/Document?documentID=10140" src="/ImageRepository/Document?documentID=10140" /></a>
+
+			<label class="searchLabel" for="searchField0651cdb7-24d0-4f4e-9a61-7265d1c4a68c">Search</label>
+		</div>
+
+	</section>
+
+
+<style scoped>
+	  
+		.widgetSearch ::-webkit-input-placeholder {
+		color: #fff;
+	  }
+		.widgetSearch :-moz-placeholder { /* Firefox 18- */
+	   color: #fff;
+	}
+		.widgetSearch ::-moz-placeholder {  /* Firefox 19+ */
+	   color: #fff;
+	}
+	.widgetSearch :-ms-input-placeholder {
+	   color: #fff;
+	}
+	
+
+	.widgetSearch .widgetBody .widgetSearchBox0651cdb7-24d0-4f4e-9a61-7265d1c4a68c
+	{
+		color: #fff;
+		    height: 60px;
+    background: initial;
+    border: none;
+    border-left: 2px solid #fff;
+    padding-left: .75em;
+    font: 20px Fira Sans;
+	}
+	.widgetSearch .widgetBody .widgetSearchButton0651cdb7-24d0-4f4e-9a61-7265d1c4a68c
+	{
+		margin: 17px;
+	}
+	.widgetSearch .widgetSearch-onlyDept0651cdb7-24d0-4f4e-9a61-7265d1c4a68c
+	{
+		display: inline-block;
+		color: #333;
+		
+		
+		 padding-top: 10px;
+	}
+	#ysnSearchOnlyDept0651cdb7-24d0-4f4e-9a61-7265d1c4a68c
+	{
+		position: relative;
+		top: .125em;
+	}
+
+</style>
+
+<link rel="stylesheet" href="/Common/Controls/jquery-ui-1.14.1/jquery-ui.min.css">
+<link rel="stylesheet" href="/Common/Controls/jquery-ui-1.14.1/jquery-ui.theme.min.css">
+
+
+
+<script type="text/javascript">
+	//Updates search icons href to have the correct queryString
+	function searchBtnApplyQuery() {
+		document.getElementById("btnSearchIcon").href = "/Search?searchPhrase=" + document.getElementById("searchField0651cdb7-24d0-4f4e-9a61-7265d1c4a68c").value;
+	}
+	</script>
+
+</div>
+	</div> <!-- inner column -->
+
+	</div> <!-- inner row -->
+
+			</div><!-- outer column --><!--		--></div> <!-- outer row -->
+
+
+	</div>
+</div><!-- Navigation --><nav data-cpRole="nav" id="mainNav" class="siteNav mainNav" role="navigation">
+<ol id="mainNavMenu" data-parent="1" class="rootNavMenu" role="menu"><!--
+--><li id="MainItem8" class="topMenuItem" role="none" data-pageid="8" data-displaymegamenu="True"><!--
+			--><!--
+			--> <a role = "menuitem" aria-haspopup=true aria-expanded='false' id = "mainNavDepartments" class="navMainItem mainNavItem mainNavItem1 withArrows arrowDown" href="/8/Departments" target = "_self" >   Departments <span class="arrow"></span> </a>			<!--
+			--><!--
+			--></li><!----><li id="MainItem27" class="topMenuItem" role="none" data-pageid="27" data-displaymegamenu="True"><!--
+			--><!--
+			--> <a role = "menuitem" aria-haspopup=true aria-expanded='false' id = "mainNavGovernment" class="navMainItem mainNavItem mainNavItem2 withArrows arrowDown" href="/27/Government" target = "_self" >   Government <span class="arrow"></span> </a>			<!--
+			--><!--
+			--></li><!----><li id="MainItem380" class="topMenuItem" role="none" data-pageid="380" data-displaymegamenu="True"><!--
+			--><!--
+			--> <a role = "menuitem" aria-haspopup=true aria-expanded='false' id = "mainNavOurCommunity" class="navMainItem mainNavItem mainNavItem3 withArrows arrowDown" href="/380/Our-Community" target = "_self" >   Our Community <span class="arrow"></span> </a>			<!--
+			--><!--
+			--></li><!---->
+</ol>
+
+
+	<script type="text/javascript">
+		(function () {
+			function setupMenu() {
+				const menuID = 'mainNavMenu';
+				const menuType = MAIN_MENU;
+
+				//setup menu manager properties for main menu
+				if (!menuManager.mobileMainNav && true)
+					menuManager.adjustMainItemsWidth('#' + menuID);
+				menuManager.isMainMenuEditable = false;
+				menuManager.mainMenuMaxSubMenuLevels = 4;
+				menuManager.setMOMMode(2, menuType);
+
+				//Init main menu
+				const setupDraggable = menuManager.isMainMenuEditable;
+				const urlToGetHiddenMenus = '/Pages/MenuMain/HiddenMainSubMenus?pageID=1&moduleID=&themeID=5&menuContainerID=mainNav';
+
+				menuManager.setupMenu(menuID, 'mainNav', menuType, setupDraggable, urlToGetHiddenMenus);
+				menuManager.mainMenuInit = true;
+				menuManager.mainMenuTextResizer = true;
+				if (1.00 > 0)
+					menuManager.mainMenuTextResizerRatio = 1.00;
+				if (window.isResponsiveEnabled)
+					menuManager.mainMenuReady.resolve();
+
+			}
+
+			if (document.readyState === "complete"
+				|| document.readyState === "loaded"
+				|| document.readyState === "interactive") {
+				setupMenu();
+				return;
+			}
+
+			document.addEventListener("DOMContentLoaded", setupMenu);
+		})();
+	</script>
+
+
+<!-- Mega Menu --><div data-cpRole="megaMenu" id="megaMenu" class="megaMenu" style="display: none;"><input type="hidden" id="megaMenuPopupDirection" value="0"><input type="hidden" id="megaMenuWidthReference" value="1"><aside role="menu" data-cpRole="contentContainer" id="mainNavMegaMenu8" class="contentTop mainNavMegaMenu megaMenuContainer pageID_8 hidden" data-orientation="horizontal">	<div id="cc439d0490-959e-4ed5-b42e-2841b3188e5c" data-containerid="439d0490-959e-4ed5-b42e-2841b3188e5c" class="pageContent cpGrid cpGrid24">
+				                
+
+
+
+	</div>
+</aside><aside role="menu" data-cpRole="contentContainer" id="mainNavMegaMenu27" class="contentTop mainNavMegaMenu megaMenuContainer pageID_27 hidden" data-orientation="horizontal">	<div id="cc877ff861-87de-48a6-9d22-f2a08ef47ade" data-containerid="877ff861-87de-48a6-9d22-f2a08ef47ade" class="pageContent cpGrid cpGrid24">
+				                
+
+
+
+	</div>
+</aside><aside role="menu" data-cpRole="contentContainer" id="mainNavMegaMenu380" class="contentTop mainNavMegaMenu megaMenuContainer pageID_380 hidden" data-orientation="horizontal">	<div id="cc358b21b3-188e-4491-ab9d-d1d460e155c3" data-containerid="358b21b3-188e-4491-ab9d-d1d460e155c3" class="pageContent cpGrid cpGrid24">
+				                
+
+
+
+	</div>
+</aside></div></nav></div></div>
+</div><!-- Top Banner --><div data-cpRole="structuralContainer" id="structuralContainer3">
+<div data-cpRole="banner" id="banner1"><div data-cpRole="structuralContainer" id="structuralContainer4">
+<div class="siteWrap"><div data-cpRole="contentContainer" id="contentContainer4a">	<div id="ccd6b0dffe-976d-4515-87cb-46ce5a124efe" data-containerid="d6b0dffe-976d-4515-87cb-46ce5a124efe" class="pageContent cpGrid cpGrid24 showInMobile">
+				                
+
+
+
+	</div>
+</div></div>
+</div>
+
+
+
+
+		<div id="banner1-8" style="display: none"></div>
+			<script type="text/javascript">
+				$(window).on("load", function () {
+					$.when(window.Pages.rwdSetupComplete)
+						.done(function () {
+							renderBanner('banner1-8',
+								'banner1',
+								{"BannerOptionID":8,"ThemeID":5,"SlotName":"banner1","Name":"Default","IsDefault":true,"BannerMode":1,"SlideShowSlideTiming":"5","SlideshowTransition":0,"SlideShowTransitionTiming":"1","ImageScale":true,"ImageAlignment":1,"ImageScroll":true,"MuteSound":true,"VideoType":0,"Status":40,"SlideshowControlsPosition":0,"SlideshowControlsAlignment":0,"SlideshowBannerControlsColorScheme":0,"DisplayVideoPauseButton":false,"VideoPauseButtonAlignment":1,"VideoPauseButtonControlsAlignment":0,"VideoPauseButtonStyle":"#FFFFFF","VideoPauseButtonBackgroundStyle":"#000000","VideoPauseButtonAlignmentClass":"alignRight viewport","DisplaySlideshowPauseButton":true,"SlideshowControlsColor":"#FFFFFF","SlideshowControlsBackgroundColor":"#000000","SlideshowPauseButtonClass":"isHidden","BannerImages":[{"BannerImageID":136,"BannerOptionID":8,"FileName":"/ImageRepository/Document?documentID=10187","Height":1200,"Width":2000,"StartingOn":null,"StoppingOn":null,"IsLink":false,"LinkAddress":null,"Sequence":1,"RecordStatus":0,"ModifiedBy":0,"ModifiedOn":"\/Date(-62135575200000)\/","AltText":null}],"BannerVideos":[{"BannerVideoID":8,"BannerOptionID":8,"VideoFileName":"","ImageFileName":"EmptyBannerBkg201907091550524895.png","IsLink":false,"LinkAddress":null,"ModifiedBy":0,"ModifiedOn":"\/Date(-62135575200000)\/","VideoFileID":"00000000-0000-0000-0000-000000000000","ImageFileID":"00000000-0000-0000-0000-000000000000","VideoWidth":0,"VideoHeight":0,"ImageWidth":0,"ImageHeight":0,"LinkedVideoUrl":"","RecordStatus":0,"AltText":null}],"RecordStatus":0,"ModifiedBy":0,"ModifiedOn":"\/Date(-62135575200000)\/"},
+								{"BannerImageID":136,"BannerOptionID":8,"FileName":"/ImageRepository/Document?documentID=10187","Height":1200,"Width":2000,"StartingOn":null,"StoppingOn":null,"IsLink":false,"LinkAddress":null,"Sequence":1,"RecordStatus":0,"ModifiedBy":0,"ModifiedOn":"\/Date(-62135575200000)\/","AltText":null},
+								'/App_Themes/2019 - Interior/Images/',
+								'<img alt="" class="bannerObject" src="/ImageRepository/Document?documentID=10187" />');
+						});
+				});
+			</script>
+
+</div>
+</div><!-- Main content container --><div data-cpRole="structuralContainer" id="structuralContainer5">
+<div class="siteWrap"><div data-cpRole="structuralContainer" id="structuralContainer6" class="mainWrap" role="main">
+<div data-cpRole="structuralContainer" id="structuralContainer7" class="outerContentWrap">
+<div data-cpRole="structuralContainer" id="structuralContainer8" class="contentWrap">
+<div data-cpRole="breadCrumbs" class="breadCrumbContainer" id="breadCrumbs">		<ol class="semanticList breadCrumbs">
+			<li><a class="breadCrumb" href="/">Home</a></li><li><a class="breadCrumb" href="/8/Departments">Departments</a></li><li id="currentBCPage" data-pageid="19">GIS Information</li>
+		</ol>
+
+	   
+    
+</div><div data-cpRole="mainContentContainer" id="moduleContent">
+	
+	<div id="page" class="moduleContentNew">
+		
+
+	<input id="hdnPageID" name="hdnPageID" type="hidden" value="19" />
+	<input id="hdnParentID" name="hdnParentID" type="hidden" value="8" />
+	<input id="hdnVersionID" name="hdnVersionID" type="hidden" value="9287" />
+	<input id="pageMenuTitle" name="pageMenuTitle" type="hidden" value="GIS Information" />
+	<input id="pageShowFeatureColumn" name="pageShowFeatureColumn" type="hidden" value="True" />
+	<input id="hdnIsLayoutPage" name="hdnIsLayoutPage" type="hidden" value="False" />
+	<input id="hdnPageStatus" name="hdnPageStatus" type="hidden" value="Published" />
+
+				<h1 id="versionHeadLine" class="headline">
+
+Geographic Information System (GIS)		</h1>
+	
+		<div id="cc0cee678f-dc5f-4a79-a3d6-fbbf1d321dfd" data-containerid="0cee678f-dc5f-4a79-a3d6-fbbf1d321dfd" class="pageContent cpGrid cpGrid24"  data-smoothscrolling="True">
+			
+
+		<div class="row outer wide"><!--
+--><div class="outer col col24 first last" style="" data-widgetcontainerid="fc0f9429-32d1-4f82-97bf-4238f8557c67">				
+	<div class="row nest first last wide">
+	
+	<div class="inner col col24 first last iddb822e02-603d-4866-9a4f-81a1c30df9ca" style="" data-widgetcontainerid="db822e02-603d-4866-9a4f-81a1c30df9ca">	
+<div class="widget editor pageStyles narrow" id="divEditor86f34878-e113-4475-b4b1-cf949dce5c68" data-elementqueryclasses='{"wide-narrow":"min-width:25em"}'>
+	    <div class="fr-view">
+
+
+        <h2 class="subhead1">Daggett County GIS</h2><p>Daggett County GIS is building its program to have free and pay per use online capabilities. The maps below are updated constantly to have the most accurate and best information available to the public. If you require printed GIS mapping, within Daggett County, please contact the GIS Office at (435) 784-3218 Ext. 170, come into the Daggett County Courthouse, or email the <a class="Hyperlink" href="mailto:%20IT-GIS@daggettcounty.org" target="_self" title="GIS Department email">GIS Department</a>.</p><h3 class="subhead2 ">Please note, we are working on connecting more taxroll information with our online map. As soon as it is available, it will be active in the map.</h3><h2 class="subhead1 "><br></h2><h2 class="subhead1 ">Online Maps</h2>
+    </div>
+
+<script type="text/javascript">
+	$(document).ready(function (e) {		
+	    renderSlideshowIfApplicable($('#divEditor' + '86f34878-e113-4475-b4b1-cf949dce5c68'));
+	});
+</script>
+</div>
+	</div> <!-- inner column -->
+
+	</div> <!-- inner row -->
+
+			</div><!-- outer column --><!--		--></div> <!-- outer row -->
+		<div class="row outer wide"><!--
+--><div class="outer col col12 first" style="" data-widgetcontainerid="38cda0aa-4595-43fe-9c40-93c4c7ba7c3d">				
+	<div class="row nest first last wide">
+	
+	<div class="inner col col12 first last id9bd16ff2-79cf-43f3-88eb-4a79d6337ad5" style="" data-widgetcontainerid="9bd16ff2-79cf-43f3-88eb-4a79d6337ad5">	
+<div data-widget-id="d9b0aa21-5083-467d-abdc-37b5bb31dd54" data-widget-controller-path="/GraphicLinks/Widget">
+
+
+
+
+<div id="graphicLinkWidgetd9b0aa21-5083-467d-abdc-37b5bb31dd54" class="widget widgetGraphicLinks skin1 widgetOptionSet34 wide" data-elementqueryclasses='{"wide-narrow":"min-width:25em"}' data-elementquerymatch='matchMultiColumn' data-elementqueryunmatch='unmatchMultiColumn' data-modulewidgettype="graphicLinks">
+	<div class="widgetHeader">
+		<div class="">
+				</div>
+	</div>
+	<div class="widgetBody cpGrid cpGrid1 "> 	
+				<ul class="semanticList"><!--
+	    --><li class="widgetItem GraphicLinks">
+
+<div>
+	<a href="https://daggettutah.maps.arcgis.com/apps/webappviewer/index.html?id=7384aeb0b9ea4bec97d74d3050de8125" target="_self" class="fancyButton fancyButton107 " >
+		<span>
+			<span><span class="text">Parcel Map online</span></span>
+		</span>
+	</a>
+</div>
+		<style scoped="scoped">.fancyButton107.fancyButton:link,.fancyButton107.fancyButton:visited, .fancyButton107div.fancyButton{
+	background-color: #ece9e7;
+	height: 170px;
+	padding-top: 30px;
+	padding-bottom: 30px;
+	padding-right: 30px;
+	padding-left: 30px;
+	-webkit-border-top-left-radius: 50px;
+	-moz-border-top-left-radius: 50px;
+	-khtml-border-top-left-radius: 50px;
+	border-top-left-radius: 50px;
+	-webkit-border-top-right-radius: 50px;
+	-moz-border-top-right-radius: 50px;
+	-khtml-border-top-right-radius: 50px;
+	border-top-right-radius: 50px;
+	-webkit-border-bottom-left-radius: 50px;
+	-moz-border-bottom-left-radius: 50px;
+	-khtml-border-bottom-left-radius: 50px;
+	border-bottom-left-radius: 50px;
+	-webkit-border-bottom-right-radius: 50px;
+	-moz-border-bottom-right-radius: 50px;
+	-khtml-border-bottom-right-radius: 50px;
+	border-bottom-right-radius: 50px;
+	background-repeat: no-repeat;
+	background-position: left top;
+margin: .5em;
+box-shadow: 0 3px 6px 4px rgba(0,0,0,.2);
+transition: all .2s ease;}
+.fancyButton107.fancyButton:hover,.fancyButton107.fancyButton:focus,.fancyButton107.fancyButton:active,.fancyButton107.fancyButton.hover{
+	background-color: #585554;
+	background-repeat: no-repeat;
+	background-position: left top;
+}
+.fancyButton107.fancyButton:link > span,.fancyButton107.fancyButton:visited > span, .fancyButton107div.fancyButton > span{
+}
+.fancyButton107.fancyButton:hover > span,.fancyButton107.fancyButton:focus > span,.fancyButton107.fancyButton:active > span,.fancyButton107.fancyButton.hover > span{
+}
+.fancyButton107.fancyButton .text{
+	color: #000;
+	font-family: "Fira Sans";
+	text-align: center;
+	padding-top: 70px;
+	font-weight: 700;
+	text-decoration: none;
+	padding-top: 70px;
+	-webkit-border-top-left-radius: 50px;
+	-moz-border-top-left-radius: 50px;
+	-khtml-border-top-left-radius: 50px;
+	border-top-left-radius: 50px;
+	-webkit-border-top-right-radius: 50px;
+	-moz-border-top-right-radius: 50px;
+	-khtml-border-top-right-radius: 50px;
+	border-top-right-radius: 50px;
+	-webkit-border-bottom-left-radius: 50px;
+	-moz-border-bottom-left-radius: 50px;
+	-khtml-border-bottom-left-radius: 50px;
+	border-bottom-left-radius: 50px;
+	-webkit-border-bottom-right-radius: 50px;
+	-moz-border-bottom-right-radius: 50px;
+	-khtml-border-bottom-right-radius: 50px;
+	border-bottom-right-radius: 50px;
+	background-image: url('/ImageRepository/Document?documentID=10617');
+	background-repeat: no-repeat;
+	background-position: center bottom;
+
+line-height: 1.2;
+text-transform: uppercase;}
+.fancyButton107.fancyButton:hover .text,.fancyButton107.fancyButton:focus .text,.fancyButton107.fancyButton:active .text,.fancyButton107.fancyButton.hover .text{
+	color: #fff;
+	text-align: center;
+	text-decoration: none;
+	-webkit-border-top-left-radius: 50px;
+	-moz-border-top-left-radius: 50px;
+	-khtml-border-top-left-radius: 50px;
+	border-top-left-radius: 50px;
+	-webkit-border-top-right-radius: 50px;
+	-moz-border-top-right-radius: 50px;
+	-khtml-border-top-right-radius: 50px;
+	border-top-right-radius: 50px;
+	-webkit-border-bottom-left-radius: 50px;
+	-moz-border-bottom-left-radius: 50px;
+	-khtml-border-bottom-left-radius: 50px;
+	border-bottom-left-radius: 50px;
+	-webkit-border-bottom-right-radius: 50px;
+	-moz-border-bottom-right-radius: 50px;
+	-khtml-border-bottom-right-radius: 50px;
+	border-bottom-right-radius: 50px;
+	background-image: url('/ImageRepository/Document?documentID=10616');
+	background-repeat: no-repeat;
+	background-position: center bottom;
+
+
+}
+</style>
+
+ </li><!--
+				--></ul>
+	</div>
+	<div class="widgetFooter">
+			</div>
+</div>
+
+</div>
+	</div> <!-- inner column -->
+
+	</div> <!-- inner row -->
+
+			</div><!-- outer column --><!----><div class="outer col col12 last" style="" data-widgetcontainerid="16e3ba62-9d9e-4473-b1bc-115b4ee6073e">				
+	<div class="row nest first last wide">
+	
+	<div class="inner col col12 first last ide11f4815-e7ed-4ec4-aa1d-5bbc5f316857" style="" data-widgetcontainerid="e11f4815-e7ed-4ec4-aa1d-5bbc5f316857">	
+<div data-widget-id="afbe99ba-4a80-412f-a4de-b4b69d8814a9" data-widget-controller-path="/GraphicLinks/Widget">
+
+
+
+
+<div id="graphicLinkWidgetafbe99ba-4a80-412f-a4de-b4b69d8814a9" class="widget widgetGraphicLinks skin1 widgetOptionSet34 wide" data-elementqueryclasses='{"wide-narrow":"min-width:25em"}' data-elementquerymatch='matchMultiColumn' data-elementqueryunmatch='unmatchMultiColumn' data-modulewidgettype="graphicLinks">
+	<div class="widgetHeader">
+		<div class="">
+				</div>
+	</div>
+	<div class="widgetBody cpGrid cpGrid1 "> 	
+				<ul class="semanticList"><!--
+	    --><li class="widgetItem GraphicLinks">
+
+<div>
+	<a href="https://daggettutah.maps.arcgis.com/apps/webappviewer/index.html?id=3c0a6bfd0365460892dab1cb7fd9f0d4" target="_self" class="fancyButton fancyButton108 " >
+		<span>
+			<span><span class="text">Zoning Map online</span></span>
+		</span>
+	</a>
+</div>
+		<style scoped="scoped">.fancyButton108.fancyButton:link,.fancyButton108.fancyButton:visited, .fancyButton108div.fancyButton{
+	background-color: #ece9e7;
+	height: 170px;
+	padding-top: 30px;
+	padding-bottom: 30px;
+	padding-right: 30px;
+	padding-left: 30px;
+	-webkit-border-top-left-radius: 50px;
+	-moz-border-top-left-radius: 50px;
+	-khtml-border-top-left-radius: 50px;
+	border-top-left-radius: 50px;
+	-webkit-border-top-right-radius: 50px;
+	-moz-border-top-right-radius: 50px;
+	-khtml-border-top-right-radius: 50px;
+	border-top-right-radius: 50px;
+	-webkit-border-bottom-left-radius: 50px;
+	-moz-border-bottom-left-radius: 50px;
+	-khtml-border-bottom-left-radius: 50px;
+	border-bottom-left-radius: 50px;
+	-webkit-border-bottom-right-radius: 50px;
+	-moz-border-bottom-right-radius: 50px;
+	-khtml-border-bottom-right-radius: 50px;
+	border-bottom-right-radius: 50px;
+	background-repeat: no-repeat;
+	background-position: left top;
+margin: .5em;
+box-shadow: 0 3px 6px 4px rgba(0,0,0,.2);
+transition: all .2s ease;}
+.fancyButton108.fancyButton:hover,.fancyButton108.fancyButton:focus,.fancyButton108.fancyButton:active,.fancyButton108.fancyButton.hover{
+	background-color: #585554;
+	background-repeat: no-repeat;
+	background-position: left top;
+}
+.fancyButton108.fancyButton:link > span,.fancyButton108.fancyButton:visited > span, .fancyButton108div.fancyButton > span{
+}
+.fancyButton108.fancyButton:hover > span,.fancyButton108.fancyButton:focus > span,.fancyButton108.fancyButton:active > span,.fancyButton108.fancyButton.hover > span{
+}
+.fancyButton108.fancyButton .text{
+	color: #000;
+	font-family: "Fira Sans";
+	text-align: center;
+	padding-top: 70px;
+	font-weight: 700;
+	text-decoration: none;
+	padding-top: 70px;
+	-webkit-border-top-left-radius: 50px;
+	-moz-border-top-left-radius: 50px;
+	-khtml-border-top-left-radius: 50px;
+	border-top-left-radius: 50px;
+	-webkit-border-top-right-radius: 50px;
+	-moz-border-top-right-radius: 50px;
+	-khtml-border-top-right-radius: 50px;
+	border-top-right-radius: 50px;
+	-webkit-border-bottom-left-radius: 50px;
+	-moz-border-bottom-left-radius: 50px;
+	-khtml-border-bottom-left-radius: 50px;
+	border-bottom-left-radius: 50px;
+	-webkit-border-bottom-right-radius: 50px;
+	-moz-border-bottom-right-radius: 50px;
+	-khtml-border-bottom-right-radius: 50px;
+	border-bottom-right-radius: 50px;
+	background-image: url('/ImageRepository/Document?documentID=10619');
+	background-repeat: no-repeat;
+	background-position: center bottom;
+
+line-height: 1.2;
+text-transform: uppercase;}
+.fancyButton108.fancyButton:hover .text,.fancyButton108.fancyButton:focus .text,.fancyButton108.fancyButton:active .text,.fancyButton108.fancyButton.hover .text{
+	color: #fff;
+	text-align: center;
+	text-decoration: none;
+	-webkit-border-top-left-radius: 50px;
+	-moz-border-top-left-radius: 50px;
+	-khtml-border-top-left-radius: 50px;
+	border-top-left-radius: 50px;
+	-webkit-border-top-right-radius: 50px;
+	-moz-border-top-right-radius: 50px;
+	-khtml-border-top-right-radius: 50px;
+	border-top-right-radius: 50px;
+	-webkit-border-bottom-left-radius: 50px;
+	-moz-border-bottom-left-radius: 50px;
+	-khtml-border-bottom-left-radius: 50px;
+	border-bottom-left-radius: 50px;
+	-webkit-border-bottom-right-radius: 50px;
+	-moz-border-bottom-right-radius: 50px;
+	-khtml-border-bottom-right-radius: 50px;
+	border-bottom-right-radius: 50px;
+	background-image: url('/ImageRepository/Document?documentID=10618');
+	background-repeat: no-repeat;
+	background-position: center bottom;
+
+
+}
+</style>
+
+ </li><!--
+				--></ul>
+	</div>
+	<div class="widgetFooter">
+			</div>
+</div>
+
+</div>
+	</div> <!-- inner column -->
+
+	</div> <!-- inner row -->
+
+			</div><!-- outer column --><!--		--></div> <!-- outer row -->
+		<div class="row outer wide"><!--
+--><div class="outer col col24 first last" style="" data-widgetcontainerid="36f8c916-b3f1-494f-b48e-362d8842326f">				
+	<div class="row nest first last wide">
+	
+	<div class="inner col col24 first last id70ce1c81-9c4e-4888-a8b5-4d5d95237686" style="" data-widgetcontainerid="70ce1c81-9c4e-4888-a8b5-4d5d95237686">	
+<div class="widget editor pageStyles narrow" id="divEditor939c68f1-4e87-4b41-a67d-d0eaa55178d2" data-elementqueryclasses='{"wide-narrow":"min-width:25em"}'>
+	    <div class="fr-view">
+
+
+        <h2 class="subhead1">PLSS Information</h2><p>Currently the State of Utah AGRC helps us manage and maintain our PLSS Information and data. They have an interactive <a href="https://plss.utah.gov/" rel="noopener noreferrer" target="_blank">Web App</a> as well as <a href="https://gis.utah.gov/data/cadastre/plss/" rel="noopener noreferrer" target="_blank">information available for download</a>.&nbsp;</p><h2 class="subhead1 ">Master Address List (MAL)</h2><p>Master Address List Update Process: We now update the MAL with GIS. If you would like a full address list in pdf format. Please submit a GRAMA Request. In the maps above, you can view all addresses we have on file.</p><p>For more information or discrepancies email <a class="Hyperlink" href="mailto:mal-updates@daggettcounty.org" title="MAL Updates email">MAL Updates Group</a>, we will respond as soon as possible.</p><h2 class="subhead1 ">Other Projects of Interest</h2><p>We are also starting a new portion called <em>Story Maps</em>. Story Maps are a collection of maps and information to give a better understanding of a current project, area or activities. Below is our first one to give you an idea of things to come, it was done for the Tower Rock 10K, 5K and Fun Run/Walk.</p><p><a aria-label="Tower Rock Story Map Opens in new window" class="Hyperlink" href="https://arcg.is/01zer1" target="_blank" title="Tower Rock">Tower Rock Story Map</a></p><h2 class="subhead1 ">Map Prices</h2><p>Fees for printed GIS Information listed below:</p><h2 class="subhead1 "><span class="subhead2">Large Format Printer</span></h2><table cellpadding="6" class="fr-alternate-rows" style="background-color:transparent;"><thead><tr><th><strong>Size</strong></th><th><strong>Plat Copies</strong></th><th><strong>Color Copies</strong></th><th><strong>Basic Maps*</strong></th></tr></thead><tbody><tr><td>18&quot; x 18&quot;</td><td>$ 2.50</td><td>$ 3.00</td><td>$10.00</td></tr><tr class="alt"><td>18&quot; x 24&quot;</td><td>3.50</td><td>4.00</td><td>15.00</td></tr><tr><td>36&quot; x 24&quot;</td><td>5.00</td><td>6.00</td><td>20.00</td></tr><tr class="alt"><td>36&quot; x 36&quot;</td><td>6.50</td><td>7.50</td><td>25.00</td></tr><tr><td>36&quot; x 48&quot;</td><td>8.00</td><td>10.00</td><td>30.00</td></tr></tbody></table><h2 class="subhead1 "><span class="subhead2">Xerox Printer</span></h2><table cellpadding="6" class="fr-alternate-rows" style="background-color:transparent;"><thead><tr><th><strong>Size</strong></th><th><strong>Plat Copies</strong></th><th><strong>Color Copies</strong></th><th><strong>Basic Maps*</strong></th></tr></thead><tbody><tr><td>8 &frac12;&quot; x 11&quot;</td><td>$1.50</td><td>$1.75</td><td>$2.00</td></tr><tr class="alt"><td>8 &frac12;&quot; x 14&quot;</td><td>2.00</td><td>2.25</td><td>2.50</td></tr><tr><td>11&quot; x 17&quot;</td><td>2.50</td><td>2.75</td><td>3.00</td></tr></tbody></table><h2 class="subhead1 "><span class="subhead2">Email</span></h2><table cellpadding="6" class="fr-alternate-rows" style="background-color:transparent;"><tbody><tr><td><strong>Plat Copies*</strong></td><td><strong>Basic Maps*</strong></td></tr><tr class="alt"><td>$2.50</td><td>$10.00</td></tr></tbody></table><h2 class="subhead1 "><span class="subhead2">CDs</span></h2><table cellpadding="6" class="fr-alternate-rows" style="background-color:transparent;"><tbody><tr><td><strong>Plat Copies*</strong></td><td><strong>Basic Maps*</strong></td></tr><tr class="alt"><td>$4.50</td><td>$12.00</td></tr></tbody></table><h2 class="subhead1 "><span class="subhead2">GIS Subscriptions</span></h2><p>GIS Subscriptions are now part of the <a href="/551/Property-Records-Information">Property Record Subscriptions</a>.&nbsp;</p><p>*Customized maps are only available if requested in advance. There is a $30/hr charge for customizing that requires more than 30 minutes.</p>
+    </div>
+
+<script type="text/javascript">
+	$(document).ready(function (e) {		
+	    renderSlideshowIfApplicable($('#divEditor' + '939c68f1-4e87-4b41-a67d-d0eaa55178d2'));
+	});
+</script>
+</div>
+	</div> <!-- inner column -->
+
+	</div> <!-- inner row -->
+
+			</div><!-- outer column --><!--		--></div> <!-- outer row -->
+
+
+		</div>
+
+	</div>
+
+	
+	<div class="newCP">
+
+	</div>
+</div>
+</div><div data-cpRole="contentContainer" id="featureColumn" class="secondaryContent">	<div id="cc6a8a0f2d-7930-4e78-bbee-3755fec68390" data-containerid="6a8a0f2d-7930-4e78-bbee-3755fec68390" class="pageContent cpGrid cpGrid24 showInMobile">
+				                
+
+		<div class="row outer wide"><!--
+--><div class="outer col col24 first last" style="" data-widgetcontainerid="a239d6e4-b0ae-442b-b590-9dcc023528d6">				
+	<div class="row nest first last wide">
+	
+	<div class="inner col col24 first last id8b68bb3c-ef2e-4b63-b6c5-46d3ea58fc09" style="" data-widgetcontainerid="8b68bb3c-ef2e-4b63-b6c5-46d3ea58fc09">	
+
+
+
+
+
+
+
+
+<div data-widget-id="d7f9c353-f716-4ca8-b2b7-51a43b45942a" data-moduleWidgetType="cityDirectory" data-widget-controller-path="/CityDirectory/Widget">
+	<div id="cityDirectoryWidgetd7f9c353-f716-4ca8-b2b7-51a43b45942a" class="widget widgetStaffDirectory skin7 wide" >
+			<div class="widgetHeader">
+					<h3><a style="" href= /Directory.aspx>Contact Us</a></h3>
+							</div>
+						<ol class="semanticList">
+		<li class="widgetItem h-card">
+
+				<h4 class="widgetTitle field p-name">IT/GIS Department</h4>
+
+					<div class="field u-email"><a href="mailto:it-gis@daggettcounty.gov">Email IT/GIS Department</a></div>
+					<br />
+
+
+				<div class="field h-adr">
+					<strong>Physical Address</strong>
+					<br />
+					<span class="p-street-address">95 N 1st West</span><br />
+						<span class="p-street-address">PO Box 219</span><br />
+					<span class="locality">Manila</span>, <span class="p-region">UT</span> <span class="p-postal-code">84046</span>
+
+				</div>
+				<br />
+
+
+
+				<div class="field p-tel">Phone: (435) 784-3218 ext. 170</div>
+							<div class="field">Fax: (435) 784-3335 </div>
+										<br />
+
+
+
+		</li>
+									</ol>
+	</div>
+</div>	</div> <!-- inner column -->
+
+	</div> <!-- inner row -->
+
+			</div><!-- outer column --><!--		--></div> <!-- outer row -->
+
+
+	</div>
+</div>
+</div><div data-cpRole="structuralContainer" id="structuralContainer9" class="siteSidebar">
+<div data-cpRole="contentContainer" id="contentContainer9a">	<div id="ccdc18a05f-6be1-4d26-8904-19499fab2fc3" data-containerid="dc18a05f-6be1-4d26-8904-19499fab2fc3" class="pageContent cpGrid cpGrid24 showInMobile">
+				                
+
+		<div class="row outer wide"><!--
+--><div class="outer col col24 first last" style="" data-widgetcontainerid="349763f1-6e34-41d3-a745-e7073a27ed93">				
+	<div class="row nest first last wide">
+	
+	<div class="inner col col24 first last idd37e7930-d46f-4ce6-a9a5-4c7c8a444335" style="" data-widgetcontainerid="d37e7930-d46f-4ce6-a9a5-4c7c8a444335">	
+ 
+	<div data-widget-id='239da49d-dd63-4f29-b2d4-5ffb47babcb3' data-moduleName="customHtml" id='widgetCustomHtml239da49d-dd63-4f29-b2d4-5ffb47babcb3' class="widget widgetCustomHtml skin1 narrow" >
+	<div class="widgetBody pageStyles" id="widgetBody239da49d-dd63-4f29-b2d4-5ffb47babcb3">
+		<div id="customHtml239da49d-dd63-4f29-b2d4-5ffb47babcb3"><div><a class="weatherwidget-io" href="https://forecast7.com/en/40d99n109d72/manila/?unit=us" data-label_1="MANILA" data-label_2="WEATHER" data-theme="original" data-basecolor="#353535" data-shadow="#" data-highcolor="#ffffff" data-lowcolor="#ffffff" data-cloudfill="#ffffff" data-raincolor="#ffffff">MANILA WEATHER</a>
+
+<script>
+
+!function(d,s,id){var js,fjs=d.getElementsByTagName(s)[0];if(!d.getElementById(id)){js=d.createElement(s);js.id=id;js.src='https://weatherwidget.io/js/widget.min.js';fjs.parentNode.insertBefore(js,fjs);}}(document,'script','weatherwidget-io-js');
+
+</script></div></div>
+	</div>
+	</div>
+	</div> <!-- inner column -->
+
+	</div> <!-- inner row -->
+
+			</div><!-- outer column --><!--		--></div> <!-- outer row -->
+
+
+	</div>
+</div><nav data-cpRole="nav" id="secondaryNav" class="siteNav secondaryNav">
+
+
+
+
+
+	<ol role="menu" id="secondaryMenusecondaryNav" data-parent="8" class="rootNavMenu accordionNav">
+	<li role="menuitem" aria-haspopup="true" class="topMenuItem sideNavLi hasAccordionChildren" id="SideItem15" data-pageid="15">
+		<div class="accordionNavItem">
+			<a href="/15/AssessorDMV" target="_self" class="navMainItem secondaryNavItem cpComponent" data-type="SecondaryMainItem">Assessor/DMV</a>
+				<a href="#" class="openAccordionNav accordionSecondaryNavItem" title="Expand Assessor/DMV Submenu"></a>
+		</div>
+					<ol role="menu" aria-hidden="true" class="accordionNavContainer accordionNavContainer--lvl1" style="display: none;" data-parent="15">
+						<li role="menuitem" aria-haspopup="true" class="sideNavLi subMenuItem hasAccordionChildren" id="SideItem569" data-pageid="569">
+			<div class="accordionNavItem">
+				<a href="/569/Property-Address-Information" target="_self" class="navMenuItem cpComponent" data-type="SecondaryMenuItem"><span lang="en">Property Address Information</span></a>
+			</div>
+					</li>
+		<li role="menuitem" aria-haspopup="true" class="sideNavLi subMenuItem hasAccordionChildren" id="SideItem131" data-pageid="131">
+			<div class="accordionNavItem">
+				<a href="/131/FAQs" target="_self" class="navMenuItem cpComponent" data-type="SecondaryMenuItem"><span lang="en">FAQs</span></a>
+			</div>
+					</li>
+
+			</ol>
+	</li>
+	<li role="menuitem" aria-haspopup="true" class="topMenuItem sideNavLi hasAccordionChildren" id="SideItem20" data-pageid="20">
+		<div class="accordionNavItem">
+			<a href="/20/Attorney" target="_self" class="navMainItem secondaryNavItem cpComponent" data-type="SecondaryMainItem">Attorney</a>
+		</div>
+			</li>
+	<li role="menuitem" aria-haspopup="true" class="topMenuItem sideNavLi hasAccordionChildren" id="SideItem21" data-pageid="21">
+		<div class="accordionNavItem">
+			<a href="/21/Auditor" target="_self" class="navMainItem secondaryNavItem cpComponent" data-type="SecondaryMainItem">Auditor</a>
+				<a href="#" class="openAccordionNav accordionSecondaryNavItem" title="Expand Auditor Submenu"></a>
+		</div>
+					<ol role="menu" aria-hidden="true" class="accordionNavContainer accordionNavContainer--lvl1" style="display: none;" data-parent="21">
+						<li role="menuitem" aria-haspopup="true" class="sideNavLi subMenuItem hasAccordionChildren" id="SideItem230" data-pageid="230">
+			<div class="accordionNavItem">
+				<a href="/230/Auditor-FAQs" target="_self" class="navMenuItem cpComponent" data-type="SecondaryMenuItem"><span lang="en">Auditor FAQ&#39;s</span></a>
+			</div>
+					</li>
+		<li role="menuitem" aria-haspopup="true" class="sideNavLi subMenuItem hasAccordionChildren" id="SideItem283" data-pageid="283">
+			<div class="accordionNavItem">
+				<a href="/283/Board-of-Equalization" target="_self" class="navMenuItem cpComponent" data-type="SecondaryMenuItem"><span lang="en">Board of Equalization</span></a>
+			</div>
+					</li>
+		<li role="menuitem" aria-haspopup="true" class="sideNavLi subMenuItem hasAccordionChildren" id="SideItem95" data-pageid="95">
+			<div class="accordionNavItem">
+				<a href="/95/Budget-Financial-Information" target="_self" class="navMenuItem cpComponent" data-type="SecondaryMenuItem"><span lang="en">Budget &amp; Financial Information</span></a>
+			</div>
+					</li>
+		<li role="menuitem" aria-haspopup="true" class="sideNavLi subMenuItem hasAccordionChildren" id="SideItem23" data-pageid="23">
+			<div class="accordionNavItem">
+				<a href="/23/Human-Resources" target="_self" class="navMenuItem cpComponent" data-type="SecondaryMenuItem"><span lang="en">Human Resources</span></a>
+			</div>
+					</li>
+		<li role="menuitem" aria-haspopup="true" class="sideNavLi subMenuItem hasAccordionChildren" id="SideItem87" data-pageid="87">
+			<div class="accordionNavItem">
+				<a href="/87/Tax-Sales" target="_self" class="navMenuItem cpComponent" data-type="SecondaryMenuItem"><span lang="en">Tax Sales</span></a>
+			</div>
+					</li>
+		<li role="menuitem" aria-haspopup="true" class="sideNavLi subMenuItem hasAccordionChildren" id="SideItem282" data-pageid="282">
+			<div class="accordionNavItem">
+				<a href="/282/Tax-Relief" target="_self" class="navMenuItem cpComponent" data-type="SecondaryMenuItem"><span lang="en">Tax Relief</span></a>
+			</div>
+					</li>
+
+			</ol>
+	</li>
+	<li role="menuitem" aria-haspopup="true" class="topMenuItem sideNavLi hasAccordionChildren" id="SideItem16" data-pageid="16">
+		<div class="accordionNavItem">
+			<a href="/16/Clerk" target="_self" class="navMainItem secondaryNavItem cpComponent" data-type="SecondaryMainItem">Clerk</a>
+				<a href="#" class="openAccordionNav accordionSecondaryNavItem" title="Expand Clerk Submenu"></a>
+		</div>
+					<ol role="menu" aria-hidden="true" class="accordionNavContainer accordionNavContainer--lvl1" style="display: none;" data-parent="16">
+						<li role="menuitem" aria-haspopup="true" class="sideNavLi subMenuItem hasAccordionChildren" id="SideItem363" data-pageid="363">
+			<div class="accordionNavItem">
+				<a href="/56/4th-Grade-Info" target="_self" class="navMenuItem cpComponent" data-type="SecondaryMenuItem"><span lang="en">Daggett County Elementary School Packets</span></a>
+			</div>
+					</li>
+		<li role="menuitem" aria-haspopup="true" class="sideNavLi subMenuItem hasAccordionChildren" id="SideItem364" data-pageid="364">
+			<div class="accordionNavItem">
+				<a href="/364/8th-District-Court-Information" target="_self" class="navMenuItem cpComponent" data-type="SecondaryMenuItem"><span lang="en">8th District Court Information</span></a>
+			</div>
+					</li>
+		<li role="menuitem" aria-haspopup="true" class="sideNavLi subMenuItem hasAccordionChildren" id="SideItem89" data-pageid="89">
+			<div class="accordionNavItem">
+				<a href="/89/Business-Licenses" target="_self" class="navMenuItem cpComponent" data-type="SecondaryMenuItem"><span lang="en">Business Licenses</span></a>
+			</div>
+					</li>
+		<li role="menuitem" aria-haspopup="true" class="sideNavLi subMenuItem hasAccordionChildren" id="SideItem232" data-pageid="232">
+			<div class="accordionNavItem">
+				<a href="/232/County-Clerk-FAQs" target="_self" class="navMenuItem cpComponent" data-type="SecondaryMenuItem"><span lang="en">County Clerk FAQs</span></a>
+			</div>
+					</li>
+		<li role="menuitem" aria-haspopup="true" class="sideNavLi subMenuItem hasAccordionChildren" id="SideItem442" data-pageid="442">
+			<div class="accordionNavItem">
+				<a href="/442/Daggett-County-Cemeteries" target="_self" class="navMenuItem cpComponent" data-type="SecondaryMenuItem"><span lang="en">Daggett County Cemeteries</span></a>
+			</div>
+					</li>
+		<li role="menuitem" aria-haspopup="true" class="sideNavLi subMenuItem hasAccordionChildren" id="SideItem90" data-pageid="90">
+			<div class="accordionNavItem">
+				<a href="/90/Elections" target="_self" class="navMenuItem cpComponent" data-type="SecondaryMenuItem"><span lang="en">Elections</span></a>
+					<a href="#" class="openAccordionNav accordionNavMenuItem" title="Expand Elections Submenu"></a>
+			</div>
+							<ol role="menu" aria-hidden="true" class="accordionNavContainer accordionNavContainer--lvl2" style="display: none;" data-parent="90">
+							<li role="menuitem" aria-haspopup="true" class="sideNavLi subMenuItem hasAccordionChildren" id="SideItem272" data-pageid="272">
+			<div class="accordionNavItem">
+				<a href="/272/Campaign-Financial-Disclosures" target="_self" class="navMenuItem cpComponent" data-type="SecondaryMenuItem"><span lang="en">Campaign Financial Disclosures</span></a>
+			</div>
+					</li>
+		<li role="menuitem" aria-haspopup="true" class="sideNavLi subMenuItem hasAccordionChildren" id="SideItem601" data-pageid="601">
+			<div class="accordionNavItem">
+				<a href="/601/Conflict-of-Interest-Forms" target="_self" class="navMenuItem cpComponent" data-type="SecondaryMenuItem"><span lang="en">Conflict of Interest Forms</span></a>
+			</div>
+					</li>
+
+				</ol>
+		</li>
+		<li role="menuitem" aria-haspopup="true" class="sideNavLi subMenuItem hasAccordionChildren" id="SideItem186" data-pageid="186">
+			<div class="accordionNavItem">
+				<a href="/186/Facility-Scheduling" target="_self" class="navMenuItem cpComponent" data-type="SecondaryMenuItem"><span lang="en">Facility Scheduling</span></a>
+			</div>
+					</li>
+		<li role="menuitem" aria-haspopup="true" class="sideNavLi subMenuItem hasAccordionChildren" id="SideItem92" data-pageid="92">
+			<div class="accordionNavItem">
+				<a href="/92/Marriage-Licenses" target="_self" class="navMenuItem cpComponent" data-type="SecondaryMenuItem"><span lang="en">Marriage Licenses</span></a>
+			</div>
+					</li>
+		<li role="menuitem" aria-haspopup="true" class="sideNavLi subMenuItem hasAccordionChildren" id="SideItem187" data-pageid="187">
+			<div class="accordionNavItem">
+				<a href="/187/Passport-Information" target="_self" class="navMenuItem cpComponent" data-type="SecondaryMenuItem"><span lang="en">Passport Information</span></a>
+			</div>
+					</li>
+
+			</ol>
+	</li>
+	<li role="menuitem" aria-haspopup="true" class="topMenuItem sideNavLi hasAccordionChildren" id="SideItem26" data-pageid="26">
+		<div class="accordionNavItem">
+			<a href="/26/Commission" target="_self" class="navMainItem secondaryNavItem cpComponent" data-type="SecondaryMainItem">Commission</a>
+				<a href="#" class="openAccordionNav accordionSecondaryNavItem" title="Expand Commission Submenu"></a>
+		</div>
+					<ol role="menu" aria-hidden="true" class="accordionNavContainer accordionNavContainer--lvl1" style="display: none;" data-parent="26">
+						<li role="menuitem" aria-haspopup="true" class="sideNavLi subMenuItem hasAccordionChildren" id="SideItem499" data-pageid="499">
+			<div class="accordionNavItem">
+				<a href="/499/Daggett-County-Code" target="_self" class="navMenuItem cpComponent" data-type="SecondaryMenuItem"><span lang="en">Daggett County Code</span></a>
+			</div>
+					</li>
+		<li role="menuitem" aria-haspopup="true" class="sideNavLi subMenuItem hasAccordionChildren" id="SideItem520" data-pageid="520">
+			<div class="accordionNavItem">
+				<a href="/AgendaCenter" target="_self" class="navMenuItem cpComponent" data-type="SecondaryMenuItem"><span lang="en">Commission Meeting Documents</span></a>
+			</div>
+					</li>
+		<li role="menuitem" aria-haspopup="true" class="sideNavLi subMenuItem hasAccordionChildren" id="SideItem449" data-pageid="449">
+			<div class="accordionNavItem">
+				<a href="/449/2014-Commission-Meeting-Information" target="_self" class="navMenuItem cpComponent" data-type="SecondaryMenuItem"><span lang="en">2014 Commission Meeting Information</span></a>
+			</div>
+					</li>
+		<li role="menuitem" aria-haspopup="true" class="sideNavLi subMenuItem hasAccordionChildren" id="SideItem437" data-pageid="437">
+			<div class="accordionNavItem">
+				<a href="/437/2013-Commission-Meeting-Information" target="_self" class="navMenuItem cpComponent" data-type="SecondaryMenuItem"><span lang="en">2013 Commission Meeting Information</span></a>
+			</div>
+					</li>
+		<li role="menuitem" aria-haspopup="true" class="sideNavLi subMenuItem hasAccordionChildren" id="SideItem22" data-pageid="22">
+			<div class="accordionNavItem">
+				<a href="/95/Budget-Financial-Information" target="_self" class="navMenuItem cpComponent" data-type="SecondaryMenuItem"><span lang="en">Budget</span></a>
+			</div>
+					</li>
+		<li role="menuitem" aria-haspopup="true" class="sideNavLi subMenuItem hasAccordionChildren" id="SideItem184" data-pageid="184">
+			<div class="accordionNavItem">
+				<a href="/184/FAQs" target="_self" class="navMenuItem cpComponent" data-type="SecondaryMenuItem"><span lang="en">FAQs</span></a>
+			</div>
+					</li>
+
+			</ol>
+	</li>
+	<li role="menuitem" aria-haspopup="true" class="topMenuItem sideNavLi hasAccordionChildren" id="SideItem24" data-pageid="24">
+		<div class="accordionNavItem">
+			<a href="/24/Courts" target="_self" class="navMainItem secondaryNavItem cpComponent" data-type="SecondaryMainItem">Courts</a>
+				<a href="#" class="openAccordionNav accordionSecondaryNavItem" title="Expand Courts Submenu"></a>
+		</div>
+					<ol role="menu" aria-hidden="true" class="accordionNavContainer accordionNavContainer--lvl1" style="display: none;" data-parent="24">
+						<li role="menuitem" aria-haspopup="true" class="sideNavLi subMenuItem hasAccordionChildren" id="SideItem96" data-pageid="96">
+			<div class="accordionNavItem">
+				<a href="/96/Justice-Court" target="_self" class="navMenuItem cpComponent" data-type="SecondaryMenuItem"><span lang="en">Justice Court</span></a>
+					<a href="#" class="openAccordionNav accordionNavMenuItem" title="Expand Justice Court Submenu"></a>
+			</div>
+							<ol role="menu" aria-hidden="true" class="accordionNavContainer accordionNavContainer--lvl2" style="display: none;" data-parent="96">
+							<li role="menuitem" aria-haspopup="true" class="sideNavLi subMenuItem hasAccordionChildren" id="SideItem135" data-pageid="135">
+			<div class="accordionNavItem">
+				<a href="/135/Daggett-County-Justice-Court-FAQs" target="_self" class="navMenuItem cpComponent" data-type="SecondaryMenuItem"><span lang="en">Daggett County Justice Court FAQ&#39;s</span></a>
+			</div>
+					</li>
+		<li role="menuitem" aria-haspopup="true" class="sideNavLi subMenuItem hasAccordionChildren" id="SideItem588" data-pageid="588">
+			<div class="accordionNavItem">
+				<a href="/588/Solicitud-de-Asistencia-en-Espaol" target="_self" class="navMenuItem cpComponent" data-type="SecondaryMenuItem"><span lang="en">Solicitud de Asistencia en Espa&#241;ol</span></a>
+			</div>
+					</li>
+
+				</ol>
+		</li>
+		<li role="menuitem" aria-haspopup="true" class="sideNavLi subMenuItem hasAccordionChildren" id="SideItem97" data-pageid="97">
+			<div class="accordionNavItem">
+				<a href="/364/8th-District-Court-Information" target="_self" class="navMenuItem cpComponent" data-type="SecondaryMenuItem"><span lang="en">8th District Court</span></a>
+			</div>
+					</li>
+
+			</ol>
+	</li>
+	<li role="menuitem" aria-haspopup="true" class="topMenuItem sideNavLi hasAccordionChildren" id="SideItem18" data-pageid="18">
+		<div class="accordionNavItem">
+			<a href="/18/Emergency-Services" target="_self" class="navMainItem secondaryNavItem cpComponent" data-type="SecondaryMainItem">Emergency Services</a>
+				<a href="#" class="openAccordionNav accordionSecondaryNavItem" title="Expand Emergency Services Submenu"></a>
+		</div>
+					<ol role="menu" aria-hidden="true" class="accordionNavContainer accordionNavContainer--lvl1" style="display: none;" data-parent="18">
+						<li role="menuitem" aria-haspopup="true" class="sideNavLi subMenuItem hasAccordionChildren" id="SideItem98" data-pageid="98">
+			<div class="accordionNavItem">
+				<a href="/98/Ambulance-Services" target="_self" class="navMenuItem cpComponent" data-type="SecondaryMenuItem"><span lang="en">Ambulance Services</span></a>
+					<a href="#" class="openAccordionNav accordionNavMenuItem" title="Expand Ambulance Services Submenu"></a>
+			</div>
+							<ol role="menu" aria-hidden="true" class="accordionNavContainer accordionNavContainer--lvl2" style="display: none;" data-parent="98">
+							<li role="menuitem" aria-haspopup="true" class="sideNavLi subMenuItem hasAccordionChildren" id="SideItem134" data-pageid="134">
+			<div class="accordionNavItem">
+				<a href="/134/Emergency-Medical-Services-FAQs" target="_self" class="navMenuItem cpComponent" data-type="SecondaryMenuItem"><span lang="en">Emergency Medical Services FAQ&#39;s</span></a>
+			</div>
+					</li>
+
+				</ol>
+		</li>
+		<li role="menuitem" aria-haspopup="true" class="sideNavLi subMenuItem hasAccordionChildren" id="SideItem99" data-pageid="99">
+			<div class="accordionNavItem">
+				<a href="/99/Emergency-Management" target="_self" class="navMenuItem cpComponent" data-type="SecondaryMenuItem"><span lang="en">Emergency Management</span></a>
+					<a href="#" class="openAccordionNav accordionNavMenuItem" title="Expand Emergency Management Submenu"></a>
+			</div>
+							<ol role="menu" aria-hidden="true" class="accordionNavContainer accordionNavContainer--lvl2" style="display: none;" data-parent="99">
+							<li role="menuitem" aria-haspopup="true" class="sideNavLi subMenuItem hasAccordionChildren" id="SideItem355" data-pageid="355">
+			<div class="accordionNavItem">
+				<a href="/355/Emergency-Plans" target="_self" class="navMenuItem cpComponent" data-type="SecondaryMenuItem"><span lang="en">Emergency Plans</span></a>
+			</div>
+					</li>
+		<li role="menuitem" aria-haspopup="true" class="sideNavLi subMenuItem hasAccordionChildren" id="SideItem327" data-pageid="327">
+			<div class="accordionNavItem">
+				<a href="/327/Emergency-Notifications---Code-Red" target="_self" class="navMenuItem cpComponent" data-type="SecondaryMenuItem"><span lang="en">Emergency Notifications - Code Red</span></a>
+			</div>
+					</li>
+		<li role="menuitem" aria-haspopup="true" class="sideNavLi subMenuItem hasAccordionChildren" id="SideItem136" data-pageid="136">
+			<div class="accordionNavItem">
+				<a href="/136/Emergency-Management-FAQs" target="_self" class="navMenuItem cpComponent" data-type="SecondaryMenuItem"><span lang="en">Emergency Management FAQs</span></a>
+			</div>
+					</li>
+		<li role="menuitem" aria-haspopup="true" class="sideNavLi subMenuItem hasAccordionChildren" id="SideItem254" data-pageid="254">
+			<div class="accordionNavItem">
+				<a href="/254/Northeastern-RRPc" target="_self" class="navMenuItem cpComponent" data-type="SecondaryMenuItem"><span lang="en">Northeastern RRPc</span></a>
+			</div>
+					</li>
+
+				</ol>
+		</li>
+		<li role="menuitem" aria-haspopup="true" class="sideNavLi subMenuItem hasAccordionChildren" id="SideItem100" data-pageid="100">
+			<div class="accordionNavItem">
+				<a href="/100/Manila-Fire-Department" target="_self" class="navMenuItem cpComponent" data-type="SecondaryMenuItem"><span lang="en">Manila Fire Department</span></a>
+					<a href="#" class="openAccordionNav accordionNavMenuItem" title="Expand Manila Fire Department Submenu"></a>
+			</div>
+							<ol role="menu" aria-hidden="true" class="accordionNavContainer accordionNavContainer--lvl2" style="display: none;" data-parent="100">
+							<li role="menuitem" aria-haspopup="true" class="sideNavLi subMenuItem hasAccordionChildren" id="SideItem137" data-pageid="137">
+			<div class="accordionNavItem">
+				<a href="/137/Manila-Fire-Department-FAQs" target="_self" class="navMenuItem cpComponent" data-type="SecondaryMenuItem"><span lang="en">Manila Fire Department FAQs</span></a>
+			</div>
+					</li>
+
+				</ol>
+		</li>
+		<li role="menuitem" aria-haspopup="true" class="sideNavLi subMenuItem hasAccordionChildren" id="SideItem101" data-pageid="101">
+			<div class="accordionNavItem">
+				<a href="/101/Dutch-John-Fire-Dept" target="_self" class="navMenuItem cpComponent" data-type="SecondaryMenuItem"><span lang="en">Dutch John Fire Dept.</span></a>
+					<a href="#" class="openAccordionNav accordionNavMenuItem" title="Expand Dutch John Fire Dept. Submenu"></a>
+			</div>
+							<ol role="menu" aria-hidden="true" class="accordionNavContainer accordionNavContainer--lvl2" style="display: none;" data-parent="101">
+							<li role="menuitem" aria-haspopup="true" class="sideNavLi subMenuItem hasAccordionChildren" id="SideItem132" data-pageid="132">
+			<div class="accordionNavItem">
+				<a href="/132/Dutch-John-Fire-Department-FAQs" target="_self" class="navMenuItem cpComponent" data-type="SecondaryMenuItem"><span lang="en">Dutch John Fire Department FAQ&#39;s</span></a>
+			</div>
+					</li>
+
+				</ol>
+		</li>
+		<li role="menuitem" aria-haspopup="true" class="sideNavLi subMenuItem hasAccordionChildren" id="SideItem102" data-pageid="102">
+			<div class="accordionNavItem">
+				<a href="/182/Local-Emergency-Planning-Comm" target="_self" class="navMenuItem cpComponent" data-type="SecondaryMenuItem"><span lang="en">LEPC</span></a>
+			</div>
+					</li>
+		<li role="menuitem" aria-haspopup="true" class="sideNavLi subMenuItem hasAccordionChildren" id="SideItem103" data-pageid="103">
+			<div class="accordionNavItem">
+				<a href="/25/Sheriff" target="_self" class="navMenuItem cpComponent" data-type="SecondaryMenuItem"><span lang="en">Sheriff</span></a>
+			</div>
+					</li>
+		<li role="menuitem" aria-haspopup="true" class="sideNavLi subMenuItem hasAccordionChildren" id="SideItem274" data-pageid="274">
+			<div class="accordionNavItem">
+				<a href="/274/Pipeline-Safety-and-Emergency-Response" target="_self" class="navMenuItem cpComponent" data-type="SecondaryMenuItem"><span lang="en">Pipeline Safety and Emergency Response</span></a>
+			</div>
+					</li>
+		<li role="menuitem" aria-haspopup="true" class="sideNavLi subMenuItem hasAccordionChildren" id="SideItem276" data-pageid="276">
+			<div class="accordionNavItem">
+				<a href="/275/Search-and-Rescue" target="_self" class="navMenuItem cpComponent" data-type="SecondaryMenuItem"><span lang="en">Search and Rescue</span></a>
+			</div>
+					</li>
+
+			</ol>
+	</li>
+	<li role="menuitem" aria-haspopup="true" class="topMenuItem sideNavLi hasAccordionChildren" id="SideItem582" data-pageid="582">
+		<div class="accordionNavItem">
+			<a href="/582/Facilities" target="_self" class="navMainItem secondaryNavItem cpComponent" data-type="SecondaryMainItem">Facilities</a>
+		</div>
+			</li>
+	<li role="menuitem" aria-haspopup="true" class="topMenuItem sideNavLi hasAccordionChildren" id="SideItem19" data-pageid="19">
+		<div class="accordionNavItem">
+			<a href="/19/GIS-Information" target="_self" class="navMainItem secondaryNavItem cpComponent" data-type="SecondaryMainItem">GIS Information</a>
+		</div>
+			</li>
+	<li role="menuitem" aria-haspopup="true" class="topMenuItem sideNavLi hasAccordionChildren" id="SideItem261" data-pageid="261">
+		<div class="accordionNavItem">
+			<a href="/261/IT" target="_self" class="navMainItem secondaryNavItem cpComponent" data-type="SecondaryMainItem">IT</a>
+		</div>
+			</li>
+	<li role="menuitem" aria-haspopup="true" class="topMenuItem sideNavLi hasAccordionChildren" id="SideItem36" data-pageid="36">
+		<div class="accordionNavItem">
+			<a href="/36/Planning-and-Zoning" target="_self" class="navMainItem secondaryNavItem cpComponent" data-type="SecondaryMainItem">Planning and Zoning</a>
+				<a href="#" class="openAccordionNav accordionSecondaryNavItem" title="Expand Planning and Zoning Submenu"></a>
+		</div>
+					<ol role="menu" aria-hidden="true" class="accordionNavContainer accordionNavContainer--lvl1" style="display: none;" data-parent="36">
+						<li role="menuitem" aria-haspopup="true" class="sideNavLi subMenuItem hasAccordionChildren" id="SideItem496" data-pageid="496">
+			<div class="accordionNavItem">
+				<a href="/496/Applications" target="_self" class="navMenuItem cpComponent" data-type="SecondaryMenuItem"><span lang="en">Applications</span></a>
+			</div>
+					</li>
+
+			</ol>
+	</li>
+	<li role="menuitem" aria-haspopup="true" class="topMenuItem sideNavLi hasAccordionChildren" id="SideItem25" data-pageid="25">
+		<div class="accordionNavItem">
+			<a href="/25/Sheriff" target="_self" class="navMainItem secondaryNavItem cpComponent" data-type="SecondaryMainItem">Sheriff</a>
+				<a href="#" class="openAccordionNav accordionSecondaryNavItem" title="Expand Sheriff Submenu"></a>
+		</div>
+					<ol role="menu" aria-hidden="true" class="accordionNavContainer accordionNavContainer--lvl1" style="display: none;" data-parent="25">
+						<li role="menuitem" aria-haspopup="true" class="sideNavLi subMenuItem hasAccordionChildren" id="SideItem104" data-pageid="104">
+			<div class="accordionNavItem">
+				<a href="/104/Jail" target="_self" class="navMenuItem cpComponent" data-type="SecondaryMenuItem"><span lang="en">Jail</span></a>
+			</div>
+					</li>
+		<li role="menuitem" aria-haspopup="true" class="sideNavLi subMenuItem hasAccordionChildren" id="SideItem275" data-pageid="275">
+			<div class="accordionNavItem">
+				<a href="/275/Search-and-Rescue" target="_self" class="navMenuItem cpComponent" data-type="SecondaryMenuItem"><span lang="en">Search and Rescue</span></a>
+			</div>
+					</li>
+		<li role="menuitem" aria-haspopup="true" class="sideNavLi subMenuItem hasAccordionChildren" id="SideItem105" data-pageid="105">
+			<div class="accordionNavItem">
+				<a href="https://www.daggettcounty.org/FormCenter/Sheriffs-Office-3/Winter-Security-Checks-40" target="_self" class="navMenuItem cpComponent" data-type="SecondaryMenuItem"><span lang="en">Winter House Checks Form</span></a>
+			</div>
+					</li>
+		<li role="menuitem" aria-haspopup="true" class="sideNavLi subMenuItem hasAccordionChildren" id="SideItem571" data-pageid="571">
+			<div class="accordionNavItem">
+				<a href="/FormCenter/Sheriffs-Office-3/Daggett-County-Silver-Friends-Form-41" target="_self" class="navMenuItem cpComponent" data-type="SecondaryMenuItem"><span lang="en">Daggett County Silver Friends Form</span></a>
+			</div>
+					</li>
+		<li role="menuitem" aria-haspopup="true" class="sideNavLi subMenuItem hasAccordionChildren" id="SideItem584" data-pageid="584">
+			<div class="accordionNavItem">
+				<a href="/584/News" target="_self" class="navMenuItem cpComponent" data-type="SecondaryMenuItem"><span lang="en">News</span></a>
+			</div>
+					</li>
+
+			</ol>
+	</li>
+	<li role="menuitem" aria-haspopup="true" class="topMenuItem sideNavLi hasAccordionChildren" id="SideItem572" data-pageid="572">
+		<div class="accordionNavItem">
+			<a href="/572/Recorder" target="_self" class="navMainItem secondaryNavItem cpComponent" data-type="SecondaryMainItem">Recorder</a>
+				<a href="#" class="openAccordionNav accordionSecondaryNavItem" title="Expand Recorder Submenu"></a>
+		</div>
+					<ol role="menu" aria-hidden="true" class="accordionNavContainer accordionNavContainer--lvl1" style="display: none;" data-parent="572">
+						<li role="menuitem" aria-haspopup="true" class="sideNavLi subMenuItem hasAccordionChildren" id="SideItem551" data-pageid="551">
+			<div class="accordionNavItem">
+				<a href="/551/Property-Records-Information" target="_self" class="navMenuItem cpComponent" data-type="SecondaryMenuItem"><span lang="en">Property Records Information</span></a>
+					<a href="#" class="openAccordionNav accordionNavMenuItem" title="Expand Property Records Information Submenu"></a>
+			</div>
+							<ol role="menu" aria-hidden="true" class="accordionNavContainer accordionNavContainer--lvl2" style="display: none;" data-parent="551">
+							<li role="menuitem" aria-haspopup="true" class="sideNavLi subMenuItem hasAccordionChildren" id="SideItem552" data-pageid="552">
+			<div class="accordionNavItem">
+				<a href="/552/Official-Records" target="_self" class="navMenuItem cpComponent" data-type="SecondaryMenuItem"><span lang="en">Official Records</span></a>
+			</div>
+					</li>
+		<li role="menuitem" aria-haspopup="true" class="sideNavLi subMenuItem hasAccordionChildren" id="SideItem553" data-pageid="553">
+			<div class="accordionNavItem">
+				<a href="/553/Plat-Books" target="_self" class="navMenuItem cpComponent" data-type="SecondaryMenuItem"><span lang="en">Plat Books</span></a>
+					<a href="#" class="openAccordionNav accordionNavMenuItem" title="Expand Plat Books Submenu"></a>
+			</div>
+							<ol role="menu" aria-hidden="true" class="accordionNavContainer accordionNavContainer--lvl3" style="display: none;" data-parent="553">
+							<li role="menuitem" aria-haspopup="true" class="sideNavLi subMenuItem hasAccordionChildren" id="SideItem558" data-pageid="558">
+			<div class="accordionNavItem">
+				<a href="/558/Plat-Books---2020" target="_self" class="navMenuItem cpComponent" data-type="SecondaryMenuItem"><span lang="en">Plat Books - 2020</span></a>
+			</div>
+					</li>
+		<li role="menuitem" aria-haspopup="true" class="sideNavLi subMenuItem hasAccordionChildren" id="SideItem557" data-pageid="557">
+			<div class="accordionNavItem">
+				<a href="/557/Plat-Books---2019" target="_self" class="navMenuItem cpComponent" data-type="SecondaryMenuItem"><span lang="en">Plat Books - 2019</span></a>
+			</div>
+					</li>
+		<li role="menuitem" aria-haspopup="true" class="sideNavLi subMenuItem hasAccordionChildren" id="SideItem556" data-pageid="556">
+			<div class="accordionNavItem">
+				<a href="/556/Plat-Books---2018" target="_self" class="navMenuItem cpComponent" data-type="SecondaryMenuItem"><span lang="en">Plat Books - 2018</span></a>
+			</div>
+					</li>
+		<li role="menuitem" aria-haspopup="true" class="sideNavLi subMenuItem hasAccordionChildren" id="SideItem559" data-pageid="559">
+			<div class="accordionNavItem">
+				<a href="/559/Plat-Books---Pre-2012" target="_self" class="navMenuItem cpComponent" data-type="SecondaryMenuItem"><span lang="en">Plat Books - Pre 2012</span></a>
+			</div>
+					</li>
+
+				</ol>
+		</li>
+		<li role="menuitem" aria-haspopup="true" class="sideNavLi subMenuItem hasAccordionChildren" id="SideItem555" data-pageid="555">
+			<div class="accordionNavItem">
+				<a href="/555/Plats---Recorded" target="_self" class="navMenuItem cpComponent" data-type="SecondaryMenuItem"><span lang="en">Plats - Recorded</span></a>
+			</div>
+					</li>
+		<li role="menuitem" aria-haspopup="true" class="sideNavLi subMenuItem hasAccordionChildren" id="SideItem554" data-pageid="554">
+			<div class="accordionNavItem">
+				<a href="/554/Filed-Surveys" target="_self" class="navMenuItem cpComponent" data-type="SecondaryMenuItem"><span lang="en">Filed Surveys</span></a>
+			</div>
+					</li>
+		<li role="menuitem" aria-haspopup="true" class="sideNavLi subMenuItem hasAccordionChildren" id="SideItem562" data-pageid="562">
+			<div class="accordionNavItem">
+				<a href="/562/Abstract-Books" target="_self" class="navMenuItem cpComponent" data-type="SecondaryMenuItem"><span lang="en">Abstract Books</span></a>
+					<a href="#" class="openAccordionNav accordionNavMenuItem" title="Expand Abstract Books Submenu"></a>
+			</div>
+							<ol role="menu" aria-hidden="true" class="accordionNavContainer accordionNavContainer--lvl3" style="display: none;" data-parent="562">
+							<li role="menuitem" aria-haspopup="true" class="sideNavLi subMenuItem hasAccordionChildren" id="SideItem566" data-pageid="566">
+			<div class="accordionNavItem">
+				<a href="/566/Alpha-Deeds-A-L" target="_self" class="navMenuItem cpComponent" data-type="SecondaryMenuItem"><span lang="en">Alpha Deeds A-L</span></a>
+			</div>
+					</li>
+		<li role="menuitem" aria-haspopup="true" class="sideNavLi subMenuItem hasAccordionChildren" id="SideItem567" data-pageid="567">
+			<div class="accordionNavItem">
+				<a href="/567/Alpha-Deeds-M-Z" target="_self" class="navMenuItem cpComponent" data-type="SecondaryMenuItem"><span lang="en">Alpha Deeds M-Z</span></a>
+			</div>
+					</li>
+		<li role="menuitem" aria-haspopup="true" class="sideNavLi subMenuItem hasAccordionChildren" id="SideItem563" data-pageid="563">
+			<div class="accordionNavItem">
+				<a href="/563/Subdivisions-A-F" target="_self" class="navMenuItem cpComponent" data-type="SecondaryMenuItem"><span lang="en">Subdivisions A-F</span></a>
+			</div>
+					</li>
+		<li role="menuitem" aria-haspopup="true" class="sideNavLi subMenuItem hasAccordionChildren" id="SideItem564" data-pageid="564">
+			<div class="accordionNavItem">
+				<a href="/564/Subdivisions-G-Z" target="_self" class="navMenuItem cpComponent" data-type="SecondaryMenuItem"><span lang="en">Subdivisions G-Z</span></a>
+			</div>
+					</li>
+		<li role="menuitem" aria-haspopup="true" class="sideNavLi subMenuItem hasAccordionChildren" id="SideItem568" data-pageid="568">
+			<div class="accordionNavItem">
+				<a href="/568/Township-Range-Section" target="_self" class="navMenuItem cpComponent" data-type="SecondaryMenuItem"><span lang="en">Township Range Section</span></a>
+			</div>
+					</li>
+
+				</ol>
+		</li>
+
+				</ol>
+		</li>
+		<li role="menuitem" aria-haspopup="true" class="sideNavLi subMenuItem hasAccordionChildren" id="SideItem574" data-pageid="574">
+			<div class="accordionNavItem">
+				<a href="/574/Recorder-FAQs" target="_self" class="navMenuItem cpComponent" data-type="SecondaryMenuItem"><span lang="en">Recorder FAQ&#39;s</span></a>
+			</div>
+					</li>
+		<li role="menuitem" aria-haspopup="true" class="sideNavLi subMenuItem hasAccordionChildren" id="SideItem350" data-pageid="350">
+			<div class="accordionNavItem">
+				<a href="/DocumentCenter/View/9429" target="_blank" class="navMenuItem cpComponent" data-type="SecondaryMenuItem"><span lang="en">Schedule of Recording Fees (PDF)</span></a>
+			</div>
+					</li>
+
+			</ol>
+	</li>
+	<li role="menuitem" aria-haspopup="true" class="topMenuItem sideNavLi hasAccordionChildren" id="SideItem17" data-pageid="17">
+		<div class="accordionNavItem">
+			<a href="/17/Road-Department" target="_self" class="navMainItem secondaryNavItem cpComponent" data-type="SecondaryMainItem">Road Department</a>
+		</div>
+			</li>
+	<li role="menuitem" aria-haspopup="true" class="topMenuItem sideNavLi hasAccordionChildren" id="SideItem573" data-pageid="573">
+		<div class="accordionNavItem">
+			<a href="/573/Treasurer" target="_self" class="navMainItem secondaryNavItem cpComponent" data-type="SecondaryMainItem">Treasurer</a>
+				<a href="#" class="openAccordionNav accordionSecondaryNavItem" title="Expand Treasurer Submenu"></a>
+		</div>
+					<ol role="menu" aria-hidden="true" class="accordionNavContainer accordionNavContainer--lvl1" style="display: none;" data-parent="573">
+						<li role="menuitem" aria-haspopup="true" class="sideNavLi subMenuItem hasAccordionChildren" id="SideItem93" data-pageid="93">
+			<div class="accordionNavItem">
+				<a href="/93/Property-Tax-Information" target="_self" class="navMenuItem cpComponent" data-type="SecondaryMenuItem"><span lang="en">Property Tax Information</span></a>
+			</div>
+					</li>
+		<li role="menuitem" aria-haspopup="true" class="sideNavLi subMenuItem hasAccordionChildren" id="SideItem405" data-pageid="405">
+			<div class="accordionNavItem">
+				<a href="http://www.daggettcounty.org/385/Online-Payments" target="_self" class="navMenuItem cpComponent" data-type="SecondaryMenuItem"><span lang="en">Online Payments</span></a>
+			</div>
+					</li>
+
+			</ol>
+	</li>
+	<li role="menuitem" aria-haspopup="true" class="topMenuItem sideNavLi hasAccordionChildren" id="SideItem359" data-pageid="359">
+		<div class="accordionNavItem">
+			<a href="/359/Victims-Advocate" target="_self" class="navMainItem secondaryNavItem cpComponent" data-type="SecondaryMainItem">Victim&#39;s Advocate</a>
+		</div>
+			</li>
+
+	</ol>
+
+
+	<script type="text/javascript">
+		window.addEventListener('load', function () {
+			//setup menu manager properties for secondary menu
+			menuManager.isSideMenuEditable = false;
+			menuManager.sideMenuMaxSubMenuLevels = 4;
+			menuManager.sideMenuHasCustomLinks = false;
+		});
+	</script>
+
+	<script type="text/javascript">
+		window.addEventListener('load', function () {
+			$('*[id^="SideItem"]').each(function () {
+				var ids = $('[id="' + this.id + '"]');
+				if (ids.length > 1)
+					$.each(ids, function (index, value) {
+						value.id = value.id + '_' + index;
+					});
+			});
+
+			$('.hasAccordionChildren .openAccordionNav').click(function (e) {
+				e.preventDefault();
+				showHideAccordionMenuForSecondaryNav($(this));
+			});
+
+			$("#secondaryNav .grippy").each(function () {
+				menuManager.setupDraggableElement($(this), SIDE_MENU, '#secondaryNav');
+			});
+
+			$("#secondaryNav li").each(function () {
+				menuManager.setupDroppableAccordionElement($(this), SIDE_MENU);
+			});
+		});
+	</script>
+
+
+
+</nav><div data-cpRole="contentContainer" id="contentContainer9b">	<div id="cc0cc7848a-4afa-4477-9998-4b51c3d5efba" data-containerid="0cc7848a-4afa-4477-9998-4b51c3d5efba" class="pageContent cpGrid cpGrid24 showInMobile">
+				                
+
+		<div class="row outer wide"><!--
+--><div class="outer col col24 first last" style="" data-widgetcontainerid="b24a9fd3-a396-4625-a575-c3b5768f3249">				
+	<div class="row nest first last wide">
+	
+	<div class="inner col col24 first last ide2a13ff9-155a-4557-bd09-ed815dbb8de2" style="" data-widgetcontainerid="e2a13ff9-155a-4557-bd09-ed815dbb8de2">	
+ 
+	<div data-widget-id='8b8492a2-845a-4528-ad10-6225f0ac106e' data-moduleName="customHtml" id='widgetCustomHtml8b8492a2-845a-4528-ad10-6225f0ac106e' class="widget widgetCustomHtml skin1 narrow" >
+	<div class="widgetBody pageStyles" id="widgetBody8b8492a2-845a-4528-ad10-6225f0ac106e">
+		<div id="customHtml8b8492a2-845a-4528-ad10-6225f0ac106e"><div><a class="weatherwidget-io" href="https://forecast7.com/en/40d99n109d72/manila/?unit=us" data-label_1="MANILA" data-label_2="WEATHER" data-theme="original" data-basecolor="#353535" data-shadow="#" data-highcolor="#ffffff" data-lowcolor="#ffffff" data-cloudfill="#ffffff" data-raincolor="#ffffff">MANILA WEATHER</a>
+
+<script>
+
+!function(d,s,id){var js,fjs=d.getElementsByTagName(s)[0];if(!d.getElementById(id)){js=d.createElement(s);js.id=id;js.src='https://weatherwidget.io/js/widget.min.js';fjs.parentNode.insertBefore(js,fjs);}}(document,'script','weatherwidget-io-js');
+
+</script></div></div>
+	</div>
+	</div>
+	</div> <!-- inner column -->
+
+	</div> <!-- inner row -->
+
+			</div><!-- outer column --><!--		--></div> <!-- outer row -->
+
+
+	</div>
+</div>
+</div>
+</div></div>
+</div><!-- GBs --><div data-cpRole="structuralContainer" id="structuralContainer10">
+<div class="siteWrap"><div data-cpRole="contentContainer" id="contentContainer10a">	<div id="cc053c1e1d-8d5d-46b7-9bf7-fd39b317e560" data-containerid="053c1e1d-8d5d-46b7-9bf7-fd39b317e560" class="pageContent cpGrid cpGrid24 isLockedContainer showInMobile" data-contentcontainerbreakpoint="70">
+				                
+
+		<div class="row outer wide"><!--
+--><div class="outer col col6 first" style="" data-widgetcontainerid="1093bc1e-0f19-46dd-9b51-4c6557919db9">				
+	<div class="row nest first last wide">
+	
+	<div class="inner col col6 first last id2428f68b-94e9-4d7a-94ce-d55a07dc3545" style="" data-widgetcontainerid="2428f68b-94e9-4d7a-94ce-d55a07dc3545">	
+<div data-widget-id="4c370d84-6549-4caa-96c5-94781ee70f53" data-widget-controller-path="/GraphicLinks/Widget">
+
+
+
+
+<div id="graphicLinkWidget4c370d84-6549-4caa-96c5-94781ee70f53" class="widget widgetGraphicLinks skin4 widgetOptionSet29 wide" data-elementqueryclasses='{"wide-narrow":"min-width:20em"}' data-elementquerymatch='matchMultiColumn' data-elementqueryunmatch='unmatchMultiColumn' data-modulewidgettype="graphicLinks">
+	<div class="widgetHeader">
+		<div class="">
+				</div>
+	</div>
+	<div class="widgetBody cpGrid cpGrid2 "> 	
+				<nav class="widgetGraphicLinksNav" aria-label="Graphic links">
+					<div class="row   wide"><!--
+--><div class="col col1 first "><ul class="semanticList"><!--
+	    --><li class="widgetItem GraphicLinks">
+
+<div>
+	<a href="/25/Sheriff" target="_self" class="fancyButton fancyButton66 " >
+		<span>
+			<span><span class="text">Sheriff</span></span>
+		</span>
+	</a>
+</div>
+		<style scoped="scoped">.fancyButton66.fancyButton:link,.fancyButton66.fancyButton:visited, .fancyButton66div.fancyButton{
+	padding-top: 1em;
+	padding-bottom: 1em;
+	padding-right: 1em;
+	padding-left: 1em;
+	background-image: url('/ImageRepository/Document?documentID=10163');
+	background-repeat: no-repeat;
+	background-position: center 1em ;
+}
+.fancyButton66.fancyButton:hover,.fancyButton66.fancyButton:focus,.fancyButton66.fancyButton:active,.fancyButton66.fancyButton.hover{
+	background-color: #585554;
+	background-image: url('/ImageRepository/Document?documentID=10164');
+	background-repeat: no-repeat;
+	background-position: center 1em ;
+}
+.fancyButton66.fancyButton:link > span,.fancyButton66.fancyButton:visited > span, .fancyButton66div.fancyButton > span{
+}
+.fancyButton66.fancyButton:hover > span,.fancyButton66.fancyButton:focus > span,.fancyButton66.fancyButton:active > span,.fancyButton66.fancyButton.hover > span{
+}
+.fancyButton66.fancyButton .text{
+	color: #000;
+	font-family: "Fira Sans";
+	text-align: center;
+	padding-top: 60px;
+	font-weight: 700;
+	text-decoration: none;
+	padding-top: 60px;
+	background-repeat: no-repeat;
+	background-position: left top;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+height: 100px;
+line-height: 1.2;
+text-transform: uppercase;
+}
+.fancyButton66.fancyButton:hover .text,.fancyButton66.fancyButton:focus .text,.fancyButton66.fancyButton:active .text,.fancyButton66.fancyButton.hover .text{
+	color: #fff;
+	text-align: center;
+	text-decoration: none;
+	background-repeat: no-repeat;
+	background-position: left top;
+
+
+}
+</style>
+
+ </li><!--
+--></ul></div><!----><div class="col col1  last"><ul class="semanticList"><!--
+	    --><li class="widgetItem GraphicLinks">
+
+<div>
+	<a href="/jobs" target="_self" class="fancyButton fancyButton67 " >
+		<span>
+			<span><span class="text">Apply For a job</span></span>
+		</span>
+	</a>
+</div>
+		<style scoped="scoped">.fancyButton67.fancyButton:link,.fancyButton67.fancyButton:visited, .fancyButton67div.fancyButton{
+	padding-top: 1em;
+	padding-bottom: 1em;
+	padding-right: 1em;
+	padding-left: 1em;
+	background-image: url('/ImageRepository/Document?documentID=10145');
+	background-repeat: no-repeat;
+	background-position: center 1em ;
+}
+.fancyButton67.fancyButton:hover,.fancyButton67.fancyButton:focus,.fancyButton67.fancyButton:active,.fancyButton67.fancyButton.hover{
+	background-color: #585554;
+	background-image: url('/ImageRepository/Document?documentID=10146');
+	background-repeat: no-repeat;
+	background-position: center 1em ;
+}
+.fancyButton67.fancyButton:link > span,.fancyButton67.fancyButton:visited > span, .fancyButton67div.fancyButton > span{
+}
+.fancyButton67.fancyButton:hover > span,.fancyButton67.fancyButton:focus > span,.fancyButton67.fancyButton:active > span,.fancyButton67.fancyButton.hover > span{
+}
+.fancyButton67.fancyButton .text{
+	color: #000;
+	font-family: "Fira Sans";
+	text-align: center;
+	padding-top: 60px;
+	font-weight: 700;
+	text-decoration: none;
+	padding-top: 60px;
+	background-repeat: no-repeat;
+	background-position: left top;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+height: 100px;
+line-height: 1.2;
+text-transform: uppercase;
+}
+.fancyButton67.fancyButton:hover .text,.fancyButton67.fancyButton:focus .text,.fancyButton67.fancyButton:active .text,.fancyButton67.fancyButton.hover .text{
+	color: #fff;
+	text-align: center;
+	text-decoration: none;
+	background-repeat: no-repeat;
+	background-position: left top;
+
+
+}
+</style>
+
+ </li><!--
+--></ul></div><!--					--></div>
+				</nav>
+	</div>
+	<div class="widgetFooter">
+			</div>
+</div>
+
+</div>
+	</div> <!-- inner column -->
+
+	</div> <!-- inner row -->
+
+			</div><!-- outer column --><!----><div class="outer col col6" style="" data-widgetcontainerid="188acb91-3807-42e3-8fd2-8bd93859df80">				
+	<div class="row nest first last wide">
+	
+	<div class="inner col col6 first last id7b6f5da5-3193-49ec-acdd-1a17661255cb" style="" data-widgetcontainerid="7b6f5da5-3193-49ec-acdd-1a17661255cb">	
+<div data-widget-id="54d4dc0b-5ad3-455a-b15b-418b73c1d97f" data-widget-controller-path="/GraphicLinks/Widget">
+
+
+
+
+<div id="graphicLinkWidget54d4dc0b-5ad3-455a-b15b-418b73c1d97f" class="widget widgetGraphicLinks skin4 widgetOptionSet29 wide" data-elementqueryclasses='{"wide-narrow":"min-width:20em"}' data-elementquerymatch='matchMultiColumn' data-elementqueryunmatch='unmatchMultiColumn' data-modulewidgettype="graphicLinks">
+	<div class="widgetHeader">
+		<div class="">
+				</div>
+	</div>
+	<div class="widgetBody cpGrid cpGrid2 "> 	
+				<nav class="widgetGraphicLinksNav" aria-label="Graphic links">
+					<div class="row   wide"><!--
+--><div class="col col1 first "><ul class="semanticList"><!--
+	    --><li class="widgetItem GraphicLinks">
+
+<div>
+	<a href="/" target="_self" class="fancyButton fancyButton68 " >
+		<span>
+			<span><span class="text">Grama Request</span></span>
+		</span>
+	</a>
+</div>
+		<style scoped="scoped">.fancyButton68.fancyButton:link,.fancyButton68.fancyButton:visited, .fancyButton68div.fancyButton{
+	padding-top: 1em;
+	padding-bottom: 1em;
+	padding-right: 1em;
+	padding-left: 1em;
+	background-image: url('/ImageRepository/Document?documentID=10151');
+	background-repeat: no-repeat;
+	background-position: center 1em ;
+}
+.fancyButton68.fancyButton:hover,.fancyButton68.fancyButton:focus,.fancyButton68.fancyButton:active,.fancyButton68.fancyButton.hover{
+	background-color: #585554;
+	background-image: url('/ImageRepository/Document?documentID=10152');
+	background-repeat: no-repeat;
+	background-position: center 1em ;
+}
+.fancyButton68.fancyButton:link > span,.fancyButton68.fancyButton:visited > span, .fancyButton68div.fancyButton > span{
+}
+.fancyButton68.fancyButton:hover > span,.fancyButton68.fancyButton:focus > span,.fancyButton68.fancyButton:active > span,.fancyButton68.fancyButton.hover > span{
+}
+.fancyButton68.fancyButton .text{
+	color: #000;
+	font-family: "Fira Sans";
+	text-align: center;
+	padding-top: 60px;
+	font-weight: 700;
+	text-decoration: none;
+	padding-top: 60px;
+	background-repeat: no-repeat;
+	background-position: left top;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+height: 100px;
+line-height: 1.2;
+text-transform: uppercase;
+}
+.fancyButton68.fancyButton:hover .text,.fancyButton68.fancyButton:focus .text,.fancyButton68.fancyButton:active .text,.fancyButton68.fancyButton.hover .text{
+	color: #fff;
+	text-align: center;
+	text-decoration: none;
+	background-repeat: no-repeat;
+	background-position: left top;
+
+
+}
+</style>
+
+ </li><!--
+--></ul></div><!----><div class="col col1  last"><ul class="semanticList"><!--
+	    --><li class="widgetItem GraphicLinks">
+
+<div>
+	<a href="/alertcenter" target="_self" class="fancyButton fancyButton69 " >
+		<span>
+			<span><span class="text">Receive Emergency alerts</span></span>
+		</span>
+	</a>
+</div>
+		<style scoped="scoped">.fancyButton69.fancyButton:link,.fancyButton69.fancyButton:visited, .fancyButton69div.fancyButton{
+	padding-top: 1em;
+	padding-bottom: 1em;
+	padding-right: 1em;
+	padding-left: 1em;
+	background-image: url('/ImageRepository/Document?documentID=10159');
+	background-repeat: no-repeat;
+	background-position: center 1em ;
+}
+.fancyButton69.fancyButton:hover,.fancyButton69.fancyButton:focus,.fancyButton69.fancyButton:active,.fancyButton69.fancyButton.hover{
+	background-color: #585554;
+	background-image: url('/ImageRepository/Document?documentID=10160');
+	background-repeat: no-repeat;
+	background-position: center 1em ;
+}
+.fancyButton69.fancyButton:link > span,.fancyButton69.fancyButton:visited > span, .fancyButton69div.fancyButton > span{
+}
+.fancyButton69.fancyButton:hover > span,.fancyButton69.fancyButton:focus > span,.fancyButton69.fancyButton:active > span,.fancyButton69.fancyButton.hover > span{
+}
+.fancyButton69.fancyButton .text{
+	color: #000;
+	font-family: "Fira Sans";
+	text-align: center;
+	padding-top: 60px;
+	font-weight: 700;
+	text-decoration: none;
+	padding-top: 60px;
+	background-repeat: no-repeat;
+	background-position: left top;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+height: 100px;
+line-height: 1.2;
+text-transform: uppercase;
+}
+.fancyButton69.fancyButton:hover .text,.fancyButton69.fancyButton:focus .text,.fancyButton69.fancyButton:active .text,.fancyButton69.fancyButton.hover .text{
+	color: #fff;
+	text-align: center;
+	text-decoration: none;
+	background-repeat: no-repeat;
+	background-position: left top;
+
+
+}
+</style>
+
+ </li><!--
+--></ul></div><!--					--></div>
+				</nav>
+	</div>
+	<div class="widgetFooter">
+			</div>
+</div>
+
+</div>
+	</div> <!-- inner column -->
+
+	</div> <!-- inner row -->
+
+			</div><!-- outer column --><!----><div class="outer col col6" style="" data-widgetcontainerid="b326b748-c219-4b3b-b639-346ead395cb5">				
+	<div class="row nest first last wide">
+	
+	<div class="inner col col6 first last id840f15a8-ee17-4b4d-b73b-7786a01d12dc" style="" data-widgetcontainerid="840f15a8-ee17-4b4d-b73b-7786a01d12dc">	
+<div data-widget-id="b74324fa-57bb-4a29-94af-bcde2d58608a" data-widget-controller-path="/GraphicLinks/Widget">
+
+
+
+
+<div id="graphicLinkWidgetb74324fa-57bb-4a29-94af-bcde2d58608a" class="widget widgetGraphicLinks skin4 widgetOptionSet29 wide" data-elementqueryclasses='{"wide-narrow":"min-width:20em"}' data-elementquerymatch='matchMultiColumn' data-elementqueryunmatch='unmatchMultiColumn' data-modulewidgettype="graphicLinks">
+	<div class="widgetHeader">
+		<div class="">
+				</div>
+	</div>
+	<div class="widgetBody cpGrid cpGrid2 "> 	
+				<nav class="widgetGraphicLinksNav" aria-label="Graphic links">
+					<div class="row   wide"><!--
+--><div class="col col1 first "><ul class="semanticList"><!--
+	    --><li class="widgetItem GraphicLinks">
+
+<div>
+	<a href="http://www.sterlingcodifiers.com/codebook/index.php?book_id=1058" target="_self" class="fancyButton fancyButton70 " >
+		<span>
+			<span><span class="text">County Code</span></span>
+		</span>
+	</a>
+</div>
+		<style scoped="scoped">.fancyButton70.fancyButton:link,.fancyButton70.fancyButton:visited, .fancyButton70div.fancyButton{
+	padding-top: 1em;
+	padding-bottom: 1em;
+	padding-right: 1em;
+	padding-left: 1em;
+	background-image: url('/ImageRepository/Document?documentID=10147');
+	background-repeat: no-repeat;
+	background-position: center 1em ;
+}
+.fancyButton70.fancyButton:hover,.fancyButton70.fancyButton:focus,.fancyButton70.fancyButton:active,.fancyButton70.fancyButton.hover{
+	background-color: #585554;
+	background-image: url('/ImageRepository/Document?documentID=10148');
+	background-repeat: no-repeat;
+	background-position: center 1em ;
+}
+.fancyButton70.fancyButton:link > span,.fancyButton70.fancyButton:visited > span, .fancyButton70div.fancyButton > span{
+}
+.fancyButton70.fancyButton:hover > span,.fancyButton70.fancyButton:focus > span,.fancyButton70.fancyButton:active > span,.fancyButton70.fancyButton.hover > span{
+}
+.fancyButton70.fancyButton .text{
+	color: #000;
+	font-family: "Fira Sans";
+	text-align: center;
+	padding-top: 60px;
+	font-weight: 700;
+	text-decoration: none;
+	padding-top: 60px;
+	background-repeat: no-repeat;
+	background-position: left top;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+height: 100px;
+line-height: 1.2;
+text-transform: uppercase;
+}
+.fancyButton70.fancyButton:hover .text,.fancyButton70.fancyButton:focus .text,.fancyButton70.fancyButton:active .text,.fancyButton70.fancyButton.hover .text{
+	color: #fff;
+	text-align: center;
+	text-decoration: none;
+	background-repeat: no-repeat;
+	background-position: left top;
+
+
+}
+</style>
+
+ </li><!--
+--></ul></div><!----><div class="col col1  last"><ul class="semanticList"><!--
+	    --><li class="widgetItem GraphicLinks">
+
+<div>
+	<a href="/56/4th-Grade-Info" target="_self" class="fancyButton fancyButton71 " >
+		<span>
+			<span><span class="text">4th Grade Info</span></span>
+		</span>
+	</a>
+</div>
+		<style scoped="scoped">.fancyButton71.fancyButton:link,.fancyButton71.fancyButton:visited, .fancyButton71div.fancyButton{
+	padding-top: 1em;
+	padding-bottom: 1em;
+	padding-right: 1em;
+	padding-left: 1em;
+	background-image: url('/ImageRepository/Document?documentID=10169');
+	background-repeat: no-repeat;
+	background-position: center 1em ;
+}
+.fancyButton71.fancyButton:hover,.fancyButton71.fancyButton:focus,.fancyButton71.fancyButton:active,.fancyButton71.fancyButton.hover{
+	background-color: #585554;
+	background-image: url('/ImageRepository/Document?documentID=10142');
+	background-repeat: no-repeat;
+	background-position: center 1em ;
+}
+.fancyButton71.fancyButton:link > span,.fancyButton71.fancyButton:visited > span, .fancyButton71div.fancyButton > span{
+}
+.fancyButton71.fancyButton:hover > span,.fancyButton71.fancyButton:focus > span,.fancyButton71.fancyButton:active > span,.fancyButton71.fancyButton.hover > span{
+}
+.fancyButton71.fancyButton .text{
+	color: #000;
+	font-family: "Fira Sans";
+	text-align: center;
+	padding-top: 60px;
+	font-weight: 700;
+	text-decoration: none;
+	padding-top: 60px;
+	background-repeat: no-repeat;
+	background-position: left top;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+height: 100px;
+line-height: 1.2;
+text-transform: uppercase;
+}
+.fancyButton71.fancyButton:hover .text,.fancyButton71.fancyButton:focus .text,.fancyButton71.fancyButton:active .text,.fancyButton71.fancyButton.hover .text{
+	color: #fff;
+	text-align: center;
+	text-decoration: none;
+	background-repeat: no-repeat;
+	background-position: left top;
+
+
+}
+</style>
+
+ </li><!--
+--></ul></div><!--					--></div>
+				</nav>
+	</div>
+	<div class="widgetFooter">
+			</div>
+</div>
+
+</div>
+	</div> <!-- inner column -->
+
+	</div> <!-- inner row -->
+
+			</div><!-- outer column --><!----><div class="outer col col6 last" style="" data-widgetcontainerid="e335d42e-a226-44cd-9170-9542ceeef326">				
+	<div class="row nest first last wide">
+	
+	<div class="inner col col6 first last id577c5dcc-30aa-4f5c-b2d2-78998f5d6f5e" style="" data-widgetcontainerid="577c5dcc-30aa-4f5c-b2d2-78998f5d6f5e">	
+<div data-widget-id="6bfb506d-2a3b-40ef-9cd0-555133733b95" data-widget-controller-path="/GraphicLinks/Widget">
+
+
+
+
+<div id="graphicLinkWidget6bfb506d-2a3b-40ef-9cd0-555133733b95" class="widget widgetGraphicLinks skin4 widgetOptionSet29 wide" data-elementqueryclasses='{"wide-narrow":"min-width:20em"}' data-elementquerymatch='matchMultiColumn' data-elementqueryunmatch='unmatchMultiColumn' data-modulewidgettype="graphicLinks">
+	<div class="widgetHeader">
+		<div class="">
+				</div>
+	</div>
+	<div class="widgetBody cpGrid cpGrid2 "> 	
+				<nav class="widgetGraphicLinksNav" aria-label="Graphic links">
+					<div class="row   wide"><!--
+--><div class="col col1 first "><ul class="semanticList"><!--
+	    --><li class="widgetItem GraphicLinks">
+
+<div>
+	<a href="http://www.daggettcounty.org/570/Quick-Facts" target="_self" class="fancyButton fancyButton72 " >
+		<span>
+			<span><span class="text">Quick Facts</span></span>
+		</span>
+	</a>
+</div>
+		<style scoped="scoped">.fancyButton72.fancyButton:link,.fancyButton72.fancyButton:visited, .fancyButton72div.fancyButton{
+	padding-top: 1em;
+	padding-bottom: 1em;
+	padding-right: 1em;
+	padding-left: 1em;
+	background-image: url('/ImageRepository/Document?documentID=10157');
+	background-repeat: no-repeat;
+	background-position: center 1em ;
+}
+.fancyButton72.fancyButton:hover,.fancyButton72.fancyButton:focus,.fancyButton72.fancyButton:active,.fancyButton72.fancyButton.hover{
+	background-color: #585554;
+	background-image: url('/ImageRepository/Document?documentID=10158');
+	background-repeat: no-repeat;
+	background-position: center 1em ;
+}
+.fancyButton72.fancyButton:link > span,.fancyButton72.fancyButton:visited > span, .fancyButton72div.fancyButton > span{
+}
+.fancyButton72.fancyButton:hover > span,.fancyButton72.fancyButton:focus > span,.fancyButton72.fancyButton:active > span,.fancyButton72.fancyButton.hover > span{
+}
+.fancyButton72.fancyButton .text{
+	color: #000;
+	font-family: "Fira Sans";
+	text-align: center;
+	padding-top: 60px;
+	font-weight: 700;
+	text-decoration: none;
+	padding-top: 60px;
+	background-repeat: no-repeat;
+	background-position: left top;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+height: 100px;
+line-height: 1.2;
+text-transform: uppercase;
+}
+.fancyButton72.fancyButton:hover .text,.fancyButton72.fancyButton:focus .text,.fancyButton72.fancyButton:active .text,.fancyButton72.fancyButton.hover .text{
+	color: #fff;
+	text-align: center;
+	text-decoration: none;
+	background-repeat: no-repeat;
+	background-position: left top;
+
+
+}
+</style>
+
+ </li><!--
+--></ul></div><!----><div class="col col1  last"><ul class="semanticList"><!--
+	    --><li class="widgetItem GraphicLinks">
+
+<div>
+	<a href="/requesttracker" target="_self" class="fancyButton fancyButton73 " >
+		<span>
+			<span><span class="text">Report a Concern</span></span>
+		</span>
+	</a>
+</div>
+		<style scoped="scoped">.fancyButton73.fancyButton:link,.fancyButton73.fancyButton:visited, .fancyButton73div.fancyButton{
+	padding-top: 1em;
+	padding-bottom: 1em;
+	padding-right: 1em;
+	padding-left: 1em;
+	background-image: url('/ImageRepository/Document?documentID=10161');
+	background-repeat: no-repeat;
+	background-position: center 1em ;
+}
+.fancyButton73.fancyButton:hover,.fancyButton73.fancyButton:focus,.fancyButton73.fancyButton:active,.fancyButton73.fancyButton.hover{
+	background-color: #585554;
+	background-image: url('/ImageRepository/Document?documentID=10162');
+	background-repeat: no-repeat;
+	background-position: center 1em ;
+}
+.fancyButton73.fancyButton:link > span,.fancyButton73.fancyButton:visited > span, .fancyButton73div.fancyButton > span{
+}
+.fancyButton73.fancyButton:hover > span,.fancyButton73.fancyButton:focus > span,.fancyButton73.fancyButton:active > span,.fancyButton73.fancyButton.hover > span{
+}
+.fancyButton73.fancyButton .text{
+	color: #000;
+	font-family: "Fira Sans";
+	text-align: center;
+	padding-top: 60px;
+	font-weight: 700;
+	text-decoration: none;
+	padding-top: 60px;
+	background-repeat: no-repeat;
+	background-position: left top;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+height: 100px;
+line-height: 1.2;
+text-transform: uppercase;
+}
+.fancyButton73.fancyButton:hover .text,.fancyButton73.fancyButton:focus .text,.fancyButton73.fancyButton:active .text,.fancyButton73.fancyButton.hover .text{
+	color: #fff;
+	text-align: center;
+	text-decoration: none;
+	background-repeat: no-repeat;
+	background-position: left top;
+
+
+}
+</style>
+
+ </li><!--
+--></ul></div><!--					--></div>
+				</nav>
+	</div>
+	<div class="widgetFooter">
+			</div>
+</div>
+
+</div>
+	</div> <!-- inner column -->
+
+	</div> <!-- inner row -->
+
+			</div><!-- outer column --><!--		--></div> <!-- outer row -->
+
+
+	</div>
+</div></div>
+</div><!-- Fixed GBs --><div data-cpRole="structuralContainer" id="structuralContainer11" class="fixedButtons_ts">
+<div class="siteWrap"><div data-cpRole="contentContainer" id="contentContainer11a">	<div id="cc0a327c3b-2f08-4787-8b17-293b7c73f457" data-containerid="0a327c3b-2f08-4787-8b17-293b7c73f457" class="pageContent cpGrid cpGrid24 isLockedContainer showInMobile">
+				                
+
+		<div class="row outer wide"><!--
+--><div class="outer col col24 first last" style="" data-widgetcontainerid="ab3e1d80-212b-427f-b83a-dffffdfb96a2">				
+	<div class="row nest first last wide">
+	
+	<div class="inner col col24 first last id2673fb3c-45a7-4ceb-8a10-1897c6431ec2" style="" data-widgetcontainerid="2673fb3c-45a7-4ceb-8a10-1897c6431ec2">	
+<div data-widget-id="a5e40555-a5bb-45d9-8df2-a77e82273473" data-widget-controller-path="/GraphicLinks/Widget">
+
+
+
+
+<div id="graphicLinkWidgeta5e40555-a5bb-45d9-8df2-a77e82273473" class="widget widgetGraphicLinks skin13 widgetOptionSet4 wide" data-elementqueryclasses='{"wide-narrow":"min-width:25em"}' data-elementquerymatch='matchMultiColumn' data-elementqueryunmatch='unmatchMultiColumn' data-modulewidgettype="graphicLinks">
+	<div class="widgetHeader">
+		<div class="">
+				</div>
+	</div>
+	<div class="widgetBody cpGrid cpGrid1 "> 	
+				<nav class="widgetGraphicLinksNav" aria-label="Graphic links">
+					<ul class="semanticList"><!--
+	    --><li class="widgetItem GraphicLinks">
+
+<div>
+	<a href="/19/GIS-Information" target="_self" class="fancyButton fancyButton27 " >
+		<span>
+			<span><span class="text">GIS &amp; Maps</span></span>
+		</span>
+	</a>
+</div>
+		<style scoped="scoped">.fancyButton27.fancyButton:link,.fancyButton27.fancyButton:visited, .fancyButton27div.fancyButton{
+	padding-left: 80px;
+	background-image: url('/ImageRepository/Document?documentID=10149');
+	background-repeat: no-repeat;
+	background-position: 12px  center;
+background-color: rgba(233,225,220,.9);
+width: 80px;
+overflow: hidden;
+border-radius: 40px;
+transition: all .2s ease;}
+.fancyButton27.fancyButton:hover,.fancyButton27.fancyButton:focus,.fancyButton27.fancyButton:active,.fancyButton27.fancyButton.hover{
+	background-image: url('/ImageRepository/Document?documentID=10150');
+	background-repeat: no-repeat;
+	background-position: 12px  center;
+background-color: rgba(86,86,86,.9);
+width: 180px;
+}
+.fancyButton27.fancyButton:link > span,.fancyButton27.fancyButton:visited > span, .fancyButton27div.fancyButton > span{
+}
+.fancyButton27.fancyButton:hover > span,.fancyButton27.fancyButton:focus > span,.fancyButton27.fancyButton:active > span,.fancyButton27.fancyButton.hover > span{
+}
+.fancyButton27.fancyButton .text{
+	color: #000;
+	font-size: .95em;
+	font-family: "Fira Sans";
+	text-align: left;
+	padding-right: 1em;
+	font-weight: 500;
+	text-decoration: none;
+	padding-right: 1em;
+	background-repeat: no-repeat;
+	background-position: left top;
+height: 80px;
+white-space: nowrap;text-transform: uppercase;}
+.fancyButton27.fancyButton:hover .text,.fancyButton27.fancyButton:focus .text,.fancyButton27.fancyButton:active .text,.fancyButton27.fancyButton.hover .text{
+	color: #fff;
+	text-decoration: none;
+	background-repeat: no-repeat;
+	background-position: left top;
+
+
+}
+</style>
+
+ </li><!--
+	    --><li class="widgetItem GraphicLinks">
+
+<div>
+	<a href="https://www.flaminggorgecountry.com/" target="_self" class="fancyButton fancyButton28 " >
+		<span>
+			<span><span class="text">Visit us</span></span>
+		</span>
+	</a>
+</div>
+		<style scoped="scoped">.fancyButton28.fancyButton:link,.fancyButton28.fancyButton:visited, .fancyButton28div.fancyButton{
+	padding-left: 80px;
+	background-image: url('/ImageRepository/Document?documentID=10165');
+	background-repeat: no-repeat;
+	background-position: 12px  center;
+background-color: rgba(233,225,220,.9);
+width: 80px;
+overflow: hidden;
+border-radius: 40px;
+transition: all .2s ease;}
+.fancyButton28.fancyButton:hover,.fancyButton28.fancyButton:focus,.fancyButton28.fancyButton:active,.fancyButton28.fancyButton.hover{
+	background-image: url('/ImageRepository/Document?documentID=10166');
+	background-repeat: no-repeat;
+	background-position: 12px  center;
+background-color: rgba(86,86,86,.9);
+width: 180px;
+}
+.fancyButton28.fancyButton:link > span,.fancyButton28.fancyButton:visited > span, .fancyButton28div.fancyButton > span{
+}
+.fancyButton28.fancyButton:hover > span,.fancyButton28.fancyButton:focus > span,.fancyButton28.fancyButton:active > span,.fancyButton28.fancyButton.hover > span{
+}
+.fancyButton28.fancyButton .text{
+	color: #000;
+	font-size: .95em;
+	font-family: "Fira Sans";
+	text-align: left;
+	padding-right: 1em;
+	font-weight: 500;
+	text-decoration: none;
+	padding-right: 1em;
+	background-repeat: no-repeat;
+	background-position: left top;
+height: 80px;
+white-space: nowrap;text-transform: uppercase;}
+.fancyButton28.fancyButton:hover .text,.fancyButton28.fancyButton:focus .text,.fancyButton28.fancyButton:active .text,.fancyButton28.fancyButton.hover .text{
+	color: #fff;
+	text-decoration: none;
+	background-repeat: no-repeat;
+	background-position: left top;
+
+
+}
+</style>
+
+ </li><!--
+	    --><li class="widgetItem GraphicLinks">
+
+<div>
+	<a href="/AgendaCenter" target="_self" class="fancyButton fancyButton29 " >
+		<span>
+			<span><span class="text">AGendas &amp;<br>&nbsp; Minutes</span></span>
+		</span>
+	</a>
+</div>
+		<style scoped="scoped">.fancyButton29.fancyButton:link,.fancyButton29.fancyButton:visited, .fancyButton29div.fancyButton{
+	padding-left: 80px;
+	background-image: url('/ImageRepository/Document?documentID=10143');
+	background-repeat: no-repeat;
+	background-position: 12px  center;
+background-color: rgba(233,225,220,.9);
+width: 80px;
+overflow: hidden;
+border-radius: 40px;
+transition: all .2s ease;}
+.fancyButton29.fancyButton:hover,.fancyButton29.fancyButton:focus,.fancyButton29.fancyButton:active,.fancyButton29.fancyButton.hover{
+	background-image: url('/ImageRepository/Document?documentID=10144');
+	background-repeat: no-repeat;
+	background-position: 12px  center;
+background-color: rgba(86,86,86,.9);
+width: 180px;
+}
+.fancyButton29.fancyButton:link > span,.fancyButton29.fancyButton:visited > span, .fancyButton29div.fancyButton > span{
+}
+.fancyButton29.fancyButton:hover > span,.fancyButton29.fancyButton:focus > span,.fancyButton29.fancyButton:active > span,.fancyButton29.fancyButton.hover > span{
+}
+.fancyButton29.fancyButton .text{
+	color: #000;
+	font-size: .95em;
+	font-family: "Fira Sans";
+	text-align: left;
+	padding-right: 1em;
+	font-weight: 500;
+	text-decoration: none;
+	padding-right: 1em;
+	background-repeat: no-repeat;
+	background-position: left top;
+height: 80px;
+white-space: nowrap;
+line-height: 1.1;text-transform: uppercase;}
+.fancyButton29.fancyButton:hover .text,.fancyButton29.fancyButton:focus .text,.fancyButton29.fancyButton:active .text,.fancyButton29.fancyButton.hover .text{
+	color: #fff;
+	text-decoration: none;
+	background-repeat: no-repeat;
+	background-position: left top;
+
+
+}
+</style>
+
+ </li><!--
+	    --><li class="widgetItem GraphicLinks">
+
+<div>
+	<a href="/385/Online-Payments" target="_self" class="fancyButton fancyButton30 " >
+		<span>
+			<span><span class="text">Pay my Bill</span></span>
+		</span>
+	</a>
+</div>
+		<style scoped="scoped">.fancyButton30.fancyButton:link,.fancyButton30.fancyButton:visited, .fancyButton30div.fancyButton{
+	padding-left: 80px;
+	background-image: url('/ImageRepository/Document?documentID=10155');
+	background-repeat: no-repeat;
+	background-position: 12px  center;
+background-color: rgba(233,225,220,.9);
+width: 80px;
+overflow: hidden;
+border-radius: 40px;
+transition: all .2s ease;}
+.fancyButton30.fancyButton:hover,.fancyButton30.fancyButton:focus,.fancyButton30.fancyButton:active,.fancyButton30.fancyButton.hover{
+	background-image: url('/ImageRepository/Document?documentID=10156');
+	background-repeat: no-repeat;
+	background-position: 12px  center;
+background-color: rgba(86,86,86,.9);
+width: 180px;
+}
+.fancyButton30.fancyButton:link > span,.fancyButton30.fancyButton:visited > span, .fancyButton30div.fancyButton > span{
+}
+.fancyButton30.fancyButton:hover > span,.fancyButton30.fancyButton:focus > span,.fancyButton30.fancyButton:active > span,.fancyButton30.fancyButton.hover > span{
+}
+.fancyButton30.fancyButton .text{
+	color: #000;
+	font-size: .95em;
+	font-family: "Fira Sans";
+	text-align: left;
+	padding-right: 1em;
+	font-weight: 500;
+	text-decoration: none;
+	padding-right: 1em;
+	background-repeat: no-repeat;
+	background-position: left top;
+height: 80px;
+white-space: nowrap;
+line-height: 1.1;text-transform: uppercase;}
+.fancyButton30.fancyButton:hover .text,.fancyButton30.fancyButton:focus .text,.fancyButton30.fancyButton:active .text,.fancyButton30.fancyButton.hover .text{
+	color: #fff;
+	text-decoration: none;
+	background-repeat: no-repeat;
+	background-position: left top;
+
+
+}
+</style>
+
+ </li><!--
+	    --><li class="widgetItem GraphicLinks">
+
+<div>
+	<a href="/list.aspx" target="_self" class="fancyButton fancyButton31 " >
+		<span>
+			<span><span class="text">Notify Me</span></span>
+		</span>
+	</a>
+</div>
+		<style scoped="scoped">.fancyButton31.fancyButton:link,.fancyButton31.fancyButton:visited, .fancyButton31div.fancyButton{
+	padding-left: 80px;
+	background-image: url('/ImageRepository/Document?documentID=10153');
+	background-repeat: no-repeat;
+	background-position: 12px  center;
+background-color: rgba(233,225,220,.9);
+width: 80px;
+overflow: hidden;
+border-radius: 40px;
+transition: all .2s ease;}
+.fancyButton31.fancyButton:hover,.fancyButton31.fancyButton:focus,.fancyButton31.fancyButton:active,.fancyButton31.fancyButton.hover{
+	background-image: url('/ImageRepository/Document?documentID=10154');
+	background-repeat: no-repeat;
+	background-position: 12px  center;
+background-color: rgba(86,86,86,.9);
+width: 180px;
+}
+.fancyButton31.fancyButton:link > span,.fancyButton31.fancyButton:visited > span, .fancyButton31div.fancyButton > span{
+}
+.fancyButton31.fancyButton:hover > span,.fancyButton31.fancyButton:focus > span,.fancyButton31.fancyButton:active > span,.fancyButton31.fancyButton.hover > span{
+}
+.fancyButton31.fancyButton .text{
+	color: #000;
+	font-size: .95em;
+	font-family: "Fira Sans";
+	text-align: left;
+	padding-right: 1em;
+	font-weight: 500;
+	text-decoration: none;
+	padding-right: 1em;
+	background-repeat: no-repeat;
+	background-position: left top;
+height: 80px;
+white-space: nowrap;
+line-height: 1.1;text-transform: uppercase;}
+.fancyButton31.fancyButton:hover .text,.fancyButton31.fancyButton:focus .text,.fancyButton31.fancyButton:active .text,.fancyButton31.fancyButton.hover .text{
+	color: #fff;
+	text-decoration: none;
+	background-repeat: no-repeat;
+	background-position: left top;
+
+
+}
+</style>
+
+ </li><!--
+	    --><li class="widgetItem GraphicLinks">
+
+<div>
+	<a href="https://owc.enterprise.earthnetworks.com/OnlineWeatherCenter.aspx?aid=3957" target="_self" class="fancyButton fancyButton32 " >
+		<span>
+			<span><span class="text">Weather</span></span>
+		</span>
+	</a>
+</div>
+		<style scoped="scoped">.fancyButton32.fancyButton:link,.fancyButton32.fancyButton:visited, .fancyButton32div.fancyButton{
+	padding-left: 80px;
+	background-image: url('/ImageRepository/Document?documentID=10167');
+	background-repeat: no-repeat;
+	background-position: 12px  center;
+background-color: rgba(233,225,220,.9);
+width: 80px;
+overflow: hidden;
+border-radius: 40px;
+transition: all .2s ease;}
+.fancyButton32.fancyButton:hover,.fancyButton32.fancyButton:focus,.fancyButton32.fancyButton:active,.fancyButton32.fancyButton.hover{
+	background-image: url('/ImageRepository/Document?documentID=10168');
+	background-repeat: no-repeat;
+	background-position: 12px  center;
+background-color: rgba(86,86,86,.9);
+width: 180px;
+}
+.fancyButton32.fancyButton:link > span,.fancyButton32.fancyButton:visited > span, .fancyButton32div.fancyButton > span{
+}
+.fancyButton32.fancyButton:hover > span,.fancyButton32.fancyButton:focus > span,.fancyButton32.fancyButton:active > span,.fancyButton32.fancyButton.hover > span{
+}
+.fancyButton32.fancyButton .text{
+	color: #000;
+	font-size: .95em;
+	font-family: "Fira Sans";
+	text-align: left;
+	padding-right: 1em;
+	font-weight: 500;
+	text-decoration: none;
+	padding-right: 1em;
+	background-repeat: no-repeat;
+	background-position: left top;
+height: 80px;
+white-space: nowrap;
+line-height: 1.1;text-transform: uppercase;}
+.fancyButton32.fancyButton:hover .text,.fancyButton32.fancyButton:focus .text,.fancyButton32.fancyButton:active .text,.fancyButton32.fancyButton.hover .text{
+	color: #fff;
+	text-decoration: none;
+	background-repeat: no-repeat;
+	background-position: left top;
+
+
+}
+</style>
+
+ </li><!--
+						--></ul>
+				</nav>
+	</div>
+	<div class="widgetFooter">
+			</div>
+</div>
+
+</div>
+	</div> <!-- inner column -->
+
+	</div> <!-- inner row -->
+
+			</div><!-- outer column --><!--		--></div> <!-- outer row -->
+
+
+	</div>
+</div></div>
+</div><!-- Footer --><div data-cpRole="structuralContainer" id="structuralContainer12">
+<div class="siteWrap"><footer data-cpRole="contentContainer" id="contentContainer12a" class="siteFooter">	<div id="cc7a7549de-35a6-4378-bfde-e7a7e128fc2b" data-containerid="7a7549de-35a6-4378-bfde-e7a7e128fc2b" class="pageContent cpGrid cpGrid24 isLockedContainer showInMobile" data-contentcontainerbreakpoint="50">
+				                
+
+		<div class="row outer wide"><!--
+--><div class="outer col col7 first" style="" data-widgetcontainerid="31090378-82c8-48d7-9804-22f0d0ffa670">				
+	<div class="row nest first wide">
+	
+	<div class="inner col col7 first last id67451a83-ac77-42df-8df9-753a7007cbd0" style="" data-widgetcontainerid="67451a83-ac77-42df-8df9-753a7007cbd0">	
+    <div data-widget-id="28ebcd62-4393-4ca9-b2b8-bbf5af097e58" data-widget-controller-path="/InfoAdvanced/Widget">
+
+
+
+
+
+	<section id="divInfoAdv28ebcd62-4393-4ca9-b2b8-bbf5af097e58" class="widget widgetInfoAdvanced skin6 widgetOptionSet19 wide" data-modulewidgettype="infoAdv" data-elementqueryclasses='{"wide-narrow":"min-width:25em"}' data-elementquerymatch='matchMultiColumn' data-elementqueryunmatch='unmatchMultiColumn' aria-label="Info Advanced">
+			<header class="widgetHeader" id="header28ebcd62-4393-4ca9-b2b8-bbf5af097e58">
+		<div class="">
+								</div>
+	</header>
+	<div class="widgetBody  cpGrid cpGrid1 ">
+		<div class="row autoWidths center wide">
+					<div class="col col1 first last">
+						<ol class="pageStyles semanticList">
+
+<li class="InfoAdvanced widgetItem fr-view">
+	<img src="/ImageRepository/Document?documentID=10179" alt="Daggett County" title="Daggett County">
+</li>						</ol>
+					</div>
+		</div>
+	</div>
+	<div class="widgetFooter">
+
+	</div>
+
+	</section>
+
+
+
+<script type="text/javascript">
+	//Render slideshow if info advacned items contain one.
+	$(document).ready(function (e) {
+		$('#divInfoAdv28ebcd62-4393-4ca9-b2b8-bbf5af097e58 .InfoAdvanced.widgetItem').each(function () {
+			renderSlideshowIfApplicable($(this));		
+		});
+	});
+</script></div>	</div> <!-- inner column -->
+
+	</div> <!-- inner row -->
+	<div class="row nest last wide">
+	
+	<div class="inner col col7 first last id87eeb6b8-6b36-4009-bd35-7499ed38217c" style="" data-widgetcontainerid="87eeb6b8-6b36-4009-bd35-7499ed38217c">	
+<div data-widget-id="8f7b7524-dfdb-45f8-b382-ccee18d763be" data-widget-controller-path="/GraphicLinks/Widget">
+</div>
+	</div> <!-- inner column -->
+
+	</div> <!-- inner row -->
+
+			</div><!-- outer column --><!----><div class="outer col col2" style="" data-widgetcontainerid="5ae708c0-4a3e-4903-83ab-eca00141dfcf">				
+	<div class="row nest first last wide">
+	
+	<div class="inner col col2 first last id1716990b-d266-43b8-a9bc-89dea963cb6f" style="" data-widgetcontainerid="1716990b-d266-43b8-a9bc-89dea963cb6f">	
+
+<div class="widget widgetSpacer" id="6e07c3e1-e2fa-433a-a6e5-0c252f7b907f"></div>	</div> <!-- inner column -->
+
+	</div> <!-- inner row -->
+
+			</div><!-- outer column --><!----><div class="outer col col5" style="" data-widgetcontainerid="aa72c51f-b0cf-4dca-9a66-daf5f47617ce">				
+	<div class="row nest first last wide">
+	
+	<div class="inner col col5 first last idd84ddfc1-fa64-4683-b185-b613baf5db50" style="" data-widgetcontainerid="d84ddfc1-fa64-4683-b185-b613baf5db50">	
+    <div data-widget-id="fbdfa053-8e41-43e7-9b4a-5b5782812909" data-widget-controller-path="/InfoAdvanced/Widget">
+
+
+
+
+
+	<section id="divInfoAdvfbdfa053-8e41-43e7-9b4a-5b5782812909" class="widget widgetInfoAdvanced skin6 widgetOptionSet5 wide" data-modulewidgettype="infoAdv" data-elementqueryclasses='{"wide-narrow":"min-width:25em"}' data-elementquerymatch='matchMultiColumn' data-elementqueryunmatch='unmatchMultiColumn' aria-labelledby="headerfbdfa053-8e41-43e7-9b4a-5b5782812909">
+			<header class="widgetHeader" id="headerfbdfa053-8e41-43e7-9b4a-5b5782812909">
+		<div class="">
+					<h3 >Contact Us</h3>
+								</div>
+	</header>
+	<div class="widgetBody  cpGrid cpGrid1 ">
+		<div class="row  wide">
+					<div class="col col1 first last">
+						<ol class="pageStyles semanticList">
+
+<li class="InfoAdvanced widgetItem fr-view">
+	<p><a href="https://www.google.com/maps/place/Daggett+County+Courthouse/@40.9891699,-109.7267413,17z/data=!3m1!4b1!4m6!3m5!1s0x87500f88c75b40c5:0xa6c81053b85f275a!8m2!3d40.9891699!4d-109.7241664!16s%2Fg%2F1tqclpsw?entry=ttu">95 North 1st West<br>Manila, Utah 84046<br>Phone: (435) 784-3154<br>Fax: (435) 784-3335</a></p><p><a href="/583/Comments-Complaints-or-Feedback">Comments</a></p>
+</li>						</ol>
+					</div>
+		</div>
+	</div>
+	<div class="widgetFooter">
+
+	</div>
+
+	</section>
+
+
+
+<script type="text/javascript">
+	//Render slideshow if info advacned items contain one.
+	$(document).ready(function (e) {
+		$('#divInfoAdvfbdfa053-8e41-43e7-9b4a-5b5782812909 .InfoAdvanced.widgetItem').each(function () {
+			renderSlideshowIfApplicable($(this));		
+		});
+	});
+</script></div>	</div> <!-- inner column -->
+
+	</div> <!-- inner row -->
+
+			</div><!-- outer column --><!----><div class="outer col col6" style="" data-widgetcontainerid="34badccc-cfcc-4614-a390-9f90a77f8822">				
+	<div class="row nest first last wide">
+	
+	<div class="inner col col6 first last id7dbd7935-692b-4cce-a02e-1c6c99a4da93" style="" data-widgetcontainerid="7dbd7935-692b-4cce-a02e-1c6c99a4da93">	
+	<div data-widget-id="85c15025-037a-463b-85a6-2581dcf74d17" data-widget-controller-path="/QuickLinks/Widget">
+
+
+
+
+
+ 
+
+
+	<section id="widgetQuicklink85c15025-037a-463b-85a6-2581dcf74d17" class="widget widgetQuickLinks skin6 widgetOptionSet31 narrow" data-modulewidgettype="quickLinks" data-elementqueryclasses='{"wide-narrow":"min-width:25em"}' data-elementquerymatch='matchMultiColumn' data-elementqueryunmatch='unmatchMultiColumn' aria-labelledby="quickLinksHeader85c15025-037a-463b-85a6-2581dcf74d17">
+			<header class="widgetHeader" id="quickLinksHeader85c15025-037a-463b-85a6-2581dcf74d17">
+		<div class="">
+					<h3><a  style="" href="/QuickLinks.aspx?CID=28" >Helpful Links</a></h3>
+						</div>
+	</header>
+	<div class="widgetBody cpGrid cpGrid1 ">
+        <div class="row  narrow">
+				<div class="col col1 first last">
+					<ol class="semanticList">
+
+    <li style="position:relative" class="widgetItem QuickLinks">
+        <a class="widgetDesc widgetQuickLinksLink" href="/36" target="_self" >Planning and Zoning</a>
+        <div class="widgetMeta"></div>
+    </li>
+
+    <li style="position:relative" class="widgetItem QuickLinks">
+        <a class="widgetDesc widgetQuickLinksLink" href="/Facilities" target="_self" >County Facilities</a>
+        <div class="widgetMeta"></div>
+    </li>
+
+    <li style="position:relative" class="widgetItem QuickLinks">
+        <a class="widgetDesc widgetQuickLinksLink" href="/35" target="_self" >Economic Developement</a>
+        <div class="widgetMeta"></div>
+    </li>
+
+    <li style="position:relative" class="widgetItem QuickLinks">
+        <a class="widgetDesc widgetQuickLinksLink" href="https://www.flaminggorgecountry.com/Calendar-of-Events" target="_self" >Activities and Events</a>
+        <div class="widgetMeta"></div>
+    </li>
+					</ol>
+				</div>
+		</div>
+        
+	</div>
+	<div class="widgetFooter">
+	</div>
+	<div class="addItemModal hidden">
+		<div class="url hidden">/QuickLinks.aspx</div>
+	</div>
+
+	</section>
+</div>
+	</div> <!-- inner column -->
+
+	</div> <!-- inner row -->
+
+			</div><!-- outer column --><!----><div class="outer col col4 last" style="" data-widgetcontainerid="56f96fc1-880e-4d17-a937-90224486380f">				
+	<div class="row nest first last wide">
+	
+	<div class="inner col col4 first last id95dbcf49-e404-4777-9128-c1245af68743" style="" data-widgetcontainerid="95dbcf49-e404-4777-9128-c1245af68743">	
+	<div data-widget-id="a712a5fa-727b-4644-9737-5712dd62839f" data-widget-controller-path="/QuickLinks/Widget">
+
+
+
+
+
+ 
+
+
+	<section id="widgetQuicklinka712a5fa-727b-4644-9737-5712dd62839f" class="widget widgetQuickLinks skin6 widgetOptionSet31 narrow" data-modulewidgettype="quickLinks" data-elementqueryclasses='{"wide-narrow":"min-width:25em"}' data-elementquerymatch='matchMultiColumn' data-elementqueryunmatch='unmatchMultiColumn' aria-labelledby="quickLinksHeadera712a5fa-727b-4644-9737-5712dd62839f">
+			<header class="widgetHeader" id="quickLinksHeadera712a5fa-727b-4644-9737-5712dd62839f">
+		<div class="">
+					<h3><a  style="" href="/QuickLinks.aspx?CID=27" >Site Links</a></h3>
+						</div>
+	</header>
+	<div class="widgetBody cpGrid cpGrid1 ">
+        <div class="row  narrow">
+				<div class="col col1 first last">
+					<ol class="semanticList">
+
+    <li style="position:relative" class="widgetItem QuickLinks">
+        <a class="widgetDesc widgetQuickLinksLink" href="/" target="_self" >Home</a>
+        <div class="widgetMeta"></div>
+    </li>
+
+    <li style="position:relative" class="widgetItem QuickLinks">
+        <a class="widgetDesc widgetQuickLinksLink" href="/sitemap" target="_self" >Site Map</a>
+        <div class="widgetMeta"></div>
+    </li>
+
+    <li style="position:relative" class="widgetItem QuickLinks">
+        <a class="widgetDesc widgetQuickLinksLink" href="/accessibility" target="_self" >Accessibility</a>
+        <div class="widgetMeta"></div>
+    </li>
+
+    <li style="position:relative" class="widgetItem QuickLinks">
+        <a class="widgetDesc widgetQuickLinksLink" href="/533/PrivacyPolicy" target="_self" >Privacy Policy</a>
+        <div class="widgetMeta"></div>
+    </li>
+
+    <li style="position:relative" class="widgetItem QuickLinks">
+        <a class="widgetDesc widgetQuickLinksLink" href="/site/copyright" target="_self" >Copyright Notices</a>
+        <div class="widgetMeta"></div>
+    </li>
+					</ol>
+				</div>
+		</div>
+        
+	</div>
+	<div class="widgetFooter">
+	</div>
+	<div class="addItemModal hidden">
+		<div class="url hidden">/QuickLinks.aspx</div>
+	</div>
+
+	</section>
+</div>
+	</div> <!-- inner column -->
+
+	</div> <!-- inner row -->
+
+			</div><!-- outer column --><!--		--></div> <!-- outer row -->
+
+
+	</div>
+</footer><div data-cpRole="contentContainer" id="contentContainer12b">	<div id="cc77a392aa-122b-441f-8e2b-f979f091efb3" data-containerid="77a392aa-122b-441f-8e2b-f979f091efb3" class="pageContent cpGrid cpGrid24 isLockedContainer showInMobile" data-contentcontainerbreakpoint="1">
+				                
+
+		<div class="row outer autoWidths center wide"><!--
+--><div class="outer col col24 first last" style="" data-widgetcontainerid="82e3ed07-c288-495c-a6fc-833aa6254f6c">				
+	<div class="row nest first wide">
+	
+	<div class="inner col col24 first last id55aca881-c477-424a-94f9-9e9a4d93c485" style="" data-widgetcontainerid="55aca881-c477-424a-94f9-9e9a4d93c485">	
+ 
+	<div data-widget-id='f0c34719-796f-456e-9bd2-89ed3bae350f' data-moduleName="customHtml" id='widgetCustomHtmlf0c34719-796f-456e-9bd2-89ed3bae350f' class="widget widgetCustomHtml skin6 narrow" >
+	<div class="widgetBody pageStyles" id="widgetBodyf0c34719-796f-456e-9bd2-89ed3bae350f">
+		<div id="customHtmlf0c34719-796f-456e-9bd2-89ed3bae350f"><div><div class="cp-byline widgetItem"><span>Government Websites by <a href="https://www.civicplus.com/referral">CivicPlus&reg;</a></span><img alt="CivicPlus Logo" src="/ImageRepository/Document?documentID=10180"></div></div></div>
+	</div>
+	</div>
+	</div> <!-- inner column -->
+
+	</div> <!-- inner row -->
+	<div class="row nest last wide">
+	
+	<div class="inner col col24 first last id61e96e0a-2a4e-4f82-be6e-75e2606753a5" style="" data-widgetcontainerid="61e96e0a-2a4e-4f82-be6e-75e2606753a5">	
+ 
+	<div data-widget-id='35a673d4-506e-4262-9bc4-8507c3d24410' data-moduleName="customHtml" id='widgetCustomHtml35a673d4-506e-4262-9bc4-8507c3d24410' class="widget widgetCustomHtml skin1 narrow" >
+	<div class="widgetBody pageStyles" id="widgetBody35a673d4-506e-4262-9bc4-8507c3d24410">
+		<div id="customHtml35a673d4-506e-4262-9bc4-8507c3d24410"><div>
+<!----------Google Translate (Mobile Friendly)--------->
+<style>
+  #google-translate-container {
+    position: fixed;
+    bottom: 16px;
+    right: 20px;
+    z-index: 5;
+  }
+
+  /* Select element */
+  .goog-te-combo {
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+
+    width: 165px;
+    height: 32px;
+    border-radius: 50px;
+    background-color: white;
+
+    background-image: url("https://www.gstatic.com/images/branding/product/2x/translate_24dp.png");
+    background-position: 5px 5px;
+    background-size: 22px;
+    background-repeat: no-repeat;
+    padding-left: 30px;
+    margin: 0 !important;
+  }
+
+  .google-translate-dropdown-arrow {
+    position: absolute;
+    top: 10px;
+    right: 14px;
+    border: solid black;
+    border-width: 0 3px 3px 0;
+    display: inline-block;
+    padding: 3px;
+    pointer-events: none;
+
+    transform: rotate(45deg);
+    -webkit-transform: rotate(45deg);
+  }
+
+  /* Google.com practice - hidden element */
+  .goog-te-gadget {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: 0;
+
+    overflow: hidden;
+    white-space: nowrap;
+    clip: rect(1px, 1px, 1px, 1px);
+
+    z-index: -1000;
+  }
+</style>
+
+<div id="google-translate-container">
+  <i class="google-translate-dropdown-arrow"></i>
+</div>
+<script>
+  function googleTranslateInit() {
+    new google.translate.TranslateElement({ pageLanguage: "en" }, "google-translate-container");
+
+    // Move select to parent container, so "Powered by Google Translate" can be made invisible
+    const select = $(".goog-te-combo").detach();
+    $("#google-translate-container").append(select);
+  }
+
+  $(function() {
+    $.getScript("//translate.google.com/translate_a/element.js?cb=googleTranslateInit");
+  });
+</script>
+<!--------------End Google Translate----------------->
+</div></div>
+	</div>
+	</div>
+	</div> <!-- inner column -->
+
+	</div> <!-- inner row -->
+
+			</div><!-- outer column --><!--		--></div> <!-- outer row -->
+
+
+	</div>
+</div></div>
+</div>
+</div>
+
+            </div>
+        </div>
+    </div>
+
+<link href="/745732998.css" rel="stylesheet" type="text/css" />
+
+<div tabindex="0"></div>
+<div id="SplashMessageWrapper" class="cp-Splash-wrapper">
+	<div role="dialog" aria-labelledby="cp-Splash-title" aria-describedby="editorContentDesc" aria-modal="true" tabindex="-1" id="SplashMessage" class="hidden cp-Splash cp-Splash--modal is-open">
+		<div class="cp-Splash-header">
+			<span class="cp-Splash-title" id="cp-Splash-title">Loading</span>
+			<button class="cp-Splash-Btn cp-Splash-close" aria-label="Close this modal" title="Close this window">
+				<svg id="iconClose" viewBox="0 0 25 25">
+					<polygon style="fill:currentcolor"
+							 points="18.806,6.98 18.075,6.248 12.532,11.792 6.989,6.248 6.257,6.98 11.786,12.508 6.212,18.084 6.943,18.815 12.532,13.224 18.12,18.815 18.851,18.084 13.277,12.508"></polygon>
+				</svg>
+			</button>
+		</div>
+		<div class="cp-Splash-body">
+			<div class="cp-Splash-Prose editorContent fr-view" id="editorContentDesc">
+				<!-- Content from the Froala Editor will go here. -->
+				Loading
+			</div>
+		</div>
+		<div class="cp-Splash-footer">
+			<button class="cp-Splash-Btn cp-Splash-Btn--NoShow">Do Not Show Again</button>
+			<button class="cp-Splash-Btn cp-Splash-Btn--Close">Close</button>
+		</div>
+	</div>
+</div>
+<div tabindex="0"></div>
+
+<script src="/Assets/Scripts/APIClient.js"></script>
+<script src="/Assets/Mystique/Shared/Scripts/Moment/Moment.min.js"></script>
+<script src="/Assets/Scripts/SplashModal/SplashModalRender.js"></script>
+<script>
+
+		$(document).ready(function () {
+			var filter = {
+				targetId: '19',
+				targetType: 1
+			}
+
+			new SplashModalRender().triggerRender(filter);
+		});
+</script>
+
+
+	
+	
+	
+	
+
+
+
+	<script type="text/javascript">function dynamicStretchContainers () {Core.Layout.stretchContainers('#structuralContainer9');}</script>
+
+
+
+
+
+
+    <script src="/183417125.js" type="text/javascript"></script>
+    
+
+
+    <script type="text/javascript">
+        $(function () {
+            document.cookie = "responsiveGhost=0; path=/";
+        });
+        $(window).on("load", function () {
+            $('body').addClass('doneLoading').removeClass('hideContent');
+
+            if ($('#404Content').length > 0)
+                $('div#bodyWrapper').css('padding', '0px');
+        });
+    </script>
+
+    <noscript>
+        <style>
+            body.hideContent {
+                opacity: 1 !important;
+            }
+        </style>
+    </noscript>
+
+        
+<div style="display: none;">
+	<svg xmlns="http://www.w3.org/2000/svg" style="display:none;">
+
+		<symbol id="iconArrow--left" viewbox="0 0 25 25">
+			<title>Arrow Left</title>
+			<polygon style="fill:currentcolor" points="18.044,25 19.498,23.545 8.409,12.454 19.408,1.455 17.954,0 5.502,12.452"></polygon>
+		</symbol>
+
+		<symbol id="iconArrow--right" viewbox="0 0 25 25">
+			<title>Arrow Right</title>
+			<polygon style="fill:currentcolor" points="6.957,0 5.502,1.455 16.591,12.546 5.592,23.545 7.047,25 19.498,12.548"></polygon>
+		</symbol>
+
+	</svg>
+</div>
+    <script type="text/javascript">loadCSS('//fonts.googleapis.com/css?family=Fira+Sans:500,500italic,600,700,800,regular|Lato:300,700,regular|Montserrat:700italic|Rock+Salt:regular|Rubik:700,700italic|Work+Sans:regular|');</script>
+    
+
+    <div class="hidden activeWidgetSkinComponentsOnPageJson">[]</div>
+        <div style="display: none;">
+            <svg xmlns="http://www.w3.org/2000/svg" style="display: none;">
+                <symbol id="iconSlideshowArrowLeft" viewBox="0 0 22.68 40">
+                    <title>Slideshow Left Arrow</title>
+                    <g>
+                        <path style="fill:currentcolor;" d="M20,40a2.67,2.67,0,0,1-1.9-.79L.79,21.9a2.68,2.68,0,0,1,0-3.79L18.1.79a2.68,2.68,0,1,1,3.79,3.79L6.47,20,21.89,35.42A2.68,2.68,0,0,1,20,40Z"></path>
+                    </g>
+                </symbol>
+                <symbol id="iconSlideshowArrowRight" viewBox="0 0 22.68 40">
+                    <title>Slideshow Right Arrow</title>
+                    <g>
+                        <path style="fill:currentcolor;" d="M2.68,0a2.67,2.67,0,0,1,1.9.79L21.89,18.1a2.68,2.68,0,0,1,0,3.79L4.58,39.21A2.68,2.68,0,0,1,.79,35.42L16.21,20,.79,4.58A2.68,2.68,0,0,1,2.68,0Z"></path>
+                    </g>
+                </symbol>
+            </svg>
+        </div>
+    
+	
+
+    <div id="root-picker-outlet"></div>
+</body>
+</html>

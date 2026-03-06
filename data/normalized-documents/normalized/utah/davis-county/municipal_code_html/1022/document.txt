@@ -1,0 +1,11 @@
+[Davis Website](https://www.daviscountyutah.gov/)|
+[Books](/)|
+[Feedback](https://www.civicplus.help/codification/docs/submit-product-feedback)
+[Manage](/account/logon)
+Davis County
+61 South Main Street, Farmington, UT 84025 / 801-451-3213
+61 South Main Street, Farmington, UT 84025 / 801-451-3213
+EXHIBIT {{alphabet[$index].toUpperCase()}}
+Exhibit: {{ exhibit.FileName }}
+{{latestRevisionText}}
+* This proposal has passed or has been sent for approval. Saving these settings will not affect any other current or future proposals.

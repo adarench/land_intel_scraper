@@ -1,0 +1,18 @@
+{
+  "title": "The resource cannot be found.",
+  "document_type": "planning_homepage",
+  "metadata": {
+    "format": "html"
+  },
+  "sections": [
+    {
+      "heading": "The resource cannot be found.",
+      "heading_level": 1,
+      "body_text": "Server Error in '/' Application.\nThe resource cannot be found.\nDescription: HTTP 404. The resource you are looking for (or one of its dependencies) could have been removed, had its name changed, or is temporarily unavailable. Please review the following URL and make sure that it is spelled correctly.\nRequested URL: /docs/librariesprovider28/planning/applications/\nVersion Information: Microsoft .NET Framework Version:4.0.30319; ASP.NET Version:4.8.4797.0",
+      "section_path": "html/0",
+      "section_number": null,
+      "page_start": null,
+      "page_end": null
+    }
+  ]
+}

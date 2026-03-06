@@ -1,0 +1,14 @@
+jurisdiction,district_count,use_table_extracted,standards_extracted,zoning_map_found,future_land_use_found,approval_paths_extracted,confidence_summary
+Draper,0,no,unknown,no,no,unknown,documents=0
+Eagle Mountain,0,no,unknown,no,no,unknown,documents=0
+Heber City,0,no,unknown,no,no,unknown,documents=0
+Herriman,0,no,unknown,no,no,unknown,documents=0
+Lehi,0,no,unknown,no,no,unknown,documents=0
+Riverton,0,no,unknown,no,no,unknown,documents=0
+Salt Lake City,0,no,unknown,no,no,unknown,documents=0
+Salt Lake County,0,no,unknown,no,no,unknown,documents=0
+Saratoga Springs,0,no,unknown,no,no,unknown,documents=0
+South Jordan,0,no,unknown,no,no,unknown,documents=0
+St. George,0,no,unknown,no,no,unknown,documents=0
+Utah County,0,no,unknown,no,no,unknown,documents=0
+Washington County,0,no,unknown,no,no,unknown,documents=0

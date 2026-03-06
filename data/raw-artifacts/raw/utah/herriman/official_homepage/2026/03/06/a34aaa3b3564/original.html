@@ -1,0 +1,2132 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+    <title>Herriman City</title>
+    <meta charset="utf-8">
+    <meta name="format-detection" content="telephone=no"/>
+	<meta name="description" content="" />
+	<meta name="keywords" content="" />
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+
+
+    <link rel="icon" href="/uploads/site/1/skin/favicon.ico" type="image/x-icon">
+		
+<link rel="apple-touch-icon" sizes="57x57" href="/uploads/site/1/skin/apple-icon-57x57.png">
+<link rel="apple-touch-icon" sizes="60x60" href="/uploads/site/1/skin/apple-icon-60x60.png">
+<link rel="apple-touch-icon" sizes="72x72" href="/uploads/site/1/skin/apple-icon-72x72.png">
+<link rel="apple-touch-icon" sizes="76x76" href="/uploads/site/1/skin/apple-icon-76x76.png">
+<link rel="apple-touch-icon" sizes="114x114" href="/uploads/site/1/skin/apple-icon-114x114.png">
+<link rel="apple-touch-icon" sizes="120x120" href="/uploads/site/1/skin/apple-icon-120x120.png">
+<link rel="apple-touch-icon" sizes="144x144" href="/uploads/site/1/skin/apple-icon-144x144.png">
+<link rel="apple-touch-icon" sizes="152x152" href="/uploads/site/1/skin/apple-icon-152x152.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/uploads/site/1/skin/apple-icon-180x180.png">
+<link rel="icon" type="image/png" sizes="192x192"  href="/uploads/site/1/skin/android-icon-192x192.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/uploads/site/1/skin/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/uploads/site/1/skin/favicon-96x96.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/uploads/site/1/skin/favicon-16x16.png">
+<link rel="manifest" href="/uploads/site/1/skin/manifest.json">
+<meta name="msapplication-TileColor" content="#ffffff">
+<meta name="msapplication-TileImage" content="/uploads/site/1/skin/ms-icon-144x144.png">
+<meta name="theme-color" content="#ffffff">
+		
+	
+	<!-- jquery -->
+	
+	<!-- dynamic header -->
+		<link href="https://www.herriman.gov/templates/default/css/tokens.css" rel="stylesheet" type="text/css">
+	<link href="https://www.herriman.gov/templates/default/blog/blog.css" rel="stylesheet" type="text/css">
+	<script src="https://www.herriman.gov/templates/default/js/jquery-1.11.2_w_migrate-1.2.1.js"></script>
+	<link href="https://www.herriman.gov/templates/default/css/font-awesome-5.13.0/css/all.min.css" rel="stylesheet" type="text/css">
+	<link href="https://www.herriman.gov/templates/default/css/font-awesome/css/font-awesome.min.css" rel="stylesheet" type="text/css">
+	<link href="https://www.herriman.gov/templates/default/css/font-awesome-4.7.0/css/font-awesome.min.css" rel="stylesheet" type="text/css">
+	<link href="https://www.herriman.gov/templates/default/js/jquery.contentbuilder/snippets/content.css" rel="stylesheet" type="text/css">
+	<script src="https://www.herriman.gov/templates/default/js/jquery.cameraslider/new/slippry.min.js"></script>
+	<script src="https://www.herriman.gov/templates/default/js/jquery.cameraslider/new/activate-slider.js"></script>
+	<link href="https://www.herriman.gov/templates/default/js/jquery.cameraslider/new/slippry.css" rel="stylesheet" type="text/css">
+	<script src="https://www.herriman.gov/templates/default/js/jquery.contentbuilder/snippets/js/slider/frt.js"></script>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-PBSC9MW');</script>
+<!-- End Google Tag Manager -->
+	
+	<script>
+(function () {
+  function hasAccessibleName(el) {
+    return (
+      (el.getAttribute('aria-label') || '').trim() ||
+      (el.getAttribute('aria-labelledby') || '').trim() ||
+      (el.textContent || '').trim()
+    );
+  }
+
+  function labelAcsbButtons() {
+    // Try the most common containers/selectors for acsb widgets.
+    var roots = document.querySelectorAll('#acsbApp, .acsb-widget, [data-acsb], body');
+    roots.forEach(function (root) {
+      root.querySelectorAll('[role="button"], button, a[role="button"]').forEach(function (btn) {
+        // Only touch buttons that appear to be part of the acsb UI.
+        // If you inspect and find a more specific parent, replace this check.
+        var inAcsb =
+          btn.closest('#acsbApp') ||
+          btn.closest('.acsb-widget') ||
+          btn.closest('[data-acsb]') ||
+          (btn.className && String(btn.className).toLowerCase().indexOf('acsb') !== -1);
+
+        if (!inAcsb) return;
+        if (hasAccessibleName(btn)) return;
+
+        // Heuristics for common controls
+        var cls = (btn.className || '').toString().toLowerCase();
+        var title = (btn.getAttribute('title') || '').toLowerCase();
+
+        if (cls.includes('close') || cls.includes('dismiss') || title.includes('close')) {
+          btn.setAttribute('aria-label', 'Close accessibility panel');
+          return;
+        }
+
+        // Fallback
+        btn.setAttribute('aria-label', 'Accessibility option');
+      });
+    });
+  }
+
+  // Run now + a few times later (widgets often inject after load)
+  document.addEventListener('DOMContentLoaded', function () {
+    labelAcsbButtons();
+    setTimeout(labelAcsbButtons, 500);
+    setTimeout(labelAcsbButtons, 1500);
+    setTimeout(labelAcsbButtons, 3000);
+  });
+
+  // Watch for new nodes being injected
+  var obs = new MutationObserver(function () {
+    labelAcsbButtons();
+  });
+  obs.observe(document.documentElement, { childList: true, subtree: true });
+})();
+</script>
+	
+	<script>
+(function () {
+  function cleanText(s) {
+    return (s || "").replace(/\s+/g, " ").trim();
+  }
+
+  function getNameFromWidget(a) {
+    const p = a.closest("p");
+    if (!p) return "";
+
+    const b = p.querySelector("b");
+    if (!b) return "";
+
+    // "Cathryn Nelson • Building Official" -> "Cathryn Nelson"
+    const full = cleanText(b.textContent);
+    return cleanText(full.split("•")[0]);
+  }
+
+  function labelEmailLinks(root) {
+    root = root || document;
+
+    root.querySelectorAll('a[href^="mailto:"]').forEach((a) => {
+      const visible = cleanText(a.textContent).toLowerCase();
+      if (visible !== "email") return;
+
+      // Don't overwrite if already labeled
+      if (a.getAttribute("aria-label") || a.getAttribute("aria-labelledby")) return;
+
+      const name = getNameFromWidget(a);
+
+      // Fallback if name can't be found
+      a.setAttribute("aria-label", name ? ("Email " + name) : "Email this contact");
+    });
+  }
+
+  function run() {
+    labelEmailLinks(document);
+    setTimeout(run, 800);
+    setTimeout(run, 2000);
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", run);
+  } else {
+    run();
+  }
+
+  // Watch for dynamic inserts (if any)
+  const obs = new MutationObserver(() => labelEmailLinks(document));
+  obs.observe(document.documentElement, { childList: true, subtree: true });
+  setTimeout(() => obs.disconnect(), 12000);
+})();
+</script>
+	
+	<style id="brand-vars-inline">
+</style>
+	<!-- global stylesheet -->
+
+	<link href="/uploads/site/1/skin/rd-navbar.css" rel="stylesheet" type="text/css" />
+			<link href="https://www.herriman.gov/templates/default/global.css?1772816248" rel="stylesheet" type="text/css" />
+
+	<!-- skinstylesheet -->
+	<link href="https://www.herriman.gov/skin.stylesheet.css?1772816248" rel="stylesheet" type="text/css" />
+		
+		 
+	<script src='/uploads/site/1/skin/home.js'></script>
+		 
+    <script src='/uploads/site/1/skin/device.min.js'></script>
+		
+		<script>
+		  $(document).ready(function(){
+   $('.fa').each(function(){
+                    var c = $(this).text();
+                    $(this).html('');
+                    $(this).addClass('fa-'+ c);
+                });
+		  	});
+</script>
+	
+	<script>
+(function () {
+  // Map specific Form Builder field names to human-friendly labels
+  var FIELD_LABELS = {
+    "field[94]": "First name",
+    "field[95]": "Last name",
+    "field[96]": "Email address"
+  };
+
+  function hasRealLabel(el) {
+    if (!el || !el.id) return false;
+    // Any <label for="..."> pointing at this element counts
+    return !!document.querySelector('label[for="' + CSS.escape(el.id) + '"]');
+  }
+
+  function ensureId(el) {
+    if (!el.id) {
+      el.id = "fb_" + Math.random().toString(36).slice(2, 10);
+    }
+    return el.id;
+  }
+
+  function labelFormControls(root) {
+    root = root || document;
+
+    // Target likely Form Builder controls (name="field[...]" plus common inputs)
+    var controls = root.querySelectorAll(
+      'input[name^="field["], select[name^="field["], textarea[name^="field["],' +
+      'input[name="search"], input[type="search"], input[type="email"], input[type="text"], textarea, select'
+    );
+
+    controls.forEach(function (el) {
+      // Skip hidden inputs
+      if (el.type && el.type.toLowerCase() === "hidden") return;
+
+      // If it already has an accessible name, leave it alone
+      if (el.getAttribute("aria-label") || el.getAttribute("aria-labelledby")) return;
+      if (hasRealLabel(el)) return;
+
+      // Prefer explicit mapping by name (best for your three fields)
+      var nm = el.getAttribute("name") || "";
+      var label = FIELD_LABELS[nm];
+
+      // Otherwise, fall back to placeholder (if present)
+      if (!label) {
+        var ph = el.getAttribute("placeholder");
+        if (ph && ph.trim()) label = ph.trim();
+      }
+
+      // Otherwise, try to find nearby visible label-like text
+      if (!label) {
+        // Look for common label containers in the same “row”
+        var wrap = el.closest("div, td, li, p") || el.parentElement;
+        if (wrap) {
+          var possible = wrap.querySelector("label, .label, .field-label, .form-label, .title");
+          if (possible && possible.textContent) {
+            label = possible.textContent.replace(/\*/g, "").trim();
+          }
+        }
+      }
+
+      // If we got anything usable, apply it
+      if (label) {
+        el.setAttribute("aria-label", label);
+      }
+    });
+
+    // Also catch custom “role=button” elements that act like controls
+    var roleButtons = root.querySelectorAll('[role="button"]:not([aria-label]):not([aria-labelledby])');
+    roleButtons.forEach(function (btn) {
+      var txt = (btn.textContent || "").trim();
+      if (txt) btn.setAttribute("aria-label", txt);
+    });
+  }
+
+  function run() {
+    labelFormControls(document);
+    // A couple retries for late injections
+    setTimeout(function(){ labelFormControls(document); }, 500);
+    setTimeout(function(){ labelFormControls(document); }, 1500);
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", run);
+  } else {
+    run();
+  }
+
+  // Watch for dynamically inserted forms/fields
+  var obs = new MutationObserver(function () { labelFormControls(document); });
+  obs.observe(document.documentElement, { childList: true, subtree: true });
+})();
+</script>
+	
+    <!-- Silktide Analytics -->
+	<script defer src="https://analytics.silktide.com/ae21b98524d6cc1c2df6d60fc0b4baae.js"></script>
+<script>
+  (function (s,i,l,k,y) {
+    s[i] = s[i] || y;
+    s[l] = s[l] || [];
+    s[k] = function(e, p) { p = p || {}; p.event = e; s[l].push(p); };
+    s[k]('page_load');
+  })(window, 'stConfig', 'stEvents', 'silktide', {});
+ </script>
+	
+<script>
+(function () {
+  function addAriaLabel(el, label) {
+    if (!el) return;
+    if (!el.getAttribute('aria-label') && !el.getAttribute('aria-labelledby')) {
+      el.setAttribute('aria-label', label);
+    }
+  }
+
+  function fixRegisterLoginBlock(root) {
+    root = root || document;
+
+    // Look for the login/register area by common visible strings in that block
+    var candidates = root.querySelectorAll('form');
+    candidates.forEach(function (form) {
+      var txt = (form.innerText || '').toLowerCase();
+      var looksLikeBlock =
+        txt.includes('register now') ||
+        txt.includes('not registered yet') ||
+        txt.includes('forgot password') ||
+        txt.includes('keep me logged in');
+
+      if (!looksLikeBlock) return;
+
+      // Email field
+      var email =
+        form.querySelector('input[type="email"]') ||
+        form.querySelector('input[name="email"]') ||
+        form.querySelector('input[name*="email"]') ||
+        form.querySelector('input[type="text"]');
+
+      addAriaLabel(email, 'Email');
+
+      // Password field
+      var password =
+        form.querySelector('input[type="password"]') ||
+        form.querySelector('input[name="password"]') ||
+        form.querySelector('input[name*="pass"]');
+
+      addAriaLabel(password, 'Password');
+
+      // Remember me checkbox
+      var remember =
+        form.querySelector('input[type="checkbox"][name="remember_me"]') ||
+        form.querySelector('input[type="checkbox"][name*="remember"]') ||
+        form.querySelector('input[type="checkbox"]');
+
+      addAriaLabel(remember, 'Keep me logged in');
+    });
+  }
+
+  function run() {
+    fixRegisterLoginBlock(document);
+  }
+
+  // Initial run
+  document.addEventListener('DOMContentLoaded', run);
+
+  // Keep re-fixing if the CMS injects/refreshes the block after load
+  var obs = new MutationObserver(function () {
+    run();
+  });
+  obs.observe(document.documentElement, { childList: true, subtree: true });
+})();
+</script>
+	
+<script>
+(function () {
+  function addSrOnlyStyleOnce() {
+    if (document.getElementById('sr-only-style')) return;
+    var css = document.createElement('style');
+    css.id = 'sr-only-style';
+    css.textContent =
+      ".sr-only{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important;white-space:nowrap!important;}";
+    document.head.appendChild(css);
+  }
+
+  function fixQuerySearchForms() {
+    var forms = document.querySelectorAll('form[action="?search"], form[action="\\?search"]');
+    forms.forEach(function (form, idx) {
+      var input = form.querySelector('input[type="text"][name="search"], input[type="search"][name="search"]');
+      if (!input) return;
+
+      // Ensure the input has an id
+      if (!input.id) input.id = 'siteSearchInput_' + idx;
+
+      // Add an accessible name (Silktide often accepts either label or aria-label; we’ll do both)
+      if (!input.getAttribute('aria-label')) input.setAttribute('aria-label', 'Search the site');
+
+      // Ensure a real label exists
+      if (!form.querySelector('label[for="' + input.id + '"]')) {
+        var label = document.createElement('label');
+        label.className = 'sr-only';
+        label.setAttribute('for', input.id);
+        label.textContent = 'Search the site';
+        form.insertBefore(label, input);
+      }
+
+      // Label the submit control too (good practice)
+      var submit = form.querySelector('input[type="submit"], button[type="submit"]');
+      if (submit && !submit.getAttribute('aria-label')) {
+        submit.setAttribute('aria-label', 'Submit site search');
+      }
+    });
+  }
+
+  addSrOnlyStyleOnce();
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', fixQuerySearchForms);
+  } else {
+    fixQuerySearchForms();
+  }
+
+  // If this form is injected dynamically
+  var obs = new MutationObserver(fixQuerySearchForms);
+  obs.observe(document.documentElement, { childList: true, subtree: true });
+  setTimeout(function () { obs.disconnect(); }, 8000);
+})();
+</script>	
+
+<script>
+(function () {
+  function hasAccessibleName(el) {
+    if (!el) return true;
+    if (el.getAttribute('aria-label')) return true;
+    if (el.getAttribute('aria-labelledby')) return true;
+
+    // If it has readable text, it already has a name
+    var txt = (el.textContent || '').replace(/\s+/g, ' ').trim();
+    if (txt.length) return true;
+
+    return false;
+  }
+
+  function guessLabel(el) {
+    // Prefer existing attributes
+    var title = el.getAttribute('title');
+    if (title && title.trim()) return title.trim();
+
+    // Try common data attributes
+    var dt = el.getAttribute('data-testid') || el.getAttribute('data-test') || el.getAttribute('data-label');
+    if (dt && dt.trim()) return dt.trim();
+
+    // Heuristics based on class/id
+    var cls = (el.className || '').toString().toLowerCase();
+    var id  = (el.id || '').toLowerCase();
+
+    if (cls.includes('close') || id.includes('close')) return 'Close';
+    if (cls.includes('search') || id.includes('search')) return 'Search';
+    if (cls.includes('menu') || cls.includes('nav') || cls.includes('toggle') || id.includes('menu')) return 'Toggle menu';
+    if (cls.includes('next')) return 'Next';
+    if (cls.includes('prev') || cls.includes('previous')) return 'Previous';
+    if (cls.includes('play')) return 'Play';
+    if (cls.includes('pause')) return 'Pause';
+    if (cls.includes('open')) return 'Open';
+
+    // If it contains an <img>, use its alt if present
+    var img = el.querySelector && el.querySelector('img[alt]');
+    if (img) {
+      var a = img.getAttribute('alt');
+      if (a && a.trim()) return a.trim();
+    }
+
+    return 'Button';
+  }
+
+  function labelRoleButtons(root) {
+    root = root || document;
+
+    // Any element pretending to be a button
+    var candidates = root.querySelectorAll
+      ? root.querySelectorAll('[role="button"], [role="switch"]')
+      : [];
+
+    candidates.forEach(function (el) {
+      if (hasAccessibleName(el)) return;
+
+      // Don’t overwrite if the element is explicitly hidden
+      if (el.getAttribute('aria-hidden') === 'true') return;
+
+      el.setAttribute('aria-label', guessLabel(el));
+    });
+  }
+
+  // Run once when DOM is ready
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', function () {
+      labelRoleButtons(document);
+    });
+  } else {
+    labelRoleButtons(document);
+  }
+
+  // Keep fixing buttons that appear later (widgets, popups, etc.)
+  var obs = new MutationObserver(function (mutations) {
+    mutations.forEach(function (m) {
+      m.addedNodes && m.addedNodes.forEach(function (n) {
+        if (n.nodeType !== 1) return;
+        labelRoleButtons(n);
+      });
+    });
+  });
+
+  obs.observe(document.documentElement, { childList: true, subtree: true });
+})();
+</script>	
+	
+	<script>
+(function () {
+  function ensureSkipTarget() {
+    // If a valid #content already exists, do nothing.
+    if (document.getElementById('content')) return;
+
+    var header = document.getElementById('header');
+    if (!header || !header.parentNode) return;
+
+    // Create the target AFTER the header so it truly skips nav/header content.
+    var target = document.createElement('main');
+    target.id = 'content';
+    target.tabIndex = -1;
+
+    // Insert immediately after </header>
+    header.parentNode.insertBefore(target, header.nextSibling);
+  }
+
+  function focusSkipTargetOnClick() {
+    var link = document.querySelector('a.skip-to-content-link[href="#content"]');
+    if (!link) return;
+
+    link.addEventListener('click', function () {
+      // Wait for the browser to jump to the hash target, then focus it.
+      setTimeout(function () {
+        var t = document.getElementById('content');
+        if (t) t.focus();
+      }, 0);
+    });
+  }
+
+  document.addEventListener('DOMContentLoaded', function () {
+    ensureSkipTarget();
+    focusSkipTargetOnClick();
+  });
+})();
+</script>
+	
+</head>
+<body>
+  <!-- Global Skip-Link Targets for accessibility -->
+  <a id="acsbContent" class="sr-only" tabindex="-1"></a>
+  <a id="acsbMenu" class="sr-only" tabindex="-1"></a>
+  <a id="acsbFooter" class="sr-only" tabindex="-1"></a>
+
+  <style>
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+  </style>
+
+  <div id="top"></div>
+<div class="page">
+    <header id="header" class="header">
+
+	<a class="skip-to-content-link" href="#content">
+	  Skip to Content
+	</a>
+		
+		
+
+
+        <div class="header_top-block">
+            <div class="container">
+                <div class="brand for-desktop">
+                    <h1><a href="https://www.herriman.gov/"><img src="/uploads/files/5749/xlarge/herriman-city-logo-light.png" alt="herriman-city-logo-light.png" width="322" height="65" /></a></h1>
+                </div>
+                <div class="contacts">
+                    <div class="contacts_phone">
+						<p class="contact-item"><a href="tel:801-446-5323"> <i class="fa fa-phone"></i> <span>Phone:<br />+1 (801) 446-5323</span> </a></p>
+                    </div>
+                    <div class="contacts_addr">
+						<p class="contact-item"><a href="https://maps.app.goo.gl/QD3CQ1nnnDk48wLQ7"> <i class="fa fa-map-marker"></i> <span> 5355 West<br />Herriman Main Street<br />Herriman, UT 84096 </span> </a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--
+        <div id="stuck_container" class="stuck_container" style="display:none">   
+            <div class="header_middle-block" >
+                <div class="container">
+                    <nav class="nav">
+						<ul id="topnav" class="sf-menu" data-type="navbar">
+                        </ul>
+                    </nav>
+                    <div class="header_middle-block_search">
+                        <a class="search-form-toggle" href="#"></a>
+                    </div>
+                </div>
+            </div>
+            <div class="search-form bg-01">
+            <div class="container">
+                <form id="search" action="" method="post" accept-charset="utf-8">
+                    <label class="input" for="in">
+                        <input id="in" type="text" name="search" placeholder="Type your search..."/>
+                    </label>
+                    <button type="submit" class="fa fa-search"></button>
+                </form>
+            </div>
+        </div>
+        </div>
+		-->
+        <!-- RD Navbar -->
+        <div class="rd-navbar-wrap w-100">
+            <nav class="rd-navbar">
+                <div class="rd-navbar-inner">
+                    <div class="lunam-container">
+                        <div class="lunam-row">
+                            <div class="lunam-col-sm-12">
+                                <!-- RD Navbar Panel -->
+                                <div class="rd-navbar-panel">
+                                    <div class="rd-navbar-panel-canvas"></div>
+                                    <!-- RD Navbar Toggle -->
+<button
+  class="rd-navbar-toggle"
+  data-rd-navbar-toggle=".rd-navbar-nav-wrap"
+  aria-label="Open main menu"
+  aria-controls="main-navigation"
+  aria-expanded="false"
+>
+  <span aria-hidden="true"></span>
+</button>
+                                    <!-- END RD Navbar Toggle -->
+                                </div>
+                                <!-- END RD Navbar Panel -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="rd-navbar-outer">
+                    <div class="rd-navbar-inner">
+                        <div class="lunam-container">
+                            <div class="lunam-row">
+                                <div class="lunam-col-sm-12">
+                                    <div class="rd-navbar-subpanel w-100 d-flex flex-wrap flex-row align-items-center justify-content-between">
+                                        <!-- END RD Navbar Brand -->
+                                        <div class="rd-navbar-nav-wrap d-flex flex-wrap flex-column align-items-center" id="main-navigation">
+                                            <!-- RD Navbar Nav -->
+                                            <ul class="rd-navbar-nav">
+																								<li ><a href="https://www.herriman.gov/community"  >Community</a><div class="dynamic_dropdown col-3"><!-- COLUMN 1 -->
+<ul>
+<li><strong>Calendars</strong></li>
+<li><a href="https://www.herriman.gov/calendar">City Calendar</a></li>
+<li><a href="https://www.herriman.gov/communitycalendar" target="_blank" rel="noopener">Community Calendar</a></li>
+<li><strong>Committees</strong></li>
+<li><a href="https://www.friendsofherriman.org" target="_blank" rel="noopener">Friends of Herriman</a></li>
+<li><a href="https://www.friendsofherriman.org/arts/" target="_blank" rel="noopener">Arts Council</a></li>
+<li><a href="https://www.herriman.gov/community-facilitators">Community Facilitators</a></li>
+<li><a href="https://www.herriman.gov/youth-council">Youth Council</a></li>
+<li><strong>Parks, Recreation and Events</strong></li>
+<li><a href="https://www.herriman.gov/events">City Events</a></li>
+<li><a href="https://www.herriman.gov/event-tickets">Event Tickets</a></li>
+<li><a href="https://www.herriman.gov/ice-ribbon">Ice Ribbon</a></li>
+<li><a href="https://www.herriman.gov/parks">Parks</a></li>
+<li><a href="https://www.herriman.gov/sports-and-recreation">Sports and Recreation</a></li>
+<li><a href="https://www.herriman.gov/trails">Trails</a></li>
+</ul>
+<!-- COLUMN 2 -->
+<ul>
+<li><strong>Community Info</strong></li>
+<li><a href="https://www.herriman.gov/athletic-complex" target="_blank" rel="noopener">Athletic Complex</a></li>
+<li><a href="https://www.herriman.gov/blackridge-reservoir" target="_blank" rel="noopener">Blackridge Reservoir</a></li>
+<li><a href="https://www.herriman.gov/gis">City Maps</a></li>
+<li><a href="https://www.herriman.gov/code-enforcement">Code Enforcement</a></li>
+<li><a href="https://www.herriman.gov/community-gardens">Community Gardens</a></li>
+<li><a href="https://www.herriman.gov/construction-projects">Construction Projects</a></li>
+<li><a href="https://www.herriman.gov/upcomingprojects">Upcoming Projects</a></li>
+<li><a href="https://www.herriman.gov/emergency-management">Emergency Management</a></li>
+<li><a href="https://www.herriman.gov/fiber-internet">Fiber-Optic Internet</a></li>
+<li><a href="https://www.herriman.gov/fireworks">Fireworks</a></li>
+<li><a href="https://www.herriman.gov/general-plan">General Plan</a></li>
+<li><a href="https://www.herriman.gov/herriman-for-the-holidays">Herriman for the Holidays</a></li>
+<li><a href="https://www.herriman.gov/herriman-yeti">Herriman Yeti</a></li>
+<li><a href="https://www.herriman.gov/podcast">Herrimanology Podcast</a></li>
+<li><a href="https://www.herriman.gov/hunting">Hunting Information</a></li>
+<li><a href="https://catalog.slcolibrary.org/polaris/default.aspx">Library</a></li>
+<li><a href="https://www.herriman.gov/marketplace">Marketplaces</a></li>
+</ul>
+<!-- COLUMN 3 (Continuation of Community Information) -->
+<ul>
+<li><strong>Community Info (cont.)</strong></li>
+<li><a href="https://storymaps.arcgis.com/collections/9fa3c77f140a4cf08001f2d9b53377d8" target="_blank" rel="noopener">Master Plan Update 2025: Transportation</a></li>
+<li><a href="https://www.herrimanparksplan.org" target="_blank" rel="noopener">Master Plan Update 2025: Parks, Trails, Open Space</a></li>
+<li><a href="https://www.herriman.gov/welcome-to-herriman">New Residents</a></li>
+<li><a href="https://www.herriman.gov/newsletter">Newsletters</a></li>
+<li><a href="https://slco.org/jl-sorenson/">Recreation Center</a></li>
+<li><a href="https://www.herriman.gov/report-an-issue">Report an Issue</a></li>
+<li><a href="https://www.herriman.gov/room-rentals" target="_blank" rel="noopener">Room Rentals</a></li>
+<li><a href="http://slco.org/aging-adult-services/riverton-senior-center/">Riverton Senior Center</a></li>
+<li><a href="https://www.herriman.gov/schools">Schools</a></li>
+<li><a href="https://www.herriman.gov/volunteer">Service Projects</a></li>
+<li><a href="https://www.herriman.gov/snow-removal">Snow Removal</a></li>
+<li><a href="https://www.herriman.gov/thomas-butterfield-scholarship">Thomas Butterfield Scholarship</a></li>
+<li><a href="https://www.herriman.gov/utility-billing">Utility Billing</a></li>
+<li><a href="https://www.herriman.gov/volunteer">Volunteer</a></li>
+</ul>
+</div></li>
+																								<li ><a href="https://www.herriman.gov/business"  >Business</a><div class="dynamic_dropdown col-1">
+<ul>
+<li><a href="https://www.herriman.gov/licenses">Business Licensing</a></li>
+<li><a href="https://www.herriman.gov/economic-development">Economic Development</a></li>
+<li><a href="https://www.herriman.gov/shop-local">Shop Local</a></li>
+<li><a href="https://www.herriman.gov/planning">Planning and Zoning</a></li>
+<li><a href="https://www.herriman.gov/automall">Auto Mall</a></li>
+<li><a href="https://www.herriman.gov/community-investment">Community Investment</a></li>
+</ul>
+</div></li>
+																								<li ><a href="https://www.herriman.gov/Government"  >Government</a><div class="dynamic_dropdown col-4"><!-- COLUMN 1 -->
+<ul>
+<li><strong>City Government</strong></li>
+<li><a href="https://www.herriman.gov/city-council">City Council</a></li>
+<li><a href="https://www.herriman.gov/agendas-and-minutes#ccagendas">City Council Agendas</a></li>
+<li><a href="https://www.herriman.gov/code-enforcement">Code Enforcement</a></li>
+<li><a href="https://www.herriman.gov/boards-commissions">Council Boards and Commissions</a></li>
+<li><a href="https://www.herriman.gov/planning-commission">Planning Commission</a></li>
+<li><a href="https://www.herriman.gov/pc-agendas-minutes#pcagendas">Planning Commission Agendas</a></li>
+<li><a href="https://www.herriman.gov/property-tax">Property Tax</a></li>
+<li><a href="https://www.herriman.gov/public-notices">Public Notices</a></li>
+<li><a href="https://www.herriman.gov/budgets">City Budget</a></li>
+<li><a href="https://www.herriman.gov/ordinances-and-code">Ordinances and Code</a></li>
+<li><a href="https://www.herriman.gov/general-plan">General Plan</a></li>
+<li><a href="https://www.herriman.gov/master-plans">Master Plans</a></li>
+<li><strong>Public Safety</strong></li>
+<li><a href="https://www.herriman.gov/police">Police</a></li>
+<li><a href="http://www.unifiedfire.org">Fire Department</a></li>
+<li><a href="https://www.herriman.gov/animal-services">Animal Services</a></li>
+<li><a href="https://www.herriman.gov/code-enforcement">Code Enforcement</a></li>
+<li><a href="https://www.herriman.gov/parking">Parking Enforcement</a></li>
+</ul>
+<!-- COLUMN 2 -->
+<ul>
+<li><strong>General Information</strong></li>
+<li><a href="https://herriman.municipalcodeonline.com/book?type=ordinances" target="_blank" rel="noopener">City Code</a></li>
+<li><a href="https://www.herriman.gov/construction-projects">Construction Projects</a></li>
+<li><a href="https://www.herriman.gov/elections">Elections</a></li>
+<li><a href="https://coh.recruiting.pdsvista.com" target="_blank" rel="noopener">Employment</a></li>
+<li><a href="https://www.herriman.gov/general-plan">General Plan</a></li>
+<li><a href="https://www.herriman.gov/gov101">Gov 101</a></li>
+<li><a href="https://www.herriman.gov/hunting">Hunting Information</a></li>
+<li><a href="https://www.herriman.gov/master-fee-schedule">Master Fee Schedule</a></li>
+<li><a href="https://www.herriman.gov/transparency">Transparency</a></li>
+<li><a href="https://www.herriman.gov/utility-billing">Utility Billing</a></li>
+<li><a href="https://www.herriman.gov/waterdashboard">Water Usage Dashboard</a></li>
+<li><strong>Media Room</strong></li>
+<li><a href="https://www.herriman.gov/communications#interview">Interview Request</a></li>
+<li><a href="https://www.herriman.gov/press-releases">Press Releases</a></li>
+<li><a href="https://www.herriman.gov/newsletter">Newsletters</a></li>
+<li><a href="https://www.herriman.gov/agendas-and-minutes">Agendas and Minutes</a></li>
+<li><a href="https://www.herriman.gov/communications#logorequest">Logo Request</a></li>
+<li><a href="https://www.herriman.gov/social-media">Herriman Social Media</a></li>
+<li><a href="https://www.herriman.gov/podcast">Herrimanology Podcast</a></li>
+</ul>
+<!-- COLUMN 3 -->
+<ul>
+<li><strong>City Services</strong></li>
+<li><a href="https://www.herriman.gov/cemetery">Cemetery</a></li>
+<li><a href="https://www.herriman.gov/cleanup">Citywide Cleanup</a></li>
+<li><a href="https://www.herriman.gov/court">Court</a></li>
+<li><a href="https://www.saltlakecounty.gov/health/">Health Department</a></li>
+<li><a href="https://jordandistrict.org">Jordan School District</a></li>
+<li><a href="https://www.herriman.gov/passports">Passports</a></li>
+<li><a href="https://www.herriman.gov/notifications">Text/Email Notifications</a></li>
+<li><a href="http://wasatchfrontwaste.org">Waste and Recycling</a></li>
+<li><a href="https://live-wasatch.pantheonsite.io/node/155" target="_blank" rel="noopener">Waste and Recycling Statistics</a></li>
+<li><a href="https://www.herriman.gov/water">Water</a></li>
+<li><a href="https://www.herriman.gov/secondary-water">Secondary Water</a></li>
+<li><a href="https://www.herriman.gov/waterdashboard">Water Usage Dashboard</a></li>
+</ul>
+<!-- COLUMN 4 -->
+<ul>
+<li><strong>City Departments</strong></li>
+<li><a href="https://www.herriman.gov/city-administration">Administration</a></li>
+<li><a href="https://www.herriman.gov/building">Building</a></li>
+<li><a href="https://www.herriman.gov/communications">Communications</a></li>
+<li><a href="https://www.herriman.gov/economic-development">Economic Development</a></li>
+<li><a href="https://www.herriman.gov/engineering">Engineering</a></li>
+<li><a href="https://www.herriman.gov/events">Events</a></li>
+<li><a href="https://www.herriman.gov/finance">Finance</a></li>
+<li><a href="https://www.herriman.gov/gis">GIS (City Maps)</a></li>
+<li><a href="https://www.herriman.gov/human-resources">Human Resources</a></li>
+<li><a href="https://www.herriman.gov/its">ITS</a></li>
+<li><a href="https://www.herriman.gov/parks">Parks</a></li>
+<li><a href="https://www.herriman.gov/passports">Passports</a></li>
+<li><a href="https://www.herriman.gov/planning">Planning and Zoning</a></li>
+<li><a href="https://www.herriman.gov/public-works">Public Works</a></li>
+<li><a href="https://www.herriman.gov/city-recorder">City Recorder's Office</a></li>
+<li><a href="https://www.herriman.gov/stormwater">Stormwater</a></li>
+<li><a href="https://www.herriman.gov/water">Water</a></li>
+</ul>
+</div></li>
+																								<li ><a href="https://www.herriman.gov/rumor-has-it"  >Rumor Has It</a></li>
+																								<li ><a href="https://www.herriman.gov/I-want-to"  >I Want To...</a><div class="dynamic_dropdown col-4"><!-- COLUMN 1 -->
+<ul>
+<li><strong>Apply</strong></li>
+<li><a href="https://www.herriman.gov/building">Building Permits and Inspections</a></li>
+<li><a href="https://www.herriman.gov/licenses">Business License</a></li>
+<li><a href="https://coh.recruiting.pdsvista.com/" target="_blank" rel="noopener">City Employment</a></li>
+<li><a href="https://www.herriman.gov/development-info">Engineering Permits</a></li>
+<li><a href="https://www.herriman.gov/passports">Passport</a></li>
+<li><a href="https://www.herriman.gov/utility-billing#waterapplication">Water Service</a></li>
+<li><strong>Contact</strong></li>
+<li><a href="https://www.herriman.gov/animal-services">Animal Services</a></li>
+<li><a href="https://www.herriman.gov/city-council">City Council</a></li>
+<li><a href="https://www.herriman.gov/contact">City Hall</a></li>
+<li><a href="https://www.herriman.gov/code-enforcement">Code Enforcement</a></li>
+<li><a href="https://unifiedfire.org/feedback/">The Fire Department</a></li>
+<li><a href="https://www.friendsofherriman.org" target="_blank" rel="noopener">Friends of Herriman</a></li>
+<li><a href="https://www.saltlakecounty.gov/health/">Health Department</a></li>
+<li><a href="https://www.herriman.gov/human-resources">Human Resources</a></li>
+<li><a href="https://www.herriman.gov/communications">Media Relations</a></li>
+<li><a href="https://www.herriman.gov/police#policecontact">Police Department</a></li>
+<li><strong>Events</strong></li>
+<li><a href="https://www.herriman.gov/event-tickets">Event Tickets</a></li>
+<li><a href="https://secure.rec1.com/UT/herriman-city-ut/catalog">Participant/Vendor Registration</a></li>
+</ul>
+<!-- COLUMN 2 -->
+<ul>
+<li><strong>Find</strong></li>
+<li><a href="https://www.herriman.gov/agendas-and-minutes">Agendas and Minutes</a></li>
+<li><a href="https://www.herriman.gov/boards-commissions">Boards and Commissions</a></li>
+<li><a href="https://www.herriman.gov/finance">Budget Information</a></li>
+<li><a href="https://www.herriman.gov/gis">City Maps</a></li>
+<li><a href="https://herriman.municipalcodeonline.com/book?type=ordinances" target="_blank" rel="noopener">City Ordinances</a></li>
+<li><a href="https://www.herriman.gov/construction-projects">Construction Projects</a></li>
+<li><a href="https://www.herriman.gov/upcomingprojects">Upcoming Projects</a></li>
+<li><a href="https://www.herriman.gov/elections">Election Information</a></li>
+<li><a href="https://www.herriman.gov/be-ready-herriman">Emergency Preparedness</a></li>
+<li><a href="https://www.herriman.gov/calendar">Event Dates</a></li>
+<li><a href="https://www.herriman.gov/facilities">Facility Rental</a></li>
+<li><a href="https://www.herriman.gov/fiber-internet">Fiber Internet Information</a></li>
+<li><a href="https://www.herriman.gov/fireworks">Fireworks Restrictions</a></li>
+<li><a href="https://www.herriman.gov/hunting">Hunting Information</a></li>
+<li><a href="https://www.herriman.gov/ice-ribbon">Ice Skating</a></li>
+<li><a href="https://www.herriman.gov/lost-and-found">Lost and Found</a></li>
+<li><a href="https://www.herriman.gov/press-releases">Press Releases</a></li>
+<li><a href="https://www.herriman.gov/public-notices">Public Notices</a></li>
+<li><a href="https://www.herriman.gov/snow-removal">Snow Removal</a></li>
+</ul>
+<!-- COLUMN 3 -->
+<ul>
+<li><strong>Pay</strong></li>
+<li><a href="https://www.herriman.gov/event-tickets">Event Tickets</a></li>
+<li><a href="https://www.herriman.gov/facilities">Facility Reservation</a></li>
+<li><a href="https://www.herriman.gov/ice-ribbon">Ice Ribbon</a></li>
+<li><a href="https://www.herriman.gov/pay-fines">Pay a Fine</a></li>
+<li><a href="https://www.herriman.gov/licenses">Renew Business License</a></li>
+<li><a href="https://www.xpressbillpay.com/">Water Bill</a></li>
+<li><strong>Sign Up</strong></li>
+<li><a href="https://www.herriman.gov/notifications">Email/Text Notifications</a></li>
+<li><a href="https://www.herriman.gov/volunteer">Volunteer Opportunities</a></li>
+<li><strong>Submit</strong></li>
+<li><a href="https://www.herriman.gov/building">Building Inspection Fees</a></li>
+<li><a href="http://bit.ly/HerrimanServiceProject">Group Service Project</a></li>
+<li><a href="https://www.herriman.gov/city-recorder">Records Request</a></li>
+<li><a href="https://www.herriman.gov/uploads/files/5831/Special-Event-Permit-2022-3.pdf" target="_blank" rel="noopener" title="Special-Event-Permit-2022-3.pdf">Special Event Permit</a></li>
+<li><a href="https://app.smartsheet.com/b/form/23af23e2d8c44e52b380a586a46f0076">Traffic Concern</a></li>
+</ul>
+<!-- COLUMN 4 -->
+<ul>
+<li><strong>Explore</strong></li>
+<li><a href="https://www.friendsofherriman.org/arts/" target="_blank" rel="noopener">Arts Council</a></li>
+<li><a href="https://www.herriman.gov/blackridge-reservoir">Blackridge Reservoir</a></li>
+<li><a href="https://www.herriman.gov/events">City Events</a></li>
+<li><a href="https://www.herriman.gov/ice-ribbon">Ice Skating</a></li>
+<li><a href="https://www.herriman.gov/parks">Parks</a></li>
+<li><a href="https://www.herriman.gov/trails">Trails</a></li>
+<li><strong>Report</strong></li>
+<li><a href="https://www.herriman.gov/police#reportacrime">A Crime</a></li>
+<li><a href="https://www.herriman.gov/report-an-issue">A Water Leak</a></li>
+<li><a href="https://www.herriman.gov/code-enforcement">Code Violation</a></li>
+<li><a href="https://app.smartsheet.com/b/form/036613403fc4415186eb09f5ed689f0d">Parking Violation</a></li>
+<li><a href="https://www.herriman.gov/report-an-issue">General Issue</a></li>
+<li><strong>Reserve</strong></li>
+<li><a href="https://www.herriman.gov/room-rentals" target="_blank" rel="noopener">City Hall</a></li>
+<li><a href="https://secure.rec1.com/UT/herriman-city-ut">Park Space</a></li>
+<li><strong>Ask A Question</strong></li>
+<li><a href="https://www.herriman.gov/contact">Contact Us</a></li>
+</ul>
+</div></li>
+												                                            </ul>
+                                            <!-- END RD Navbar Nav -->
+											<div class="sidebar-content-box"></div>
+                                        </div>
+                                        <!-- RD Navbar Search Toggle -->
+                                        <div class="rd-navbar-search-wrap d-flex flex-wrap flex-column align-items-center">
+											
+<button class="rd-navbar-search-toggle" aria-label="Open site search" aria-expanded="false">
+  <span aria-hidden="true"></span>
+</button>
+											
+                                            <div class="rd-navbar-search">
+                                                <form  action="https://www.herriman.gov/site-search?search" method="post" accept-charset="utf-8">
+                                                    <div class="form-group">
+  <label for="rd-navbar-search-input" class="visually-hidden">Search Herriman City website</label>
+  <input 
+    id="rd-navbar-search-input" 
+    type="search" 
+    class="form-control"
+    name="search" 
+    placeholder="Search site..."
+    aria-label="Search Herriman City website">
+</div>
+<button type="submit" aria-label="Submit search">
+  <i class="fa fa-search" aria-hidden="true"></i>
+</button>
+                                                </form>
+                                            </div>
+                                        </div>
+                                        <!-- END RD Navbar Search Toggle -->
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+        </div>
+        <!-- END RD Navbar -->
+		<div class="header_bottom-block" background-color:#FFFFFF>
+            <div class="container">
+                <div class="header_bottom-block_left-side">
+					
+                </div>
+                <div class="header_bottom-block_right-side">
+					<ul>
+<li><a href="https://www.facebook.com/HerrimanCity" aria-label="Herriman City Facebook page"> <i class="fa fa-facebook-f" aria-hidden="true"></i> </a></li>
+<li><a href="https://www.instagram.com/herrimancity/" aria-label="Herriman City Instagram page"> <i class="fa fa-instagram" aria-hidden="true"></i> </a></li>
+<li><a href="https://twitter.com/HerrimanCity" aria-label="Herriman City Twitter account"> <i class="fa fa-twitter" aria-hidden="true"></i> </a></li>
+<li><a href="https://www.youtube.com/channel/UCBFfCj0QT3f_2UfBE45al1w" aria-label="Herriman City YouTube channel"> <i class="fa fa-youtube" aria-hidden="true"></i> </a></li>
+</ul>
+                </div>
+            </div>
+        </div>
+
+    </header>	<section id="content" class="content" tabindex="-1">
+  <div class="secondary_container ctb-widget ctb-widget-wrap" data-wid="g01"><!-- YouTube Live slot (hidden by default) -->
+<div id="youtube-live-slot" style="display:none;">
+  
+</div>
+
+<div class="tes-bypass"><script>
+  // Show the slot only if the component actually rendered an iframe (i.e., is active)
+  (function () {
+    var slot = document.getElementById('youtube-live-slot');
+    if (!slot) return;
+    // give the component a moment to render
+    requestAnimationFrame(function () {
+      if (slot.querySelector('iframe, .hc-live-wrap')) {
+        slot.style.display = '';   // unhide
+      }
+    });
+  })();
+</script></div></div>
+<div class="ctb-widget ctb-widget-slider ctb-v-margin ctb-widget-text-shadow" data-wid="slider" data-js="slider" data-effect="simpleFade" data-pagination="0" data-navigation="1" data-time="6000" style="height: 415px;" data-pause="0"><div class="camera_container" style="display: none;"><span id="pager" style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap;"></span><span id="next" style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap;"></span><span id="prev" style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap;"></span>
+      <div class="slides"><div class="slide" data-src="/uploads/files/6075/xlarge/Rodeo-Homepage-Banner.png"><div class="camera_caption fadeIn"><div class="camera-content"><h3>PRCA Rodeo Tickets</h3>
+<p>Tickets for the Fort Herriman PRCA Rodeo are now available. <a href="https://www.herriman.gov/rodeo">Buy tickets here.</a></p></div></div></div><div class="slide" data-src="/uploads/files/6204/xlarge/Wellness-Survey.png"><div class="camera_caption fadeIn"><div class="camera-content"><h3>Herriman Wellbeing Survey</h3>
+<p>Residents are invited to participate in USU’s Utah Wellbeing Project survey to help better understand community life across the state. <a href="https://tinyurl.com/herriman2026">Take the survey.</a></p></div></div></div><div class="slide" data-src="/uploads/files/6205/xlarge/Crossing-Guard.png"><div class="camera_caption fadeIn"><div class="camera-content"><h3>School Crossing Guards</h3>
+<p>Herriman City is hiring part-time crossing guards to help keep students safe on their way to and from school. <a href="https://www.herriman.gov/apply">Apply here.</a></p></div></div></div><div class="slide" data-src="/uploads/files/5960/xlarge/Snow-Removal-Banner.jpg"><div class="camera_caption fadeIn"><div class="camera-content"><h3>Snow Plows and Parking</h3>
+<p>Find details on parking regulations during storms, plow priority routes, and live updates through our tracker. <a href="https://www.herriman.gov/snow-removal">Visit the snow removal page.</a></p></div></div></div><div class="slide" data-src="/uploads/files/5866/xlarge/Herrimanology-Homepage-Banners.png"><div class="camera_caption fadeIn"><div class="camera-content"><h3>Herrimanology Podcast</h3>
+<p>Once a week, City officials discuss topics and news through a concise multimedia episode. <a href="https://www.herriman.gov/podcast">Listen or watch here.</a></p></div></div></div></div>
+   </div>
+
+
+<div class="tes-bypass"><script>
+  (function () {
+    function ensureAnchor(id) {
+      if (document.getElementById(id)) return;
+
+      var slider = document.querySelector('.camera_container') || document.body;
+      var a = document.createElement('span');
+      a.id = id;
+
+      a.style.position = 'absolute';
+      a.style.width = '1px';
+      a.style.height = '1px';
+      a.style.overflow = 'hidden';
+      a.style.clip = 'rect(0, 0, 0, 0)';
+      a.style.whiteSpace = 'nowrap';
+
+      slider.prepend(a);
+    }
+
+    function fix() {
+      document.querySelectorAll('a[href^="#slide"]').forEach(function (link) {
+        var id = link.getAttribute('href').slice(1);
+        ensureAnchor(id);
+      });
+
+      ['prev', 'next', 'pager', 'content'].forEach(ensureAnchor);
+    }
+
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', fix);
+    } else {
+      fix();
+    }
+  })();
+</script></div></div>
+
+
+    
+
+
+
+
+
+    
+<div id="featured" class="well well-01 bg01 ctb-row ctb-clearfix blog-home-post  box-1-section box-1-section-indent" data-stellar-background-ratio="-0.1"><div class="container" autocomplete="off">
+       <ul>
+		             <li>
+             <img src="https://www.herriman.gov//uploads/files/6195/med/20260225-IMG0850-3x2.jpg" alt="" data-recommended-width="270" data-recommended-height="289">
+             <h6><a href="https://www.herriman.gov/blog/city-council-recap-2-26-26">City Council Recap</a></h6>
+             <p><b>City Council Recap</b><br>
+February 25, 2026
+General Meeting
+Chief Troy Carr Recognition
+[Video link]
+The City Council, City Administration, and a representative from U.S....</p>
+            
+          </li>
+		           <li>
+             <img src="https://www.herriman.gov//uploads/files/6167/med/Troy-Carr-Offical-Photo.jpg" alt="" data-recommended-width="270" data-recommended-height="289">
+             <h6><a href="https://www.herriman.gov/blog/police-chief-troy-carr-to-retire">Police Chief Troy Ca...</a></h6>
+             <p><b>Police Chief Troy Carr To Retire</b><br>
+Herriman Police Chief Troy Carr Announces Retirement
+Herriman City Police Chief Troy Carr has announced his retirement, effective March 1, after mo...</p>
+            
+          </li>
+		           <li>
+             <img src="https://www.herriman.gov//uploads/files/6140/med/2026-2-11-City-Council-MeetingLatest-News.jpg" alt="" data-recommended-width="270" data-recommended-height="289">
+             <h6><a href="https://www.herriman.gov/blog/city-council-recap-2-11-26">City Council Recap</a></h6>
+             <p><b>City Council Recap</b><br>
+February 11, 2026
+
+Voting
+
+5-0 approving the construction contract for Phase 1 of the 6000 West widening project
+5-0 approving a cost share agr...</p>
+            
+          </li>
+		           <li>
+             <img src="https://www.herriman.gov//uploads/files/6086/med/UTA-Committee.png" alt="" data-recommended-width="270" data-recommended-height="289">
+             <h6><a href="https://www.herriman.gov/blog/apply-to-join-utas-community-advisory-committee">Join UTA’s Community...</a></h6>
+             <p><b>Join UTA’s Community Advisory Committee</b><br>
+Apply to Join UTA’s Community Advisory Committee
+The Utah Transit Authority (UTA) is currently accepting applications for its Community Advisory Co...</p>
+            
+          </li>
+		        </ul>
+</div>
+
+   <p id="bg_container"><img src="/uploads/files/5952/xlarge/Blurred-Winter-Homepage.jpg" alt="An aerial image of the Herriman City Ice Ribbon" data-recommended-width="2100" data-recommended-height="1400"></p></div><div id="news" class="well well-04 bg03">
+
+<div class="container">
+      <h2>Upcoming Events</h2>
+      <p>&nbsp;</p>
+     
+  <ul>
+	            <li>
+               <!--<h6><a href="City Council Meeting"><img src="/uploads/site/1/skin/page-1_img14_original.jpg" alt=""> </a></h6> -->
+
+              <div class="celender-feature-pic">
+                
+                  
+                                      <a href="https://www.herriman.gov/calendar/city-council-meeting-1997" style="background-image: url('https://www.herriman.gov/uploads/files/6043/xlarge/CC-Meeting-Calendar.jpg');"></a>
+                  
+                             </div>
+
+             <div class="celender-feature-inner">
+                <h5>City Council Meeting</h5>
+                <h3>Wednesday March 11, 2026</h3>
+                <!--- <p>
+Meeting Information</p> --->
+                <a class="btn1" href="https://www.herriman.gov/calendar/city-council-meeting-1997">Learn more &gt;&gt;</a>
+             </div>
+             
+          </li>
+		          <li>
+               <!--<h6><a href="Planning Commission Meeting"><img src="/uploads/site/1/skin/page-1_img14_original.jpg" alt=""> </a></h6> -->
+
+              <div class="celender-feature-pic">
+                
+                  
+                                      <a href="https://www.herriman.gov/calendar/planning-commission-meeting-1971" style="background-image: url('https://www.herriman.gov/uploads/files/6044/xlarge/PC-Meeting-Calendar.jpg');"></a>
+                  
+                             </div>
+
+             <div class="celender-feature-inner">
+                <h5>Planning Commission Meeting</h5>
+                <h3>Wednesday March 18, 2026</h3>
+                <!--- <p>
+Meeting Information</p> --->
+                <a class="btn1" href="https://www.herriman.gov/calendar/planning-commission-meeting-1971">Learn more &gt;&gt;</a>
+             </div>
+             
+          </li>
+		          <li>
+               <!--<h6><a href="City Council Meeting"><img src="/uploads/site/1/skin/page-1_img14_original.jpg" alt=""> </a></h6> -->
+
+              <div class="celender-feature-pic">
+                
+                  
+                                      <a href="https://www.herriman.gov/calendar/city-council-meeting-2023" style="background-image: url('https://www.herriman.gov/uploads/files/6043/xlarge/CC-Meeting-Calendar.jpg');"></a>
+                  
+                             </div>
+
+             <div class="celender-feature-inner">
+                <h5>City Council Meeting</h5>
+                <h3>Wednesday March 25, 2026</h3>
+                <!--- <p>
+Meeting Information</p> --->
+                <a class="btn1" href="https://www.herriman.gov/calendar/city-council-meeting-2023">Learn more &gt;&gt;</a>
+             </div>
+             
+          </li>
+		          <li>
+               <!--<h6><a href="Planning Commission Meeting"><img src="/uploads/site/1/skin/page-1_img14_original.jpg" alt=""> </a></h6> -->
+
+              <div class="celender-feature-pic">
+                
+                  
+                                      <a href="https://www.herriman.gov/calendar/planning-commission-meeting-1945" style="background-image: url('https://www.herriman.gov/uploads/files/6044/xlarge/PC-Meeting-Calendar.jpg');"></a>
+                  
+                             </div>
+
+             <div class="celender-feature-inner">
+                <h5>Planning Commission Meeting</h5>
+                <h3>Wednesday April 01, 2026</h3>
+                <!--- <p>
+Meeting Information</p> --->
+                <a class="btn1" href="https://www.herriman.gov/calendar/planning-commission-meeting-1945">Learn more &gt;&gt;</a>
+             </div>
+             
+          </li>
+		          <li>
+               <!--<h6><a href="City Council Meeting"><img src="/uploads/site/1/skin/page-1_img14_original.jpg" alt=""> </a></h6> -->
+
+              <div class="celender-feature-pic">
+                
+                  
+                                      <a href="https://www.herriman.gov/calendar/city-council-meeting-1997" style="background-image: url('https://www.herriman.gov/uploads/files/6043/xlarge/CC-Meeting-Calendar.jpg');"></a>
+                  
+                             </div>
+
+             <div class="celender-feature-inner">
+                <h5>City Council Meeting</h5>
+                <h3>Wednesday April 08, 2026</h3>
+                <!--- <p>
+Meeting Information</p> --->
+                <a class="btn1" href="https://www.herriman.gov/calendar/city-council-meeting-1997">Learn more &gt;&gt;</a>
+             </div>
+             
+          </li>
+		          <li>
+               <!--<h6><a href="Planning Commission Meeting"><img src="/uploads/site/1/skin/page-1_img14_original.jpg" alt=""> </a></h6> -->
+
+              <div class="celender-feature-pic">
+                
+                  
+                                      <a href="https://www.herriman.gov/calendar/planning-commission-meeting-1971" style="background-image: url('https://www.herriman.gov/uploads/files/6044/xlarge/PC-Meeting-Calendar.jpg');"></a>
+                  
+                             </div>
+
+             <div class="celender-feature-inner">
+                <h5>Planning Commission Meeting</h5>
+                <h3>Wednesday April 15, 2026</h3>
+                <!--- <p>
+Meeting Information</p> --->
+                <a class="btn1" href="https://www.herriman.gov/calendar/planning-commission-meeting-1971">Learn more &gt;&gt;</a>
+             </div>
+             
+          </li>
+		          <li>
+               <!--<h6><a href="Hungry Herriman"><img src="https://www.herriman.gov/uploads/calendar_event/2100/large_Home-Page-Calendar-Burgers-and-Fries.jpg" alt=""></a></h6> -->
+
+              <div class="celender-feature-pic">
+                                  <a href="https://www.herriman.gov/calendar/hungry-herriman-2100" style="background-image: url(https://www.herriman.gov/uploads/calendar_event/2100/large_Home-Page-Calendar-Burgers-and-Fries.jpg);"></a>
+                             </div>
+
+             <div class="celender-feature-inner">
+                <h5>Hungry Herriman</h5>
+                <h3>Monday April 20, 2026</h3>
+                <!--- <p>
+
+The Hungry Herriman food truck roundup is a popular gathering point at Crane Plaza (5355 W Herriman Main St) for friends and family to get some grub and hang out. It is held Monday evenings from 5...</p> --->
+                <a class="btn1" href="https://www.herriman.gov/calendar/hungry-herriman-2100">Learn more &gt;&gt;</a>
+             </div>
+             
+          </li>
+		          <li>
+               <!--<h6><a href="City Council Meeting"><img src="/uploads/site/1/skin/page-1_img14_original.jpg" alt=""> </a></h6> -->
+
+              <div class="celender-feature-pic">
+                
+                  
+                                      <a href="https://www.herriman.gov/calendar/city-council-meeting-2023" style="background-image: url('https://www.herriman.gov/uploads/files/6043/xlarge/CC-Meeting-Calendar.jpg');"></a>
+                  
+                             </div>
+
+             <div class="celender-feature-inner">
+                <h5>City Council Meeting</h5>
+                <h3>Wednesday April 22, 2026</h3>
+                <!--- <p>
+Meeting Information</p> --->
+                <a class="btn1" href="https://www.herriman.gov/calendar/city-council-meeting-2023">Learn more &gt;&gt;</a>
+             </div>
+             
+          </li>
+		          <li>
+               <!--<h6><a href="Hungry Herriman"><img src="/uploads/site/1/skin/page-1_img14_original.jpg" alt=""> </a></h6> -->
+
+              <div class="celender-feature-pic">
+                
+                  
+                                      <a href="https://www.herriman.gov/calendar/hungry-herriman-3" style="background-image: url('/uploads/files/41/xlarge/DSC0181.jpg');"></a>
+                  
+                             </div>
+
+             <div class="celender-feature-inner">
+                <h5>Hungry Herriman</h5>
+                <h3>Monday April 27, 2026</h3>
+                <!--- <p>
+
+The Hungry Herriman food truck roundup is a popular gathering point at Crane Plaza (5355 W Herriman Main St) for friends and family to get some grub and hang out. It is held Monday evenings from 5...</p> --->
+                <a class="btn1" href="https://www.herriman.gov/calendar/hungry-herriman-3">Learn more &gt;&gt;</a>
+             </div>
+             
+          </li>
+		       </ul>
+   </div>
+
+</div>
+    
+
+<div id="services" class="well well-02 bg02"><div class="container" style="text-align: center;">
+      <h2>Herriman Popular Links</h2>
+      <p>&nbsp;</p>
+      <ul>
+         <li>
+            <h6><a href="https://www.herriman.gov/report-an-issue"><img src="/uploads/files/70/xlarge/Report-An-Issue.jpg" alt="Report an Issue" data-recommended-width="370" data-recommended-height="370"></a></h6>
+            <h4><a href="https://www.herriman.gov/report-an-issue">Report an Issue</a></h4>
+            <p>Report a water leak, traffic concern, code enforcement issue, or any other problem you see around town<br></p>
+             <a href="https://www.herriman.gov/report-an-issue"><img src="/uploads/site/1/skin/ico_link.png" alt="Report an Issue Link" data-recommended-width="36" data-recommended-height="37"></a>
+         </li>
+         <li>
+            <h6><a href="https://www.herriman.gov/city-services"><img src="/uploads/files/62/xlarge/City-Services.jpg" alt="City Services" data-recommended-width="369" data-recommended-height="370"></a></h6>
+            <h4><a href="https://www.herriman.gov/city-services">City Services</a></h4>
+            <p>Helpful links to Water, Police, Fire, Schools, the Court, and more</p>
+             <a href="https://www.herriman.gov/city-services"><img src="/uploads/site/1/skin/ico_link.png" alt="City Services Link Icon" data-recommended-width="36" data-recommended-height="37"></a>
+         </li>
+         <li>
+            <h6><a href="https://www.herriman.gov/parks"><img src="/uploads/files/3722/xlarge/5D40126.jpg" alt="Parks" data-recommended-width="370" data-recommended-height="370"></a></h6>
+            <h4><a href="https://arcgis.herriman.org/portal/apps/webappviewer/index.html?id=3c5c07c49be4429ca4112e0a6a323f80" target="_blank">Parks</a></h4>
+            <p>City parks and amenities</p><a href="https://www.herriman.gov/parks"><img src="/uploads/site/1/skin/ico_link.png" alt="Parks Link Icon" data-recommended-width="36" data-recommended-height="37"></a>
+</li>
+      </ul>
+      <ul>
+         <li>
+            <h6><a href="https://www.herriman.gov/ice-ribbon"><img src="/uploads/files/1390/xlarge/5D40128-2.jpg" alt="Ice Ribbon" data-recommended-width="370" data-recommended-height="370"></a></h6>
+            <h4><a href="https://www.herriman.gov/ice-ribbon">Ice Ribbon</a></h4>
+            <p>Find available time slots and register to skate at Herriman Towne Center.</p>
+             <a href="https://www.herriman.gov/ice-ribbon"><img src="/uploads/site/1/skin/ico_link.png" alt="Ice Ribbon Link Icon" data-recommended-width="36" data-recommended-height="37"></a>
+         </li>
+         <li>
+            <h6><a href="https://www.herriman.gov/event-tickets"><img src="/uploads/files/3724/xlarge/5D46565.jpg" alt="Event Tickets" data-recommended-width="369" data-recommended-height="370"></a></h6>
+            <h4><a href="https://www.herriman.gov/event-tickets">Event Tickets</a></h4>
+            <p>Find tickets to Arts Council or other City-sponsored events</p>
+             <a href="https://www.herriman.gov/event-tickets"><img src="/uploads/site/1/skin/ico_link.png" alt="Event Tickets Link Icon" data-recommended-width="36" data-recommended-height="37"></a>
+         </li>
+         <li>
+            <h6><a href="https://www.herriman.gov/code-enforcement"><img src="/uploads/files/3952/xlarge/Community-Services-Truck.jpg" alt="Code Enforcement" data-recommended-width="370" data-recommended-height="370"></a></h6>
+            <h4><a href="https://www.herriman.gov/code-enforcement">Code Enforcement</a></h4>
+            <p>Find information about current projects going on in Herriman</p>
+            <a href="http://herriman.maps.arcgis.com/apps/webappviewer/index.html?id=ee21f28dca0e456e9a5a284f8042081e"><img src="/uploads/site/1/skin/ico_link.png" alt="Code Enforcement Link Icon" data-recommended-width="36" data-recommended-height="37" class="cropit-details-reference"></a>
+         </li>
+      </ul>
+<!---      <p><a class="btn1" href="#">Learn more &gt;&gt;</a></p> --->
+   </div></div>
+<div id="reasons" class="well well-07 bg01 box-3-section box-3-indent" data-stellar-background-ratio="-0.1"><div class="container">
+  <h2>Our Community</h2>
+  <p>&nbsp;</p>
+  <ul>
+    <li>
+      <a href="https://www.herriman.gov/calendar">
+        <img src="/uploads/files/1021/xlarge/Home-Page-IconsCalendar.png" data-recommended-width="151" data-recommended-height="151" alt="Calendar">
+      </a>
+      <h4><a href="https://www.herriman.gov/calendar">Calendar</a></h4>
+      <p style="color: rgb(236, 236, 236);">What's coming up in our community? See details for Herriman City meetings, office hours, and events.</p>
+    </li>
+
+    <li>
+      <a href="https://www.herriman.gov/blog/category/latest-news">
+        <img src="/uploads/files/1020/xlarge/Home-Page-IconsNews.png" data-recommended-width="151" data-recommended-height="151" alt="Latest news">
+      </a>
+      <h4><a href="https://www.herriman.gov/blog/category/latest-news">Latest News</a></h4>
+      <p style="color: rgb(236, 236, 236);">Find out the most up-to-date Herriman City information and news.</p>
+    </li>
+
+    <li>
+      <a href="https://www.herriman.gov/events">
+        <img src="/uploads/files/1019/xlarge/Home-Page-IconsEvents.png" data-recommended-width="151" data-recommended-height="151" alt="Events">
+      </a>
+      <h4><a href="https://www.herriman.gov/events">Events</a></h4>
+      <p style="color: rgb(236, 236, 236);">Find information for Herriman City sponsored events and ticketing.</p>
+    </li>
+  </ul>
+</div>
+
+<p>
+  <img src="/uploads/files/5983/xlarge/Ice-Ribbon-Fresh-Ice-Reflection.jpg" alt="Ice Ribbon in Herriman City" data-recommended-width="2100" data-recommended-height="1400">
+</p></div>
+
+<div class="well well-05 bg02"><div class="container">
+      <h1>Herriman City is dedicated to providing courteous and efficient service to the public, preserving community identity, and promoting a high quality of life.</h1>
+      <p><img src="/uploads/files/72/xlarge/Herriman-City-Logo.png" class="wow fadeInLeft" alt="Herriman City Logo" data-recommended-width="112" data-recommended-height="112"></p>
+   </div></div>
+<div id="contact" class="well well-06 bg01"><div class="container contact-block">
+  <h2>Contact us</h2>
+  <p>Getting in touch with us is easy! Email, call, or visit us.</p>
+
+  <ul class="contact-social-icon">
+    <li>
+      <p>
+        <a href="mailto:info@herriman.org" aria-label="Email Herriman City">
+          <i class="fa fa-envelope" aria-hidden="true"></i>
+        </a>
+      </p>
+      <p><a href="mailto:info@herriman.gov">info@herriman.gov</a></p>
+    </li>
+    <li>
+      <p>
+        <a href="tel:801-446-5323" aria-label="Call Herriman City">
+          <i class="fa fa-mobile" aria-hidden="true"></i>
+        </a>
+      </p>
+      <p><a href="tel:801-446-5323">+1 801-446-5323</a></p>
+    </li>
+    <li>
+      <p>
+        <a href="https://goo.gl/maps/MHfTYKt5Z82Zk49E6" aria-label="Get directions to Herriman City offices">
+          <i class="fa fa-map-marker" aria-hidden="true"></i>
+        </a>
+      </p>
+      <p>
+        <a href="https://maps.app.goo.gl/TXBqZgVQ5dJKRP439" target="_blank" rel="noopener">
+          5355 West Herriman Main Street<br>Herriman, UT 84096
+        </a>
+      </p>
+    </li>
+  </ul>
+
+  <div class="row">
+    <div id="contact-form" class="grid_6">
+      <div class="tes-bypass">
+        <div class="tes-bypass"><iframe src="https://www.cognitoforms.com/f/P9j6CfzBWEOsmD_uGzundA?id=13" style="position:relative; min-width:100%; width:100%; border:0;" height="680" scrolling="yes" frameborder="0" data-cog-init="true">
+        </iframe></div>
+      </div>
+      <div class="tes-bypass"><script src="https://www.cognitoforms.com/scripts/embed.js"></script></div>
+    </div>
+
+    <div class="tes-bypass">
+      <div class="tes-bypass"><script src="https://www.cognitoforms.com/scripts/embed.js"></script></div>
+    </div>
+  </div>
+</div></div>
+	<style> body { min-width: 303px; }</style>
+
+	<div id="popup" class="css_popup" style="display: none; right: 50%; top: 0; width: 600px; margin-right: -300px; z-index: 999;">
+		<div style="float: right;">
+			<a href="javascript:popop_minmax()" id="popup_min_max" title="minimize/maximize window"><img src="https://www.herriman.gov/templates/default/admin/img/application_form_magnify.png"></a>
+			<a href="javascript:popup_close()" title="close window"><img src="https://www.herriman.gov/templates/default/admin/img/cancel.png"></a>
+		</div>
+		<div class="clear"></div>
+		<div id="popup_contents">
+			CSS popup
+		</div>
+	</div>
+
+<!-- rendered time: 0 seconds --><!-- your IP: 66.232.89.86 -->
+</section>            <footer id="footer" class="footer">
+                <div class="well well-03 bg04">
+                    <div class="container">
+                        <div id="footer-social">
+                            <ul>
+<li><a class="fa" href="https://www.facebook.com/HerrimanCity/" aria-label="Herriman City Facebook page">facebook</a></li>
+<li><a class="fa" href="https://www.instagram.com/herrimancity/" aria-label="Herriman City Instagram page">instagram</a></li>
+<li><a class="fa" href="https://twitter.com/HerrimanCity" aria-label="Herriman City Twitter account">twitter</a></li>
+<li><a class="fa" href="https://www.youtube.com/channel/UCBFfCj0QT3f_2UfBE45al1w" aria-label="Herriman City YouTube channel">youtube</a></li>
+</ul>
+                        </div>
+                        <div id="footer-nav">
+                            <ul class="sf-menu">
+                                                                    <li class="active">
+                                        <a href="https://www.herriman.gov/"  >Home</a>
+                                    </li>
+                                                                    <li >
+                                        <a href="https://www.herriman.gov/contact"  >Contact</a>
+                                    </li>
+                                                                    <li >
+                                        <a href="https://www.herriman.gov/sitemap"  >sitemap</a>
+                                    </li>
+                                                            </ul>
+                        </div>
+                        <div id="copyright">
+                            <p>HERRIMAN CITY © 2026</p>
+<ul class="footer-links">
+<li><a href="https://coh.recruiting.pdsvista.com/" target="_blank" rel="noopener">Employment</a></li>
+<li><a href="https://www.herriman.gov/privacy-policy">Privacy Policy</a></li>
+<li><a href="https://www.herriman.gov/terms">Terms of Use</a></li>
+</ul>
+<p><a href="https://herrimancity.sharepoint.com/sites/intranet" target="_blank" rel="noopener">Employee Intranet</a></p>
+<p></p>
+<style>
+.footer-links{
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  list-style:none;
+  padding:0;
+  margin:0;
+  gap: 16px; /* increase if Silktide still flags */
+}
+
+.footer-links li{
+  display:flex;
+  align-items:center;
+}
+
+/* add the dot separator visually without creating extra elements */
+.footer-links li + li::before{
+  content:"•";
+  margin-right:16px;  /* space between dot and next link */
+  opacity:0.9;
+}
+
+/* increase the actual tap/click target size */
+.footer-links a{
+  display:inline-block;
+  padding:10px 12px;   /* this is what Silktide cares about most */
+  line-height:1.1;
+}
+
+</style>
+                        </div>
+                                                    <div id="luna">
+                                <p>
+                                    <a href="http://www.lunasoft.com" title="Professional Web Design">Powered By Lunasoft</a>
+                                </p>
+                            </div>
+                        						<!--
+                        <div>
+                            <object style="height: 20px;" class="color-change-svg" data-hover-color="orange" data-default-color="purple" type="image/svg+xml" data="http://herriman.lunasoft.com/uploads/files/315/moon-solid.svg"></object>
+                        </div>
+						-->
+                    </div>
+                </div>
+
+            </footer>
+        </div>
+<!-- Accessible Back to Top button -->
+<a href="#top" class="toTop" aria-label="Back to top of page">
+  <i class="fa fa-arrow-up" aria-hidden="true"></i>
+  <span class="sr-only">Back to top of page</span>
+</a>
+
+<style>
+  /* Hides the text visually but keeps it for screen readers */
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+  }
+</style>
+        <script>
+            document.addEventListener("DOMContentLoaded", function () {
+                document.querySelectorAll("object.color-change-svg").forEach(function (ob) {
+                    ob.addEventListener("load", function () {
+                        ob.getSVGDocument()?.querySelectorAll("path").forEach(function (path) {path.setAttribute("fill", ob.dataset.defaultColor);});
+                    });
+                    ob.addEventListener("mouseover", function () {
+                        ob.getSVGDocument()?.querySelectorAll("path").forEach(function (path) {path.setAttribute("fill", ob.dataset.hoverColor);});
+                    });
+                    ob.addEventListener("mouseout", function () {
+                        ob.getSVGDocument()?.querySelectorAll("path").forEach(function (path) {path.setAttribute("fill", ob.dataset.defaultColor);});
+                    });
+                });
+            });
+        </script>
+
+        <script>
+
+            jQuery(document).ready(function () {
+
+                $(".box-1-section").css("background-image", "url(" + $(".box-1-section img").last().attr("src") + ")");
+                $(".box-1-section img").last().remove();
+                $(".box-1-section p").last().remove();
+
+                $(".box-3-section").css("background-image", "url(" + $(".box-3-section img").last().attr("src") + ")");
+                $(".box-3-section img").last().remove();
+                $(".box-3-section p").last().remove();
+
+                jQuery(window).scroll(function () {
+                    var scroll = jQuery(window).scrollTop();
+
+                    if (scroll >= 120) {
+                        jQuery(".header_middle-block").addClass("haader-is-stuck");
+                    } else {
+                        jQuery(".header_middle-block").removeClass("haader-is-stuck");
+                    }
+                });
+				/*
+                jQuery(".sf-menu li").has("div.dynamic_dropdown").addClass("has_dropdown");
+
+                $("#header .dynamic_dropdown").each(function () {
+                    $(this).css("width", ($("ul", this).length * 155) + "px");
+                });
+				*/
+            });
+
+        </script>
+        <script>
+            $(document).ready(function () {
+                if ($("html").hasClass("desktop")) {
+                    $.stellar({
+                        horizontalScrolling: false,
+                        verticalOffset: -70
+                    });
+                }
+            });
+        </script>
+
+        <script>
+
+            /* Alert Bar
+             ========================================================*/
+            (function ($) {
+                var $window = $(window);
+                var $stickyHeader = $("#sticky_header");
+                var stickyHeaderHeight = $stickyHeader.outerHeight();
+                var $promotionBar = $(".promotion-bar");
+                var promotionBarHeight = $promotionBar.outerHeight();
+                var $header = $("header");
+                var $cameraObj = $("#camera");
+
+                function animateStickyHeader() {
+                    var windowTopPosition = $window.scrollTop();
+
+                    if (windowTopPosition > 5) {
+                        $stickyHeader.addClass("scrolled");
+                    } else {
+                        $stickyHeader.removeClass("scrolled");
+                    }
+                }
+
+                $window.on("scroll", animateStickyHeader);
+
+                // Avoid the header to overlap content, except at home page
+                if (!$cameraObj.length) {
+                    $header.css("height", stickyHeaderHeight);
+                }
+
+                // Event handler to close top message bar
+                $promotionBar.on("click", ".promotion-bar__close", function (e) {
+                    e.preventDefault();
+                    $(this)
+                        .parent()
+                        .slideUp(400, function () {
+                            $(this).hide();
+                        });
+
+                    $header.animate({
+                        height: "-=" + promotionBarHeight
+                    });
+
+                    // Save close event
+                    localStorage.setItem("promBarClosed", true);
+                });
+
+                // Show top message bar only if it hasn't been closed previously
+                if (!localStorage.getItem("promBarClosed")) {
+                    $promotionBar.delay(1000).slideDown();
+                    // $header.delay(999).animate({
+                    // 	height: '+=' + promotionBarHeight
+                    // });
+                }
+            })(jQuery);
+
+        </script>
+
+        <script>var skinroot = '/uploads/site/1/skin/';</script>
+        <script src="/uploads/site/1/skin/jquery.stellar.js"></script>
+        <script src="/uploads/site/1/skin/script.js"></script>
+        <script src="/uploads/site/1/skin/jquery.rd-navbar.js"></script>
+		<script>
+			$(document).ready(function () {
+				// Fix Class Issues
+				$(".sub-pages").addClass("rd-navbar-dropdown");
+				$(".dynamic_dropdown").addClass("rd-navbar-megamenu");
+			   	o = $('.rd-navbar');
+				if (o.length > 0) {
+					o.RDNavbar({
+						stickUpClone: false,
+						domAppend: true,
+						stickUpOffset: 300,
+						focusOnHoverTimeout: 300,
+						responsive: {
+							0: {
+								layout: 'rd-navbar-fixed',
+								stickUp: false
+							},
+							768: {
+								layout: 'rd-navbar-static',
+								stickUp: true
+							},
+							1200: {
+								layout: 'rd-navbar-static',
+								stickUp: true
+							}
+						},
+					   callbacks: {
+						  onDomAppend: function(){
+							  // Sidebar Class
+							  te = $('.sub-left');
+							  tecon = $('.sub-left .subnav');
+							  if (tecon.length > 0) {
+								  $( ".sidebar-content-box" ).prepend( '<span>Related Links</span>' );
+								  $( ".sidebar-content-box" ).append( te.html() );
+							  }
+							  // Mobile Dropdown
+							  $(".rd-navbar-nav li").each(function( index ) {
+								  if($(this).hasClass("rd-navbar-submenu")){
+									  tText = $(this).children("a").text();
+									  $(this).children("ul").prepend( '<li><span class="close-this-subnav">'+ tText +'</span></li>' );
+									  $(this).children("div").prepend( '<span class="close-this-subnav">'+ tText +'</span>' );
+								  }
+							  });
+
+						  },
+						}
+				   });
+				}
+				
+				$('.rd-navbar-static .rd-navbar-search form button').on('click', function(event){
+					event.preventDefault();
+					if($(this).hasClass("active") && $('.rd-navbar-static .rd-navbar-search input').val()){
+					   $( ".rd-navbar-static .rd-navbar-search form" ).submit();
+					}else{
+						$(this).addClass("active");
+						$(this).closest(".rd-navbar-static .rd-navbar-search").addClass("active");
+					}
+				});
+				
+				$('.rd-navbar-fixed .rd-navbar-search-toggle').on('click', function(event){
+					event.preventDefault();
+					if($(this).hasClass("active") && $('.rd-navbar-fixed .rd-navbar-search input').val()){
+					   $( ".rd-navbar-fixed .rd-navbar-search form" ).submit();
+					}else{
+						$(this).addClass("active");
+						$(this).siblings(".rd-navbar-search").addClass("active");
+					}
+				});
+				$('.close-this-subnav').on('click', function(){
+					$(this).closest(".rd-navbar-submenu.opened").removeClass("opened");
+					console.log("Clicked!");
+				});
+			});
+		</script>
+    <script src="https://www.cognitoforms.com/scripts/embed.js" defer></script>
+
+
+<script>
+(function () {
+  function fixSharePlus() {
+    // The plus/share link is the one that opens #pop_box
+    document.querySelectorAll('a.rnd[onclick*="pop_box"]').forEach(function (a) {
+      // Make the purpose clear for screen readers
+      a.setAttribute("aria-label", "Open sharing options");
+      a.setAttribute("title", "Open sharing options");
+
+      // Hide the icon from screen readers
+      var icon = a.querySelector("i");
+      if (icon) icon.setAttribute("aria-hidden", "true");
+
+      // Add hidden text (safe even if aria-label is ignored by a checker)
+      if (!a.querySelector(".sr-only")) {
+        var sr = document.createElement("span");
+        sr.className = "sr-only";
+        sr.textContent = "Open sharing options";
+        a.appendChild(sr);
+      }
+    });
+  }
+
+  // Run once at load
+  document.addEventListener("DOMContentLoaded", fixSharePlus);
+
+  // Run again because AddThis / listing manager can inject this later
+  var tries = 0;
+  var t = setInterval(function () {
+    fixSharePlus();
+    tries++;
+    if (tries >= 20) clearInterval(t); // ~10 seconds total
+  }, 500);
+
+  // Also watch for dynamic inserts
+  var obs = new MutationObserver(function () { fixSharePlus(); });
+  obs.observe(document.documentElement, { childList: true, subtree: true });
+})();
+</script>
+
+        <!-- run: 0 seconds --><script>
+(function () {
+  function stripHtml(html) {
+    var tmp = document.createElement('div');
+    tmp.innerHTML = html || '';
+    return (tmp.textContent || tmp.innerText || '').trim();
+  }
+
+  function applySlippryAlts() {
+    document.querySelectorAll('ul.slippry.sy-list > li[data-title]').forEach(function (li) {
+      var titleText = stripHtml(li.getAttribute('data-title'));
+      if (!titleText) return;
+      var shortTitle = titleText.split('\n')[0].trim();
+      var img = li.querySelector('img');
+      if (img) img.setAttribute('alt', shortTitle);
+      var a = li.querySelector('a');
+      if (a && !a.getAttribute('aria-label')) a.setAttribute('aria-label', shortTitle);
+    });
+  }
+
+  document.addEventListener('DOMContentLoaded', applySlippryAlts);
+  window.addEventListener('load', applySlippryAlts);
+})();
+</script><script>
+(function(){
+var s = document.createElement('script'),
+e = ! document.body ? document.querySelector('head') : document.body;
+s.src = 'https://acsbapp.com/apps/app/assets/js/acsb.js';
+s.async = true;
+s.onload = function(){
+acsbJS.init({
+statementLink    : '',
+feedbackLink     : '',
+footerHtml       : '',
+hideMobile       : false,
+hideTrigger      : false,
+language         : 'en',
+position         : 'left',
+leadColor        : '#382832',
+triggerColor     : '#382832',
+triggerRadius    : '50%',
+triggerPositionX : 'left',
+triggerPositionY : 'bottom',
+triggerIcon      : 'wheels',
+triggerSize      : 'medium',
+triggerOffsetX   : 20,
+triggerOffsetY   : 20,
+mobile           : {
+triggerSize      : 'small',
+triggerPositionX : 'right',
+triggerPositionY : 'center',
+triggerOffsetX   : 0,
+triggerOffsetY   : 0,
+triggerRadius    : '0'
+}
+});
+};
+e.appendChild(s);
+}());
+</script>
+
+
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-0540V1RF5J"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-0540V1RF5J');
+</script>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  function labelSharePlus() {
+    document.querySelectorAll('a[role="button"][aria-label="Plus"]').forEach(function (a) {
+      a.setAttribute('aria-label', 'More sharing options');
+      a.setAttribute('title', 'More sharing options');
+    });
+  }
+
+  // Run once at load
+  labelSharePlus();
+
+  // Run again shortly after in case it is injected late
+  setTimeout(labelSharePlus, 500);
+  setTimeout(labelSharePlus, 1500);
+});
+</script>
+
+<script>
+(function () {
+  function fixFeaturedClickHere() {
+    document.querySelectorAll('p.listing_mgr_get_featured').forEach(function (p, idx) {
+      var a = p.querySelector('a');
+      if (!a) return;
+
+      // Add a hidden label once per paragraph
+      var labelId = 'featured-create-listing-label-' + idx;
+      var existing = p.querySelector('#' + labelId);
+      if (!existing) {
+        var span = document.createElement('span');
+        span.id = labelId;
+        span.className = 'sr-only';
+        span.textContent = 'Create a new listing';
+        p.insertBefore(span, a); // put it right before the link
+      }
+
+      // Keep visible text the same, but give it a stable accessible name
+      a.setAttribute('aria-labelledby', labelId);
+      a.setAttribute('title', 'Create a new listing');
+    });
+  }
+
+  fixFeaturedClickHere();
+  setTimeout(fixFeaturedClickHere, 500);
+  setTimeout(fixFeaturedClickHere, 1500);
+
+  // Keep it resilient to late injections
+  var obs = new MutationObserver(function () {
+    fixFeaturedClickHere();
+  });
+  if (document.body) {
+    obs.observe(document.body, { subtree: true, childList: true });
+  }
+})();
+</script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  // Make pager arrows accessible (works for both « and »)
+  document.querySelectorAll("a.pager_previous, a.pager_next").forEach(function (a) {
+    // Keep the visible arrow, but give it an accessible name
+    var isPrev = a.classList.contains("pager_previous");
+    var isNext = a.classList.contains("pager_next");
+
+    // Add/overwrite aria-label + title
+    if (isPrev) {
+      a.setAttribute("aria-label", "Previous page");
+      a.setAttribute("title", "Previous page");
+    }
+    if (isNext) {
+      a.setAttribute("aria-label", "Next page");
+      a.setAttribute("title", "Next page");
+    }
+
+    // Optional: if Silktide still complains, add SR-only text inside the link too
+    // (This does not change what sighted users see.)
+    if (!a.querySelector(".sr-only")) {
+      var sr = document.createElement("span");
+      sr.className = "sr-only";
+      sr.textContent = isPrev ? "Previous page" : (isNext ? "Next page" : "Page navigation");
+      a.appendChild(sr);
+    }
+  });
+});
+</script>
+
+<script>
+(function () {
+  function cleanText(t) {
+    return (t || '').replace(/\s+/g, ' ').trim();
+  }
+
+  function getParkTitle(fromEl) {
+    // Park detail pages usually have a big H1 with the park name
+    var root = fromEl.closest('.listing_mgr_listing_detail') || document;
+
+    // Most common patterns on your listing detail pages
+    var h =
+      root.querySelector('h1 a') ||
+      root.querySelector('h1') ||
+      root.querySelector('.listing_detail_col_2 h1 a') ||
+      root.querySelector('.listing_detail_col_2 h1');
+
+    var title = cleanText(h && h.textContent);
+
+    // Fallback: document title
+    if (!title) {
+      title = cleanText(document.title).replace(/\s*\|\s*Herriman.*$/i, '');
+    }
+
+    return title || 'Park';
+  }
+
+  function needsAlt(img) {
+    // alt missing OR alt present but empty/whitespace
+    var a = img.getAttribute('alt');
+    return a === null || cleanText(a) === '';
+  }
+
+  function fixListingImages() {
+    // 1) Main “feature” image on listing detail pages (your screenshot)
+    //    .feature-pic-inner a[rel="lightbox"] img
+    document.querySelectorAll(
+      '.listing_mgr_listing_detail .feature-pic-inner a[rel*="lightbox"] img'
+    ).forEach(function (img) {
+      if (!needsAlt(img)) return;
+
+      var title = getParkTitle(img);
+      img.setAttribute('alt', title + ' photo');
+
+      var a = img.closest('a');
+      if (a && !a.getAttribute('aria-label')) {
+        a.setAttribute('aria-label', 'View larger photo of ' + title);
+      }
+    });
+
+    // 2) Any other lightbox-linked images inside listing detail (covers variants)
+    document.querySelectorAll(
+      '.listing_mgr_listing_detail a[rel*="lightbox"] img'
+    ).forEach(function (img) {
+      if (!needsAlt(img)) return;
+
+      var title = getParkTitle(img);
+      img.setAttribute('alt', title + ' photo');
+    });
+
+    // 3) Blog/list images (from your earlier snippet)
+    document.querySelectorAll('.listing_blog_list_item .img img').forEach(function (img) {
+      if (!needsAlt(img)) return;
+
+      var item = img.closest('.listing_blog_list_item');
+      var h2 = item ? item.querySelector('h2') : null;
+      var t = cleanText(h2 && h2.textContent);
+
+      img.setAttribute('alt', t ? t : 'Listing image');
+    });
+  }
+
+  // Run now / at ready
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', fixListingImages);
+  } else {
+    fixListingImages();
+  }
+
+  // Run again for anything injected late
+  var obs = new MutationObserver(function () {
+    fixListingImages();
+  });
+  obs.observe(document.documentElement, { childList: true, subtree: true });
+
+  // A few delayed runs for slow injections
+  setTimeout(fixListingImages, 300);
+  setTimeout(fixListingImages, 1000);
+  setTimeout(fixListingImages, 2500);
+})();
+</script>
+
+<script>
+(function () {
+  function fixCloseBoxIcon() {
+    // Match ANY close-box.png regardless of full path, domain, or cache busting
+    var imgs = document.querySelectorAll('img[src*="close-box.png"]');
+
+    imgs.forEach(function (img) {
+      // If the image is the only thing inside a link, alt should describe the link action
+      var a = img.closest("a");
+
+      // Set ALT to the *purpose of the link* (Silktide wording)
+      var altText = "Close sharing options";
+      if (!img.hasAttribute("alt") || img.getAttribute("alt").trim() === "") {
+        img.setAttribute("alt", altText);
+      } else if (img.getAttribute("alt").trim().toLowerCase() === "x") {
+        // If anything ever sets it to "x", upgrade it
+        img.setAttribute("alt", altText);
+      }
+
+      // Also label the link itself (extra help for “link purpose” checks)
+      if (a) {
+        if (!a.getAttribute("aria-label") || a.getAttribute("aria-label").trim() === "") {
+          a.setAttribute("aria-label", altText);
+        }
+        if (!a.getAttribute("title") || a.getAttribute("title").trim() === "") {
+          a.setAttribute("title", altText);
+        }
+      }
+    });
+  }
+
+  // Run ASAP
+  fixCloseBoxIcon();
+
+  // Keep trying briefly in case it injects late
+  var tries = 0;
+  var t = setInterval(function () {
+    fixCloseBoxIcon();
+    tries++;
+    if (tries >= 40) clearInterval(t); // ~10 seconds total
+  }, 250);
+
+  // Watch for popups being added later
+  var obs = new MutationObserver(fixCloseBoxIcon);
+  obs.observe(document.documentElement, { childList: true, subtree: true });
+})();
+</script>
+
+<script>
+(function () {
+  function alreadyExplainsNewTab(el) {
+    const txt = (el.getAttribute('aria-label') || el.textContent || '').toLowerCase();
+    return txt.includes('opens in a new tab') || txt.includes('opens in new window');
+  }
+
+  function annotateLink(a) {
+    if (a.dataset.newtabDone === "1") return;
+
+    const rel = (a.getAttribute('rel') || '').toLowerCase().split(/\s+/).filter(Boolean);
+    if (!rel.includes('noopener')) rel.push('noopener');
+    if (!rel.includes('noreferrer')) rel.push('noreferrer');
+    a.setAttribute('rel', rel.join(' '));
+
+    if (!alreadyExplainsNewTab(a)) {
+      const sr = document.createElement('span');
+      sr.className = 'sr-only';
+      sr.textContent = ' (opens in a new tab)';
+      a.appendChild(sr);
+
+      const baseLabel =
+        (a.getAttribute('aria-label') ||
+         (a.querySelector('img') && a.querySelector('img').getAttribute('alt')) ||
+         a.textContent).trim();
+
+      a.setAttribute('aria-label', (baseLabel + ' (opens in a new tab)').replace(/\s+/g,' ').trim());
+    }
+
+    a.dataset.newtabDone = "1";
+  }
+
+  function run() {
+    document.querySelectorAll('a[target="_blank"]').forEach(annotateLink);
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', run);
+  } else {
+    run();
+  }
+})();
+</script>
+
+<script>
+(function () {
+  function hasName(el) {
+    if (!el) return true;
+    if ((el.getAttribute('aria-label') || '').trim()) return true;
+    if ((el.getAttribute('aria-labelledby') || '').trim()) return true;
+    // Some of these toggles have no text; but if they do, count it
+    if ((el.textContent || '').replace(/\s+/g,' ').trim().length) return true;
+    return false;
+  }
+
+  function getMenuItemText(el) {
+    // Try to find the “real” menu label near the toggle
+    // Common structure is: <li> <a>Label</a> <span role="button">...</span> </li>
+    var li = el.closest('li');
+    if (!li) return '';
+    var link = li.querySelector('a');
+    if (!link) return '';
+    return (link.textContent || '').replace(/\s+/g,' ').trim();
+  }
+
+  function labelNavbarToggles(root) {
+    root = root || document;
+
+    // Only within the RD Navbar
+    var toggles = root.querySelectorAll('.rd-navbar [role="button"]');
+
+    toggles.forEach(function (t) {
+      if (hasName(t)) return;
+
+      var label = getMenuItemText(t);
+      if (label) {
+        t.setAttribute('aria-label', 'Toggle submenu for ' + label);
+      } else {
+        // Fallback if we can’t find nearby text
+        t.setAttribute('aria-label', 'Toggle submenu');
+      }
+    });
+  }
+
+  function run() {
+    labelNavbarToggles(document);
+    // a couple retries because the menu can be injected/altered after load
+    setTimeout(function(){ labelNavbarToggles(document); }, 500);
+    setTimeout(function(){ labelNavbarToggles(document); }, 1500);
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', run);
+  } else {
+    run();
+  }
+
+  // Watch for menu DOM changes (mobile open/close often rewrites nodes)
+  var obs = new MutationObserver(function () { labelNavbarToggles(document); });
+  obs.observe(document.documentElement, { childList: true, subtree: true });
+
+  // Optional: stop watching after a bit to reduce overhead
+  setTimeout(function(){ obs.disconnect(); }, 10000);
+})();
+</script>
+
+    </body>
+</html>

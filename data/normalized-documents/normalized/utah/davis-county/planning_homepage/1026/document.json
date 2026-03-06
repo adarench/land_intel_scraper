@@ -1,0 +1,19 @@
+{
+  "title": "planning_homepage",
+  "document_type": "planning_homepage",
+  "metadata": {
+    "format": "pdf",
+    "page_count": 1
+  },
+  "sections": [
+    {
+      "heading": "Page 1",
+      "heading_level": 1,
+      "body_text": "DAVIS COUNTY SITE PLAN APPLICATION \nReference Davis County Code: 14.04.130 \n \n \n \nApplicant(s) Name _________________________________________Phone _____________________ \n \nCompany/Firm ____________________________________________Phone ______________________ \n \nAddress _____________________________________________________________________________ \n \n \nProperty Owner ___________________________________________ Phone ______________________ \n \nAddress ______________________________________________________________________________ \n \n \nProposed Development or Use ____________________________________________________________ \n \n_____________________________________________________________________________________ \n \n \nParcel Identification Number _____________________ Acreage _______________ Zone ____________ \n \nSite Plan Fee $100 \u2013 Date Paid ___________________________________Receipt # ________________ \n \n \n____________________________________                     ______________________________________  \n                    Applicant                                                                          Owner, if not applicant \n \n \n____________________________________ \n                      Date \n \nSTATE OF UTAH ) \n   )  SS. \nCOUNTY OF DAVIS ) \n \nOn the _____________________day of ______________________, 20 ____, personally appeared before \nme ___________________________________ the signer(s) of the above instrument who duly \nacknowledged to me that __________________ executed the same. \n \n \n____________________________________ \n                     Notary Public \n \n \n____________________________________ \n                      Seal \n ",
+      "section_path": "pdf/1",
+      "section_number": null,
+      "page_start": 1,
+      "page_end": 1
+    }
+  ]
+}

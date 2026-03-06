@@ -1,0 +1,2752 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>    
+    <!-- Google Tag Manager -->
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-PXL497V8');</script>
+    <!-- End Google Tag Manager -->
+
+    <title>
+	Davis County Utah - Home
+</title><meta charset="utf-8" /><meta name="description" content="Davis County Library Home Page" /><meta name="author" content="Davis County IS" />
+
+    <!-- Mobile Meta -->
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="Sitefinity/WebsiteTemplates/DavisCounty/App_Themes/DavisCounty/favicon.ico" />
+
+    <!-- Web Fonts -->
+    <link href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,500,500i,700,700i" rel="stylesheet" /><link href="https://fonts.googleapis.com/css?family=Raleway:300,400,700" rel="stylesheet" /><link href="https://fonts.googleapis.com/css?family=Pacifico" rel="stylesheet" /><link href="https://fonts.googleapis.com/css?family=PT+Serif" rel="stylesheet" /><link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,500,500i,700,700i" rel="stylesheet" />
+
+    <!-- Bootstrap core CSS -->
+    <link href="/Sitefinity/WebsiteTemplates/resource/resource2.1/bootstrap/css/bootstrap.css" rel="stylesheet" />
+
+    <!-- Font Awesome CSS -->
+    <link href="/Sitefinity/WebsiteTemplates/resource/resource2.1/fonts/font-awesome/css/all.min.css" rel="stylesheet" />
+
+    <!-- Plugins -->
+    <link href="/Sitefinity/WebsiteTemplates/resource/resource2.1/plugins/magnific-popup/magnific-popup.css" rel="stylesheet" /><link href="/Sitefinity/WebsiteTemplates/resource/resource2.1/plugins/rs-plugin-5/css/settings.css" rel="stylesheet" /><link href="/Sitefinity/WebsiteTemplates/resource/resource2.1/plugins/rs-plugin-5/css/layers.css" rel="stylesheet" /><link href="/Sitefinity/WebsiteTemplates/resource/resource2.1/plugins/rs-plugin-5/css/navigation.css" rel="stylesheet" /><link href="/Sitefinity/WebsiteTemplates/resource/resource2.1/css/animations.css" rel="stylesheet" /><link href="/Sitefinity/WebsiteTemplates/resource/resource2.1/plugins/slick/slick.css" rel="stylesheet" /><link href="/Sitefinity/WebsiteTemplates/resource/resource2.1/css/style.css" rel="stylesheet" /><link href="/Sitefinity/WebsiteTemplates/resource/resource2.1/css/typography-default.css" rel="stylesheet" /><link href="/Sitefinity/WebsiteTemplates/resource/resource2.1/css/skins/blue.css" rel="stylesheet" />
+
+    <script src="/Sitefinity/WebsiteTemplates/resource/resource2.1/plugins/jquery.min.js"></script>
+
+    <!-- Custom css -->
+    <link href="/Sitefinity/WebsiteTemplates/resource/resource2.1/css/custom.css" rel="stylesheet" />
+
+    <style>
+        .header .navbar-nav li li a {
+            border-bottom: 1px solid #242a2e;
+        }
+    </style>
+
+<style type="text/css" media="all">/* Base nav styles for dark theme */
+.nav {
+    display: flex;
+    flex-wrap: nowrap;
+    list-style: none;
+    padding-left: 0;
+    margin-bottom: 0;
+    flex-direction: row;
+    align-content: center;
+    justify-content: space-between;
+    align-items: stretch;
+}
+
+.nav-tabs {
+    border-bottom: 1px solid #444;
+    margin-bottom: 20px !important;
+}
+
+.nav-tabs .nav-link {
+    margin-bottom: -1px;
+    background: #292929;
+    color: #ddd;
+    border: 1px solid #444;
+    border-top-left-radius: .25rem;
+    border-top-right-radius: .25rem;
+    text-align: center;
+    width: -webkit-fill-available;
+}
+
+.nav-tabs .nav-link:hover,
+.nav-tabs .nav-link:focus {
+    border-color: #555 #555 #444;
+    isolation: isolate;
+    color: #fff;
+}
+
+.nav-tabs .nav-link.active,
+.nav-tabs .nav-item.show .nav-link {
+    color: #fff;
+    background-color: #227AB4;
+    border-color: #555 #555 #292929;
+}
+
+.nav-tabs .dropdown-menu {
+    margin-top: -1px;
+    border-top-left-radius: 0;
+    border-top-right-radius: 0;
+    background-color: #292929;
+    color: #ddd;
+    border: 1px solid #444;
+}
+
+/* Tab content for dark theme */
+.tab-content > .tab-pane {
+    display: none;
+}
+
+.tab-content > .active {
+    display: block;
+}
+
+/* Tab content animations */
+.tab-content > .tab-pane {
+    display: none;
+    opacity: 0;
+    transition: opacity 0.3s ease-in-out; /* Smooth fade transition */
+}
+
+.tab-content > .tab-pane.active {
+    display: block;
+    opacity: 1; /* Fully visible when active */
+}
+
+a.active {
+    color: #fff !important;
+    font-weight: bold;
+    text-decoration: none;
+    letter-spacing: 1.2px;
+}
+
+.nav-link a {
+    text-decoration: none !important;
+}
+
+.active.nav-link a {
+    font-weight: bold;
+    color: #fff;
+    letter-spacing: 1.2px;
+}
+
+.nav-link a {
+    text-decoration: none !important;
+    width: -webkit-fill-available;
+    display: block;    
+    padding: 0.5rem 1rem;
+}
+
+.nav-link {
+    display: block;
+    padding: 0;
+}
+</style><script type="text/javascript">
+$(document).ready(function () {
+    // Change nav-item to nav-link
+    $('ul.nav-tabs').find('li').removeClass('nav-item').addClass('nav-link');
+
+    // Initialize Isotope
+    var $grid = $('.isotope-container-fitrows').isotope({
+        itemSelector: '.isotope-item',
+        layoutMode: 'fitRows'
+    });
+
+    // Function to trigger Isotope layout
+    function triggerIsotopeLayout() {
+        setTimeout(function () {
+            $grid.isotope('layout');
+        }, 200); // Add a short delay to ensure the tab is fully visible
+    }
+
+    // Handle tab clicks
+    $('ul.nav-tabs li').on('click', function () {
+        // Remove 'active' class from all tabs and add to the clicked one
+        $('ul.nav-tabs li').removeClass('active');
+        $(this).addClass('active');
+
+        // Get the target tab content
+        var targetTab = $(this).find('a').attr('aria-controls');
+        var $targetContent = $('#' + targetTab);
+
+        // Check if the clicked tab is 'Events' or another tab with Isotope
+        if (targetTab === 'Events' || $targetContent.find('.isotope-container-fitrows').length > 0) {
+            triggerIsotopeLayout(); // Trigger Isotope layout when the tab is visible
+        }
+    });
+
+    // Handle Isotope filtering
+    $('.filters .nav-link').on('click', function (e) {
+        e.preventDefault(); // Prevent default anchor behavior
+        var filterValue = $(this).attr('data-filter'); // Get the filter value
+        $grid.isotope({ filter: filterValue }); // Apply the filter
+
+        // Update active class on filter buttons
+        $('.filters .nav-link').removeClass('active');
+        $(this).addClass('active');
+    });
+});
+
+$(document).ready(function () {
+    // Function to initialize and re-layout Masonry
+    function triggerMasonryLayout() {
+        var $grid = $('.masonry-grid');
+        $grid.masonry({
+            itemSelector: '.masonry-grid-item',
+            columnWidth: '.masonry-grid-item',
+            percentPosition: true
+        });
+        setTimeout(function () {
+            $grid.masonry('layout'); // Re-layout after fade-in animation
+        }, 300); // Match the CSS animation duration
+    }
+
+    // Handle tab clicks
+    $('ul.nav-tabs li').on('click', function () {
+        // Get the target tab content
+        var targetTab = $(this).find('a').attr('aria-controls');
+        var $targetContent = $('#' + targetTab);
+
+        // Trigger Masonry layout for tabs with grids
+        if (targetTab === 'news' || targetTab === 'events') {
+            setTimeout(function () {
+                triggerMasonryLayout(); // Re-layout Masonry after content is visible
+            }, 300); // Delay matches fade-in animation
+        }
+    });
+
+    // Initialize Masonry on page load for the active tab
+    if ($('.tab-pane.active .masonry-grid').length > 0) {
+        triggerMasonryLayout();
+    }
+});
+
+</script><link href="/Sitefinity/WebsiteTemplates/resource/resource2.1/css/skins/blue.css" media="all" rel="stylesheet" type="text/css" /><meta name="Generator" content="Sitefinity 15.3.8526.0 DX" /><link rel="canonical" href="https://www.daviscountyutah.gov" /><meta name="viewport" content="width=device-width, initial-scale=1.0" /><script type="text/javascript">
+	(function() {var _rdDeviceWidth = (window.innerWidth > 0) ? window.innerWidth : screen.width;var _rdDeviceHeight = (window.innerHeight > 0) ? window.innerHeight : screen.height;var _rdOrientation = (window.width > window.height) ? 'landscape' : 'portrait';})();
+</script><link href="/Telerik.Web.UI.WebResource.axd?d=PMrIT5dOWaVYIcpFWUE4nOBlvBdUN0JosCSDx-3XGgom_zUMpMqGOsx7UwtCU2G5ICVYigfJjEoPYNKnRCWNEc_ECHBn4T89s4GSvSgeylDmqHmkHSzjjqMhFteqleYd0&amp;t=638840838637275692&amp;compress=0&amp;_TSM_CombinedScripts_=%3b%3bTelerik.Sitefinity.Resources%2c+Version%3d15.3.8526.0%2c+Culture%3dneutral%2c+PublicKeyToken%3db28c218413bdf563%3aen%3a64cc0ae4-6575-4c10-8367-0508e2ad9645%3a7a90d6a" type="text/css" rel="stylesheet" /><link href="/Sitefinity/Public/ResponsiveDesign/layout_transformations.css?pageDataId=e82b5e4f-1329-6568-a4f7-ff3c0015e574&amp;pageSiteNode=E72B5E4F-1329-6568-A4F7-FF3C0015E574/f9fa1b4f-1329-6568-a4f7-ff280015e574/SitefinitySiteMap" type="text/css" rel="stylesheet" /><meta name="keywords" content="Books, check out books, videos, training, childrens books, how-to, library, libraries" /></head>
+
+<body class="front-page dark-theme">
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PXL497V8"
+    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+     
+    <!-- scrollToTop -->
+    <!-- ================ -->
+    <div class="scrollToTop circle" aria-label="scrolll up"><i class="fas fa-angle-up" aria-hidden="true"></i></div>
+
+    <form method="post" action="./?Status=Master&amp;sfvrsn=1f873953_3" id="aspnetForm">
+<input type="hidden" name="ctl24_TSSM" id="ctl24_TSSM" value="" />
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="9ImSO85lnItLxd+2hnLsjfeZB8GXqzNK6TnjLPL+xz/DoGLa/0sX34A31+uoDnMquwSOXVttHGhz/BGMx5YODlUBk+JXZTnZdd9XcQFs7+AN2BSMT+5mUefF56lKvON+FyRCLn8GrtTDZnnfsFtv/F2+wlyUsbVy8iA0rRyzWBye0/4404Vvgt+bfb7XF0fytEITv6HtihwZYZfUlV5gEpL5pMh+cWtgzzUyZiWNq6qPJJMHJC4ml5rhzwbx6bhfzPlUjICOheYZNlsLA6v5A/8nA2+WVo2DSQiRsJoptxp2xUJkzh3DVuXrW5xOWHLXDwKXkXL+e/MkQraUiRJI28sHFS9hxh89zytZnxsDdK11q7FEAgyf6J5vIwoLXb3P" />
+
+
+<script src="/ScriptResource.axd?d=D9drwtSJ4hBA6O8UhT6CQt1iQm9Zc1JHWmzvn1EB87eKM-COjQrGfXctRJtsDVVJ0PbgdMsZwznQL68SER9GN-uRpHLheMJQK39j5bghNb9ER7-Cdxewhi7mjc3flHhBe7zDHYx3wBTAO_I4gy8oaCwd9MyMmHLeKKxaRDXGsDU1&amp;t=5c0e0825" type="text/javascript"></script>
+<script type="text/javascript">
+//<![CDATA[
+if (typeof(Sys) === 'undefined') throw new Error('ASP.NET Ajax client-side framework failed to load.');
+//]]>
+</script>
+
+<script src="/ScriptResource.axd?d=xioHhidMnoH8GGW0PVBvnhi8d7cJm1N4tIgAY0GTLrp3j2zntPLVnZLLA8Fo2MJZ2M29GkAiVwiTYrlOKEZvUeF1UKz3Doz-ZjVMSOgOPWCBoIe3CA3A1vDhvP2qefidwNb47domCBxE7yA577S2HCuaC9AtlsSRYEURF4jJj06x_fDy5F8L3QWmWv3IeI8J0&amp;t=fffffffff7bbd4cb" type="text/javascript"></script>
+<script src="/ScriptResource.axd?d=3vAS8BNZXzcCOQirXLjTa9W8Uf7St-x6tS-1xY-ke7XRi2dgltFVO7hiUbxDPTqWU2lLtLCpQwc0gFoaGTUZApEcyc_fNLvz6RI-1t0akI9FtQt-k2v94IsKNbEPnKvZcjFDrbFcrWb6X4LHaEHOPugK5qLRfW1bxtXSlWvRbMro-v9PHeJ4AWe60Pe9ZXeO0&amp;t=fffffffff7bbd4cb" type="text/javascript"></script>
+<script src="/WebResource.axd?d=3H60kKcyve2CRsTK_Npfrn_vOpi36K20eQBQD1kwTMAqbnit8Hu8iJn5JCSXe4PvmCBAGpgbEaSScw_2CSVI-iqvE-fTbq9gY8w61hZgeXs0yA8tHan3-wr8xOXhH2Q1TJy2SpoQf0Cf_snsW4KRIOuyIj44wjhT-0h5RVH-Q-AcIr447EhN0xhIY-nva2cs0&amp;t=636844452400000000" type="text/javascript"></script>
+<script src="/ScriptResource.axd?d=TDVjdgRbdvNAY3tnbizUcMkRAlRyUJv-bVPQKMctsaZPdzmJD5VCQ4CRQyCMUKRKsSLNDvqrqMGxYBhvwxpSOgH9nGVYswYtN62n8keB-agPyu8eDXf8nyxc62-8P5Ia0&amp;t=7ac0669" type="text/javascript"></script>
+<script src="/ScriptResource.axd?d=mbGZm65DzNC0tMTq0ElbcSi28BuT2Ruho6o3moQOQgP-HTum4kOMsSTr1UswhBbhfQMcWDimfQpONZ13MybshFOpdnCGXVk5ezUxV4JmSND9CAnQWqaAK-rg8isTyGOroZXUgjKQTfzG4UFHArAq4g2&amp;t=7ac0669" type="text/javascript"></script>
+<script src="/ScriptResource.axd?d=LDxs7tI-ncIIKPgYq3uJyoUacw7MS2bHd_8O_l8en8-9YU52OiEL8FTket5zF3KLsNhc-ranKhuC0FV5KUhmBoD3boSJbTPlR-4FpqwfMA4GR6E9uiyPjDbDihYvQKkFBCmEznWmUG-d91pkMsjmSQ2&amp;t=7ac0669" type="text/javascript"></script>
+<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="874E2BD6" />
+        
+        <div class="page-wrapper">
+            <header class="header-container">
+                <div class="announcement default-bg">
+                    
+<div>
+	<!-- 2024.3.1616.462 -->
+        
+    <input id="ctl00_AnnouncementArea_ctl03_ctl00_ctl00_dynamicContentListView_ClientState" name="ctl00_AnnouncementArea_ctl03_ctl00_ctl00_dynamicContentListView_ClientState" type="hidden" /><span id="ctl00_AnnouncementArea_ctl03_ctl00_ctl00_dynamicContentListView" style="display:none;"></span>
+
+
+
+<script>
+    $("#auto-dismiss").each(function () {
+        var content = $(this).attr('data-content'),
+            $this = $(this); // here $this keeps the reference of $(this)
+        setTimeout(function () {
+            $(".announcement").slideUp(500).delay(200).fadeOut(400);
+        }, $this.attr('data-delay'));
+    });
+</script>
+<style>
+  .success-bg {
+    background-color: #059669;
+  }
+</style>
+</div>
+
+
+
+                </div>
+
+                <!-- header-top start -->
+                <div class="header-top dark">
+                    <div class="container">
+                        <div class="row">
+                            <div class="col-lg-6 hidden-md-down">
+                                <!-- header-top-first start -->
+                                <!-- ================ -->
+                                <div class="header-top-first clearfix">
+                                    <ul class="list-inline hidden-md-down">
+                                        <li class="list-inline-item"><i class="fas fa-map-marker pr-1" aria-hidden="true"></i>
+                                            61 S. Main St. Farmington, UT 84025 </li>
+                                        <li class="list-inline-item"><i class="fas fa-phone pr-1 pl-2" aria-hidden="true"></i>
+                                            <a href="/directory" style="color: white; text-decoration:none">Phone
+                                                Directory</a> </li>
+                                        <li class="list-inline-item"><i class="fas fa-clock pr-1 pl-2" aria-hidden="true"></i>
+                                            M-F 8am to 5pm</li>
+                                    </ul>
+                                </div>
+                                <!-- header-top-first end -->
+                            </div>
+                            <div class="col-12 col-lg-6">
+                                <!-- header-top-second start -->
+                                <!-- ================ -->
+                                <div id="header-top-second" class="clearfix">
+
+                                    <!-- header top dropdowns start -->
+                                    <!-- ================ -->
+                                    <div class="header-top-dropdown text-right">
+                                        <div class="btn-group">
+                                            <a href="/fraud-hotline/" class="btn btn-default btn-sm"><i
+                                                    class="fas fa-phone-volume" aria-hidden="true"></i> Fraud Hotline</a>
+                                        </div>
+                                        <div class="btn-group">
+                                            <a href="#myModal" id="myholidayModal" data-toggle="modal" data-target="#myModal"
+                                                class="btn btn-default btn-sm">
+                                                <i class="fas fa-calendar-alt pr-1" aria-hidden="true"></i> Holidays</a>
+                                        </div>
+                                        <div class="btn-group hidden-md-down">
+                                            <a href="/home/" class="btn btn-default btn-sm"><i
+                                                    class="fas fa-home pr-1" aria-hidden="true" ></i> County Home</a>
+                                        </div>
+                                        <div class="btn-group hidden-lg-up">
+                                            <a href="/home/" class="btn btn-default btn-sm" aria-label="County Home"><i
+                                                    class="fas fa-home pr-1" aria-hidden="true"></i></a>
+                                        </div>
+                                        <div class="btn-group">
+                                            <a href="/payroll-update/" class="btn btn-default btn-sm"
+                                                aria-label="payroll"><i class="fas fa-user" aria-hidden="true"></i></a>
+                                        </div>
+                                    </div>
+                                    <!--  header top dropdowns end -->
+                                </div>
+                                <!-- header-top-second end -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- header-top end -->
+
+                <div class="header dark fixed fixed-desktop clearfix">
+                    <div class="container">
+                        <div class="row">
+                            <div class="col-md-auto hidden-md-down">
+                                <!-- header-first start -->
+                                <!-- ================ -->
+                                <div class="header-first clearfix">
+
+                                    <!-- logo -->
+                                    <div id="logo" class="logo">
+                                        <a href="/home">
+                                            <img id="logo_img"
+                                                src="/Sitefinity/WebsiteTemplates/DC2.0/App_Themes/DC2.0/img/dc_logo.png"
+                                                alt="Davis County Utah logo">
+                                        </a>
+                                    </div>
+
+                                    <!-- name-and-slogan -->
+                                    <div class="site-slogan">
+                                        <a class="slogan-text" href="/home" style="color:#FFF">
+                                            Davis County Home
+                                        </a>
+                                    </div>
+
+                                </div>
+                                <!-- header-first end -->
+
+                            </div>
+                            <div class="col-lg-8 ml-auto">
+
+                                <!-- header-second start -->
+                                <!-- ================ -->
+                                <div class="header-second clearfix">
+
+                                    <div
+                                        class="main-navigation main-navigation--mega-menu main-navigation--style-1 animated">
+                                        <nav class="navbar navbar-expand-lg navbar-dark p-0">
+                                            <div class="navbar-brand clearfix hidden-lg-up">
+
+                                                <!-- logo -->
+                                                <div id="logo-mobile" class="logo">
+                                                    <img id="logo_mobile_img"
+                                                        src="/Sitefinity/WebsiteTemplates/DC2.0/App_Themes/DC2.0/img/dc_logo.png"
+                                                        alt="Davis County Utah logo">
+                                                </div>
+
+                                                <!-- name-and-slogan -->
+                                                <div class="site-slogan">
+                                                    <a href="/home" style="color:#FFF">
+                                                        Davis County Home
+                                                    </a>
+                                                </div>
+
+                                            </div>
+
+                                            <!-- header dropdown buttons - mobile-->
+                                            <div class="header-dropdown-buttons hidden-lg-up p-0 ml-auto mr-3">
+                                                <div class="btn-group">
+                                                    <button type="button"
+                                                        class="btn dropdown-toggle dropdown-toggle--no-caret"
+                                                        id="search-button" data-toggle="dropdown" aria-haspopup="true"
+                                                        aria-label="search" aria-expanded="false"><i
+                                                            class="fas fa-search" aria-hidden="true"></i></button>
+                                                </div>
+                                            </div>
+                                            <!-- header dropdown buttons end -->
+
+                                            <button class="navbar-toggler" type="button" data-toggle="collapse"
+                                                data-target="#navbar-collapse-1" aria-controls="navbar-collapse-1"
+                                                aria-expanded="false" aria-label="Toggle navigation">
+                                                <span class="navbar-toggler-icon"></span>
+                                            </button>
+
+                                            <div class="collapse navbar-collapse" id="navbar-collapse-1">
+                                                <!-- main-menu -->
+                                                <ul class="navbar-nav ml-xl-auto">
+
+                                                    <!-- START NAVIGATION CONTAINER -->
+                                                    
+
+
+<li class="nav-item dropdown default-bg department-menu">
+  <a href="#" class="nav-link dropdown-toggle white-fg" id="first-dropdown" data-toggle="dropdown" aria-haspopup="true" aria-expanded="true">Main Menu</a>
+    <ul class="dropdown-menu" aria-labelledby="first-dropdown">
+        
+                        <li >
+                            <a href='/'
+                                target=''
+                                class='drop_down_menuitem'>Home</a>
+                            
+                        </li>
+                    
+                        <li class='dropdown'>
+                            <a href='/county-info'
+                                target=''
+                                class='dropdown-toggle drop_down_menuitem'>County Info</a>
+                            <ul id="navArea_T071CD2D3031_ctl00_ctl00_NavigationContainer1_ctl01_childNodesContainer" class="dropdown-menu" role="menu">
+                        <li >
+                            <a href='/county-info/cities'
+                                target=''
+                                class='drop_down_menuitem'>County Cities</a>
+                            
+                        </li>
+                    
+                        <li >
+                            <a href='/county-info/county-info'
+                                target=''
+                                class='drop_down_menuitem'>County Organization</a>
+                            
+                        </li>
+                    
+                        <li >
+                            <a href='/county-info/county-history'
+                                target=''
+                                class='drop_down_menuitem'>County History</a>
+                            
+                        </li>
+                    
+                        <li >
+                            <a href='/county-info/memorial-courthouse'
+                                target=''
+                                class='drop_down_menuitem'>Memorial Courthouse</a>
+                            
+                        </li>
+                    
+                        <li >
+                            <a href='/county-info/county-code'
+                                target='_blank'
+                                class='drop_down_menuitem'>County Code</a>
+                            
+                        </li>
+                    
+                        <li >
+                            <a href='/county-info/trails'
+                                target=''
+                                class='drop_down_menuitem'>Davis Trails</a>
+                            
+                        </li>
+                    
+                        <li >
+                            <a href='/county-info/learnaboutus'
+                                target=''
+                                class='drop_down_menuitem'>Learn About Us</a>
+                            
+                        </li>
+                    </ul>
+                        </li>
+                    
+                        <li >
+                            <a href='/directory'
+                                target=''
+                                class='drop_down_menuitem'>Directory</a>
+                            
+                        </li>
+                    
+                        <li >
+                            <a href='/public-notices'
+                                target=''
+                                class='drop_down_menuitem'>Public Notices</a>
+                            
+                        </li>
+                    
+                        <li >
+                            <a href='/social-media-connections'
+                                target=''
+                                class='drop_down_menuitem'>Social Media</a>
+                            
+                        </li>
+                    
+                        <li >
+                            <a href='/records'
+                                target=''
+                                class='drop_down_menuitem'>Record Requests</a>
+                            
+                        </li>
+                    
+                        <li >
+                            <a href='/fraud-hotline'
+                                target='_blank'
+                                class='drop_down_menuitem'>Fraud Hotline</a>
+                            
+                        </li>
+                    
+                        <li >
+                            <a href='/contact-us'
+                                target=''
+                                class='drop_down_menuitem'>Contact Us</a>
+                            
+                        </li>
+                    
+                        <li >
+                            <a href='/volunteer'
+                                target=''
+                                class='drop_down_menuitem'>Volunteer</a>
+                            
+                        </li>
+                    
+                        <li >
+                            <a href='/truth-in-taxation'
+                                target=''
+                                class='drop_down_menuitem'>Truth in Taxation</a>
+                            
+                        </li>
+                    
+    </ul>
+</li>
+                                                    <!-- END NAVIGATION CONTAINER -->
+
+                                                    <!-- mega-menu start -->
+                                                    <li class="nav-item dropdown  mega-menu mega-menu--wide">
+                                                        <a href="#" class="nav-link dropdown-toggle"
+                                                            id="services-dropdown" data-toggle="dropdown"
+                                                            aria-expanded="false">Services</a>
+                                                        <ul class="dropdown-menu" aria-labelledby="services-dropdown">
+                                                            <li>
+                                                                <!-- START SERVICES CONTAINER -->
+                                                                
+                                
+    <div>
+        <div class="row">
+            <div class="col-lg-8">
+                <h4 class="title text-default bold">
+                    SERVICES OFFERED BY DAVIS COUNTY
+                </h4>
+                <div class="row">
+                    <div class="col-lg-4">
+                        <div class="divider"></div>
+                        <ul id="services-1" class="menu">
+                                <div class="servicesColumn-4">
+                                    <div class="text-center">
+                                        <img src="https://www.daviscountyutah.gov/images/librariesprovider18/default-album/banner-warning.jpg" alt="Services Highlight">
+                                    </div>
+                                    <p class="m-2">
+                                        <p><strong>Property Watch</strong></p><p>Sign up to receive email alerts when your title is changed. According to the Utah law, certain changes will trigger the email alert.</p>
+                                    </p>
+                                    <div class="text-center">
+                                        <button type="button" onclick="window.location.href = '/recorder/property-alert/';" class="btn btn-default btn-sm">
+                                            Sign Up
+                                        </button>
+                                    </div>
+                                </div>
+                                <li class="servicesColumn-1">
+                                    <a href="/animalcare" class="dropdown-item" role="menuitem">
+                                        <i class="fas fa-paw pr-2" aria-hidden="true"></i>
+                                        Animal Adoptions
+                                    </a>
+                                </li>
+                                <li class="servicesColumn-2">
+                                    <a href="/clerk/elections/candidates" class="dropdown-item" role="menuitem">
+                                        <i class="fas fa-vote-yea pr-2" aria-hidden="true"></i>
+                                        Ballot Information
+                                    </a>
+                                </li>
+                                <li class="servicesColumn-3">
+                                    <a href="/health/health-services/birth-death-certificates/vital-records" class="dropdown-item" role="menuitem">
+                                        <i class="fas fa-file-contract pr-2" aria-hidden="true"></i>
+                                        Birth/Death Certificates
+                                    </a>
+                                </li>
+                                <li class="servicesColumn-1">
+                                    <a href="/human-resources/careers" class="dropdown-item" role="menuitem">
+                                        <i class="fas fa-user-graduate pr-2" aria-hidden="true"></i>
+                                        Davis County Careers
+                                    </a>
+                                </li>
+                                <li class="servicesColumn-2">
+                                    <a href="/clerk/election/election-results-group/election-results" class="dropdown-item" role="menuitem">
+                                        <i class="fas fa-poll pr-2" aria-hidden="true"></i>
+                                        Election Results
+                                    </a>
+                                </li>
+                                <li class="servicesColumn-2">
+                                    <a href="/health/environmental-health-services/permits/food/food-handler-permit" class="dropdown-item" role="menuitem">
+                                        <i class="fas fa-utensils pr-2" aria-hidden="true"></i>
+                                        Food Handler&#39;s Permit
+                                    </a>
+                                </li>
+                                <li class="servicesColumn-3">
+                                    <a href="/health/health-services/immunization-clinic" class="dropdown-item" role="menuitem">
+                                        <i class="fas fa-syringe pr-2" aria-hidden="true"></i>
+                                        Immunizations
+                                    </a>
+                                </li>
+                                <li class="servicesColumn-1">
+                                    <a href="/sheriff/inmate-roster" class="dropdown-item" role="menuitem">
+                                        <i class="fas fa-clipboard pr-2" aria-hidden="true"></i>
+                                        Inmate Roster
+                                    </a>
+                                </li>
+                                <li class="servicesColumn-2">
+                                    <a href="/library" class="dropdown-item" role="menuitem">
+                                        <i class="fas fa-heart pr-2" aria-hidden="true"></i>
+                                        Library Services
+                                    </a>
+                                </li>
+                                <li class="servicesColumn-3">
+                                    <a href="/clerk/marriage-licenses" class="dropdown-item" role="menuitem">
+                                        <i class="fas fa-ring pr-2" aria-hidden="true"></i>
+                                        Marriage Licenses
+                                    </a>
+                                </li>
+                                <li class="servicesColumn-3">
+                                    <a href="https://mailchi.mp/daviscountyutah/newsletter-signup" class="dropdown-item" role="menuitem">
+                                        <i class="fas fa-envelope-open-text pr-2" aria-hidden="true"></i>
+                                        Newsletter Sign-Up
+                                    </a>
+                                </li>
+                                <li class="servicesColumn-2">
+                                    <a href="/recorder/property-search" class="dropdown-item" role="menuitem">
+                                        <i class="fas fa-map-marked-alt pr-2" aria-hidden="true"></i>
+                                        Parcel Tax Information
+                                    </a>
+                                </li>
+                                <li class="servicesColumn-3">
+                                    <a href="/pretrial-services" class="dropdown-item" role="menuitem">
+                                        <i class="fas fa-gavel pr-2" aria-hidden="true"></i>
+                                        Pretrial Services
+                                    </a>
+                                </li>
+                                <li class="servicesColumn-2">
+                                    <a href="/property-search" class="dropdown-item" role="menuitem">
+                                        <i class="fas fa-search-location pr-2" aria-hidden="true"></i>
+                                        Property Search
+                                    </a>
+                                </li>
+                                <li class="servicesColumn-3">
+                                    <a href="/health/environmental-health-services/inspections/restaurant-inspections" class="dropdown-item" role="menuitem">
+                                        <i class="fas fa-apple-alt pr-2" aria-hidden="true"></i>
+                                        Restaurant Inspections
+                                    </a>
+                                </li>
+                                <li class="servicesColumn-1">
+                                    <a href="https://webportal.daviscountyutah.gov/app/sheriffdashboard" class="dropdown-item" role="menuitem">
+                                        <i class="fas fa-chart-bar pr-2" aria-hidden="true"></i>
+                                        Sheriff&#39;s Dashboard
+                                    </a>
+                                </li>
+                                <li class="servicesColumn-1">
+                                    <a href="/property-search" class="dropdown-item" role="menuitem">
+                                        <i class="far fa-money-bill-alt pr-2" aria-hidden="true"></i>
+                                        Tax Records
+                                    </a>
+                                </li>
+                                <li class="servicesColumn-1">
+                                    <a href="/clerk/elections/how-where-to-vote" class="dropdown-item" role="menuitem">
+                                        <i class="fas fa-person-booth pr-2" aria-hidden="true"></i>
+                                        Where &amp; How to Vote
+                                    </a>
+                                </li>
+                        </ul>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="divider"></div>
+                        <ul id="services-2" class="menu"></ul>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="divider"></div>
+                        <ul id="services-3" class="menu"></ul>
+                    </div>
+                </div>
+            </div>
+            <div id="services-4" class="col-lg-4 col-md-3 hidden-md-down"></div>
+        </div>
+
+</div>
+<script>
+    $(document).ready(function() {
+        $(".servicesColumn-2").appendTo("#services-2");
+        $(".servicesColumn-3").appendTo("#services-3");
+        $(".servicesColumn-4").appendTo("#services-4");
+    });
+</script>
+                                                                <!-- END SERVICES CONTAINER -->
+                                                            </li>
+                                                        </ul>
+                                                    </li>
+                                                    <!-- mega-menu end -->
+                                                    <!-- mega-menu start -->
+                                                    <li class="nav-item dropdown  mega-menu mega-menu--wide">
+                                                        <a href="#" class="nav-link dropdown-toggle"
+                                                            id="quicklinks-dropdown" data-toggle="dropdown"
+                                                            aria-expanded="false">Quicklinks</a>
+                                                        <ul class="dropdown-menu" aria-labelledby="quicklinks-dropdown">
+                                                            <li>
+                                                                <!-- START Quicklinks CONTAINER -->
+                                                                
+
+<div>
+    <div class="row">
+        <div class="col-lg-8">
+            <div class="row">
+                <div class="col-lg-4">
+                    <h4 class="title text-default bold">
+                        Frequently Visited Pages
+                    </h4>
+                    <div class="divider"></div>
+                    <ul id="quickLinks-1" class="menu">
+                                <li class="quicklinkColumn-3">
+                                    <a href="https://gisportal-pro.daviscountyutah.gov/portal/home/" class="dropdown-item" role="menuitem">
+                                        <i class="fas fa-map-marked-alt pr-2" aria-hidden="true"></i>
+                                        Arc Map Portal
+                                    </a>
+                                </li>
+                                <li class="quicklinkColumn-2">
+                                    <a href="/health/health-services/birth-death-certificates/vital-records" class="dropdown-item" role="menuitem">
+                                        <i class="fas fa-certificate pr-2" aria-hidden="true"></i>
+                                        Birth/Death Certificate
+                                    </a>
+                                </li>
+                                <li class="quicklinkColumn-2">
+                                    <a href="/ced/planning" class="dropdown-item" role="menuitem">
+                                        <i class="fas fa-stamp pr-2" aria-hidden="true"></i>
+                                        Business Licensing
+                                    </a>
+                                </li>
+                                <li class="quicklinkColumn-1">
+                                    <a href="/human-resources/careers" class="dropdown-item" role="menuitem">
+                                        <i class="fas fa-user-graduate pr-2" aria-hidden="true"></i>
+                                        Careers
+                                    </a>
+                                </li>
+                                <li class="quicklinkColumn-3">
+                                    <a href="/health/davislinks" class="dropdown-item" role="menuitem">
+                                        <i class="fas fa-link pr-2" aria-hidden="true"></i>
+                                        Davis Links
+                                    </a>
+                                </li>
+                                <div class="quicklinkColumn-4">
+                                    <div class="text-center">
+                                        <img src="/images/librariesprovider8/default-album/servies-hightlight-(1)-copy.jpg?sfvrsn=e72f1553_2" alt="Quicklinks Highlight">
+                                    </div>
+                                    <p class="m-2">
+                                        Find adventure on Antelope Island State Park, or Lagoon. Enjoy endless shopping, teeing up at one of our 10 golf courses and much more when you Discover Davis.
+                                    </p>
+                      
+                                     <div class="text-center">
+                                        <button type="button" onclick="window.location.href = 'https://discoverdavis.com/';" class="btn btn-default btn-sm">
+                                            Visit DiscoverDavis
+                                        </button>
+                                    </div>
+                                </div>
+                                <li class="quicklinkColumn-1">
+                                    <a href="/clerk/elections" class="dropdown-item" role="menuitem">
+                                        <i class="fas fa-users pr-2" aria-hidden="true"></i>
+                                        Elections
+                                    </a>
+                                </li>
+                                <li class="quicklinkColumn-1">
+                                    <a href="/health/environmental-health-services/permits/food/food-handler-permit" class="dropdown-item" role="menuitem">
+                                        <i class="fas fa-utensils pr-2" aria-hidden="true"></i>
+                                        Food Handler&#39;s Permit
+                                    </a>
+                                </li>
+                                <li class="quicklinkColumn-2">
+                                    <a href="/sheriff/inmate-roster" class="dropdown-item" role="menuitem">
+                                        <i class="fas fa-clipboard pr-2" aria-hidden="true"></i>
+                                        Inmate Roster
+                                    </a>
+                                </li>
+                                <li class="quicklinkColumn-1">
+                                    <a href="/treasurer" class="dropdown-item" role="menuitem">
+                                        <i class="fas fa-dollar-sign pr-2" aria-hidden="true"></i>
+                                        Make a Tax Payment
+                                    </a>
+                                </li>
+                                <li class="quicklinkColumn-2">
+                                    <a href="/clerk/passports" class="dropdown-item" role="menuitem">
+                                        <i class="fas fa-passport pr-2" aria-hidden="true"></i>
+                                        Passport Information
+                                    </a>
+                                </li>
+                                <li class="quicklinkColumn-3">
+                                    <a href="/assessor/personal-property" class="dropdown-item" role="menuitem">
+                                        <i class="fas fa-map-signs pr-2" aria-hidden="true"></i>
+                                        Personal Property
+                                    </a>
+                                </li>
+                                <li class="quicklinkColumn-3">
+                                    <a href="/property-search" class="dropdown-item" role="menuitem">
+                                        <i class="fas fa-search-location pr-2" aria-hidden="true"></i>
+                                        Property Search
+                                    </a>
+                                </li>
+                                <li class="quicklinkColumn-3">
+                                    <a href="/recorder/property-alert/" class="dropdown-item" role="menuitem">
+                                        <i class="fas fa-exclamation pr-2" aria-hidden="true"></i>
+                                        Property Watch
+                                    </a>
+                                </li>
+                                <li class="quicklinkColumn-3">
+                                    <a href="/redi-web" class="dropdown-item" role="menuitem">
+                                        <i class="fas fa-desktop pr-2" aria-hidden="true"></i>
+                                        REDI Web 2.0
+                                    </a>
+                                </li>
+                                <li class="quicklinkColumn-1">
+                                    <a href="/clerk/public-records" class="dropdown-item" role="menuitem">
+                                        <i class="far fa-copy pr-2" aria-hidden="true"></i>
+                                        Request Records
+                                    </a>
+                                </li>
+                                <li class="quicklinkColumn-2">
+                                    <a href="/health/environmental-health-services/inspections/restaurant-inspections" class="dropdown-item" role="menuitem">
+                                        <i class="fas fa-apple-alt pr-2" aria-hidden="true"></i>
+                                        Restaurant Inspections
+                                    </a>
+                                </li>
+                                <li class="quicklinkColumn-3">
+                                    <a href="/health/environmental-health-services/inspections/restaurant-inspections" class="dropdown-item" role="menuitem">
+                                        <i class="fas fa-utensils pr-2" aria-hidden="true"></i>
+                                        Restaurant Inspections
+                                    </a>
+                                </li>
+                                <li class="quicklinkColumn-2">
+                                    <a href="/health#health-classes" class="dropdown-item" role="menuitem">
+                                        <i class="fas fa-edit pr-2" aria-hidden="true"></i>
+                                        Sign Up for a Class
+                                    </a>
+                                </li>
+                                <li class="quicklinkColumn-1">
+                                    <a href="/controller/tax-administration/abatements" class="dropdown-item" role="menuitem">
+                                        <i class="fas fa-minus-circle pr-2" aria-hidden="true"></i>
+                                        Tax Abatements
+                                    </a>
+                                </li>
+                                <li class="quicklinkColumn-1">
+                                    <a href="/health/covid-19" class="dropdown-item" role="menuitem">
+                                        <i class="fas fa-syringe pr-2" aria-hidden="true"></i>
+                                        Vaccine Information
+                                    </a>
+                                </li>
+                                <li class="quicklinkColumn-2">
+                                    <a href="/volunteer" class="dropdown-item" role="menuitem">
+                                        <i class="fas fa-walking pr-2" aria-hidden="true"></i>
+                                        Volunteer Opportunities
+                                    </a>
+                                </li>
+                    </ul>
+                </div>
+                <div class="col-lg-4">
+                    <br>
+                    <div class="divider"></div>
+                    <ul id="quickLinks-2" class="menu"></ul>
+                </div>
+                <div class="col-lg-4">
+                    <h4 class="title text-default bold">
+                        DC Applications
+                    </h4>
+                    <div class="divider"></div>
+                    <ul id="quickLinks-3" class="menu"></ul>
+                </div>
+            </div>
+        </div>
+        <div id="quickLinks-4" class="col-lg-4 col-md-3 hidden-md-down"></div>
+    </div>   
+
+    
+</div>
+
+<script>
+    $(document).ready(function() {
+        $(".quicklinkColumn-2").appendTo("#quickLinks-2");
+        $(".quicklinkColumn-3").appendTo("#quickLinks-3");
+        $(".quicklinkColumn-4").appendTo("#quickLinks-4");
+    });
+</script>
+                                                                <!-- END Quicklinks CONTAINER -->
+                                                            </li>
+                                                        </ul>
+                                                    </li>
+                                                    <!-- mega-menu end -->
+                                                    <!-- mega-menu start -->
+                                                    <li class="nav-item dropdown  mega-menu mega-menu--narrow">
+                                                        <a href="#" class="nav-link dropdown-toggle"
+                                                            id="departments-dropdown" data-toggle="dropdown"
+                                                            aria-expanded="false">Departments</a>
+                                                        <ul class="dropdown-menu" aria-labelledby="departments-dropdown">
+                                                            <li>
+                                                                <div class="row">
+                                                                    <div class="col-md-12">
+                                                                        <h4 class="title text-default bold"><i
+                                                                                class="fas fa-sitemap pr-2" aria-hidden="true"></i>
+                                                                            Departments</h4>
+                                                                        <!-- START DEPARTMENTS CONTAINER -->
+                                                                        
+
+<div>
+    <div class="row">
+        <div class="col-lg-6">
+            <div class="divider"></div>
+            <ul id="dptContainer-1" class="menu">
+                    <li class="dptColumn-1">
+                        <a href="/animalcare/" class="dropdown-item" role="menuitem">
+                            <i class="fas fa-paw pr-2" aria-hidden="true"></i>
+                            Animal Care
+                        </a>
+                    </li>
+                    <li class="dptColumn-1">
+                        <a href="/assessor" class="dropdown-item" role="menuitem">
+                            <i class="fas fa-home pr-2" aria-hidden="true"></i>
+                            Assessor
+                        </a>
+                    </li>
+                    <li class="dptColumn-1">
+                        <a href="/attorney" class="dropdown-item" role="menuitem">
+                            <i class="fas fa-balance-scale pr-2" aria-hidden="true"></i>
+                            Attorney
+                        </a>
+                    </li>
+                    <li class="dptColumn-1">
+                        <a href="/cjc" class="dropdown-item" role="menuitem">
+                            <i class="fas fa-child pr-2" aria-hidden="true"></i>
+                            Children&#39;s Justice Center
+                        </a>
+                    </li>
+                    <li class="dptColumn-1">
+                        <a href="/clerk" class="dropdown-item" role="menuitem">
+                            <i class="fas fa-pencil-alt pr-2" aria-hidden="true"></i>
+                            Clerk
+                        </a>
+                    </li>
+                    <li class="dptColumn-1">
+                        <a href="/commission" class="dropdown-item" role="menuitem">
+                            <i class="fas fa-compass pr-2" aria-hidden="true"></i>
+                            Commission
+                        </a>
+                    </li>
+                    <li class="dptColumn-1">
+                        <a href="/ced" class="dropdown-item" role="menuitem">
+                            <i class="fas fa-chart-line pr-2" aria-hidden="true"></i>
+                            Community &amp; Economic Development
+                        </a>
+                    </li>
+                    <li class="dptColumn-1">
+                        <a href="/controller" class="dropdown-item" role="menuitem">
+                            <i class="fas fa-edit pr-2" aria-hidden="true"></i>
+                            Controller
+                        </a>
+                    </li>
+                    <li class="dptColumn-1">
+                        <a href="https://www.davisparkutah.com/" class="dropdown-item" role="menuitem">
+                            <i class="fas fa-golf-ball pr-2" aria-hidden="true"></i>
+                            Davis Park Golf Course
+                        </a>
+                    </li>
+                    <li class="dptColumn-1">
+                        <a href="/emergency-management" class="dropdown-item" role="menuitem">
+                            <i class="fas fa-first-aid pr-2" aria-hidden="true"></i>
+                            Emergency Management
+                        </a>
+                    </li>
+                    <li class="dptColumn-1">
+                        <a href="/facilities" class="dropdown-item" role="menuitem">
+                            <i class="fas fa-warehouse pr-2" aria-hidden="true"></i>
+                            Facilities
+                        </a>
+                    </li>
+                    <li class="dptColumn-1">
+                        <a href="/health" class="dropdown-item" role="menuitem">
+                            <i class="fas fa-heart pr-2" aria-hidden="true"></i>
+                            Health
+                        </a>
+                    </li>
+                    <li class="dptColumn-1">
+                        <a href="/human-resources" class="dropdown-item" role="menuitem">
+                            <i class="fas fa-users pr-2" aria-hidden="true"></i>
+                            Human Resources
+                        </a>
+                    </li>
+                    <li class="dptColumn-1">
+                        <a href="/justicecourt" class="dropdown-item" role="menuitem">
+                            <i class="fas fa-gavel pr-2" aria-hidden="true"></i>
+                            Justice Court
+                        </a>
+                    </li>
+                    <li class="dptColumn-2">
+                        <a href="/legal-defenders/" class="dropdown-item" role="menuitem">
+                            <i class="fas fa-landmark pr-2" aria-hidden="true"></i>
+                            Legal Defenders
+                        </a>
+                    </li>
+                    <li class="dptColumn-2">
+                        <a href="/library" class="dropdown-item" role="menuitem">
+                            <i class="fas fa-book pr-2" aria-hidden="true"></i>
+                            Library
+                        </a>
+                    </li>
+                    <li class="dptColumn-2">
+                        <a href="/ced/planning" class="dropdown-item" role="menuitem">
+                            <i class="fas fa-map-marked-alt pr-2" aria-hidden="true"></i>
+                            Planning
+                        </a>
+                    </li>
+                    <li class="dptColumn-2">
+                        <a href="/publicworks" class="dropdown-item" role="menuitem">
+                            <i class="fas fa-bus pr-2" aria-hidden="true"></i>
+                            Public Works
+                        </a>
+                    </li>
+                    <li class="dptColumn-2">
+                        <a href="/recorder" class="dropdown-item" role="menuitem">
+                            <i class="far fa-file-alt pr-2" aria-hidden="true"></i>
+                            Recorder
+                        </a>
+                    </li>
+                    <li class="dptColumn-2">
+                        <a href="/human-resources/resources" class="dropdown-item" role="menuitem">
+                            <i class="fas fa-file-contract pr-2" aria-hidden="true"></i>
+                            Risk Management
+                        </a>
+                    </li>
+                    <li class="dptColumn-2">
+                        <a href="/sheriff" class="dropdown-item" role="menuitem">
+                            <i class="fas fa-shield-alt pr-2" aria-hidden="true"></i>
+                            Sheriff
+                        </a>
+                    </li>
+                    <li class="dptColumn-2">
+                        <a href="/sheriff/shooting-range/home" class="dropdown-item" role="menuitem">
+                            <i class="fas fa-bullseye pr-2" aria-hidden="true"></i>
+                            Shooting Range
+                        </a>
+                    </li>
+                    <li class="dptColumn-2">
+                        <a href="/surveyor" class="dropdown-item" role="menuitem">
+                            <i class="fas fa-search pr-2" aria-hidden="true"></i>
+                            Surveyor
+                        </a>
+                    </li>
+                    <li class="dptColumn-2">
+                        <a href="/controller/tax-administration-group/" class="dropdown-item" role="menuitem">
+                            <i class="fas fa-file-alt pr-2" aria-hidden="true"></i>
+                            Tax Admin
+                        </a>
+                    </li>
+                    <li class="dptColumn-2">
+                        <a href="/ced/tourism" class="dropdown-item" role="menuitem">
+                            <i class="fas fa-map-marked-alt pr-2" aria-hidden="true"></i>
+                            Tourism
+                        </a>
+                    </li>
+                    <li class="dptColumn-2">
+                        <a href="/treasurer" class="dropdown-item" role="menuitem">
+                            <i class="far fa-money-bill-alt pr-2" aria-hidden="true"></i>
+                            Treasurer
+                        </a>
+                    </li>
+                    <li class="dptColumn-2">
+                        <a href="https://www.valleyviewutah.com/" class="dropdown-item" role="menuitem">
+                            <i class="fas fa-golf-ball pr-2" aria-hidden="true"></i>
+                            Valley View Golf Course
+                        </a>
+                    </li>
+                    <li class="dptColumn-2">
+                        <a href="/legacyeventscenter" class="dropdown-item" role="menuitem">
+                            <i class="fas fa-volleyball-ball pr-2" aria-hidden="true"></i>
+                            Western Sports Park
+                        </a>
+                    </li>
+            </ul>
+        </div>
+        <div class="col-lg-6">
+            <div class="divider"></div>
+            <ul id="dptContainer-2" class="menu">
+
+            </ul>
+        </div>
+    </div>
+    
+</div>
+
+<script>
+    $( ".dptColumn-2" ).appendTo( "#dptContainer-2" );
+</script>
+                                                                        <!-- END DEPARTMENTS CONTAINER -->
+                                                                    </div>
+                                                                </div>
+                                                            </li>
+                                                        </ul>
+                                                    </li>
+                                                    <!-- mega-menu end -->
+                                                    <!-- mega-menu start -->
+                                                    <li class="nav-item dropdown  mega-menu mega-menu--narrow">
+                                                        <a href="#" class="nav-link dropdown-toggle"
+                                                            id="contact-dropdown" data-toggle="dropdown"
+                                                            aria-expanded="false">Contact</a>
+                                                        <ul class="dropdown-menu" aria-labelledby="contact-dropdown">
+                                                            <li>
+                                                                <div class="row">
+                                                                    <div class="col-md-12">
+                                                                        <h4 class="title text-default bold"><i
+                                                                                class="fas fa-phone pr-2"></i>
+                                                                            Davis County Contact Information</h4>
+                                                                        <div class="divider"></div>
+                                                                        <div class="row">
+                                                                            <div class="col-md-6">
+                                                                                <h6>Location</h6>
+                                                                                <p>Davis County Admin Building<br />
+                                                                                    61 South Main Street <br />
+                                                                                    Farmington, Utah 84025</p>
+                                                                                <h6>Hours</h6>
+                                                                                <p class="text-default">M - F 8am to 5pm
+                                                                                </p>
+
+                                                                            </div>
+                                                                            <div class="col-md-6">
+                                                                                <h6>Contact Us</h6>
+                                                                                <button type="button"
+                                                                                    onclick="window.location.href = '/contact-us';"
+                                                                                    class="btn btn-default btn-sm">
+                                                                                    Questions or Comments?</button>
+                                                                                <br><br>
+                                                                                <h6>Phone</h6>
+                                                                                <button type="button"
+                                                                                    onclick="window.location.href = '/directory';"
+                                                                                    class="btn btn-default btn-sm">
+                                                                                    View County Directory</button>
+                                                                            </div>
+                                                                        </div>
+                                                                    </div>
+                                                                </div>
+                                                            </li>
+                                                        </ul>
+                                                    </li>
+                                                    <!-- mega-menu end -->
+                                                </ul>
+                                                <!-- main-menu end -->
+                                            </div>
+                                        </nav>
+                                    </div>
+
+                                </div>
+                                <!-- header-second end -->
+
+                            </div>
+
+                            <div class="col-auto hidden-md-down">
+                                <!-- header dropdown buttons - desktop -->
+                                <div class="header-dropdown-buttons">
+                                    <div class="btn-group">
+                                        <button type="button" class="btn dropdown-toggle dropdown-toggle--no-caret"
+                                            id="search-site-button" data-toggle="dropdown" aria-haspopup="true"
+                                            aria-label="search" aria-expanded="false"><i
+                                                class="fas fa-search" aria-hidden="true"></i></button>
+                                    </div>
+                                </div>
+                                <!-- header dropdown buttons end -->
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </header>
+            <main>
+            <div id="page-start"></div>
+
+            <section class="clearfix">
+                
+
+<div >
+    <div class="sfContentBlock sf-Long-text" ><div class="banner dark-translucent-bg" style="background-image:url('/images/librariesprovider8/default-album/dc-main-bck2026.jpg?Status=Master&sfvrsn=e76bc053_1');background-position:50% 25%;"><div class="container"><div class="row justify-content-lg-center"><div class="col-lg-8 text-center pv-20"><h2 class="title hc-element-invisible animated" data-animation-effect="fadeIn" data-effect-delay="100">Welcome to <strong>Davis County</strong></h2><div class="separator hc-element-invisible mt-10 animated hc-element-visible fadeIn" data-animation-effect="fadeIn" data-effect-delay="100"></div><p class="text-center hc-element-invisible animated hc-element-visible fadeIn" data-animation-effect="fadeIn" data-effect-delay="100">We&rsquo;re proud to serve the residents and visitors of Davis County with quick, reliable access to the services and information you need most. From public safety updates to health resources, permits, and records, our goal is to make finding answers simple. Now, with our <span class="text-default bold">new AI-powered search tool</span>, you can ask questions in plain language and instantly get accurate, county-specific results, helping you connect with the right department or service faster than ever.</p><br /><br /><br /><br /><br /><br /><br /><br /></div></div></div></div></div>
+</div>
+<!-- Polymorphic embed section + modal with spinners, loading message, and auto-resize -->
+<style>
+  li.nav-item.dropdown {
+    z-index: 9999;
+}
+  .poli-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0,0,0,0.66);
+    z-index: 10000000;
+  }
+  .poli-modal {
+    position: relative;
+    width: 90%;
+    max-width: 800px;
+    height: 80vh;
+    margin: 5vh auto;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    overflow: hidden;
+  }
+  .poli-close {
+    position: absolute;
+    right: 15px;
+    top: 15px;
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+    color: #fff;
+    background: #000;
+    border-radius: 50%;
+    border: 0;
+    z-index: 10000001;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    transition: transform .2s;
+  }
+  .poli-close:hover { transform: scale(1.1); }
+  .poli-close svg { width: 30px; height: 30px; }
+
+  .poli-iframe-wrapper {
+    margin-top: -226px;
+    position: relative;
+    z-index: 100;
+  }
+  .poli-iframe {
+    width: 100%;
+    height: 300px;
+    background: #fff;
+    border: 0;
+    transition: height .2s ease;
+    border-radius: 8px;
+  }
+
+  .poli-loading,
+  .poli-loading-modal {
+    position: absolute;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    font-size: 1.25rem;
+    color: #0181c8;
+    z-index: 1000;
+    text-align: center;
+    pointer-events: none;
+  }
+  .poli-loading i,
+  .poli-loading-modal i {
+    font-size: 3rem;
+    margin-bottom: 0.5rem;
+  }
+</style>
+
+<section class="dark-bg py-4">
+  <div class="container">
+    <div class="poli-iframe-wrapper">
+      <div class="poli-loading">
+        <div>
+          <i class="fas fa-spinner fa-spin"></i><br>
+          Loading AI Search...
+        </div>
+      </div>
+      <iframe
+        id="poli-modal-iframe"
+        class="polimorphic-embed poli-iframe"
+        title="Polymorphic Search (Modal)"
+        allowtransparency="true"
+        src="https://app.polimorphic.com/organizations/davis_county_ut/query?embed&theme=dark"
+        frameborder="0">
+      </iframe>
+    </div>
+  </div>
+</section>
+
+<div class="poli-overlay" id="poliOverlay">
+  <button class="poli-close" onclick="closePoliModal()" aria-label="close">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+      stroke-linecap="round" stroke-linejoin="round">
+      <line x1="18" y1="6" x2="6" y2="18"></line>
+      <line x1="6" y1="6" x2="18" y2="18"></line>
+    </svg>
+  </button>
+  <div class="poli-modal">
+    <div class="poli-loading-modal">
+      <div>
+        <i class="fas fa-spinner fa-spin"></i><br>
+        Loading AI Search...
+      </div>
+    </div>
+    <iframe
+      id="poli-iframe"
+      title="Polymorphic Search"
+      aria-label="Polymorphic Search"
+      allowtransparency="true"
+      style="width:100%; height:100%; border:0; border-radius:8px; min-height:300px;"
+      src="https://app.polimorphic.com/organizations/davis_county_ut/query?embed"
+      frameborder="0">
+    </iframe>
+  </div>
+</div>
+
+<script>
+  function closePoliModal() {
+    var overlay = document.getElementById('poliOverlay');
+    if (overlay) overlay.style.display = 'none';
+    document.body.style.overflow = 'auto';
+  }
+  function openPoliModal() {
+    var overlay = document.getElementById('poliOverlay');
+    if (overlay) overlay.style.display = 'block';
+    document.body.style.overflow = 'hidden';
+  }
+
+  document.addEventListener('DOMContentLoaded', function () {
+    var overlay = document.getElementById('poliOverlay');
+    if (overlay) {
+      overlay.addEventListener('click', function (e) {
+        if (e.target === overlay) closePoliModal();
+      });
+    }
+
+    var previewIframe = document.getElementById('poli-modal-iframe');
+    if (previewIframe) {
+      previewIframe.addEventListener('click', function (e) {
+        e.preventDefault();
+        e.stopPropagation();
+        openPoliModal();
+      });
+    }
+
+    var previewLoader = document.querySelector('.poli-loading');
+    if (previewIframe && previewLoader) {
+      previewIframe.addEventListener('load', function () {
+        previewLoader.style.display = 'none';
+      });
+    }
+
+    var modalIframe = document.getElementById('poli-iframe');
+    var modalLoader = document.querySelector('.poli-loading-modal');
+    if (modalIframe && modalLoader) {
+      modalIframe.addEventListener('load', function () {
+        modalLoader.style.display = 'none';
+      });
+    }
+
+    var searchBtn = document.getElementById('search-site-button');
+    if (searchBtn) {
+      searchBtn.id = 'poli-launch-button';
+      searchBtn.addEventListener('click', function (e) {
+        e.preventDefault();
+        e.stopPropagation();
+        openPoliModal();
+      });
+    }
+  });
+
+  window.addEventListener('message', function (event) {
+    if (!/^https:\/\/([a-zA-Z0-9-]+\.)*polimorphic\.com$/.test(event.origin)) return;
+
+    var h = event.data && event.data.scrollHeight;
+    if (!h) return;
+
+    ['poli-modal-iframe', 'poli-iframe'].forEach(function (id) {
+      var el = document.getElementById(id);
+      if (el) el.style.height = h + 'px';
+    });
+
+    var previewLoader = document.querySelector('.poli-loading');
+    if (previewLoader) previewLoader.style.display = 'none';
+    var modalLoader = document.querySelector('.poli-loading-modal');
+    if (modalLoader) modalLoader.style.display = 'none';
+  });
+</script>
+<div class="sf_cols ">
+    <div class="sf_colsOut section pv-80 dark-bg" style="">
+        <div id="ContentArea_C001_Col00" class="sf_colsIn"><div class="sf_cols ">
+    <div class="sf_colsOut container" style="">
+        <div id="ContentArea_C002_Col00" class="sf_colsIn"><div class="sf_cols row">
+    <div class="sf_colsOut col-xs-12 col-sm-12 col-md-4">
+        <div id="ContentArea_C008_Col00" class="sf_colsIn"><div class='sfContentBlock'><div class="clearfix mb-4">
+    <h3 class="title">Davis County Apps</h3>
+    <div class="separator-2"></div>
+    <nav>
+        <ul class="nav flex-column">
+            <li class="nav-item"><a class="nav-link aside_link" href="/property-search">Property Search</a></li>
+            <li class="nav-item"><a class="nav-link aside_link" href="/redi-web">REDI Web 2.0</a></li>
+            <li class="nav-item"><a class="nav-link aside_link" href="https://gisportal-pro.daviscountyutah.gov/portal/home/">Map Portal</a></li>
+            <li class="nav-item"><a class="nav-link aside_link" href="/assessor/personal-property">Personal Property</a></li>
+            <li class="nav-item"><a class="nav-link aside_link" href="/health/davislinks" title="" target="">Davis Links</a></li>
+            <li class="nav-item"><a class="nav-link aside_link" href="/health/environmental-health-services/inspections/restaurant-inspections">Restaurant Inspections</a></li>
+            <li class="nav-item"><a class="nav-link aside_link" href="/sheriff/inmate-roster">Inmate Roster</a></li>
+        </ul>
+    </nav>
+</div>
+
+</div><div class='sfContentBlock'><h3 class="title">Davis County Search<sup class="text-default">New</sup></h3>
+<div class="separator-2"></div>
+
+</div><div class='sfContentBlock'><p>Find Services, Information, Locations, and more based on keywords.</p>
+
+<div class="form-group has-feedback">
+                                                        <input type="text" aria-label="search" name="r" id="r" class="form-control" placeholder="Search" onkeypress="return SubmitOnEnterDavis2(this,event)">
+                                                        <a href="javascript:void(0);" onclick="SearchSiteDavis2();" aria-label="search">
+                                                            <i class="fas fa-search form-control-feedback"></i>
+                                                        </a>
+                                                    </div>
+
+</div><div class='sfContentBlock'><br>
+<div class="block clearfix">
+    <div id="carousel-portfolio-sidebar" class="carousel slide" data-ride="carousel">
+        <!-- Indicators -->
+        <ol class="carousel-indicators">
+            <li data-target="#carousel-portfolio-sidebar" data-slide-to="0" class="active"></li>
+            <li data-target="#carousel-portfolio-sidebar" data-slide-to="1"></li>
+            <li data-target="#carousel-portfolio-sidebar" data-slide-to="2"></li>
+            <li data-target="#carousel-portfolio-sidebar" data-slide-to="3"></li>
+        </ol>
+        <!-- Wrapper for slides -->
+        <div class="carousel-inner" role="listbox">
+            <div class="carousel-item active">
+                <div class="image-box text-center mb-20">
+                    <div class="overlay-container overlay-visible"><img src="https://www.daviscountyutah.gov/images/librariesprovider8/cities/home-slide-city.jpg?sfvrsn=fa9a3a53_2" alt="County Cities"><a href="/county-info/cities" class="overlay-link" aria-label="County Cities Map"><i class="fa fa-link"></i></a>
+                        <div class="overlay-bottom hidden-xs">
+                            <div class="text">
+                                <h1 style="color:white;font-weight:bold;" class="lead margin-clear">Davis County Cities
+                                </h1>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="carousel-item">
+                <div class="image-box text-center mb-20">
+                    <div class="overlay-container overlay-visible"><img src="/images/librariesprovider8/cities/slide-commissioners.jpg?sfvrsn=6ef3f953_1" alt="Commissioners Meetings"><a href="/commission/meetings" class="overlay-link" aria-label="Cities Map"><i class="fa fa-link"></i></a>
+                        <div class="overlay-bottom hidden-xs">
+                            <div class="text">
+                                <h1 style="color:white;font-weight:bold;" class="lead margin-clear">Commissioner
+                                    Meetings</h1>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <div class="image-box text-center mb-20">
+                    <div class="overlay-container overlay-visible"><img src="/sitefinity/websitetemplates/resource/resource2.1/images/home-slide5.jpg" alt="Newsletter"><a href="https://mailchi.mp/daviscountyutah/newsletter-signup" class="overlay-link" aria-label="Mailchimp"><i class="fa fa-link"></i></a>
+                        <div class="overlay-bottom hidden-xs">
+                            <div class="text">
+                                <h1 style="color:white;font-weight:bold;" class="lead margin-clear">Connector Newsletter
+                                </h1>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <div class="image-box text-center mb-20">
+                    <div class="overlay-container overlay-visible"><img src="/sitefinity/websitetemplates/resource/resource2.1/images/home-slide3.jpg" alt="Property Search"><a href="/property-search" class="overlay-link" aria-label="Property Search Map"><i class="fa fa-link"></i></a>
+                        <div class="overlay-bottom hidden-xs">
+                            <div class="text">
+                                <h1 style="color:white;font-weight:bold;" class="lead margin-clear">Property Search</h1>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+</div>
+        </div>
+    </div>
+    <div class="sf_colsOut col-xs-12 col-sm-12 col-md-8">
+        <div id="ContentArea_C008_Col01" class="sf_colsIn">
+<div class="public-notice">
+</div>
+<style>
+    .slick-dots,
+    .slick-dots {
+        margin-bottom: 0px;
+    }
+
+    .slick-dotted.slick-slider {
+        margin-bottom: 0px !important;
+    }
+
+
+    .slick-dots li.slick-active button:before {
+        opacity: .95 !important;
+        color: white !important;
+        font-size: 10px !important;
+        margin: 2px 2px !important;
+    }
+
+    .slick-dots li button:before {
+        opacity: .95 !important;
+        color: white !important;
+        font-size: 10px !important;
+        margin: 2px 2px !important;
+    }
+
+    .slick-dots li {
+        padding: 0 !important;
+    }
+
+    h1.title.animal-control {
+        font-size: 26px;
+    }
+
+    .sea-foam-bg, .sea-foam-bg h1 {
+        color: #ffffff;
+        background-color: #36B5BC; 
+    }
+
+    .teal-bg, .teal-bg h1 {
+        color: #ffffff;
+        background-color: #0C4A71; 
+    }
+
+</style>
+<script>
+    $(document).ready(function () {
+        $('.public-notice').slick({
+            autoplay: true,
+            adaptiveHeight: true,
+            autoplaySpeed: 5000,
+            arrows: false,
+            dots: false,            
+        });
+    });
+</script><div class='sfContentBlock'><h2 id="pop-links" class="title text-center text-default bold">Davis County<span class="text-default"> Popular Links</span></h2>
+<div class="separator"></div>
+<p class="text-center">Whether you are looking to license a business, lookup tax information, or find the best way to spend your next night on the town. The below sections will provide you all the information you need. </p><br>
+<style>
+html {
+  scroll-behavior: smooth;
+}
+</style>
+
+</div>
+<div>
+   <div class="row">
+        <div class="col-md-6 ">
+            <a href="/health/health-services/birth-death-certificates/vital-records"
+                class="btn btn-animated btn-default-transparent btn-lg w-100-p popular_link">Birth/Death Certificates<i
+                    class="fas fa-file-signature" aria-hidden="true"></i></a>
+        </div>
+        <div class="col-md-6 ">
+            <a href="/ced/planning#license"
+                class="btn btn-animated btn-default-transparent btn-lg w-100-p popular_link">Business Licensing<i
+                    class="fas fa-file-contract" aria-hidden="true"></i></a>
+        </div>
+        <div class="col-md-6 ">
+            <a href="/human-resources/careers"
+                class="btn btn-animated btn-default-transparent btn-lg w-100-p popular_link">Careers<i
+                    class="fas fa-id-badge" aria-hidden="true"></i></a>
+        </div>
+        <div class="col-md-6 ">
+            <a href="/clerk/davis-county-public-meetings"
+                class="btn btn-animated btn-default-transparent btn-lg w-100-p popular_link">Commission Meetings<i
+                    class="fas fa-file-video" aria-hidden="true"></i></a>
+        </div>
+        <div class="col-md-6 ">
+            <a href="/clerk/election/elections"
+                class="btn btn-animated btn-default-transparent btn-lg w-100-p popular_link">Elections<i
+                    class="fas fa-vote-yea" aria-hidden="true"></i></a>
+        </div>
+        <div class="col-md-6 ">
+            <a href="/health/environmental-health-services/permits/food/food-handler-permit"
+                class="btn btn-animated btn-default-transparent btn-lg w-100-p popular_link">Food Handler&#39;s Permit<i
+                    class="fas fa-utensils" aria-hidden="true"></i></a>
+        </div>
+        <div class="col-md-6 ">
+            <a href="/sheriff/inmate-roster"
+                class="btn btn-animated btn-default-transparent btn-lg w-100-p popular_link">Inmate Roster<i
+                    class="fas fa-user-lock" aria-hidden="true"></i></a>
+        </div>
+        <div class="col-md-6 ">
+            <a href="https://www.co.davis.ut.us/treasurer"
+                class="btn btn-animated btn-default-transparent btn-lg w-100-p popular_link">Make a Tax Payment<i
+                    class="fas fa-credit-card" aria-hidden="true"></i></a>
+        </div>
+        <div class="col-md-6 ">
+            <a href="/clerk/passports/"
+                class="btn btn-animated btn-default-transparent btn-lg w-100-p popular_link">Passport Information<i
+                    class="fas fa-passport" aria-hidden="true"></i></a>
+        </div>
+        <div class="col-md-6 ">
+            <a href="/clerk/public-records"
+                class="btn btn-animated btn-default-transparent btn-lg w-100-p popular_link">Records Request<i
+                    class="fas fa-file" aria-hidden="true"></i></a>
+        </div>
+        <div class="col-md-6 ">
+            <a href="/health/environmental-health-division/services/restaurant-inspections"
+                class="btn btn-animated btn-default-transparent btn-lg w-100-p popular_link">Restaurant Inspections<i
+                    class="fas fa-search-location" aria-hidden="true"></i></a>
+        </div>
+        <div class="col-md-6 ">
+            <a href="/health#health-classes"
+                class="btn btn-animated btn-default-transparent btn-lg w-100-p popular_link">Sign Up for a Class<i
+                    class="fas fa-graduation-cap" aria-hidden="true"></i></a>
+        </div>
+        <div class="col-md-6 ">
+            <a href="/controller/tax-administration/abatements"
+                class="btn btn-animated btn-default-transparent btn-lg w-100-p popular_link">Tax Abatements<i
+                    class="fas fa-money-bill-alt" aria-hidden="true"></i></a>
+        </div>
+        <div class="col-md-6 ">
+            <a href="/controller/tax-administration/appeals"
+                class="btn btn-animated btn-default-transparent btn-lg w-100-p popular_link">Tax Appeals<i
+                    class="fas fa-home" aria-hidden="true"></i></a>
+        </div>
+        <div class="col-md-6 ">
+            <a href="/recorder/tax-notice-address-change"
+                class="btn btn-animated btn-default-transparent btn-lg w-100-p popular_link">Tax Notice Address Change<i
+                    class="fas fa-map-pin" aria-hidden="true"></i></a>
+        </div>
+        <div class="col-md-6 ">
+            <a href="http://discoverdavis.com"
+                class="btn btn-animated btn-default-transparent btn-lg w-100-p popular_link">Tourism | DiscoverDavis<i
+                    class="fas fa-binoculars" aria-hidden="true"></i></a>
+        </div>
+  </div>
+
+</div>
+        </div>
+    </div>
+</div>
+        </div>
+    </div>
+</div>
+        </div>
+    </div>
+</div>
+<div >
+    <div class="sfContentBlock sf-Long-text" ><section class="section fixed-bg dark-translucent-bg pv-45" style="background-image:url('/images/librariesprovider24/default-album/background-img-com.jpg?Status=Master&sfvrsn=18aac453_1');background-position:50% 21%;"><div class="container"><div class="row"><div class="col-md-12"><div class="call-to-action text-center"><div class="row"><div class="col-md-8 text-left"><h1 class="title">Your County Leadership in Action</h1><p>Learn more about the Davis County Commissioners who represent you, set policy, manage the county budget, and oversee essential services like public safety, health, and community development. Stay informed on key initiatives, get involved in shaping local priorities, and see how decisions are made through upcoming public meetings.</p></div><div class="col-md-4"><br /><div class="d-flex flex-column align-items-stretch"><a href="/commission" class="btn btn-lg btn-default btn-animated mb-2" style="width:100%;" data-sf-ec-immutable="">Meet Your Commissioners<em class="fas fa-user-friends pl-20"></em></a>
+ <a href="/commission#com-meetings" class="btn btn-lg btn-default-transparent btn-animated text-white" style="width:100%;" data-sf-ec-immutable="">View Public Meetings<em class="fas fa-calendar-alt pl-20"></em></a>
+ </div></div></div></div></div></div></div></section></div>
+</div><div class="sf_cols ">
+    <div class="sf_colsOut section pv-80 dark-bg darker-bg" style="width: 100%;">
+        <div id="ContentArea_C016_Col00" class="sf_colsIn"><div class="sf_cols ">
+    <div class="sf_colsOut container" style="">
+        <div id="ContentArea_C017_Col00" class="sf_colsIn"><div class='sfContentBlock'><h2 id="news-events" class="text-center mt-4">Davis County&nbsp;<strong>News &amp; Events</strong></h2>
+<div class="separator with-icon"><i class="fas fa-calendar-alt"></i></div>
+<p class="large text-center">Keep up to date with current county news, as well as upcoming events.</p>
+
+</div>
+
+
+<script type="text/javascript">
+ 
+  $(document).ready(function() {
+            setTimeout(function() {
+              if($("article:first .day")[0].innerHTML == "1/2/2026")
+              {
+                $("article:first .day")[0].innerHTML = "12/31/2025";
+              }
+            }, 1000);
+        });
+</script>
+<div class="sfs-tabstrip loading">
+    <div id="ContentArea_C040_Col00" class="sf_colsIn tab-configurator" data-sf-element="Config" data-placeholder-label="Config Widget">
+
+
+<link href="/WebResource.axd?d=Vp6kuE4VPNhKU1AiWuZ545HgNO_qh5KlimYyoG_pOEUYSi4Mdl1M9FNzaoy266bC203j8Fe3MgbLGUKnWLUdsa04yVDmRr6FPiDNIdzUVAWSgawTWobSI2oFJffQQn6mATCAV4KomgAUZWBMENg0ahEpVkqX-_WFQCRmQuzG0AJzDpW7kGDLlzBfeopFpkI-0&amp;t=636844452400000000" rel="stylesheet" type="text/css" />
+
+    <ul class="sfs-tabstrip-configurator nav nav-tabs" role="tablist" data-type="bootstrap" data-classname="tab_link">
+
+            <li role="presentation" class='active'>
+                <a aria-controls="news" role="tab" data-toggle="tab">News</a>
+            </li>
+            <li role="presentation" class=''>
+                <a aria-controls="events" role="tab" data-toggle="tab">Events</a>
+            </li>
+    </ul>
+
+    </div>
+
+    <div id="ContentArea_C040_Col01" class="sf_colsIn tab-content tab-panels" data-sf-element="Tabs" data-placeholder-label="Drop in Tab Layout Widgets"><div id="ContentArea_C041_Col00" class="sf_colsIn sfs-tabitem tab-pane" role="tabpanel" data-sf-element="Tab Content" data-placeholder-label="Tab Content">
+<div>
+    <div class="masonry-grid row" id="News">
+        <!-- masonry grid item start -->
+		<div class="masonry-grid-item col-md-3 col-sm-6">
+			<!-- blogpost start -->
+			<article class="blogpost shadow dark-bg bordered object-non-visible" data-animation-effect="fadeInUpSmall" data-effect-delay="200">               
+                    <img style="width:100%" src='https://www.daviscountyutah.gov/images/librariesprovider8/testing-only/16388.tmb-.jpg?Culture=en&amp;sfvrsn=dbb62453_2' alt='' title='16388' />
+				<header>
+					<h2>Notice of Sale of Davis County Surplus Real Property</h2>
+					<div class="post-info">
+						<span class="post-date">
+							<i class="fas fa-calendar" aria-hidden="true"></i>
+							<span class="day" style="width:50px;overflow:hidden;">12/11/2025</span>							
+						</span>
+						<span class="submitted"><i class="fas fa-user" aria-hidden="true"></i> by <a href="#">Davis County</a></span>						
+					</div>
+				</header>
+				<div class="blogpost-content">
+					<p><p>Notice is hereby given that, on or after January 6, 2026, Davis County may sell all or part of
+    the following parcels of property known as: <a href="/docs/librariesprovider8/news-documents/061680020-aerial-2025.pdf?Status=Master&amp;sfvrsn=8e55c153_1" style="text-decoration:underline;" class="text-default">Hughes Industrial Park Drainage Ditch</a>&nbsp;located at approximately 770 North 700 West, North Salt
+    Lake, and<a href="/docs/librariesprovider8/news-documents/25496-bountiful-library-land-swap-exhibit.pdf?Status=Master&amp;sfvrsn=8f55c153_1" style="text-decoration:underline;" class="text-default">&nbsp;East Parking lot at the Bountiful Library</a>&nbsp;The public may comment by written statement on the
+    proposed disposition of the Property on or before 10:00 a.m. prior to the Davis County Commission meeting on on January 6, 2026.</p></p>
+                    <p class="text-center">
+                        <a href="https://daviscountyutah.gov/docs/librariesprovider8/news-documents/notice-of-sale-of-davis-county-surplus-property-061680020-and-030360067.pdf?Status=Master&amp;sfvrsn=8d55c153_1" class="btn btn-animated btn-default-transparent">Learn more<i class="fa fa-arrow-right pl-10"></i></a>
+                    </p>                    
+				</div>		               
+			</article>
+			<!-- blogpost end -->
+            <sf:ContentBrowseAndEditToolbar ID="BrowseAndEditToolbar" runat="server" Mode="Edit,Delete,Unpublish"></sf:ContentBrowseAndEditToolbar>		
+		</div>
+		<!-- masonry grid item end -->
+        <!-- masonry grid item start -->
+		<div class="masonry-grid-item col-md-3 col-sm-6">
+			<!-- blogpost start -->
+			<article class="blogpost shadow dark-bg bordered object-non-visible" data-animation-effect="fadeInUpSmall" data-effect-delay="200">               
+                    <img style="width:100%" src='https://www.daviscountyutah.gov/images/librariesprovider8/news/prop-tax-sale.tmb-.jpg?Culture=en&amp;sfvrsn=84ba2653_1' alt='' title='prop tax sale' />
+				<header>
+					<h2>Proposed County Tax Increase and Public Hearing Information</h2>
+					<div class="post-info">
+						<span class="post-date">
+							<i class="fas fa-calendar" aria-hidden="true"></i>
+							<span class="day" style="width:50px;overflow:hidden;">11/6/2025</span>							
+						</span>
+						<span class="submitted"><i class="fas fa-user" aria-hidden="true"></i> by <a href="#">Davis County</a></span>						
+					</div>
+				</header>
+				<div class="blogpost-content">
+					<p><p>Davis County is proposing to increase its property tax revenue. The public is invited to a "Truth in Taxation" public hearing&nbsp; December 2, at 6pm at the Davis County Admin Building. Learn more about the proposed increase and to provide comment.</p></p>
+                    <p class="text-center">
+                        <a href="https://www.daviscountyutah.gov/controller/tax-administration-group/" class="btn btn-animated btn-default-transparent">Learn more<i class="fa fa-arrow-right pl-10"></i></a>
+                    </p>                    
+				</div>		               
+			</article>
+			<!-- blogpost end -->
+            <sf:ContentBrowseAndEditToolbar ID="BrowseAndEditToolbar" runat="server" Mode="Edit,Delete,Unpublish"></sf:ContentBrowseAndEditToolbar>		
+		</div>
+		<!-- masonry grid item end -->
+        <!-- masonry grid item start -->
+		<div class="masonry-grid-item col-md-3 col-sm-6">
+			<!-- blogpost start -->
+			<article class="blogpost shadow dark-bg bordered object-non-visible" data-animation-effect="fadeInUpSmall" data-effect-delay="200">               
+                    <img style="width:100%" src='https://www.daviscountyutah.gov/images/librariesprovider8/cities/62f27c520e99ef4e0224e324_davis-county-memorial-4.tmb-.jpg?Culture=en&amp;sfvrsn=77a5c653_1' alt='Memorial Courthouse' title='62f27c520e99ef4e0224e324_Davis County Memorial-4' />
+				<header>
+					<h2>Davis County Releases 2026 Tentative Budget</h2>
+					<div class="post-info">
+						<span class="post-date">
+							<i class="fas fa-calendar" aria-hidden="true"></i>
+							<span class="day" style="width:50px;overflow:hidden;">10/31/2025</span>							
+						</span>
+						<span class="submitted"><i class="fas fa-user" aria-hidden="true"></i> by <a href="#">Davis County Commission</a></span>						
+					</div>
+				</header>
+				<div class="blogpost-content">
+					<p>Here is the tentative budget for Davis County Government for 2026. The budget outlines planned revenues and expenditures for the coming year and provides a transparent look at county spending priorities and service commitments.</p>
+                    <p class="text-center">
+                        <a href="http://daviscountyutah.gov/docs/auditorlibraries/finance/budget/2026-tentative-budget0d8ea34f13296568a4f7ff3c0015e574.pdf?Status=Master&amp;sfvrsn=e1a7c653_1" class="btn btn-animated btn-default-transparent">View Budget<i class="fa fa-arrow-right pl-10"></i></a>
+                    </p>                    
+				</div>		               
+			</article>
+			<!-- blogpost end -->
+            <sf:ContentBrowseAndEditToolbar ID="BrowseAndEditToolbar" runat="server" Mode="Edit,Delete,Unpublish"></sf:ContentBrowseAndEditToolbar>		
+		</div>
+		<!-- masonry grid item end -->
+        <!-- masonry grid item start -->
+		<div class="masonry-grid-item col-md-3 col-sm-6">
+			<!-- blogpost start -->
+			<article class="blogpost shadow dark-bg bordered object-non-visible" data-animation-effect="fadeInUpSmall" data-effect-delay="200">               
+                    <img style="width:100%" src='https://www.daviscountyutah.gov/images/librariesprovider8/default-album/istock-508545940.tmb-.jpg?Culture=en&amp;sfvrsn=ccee5c53_2' alt='house' title='house' />
+				<header>
+					<h2>Notice of Proposed Tax Increase</h2>
+					<div class="post-info">
+						<span class="post-date">
+							<i class="fas fa-calendar" aria-hidden="true"></i>
+							<span class="day" style="width:50px;overflow:hidden;">10/17/2025</span>							
+						</span>
+						<span class="submitted"><i class="fas fa-user" aria-hidden="true"></i> by <a href="#">Webmaster</a></span>						
+					</div>
+				</header>
+				<div class="blogpost-content">
+					<p>View the document to see the following taxing entities are proposing to increase property tax revenue, including the <a href="/docs/librariesprovider8/news-documents/2025-davis-county-tnt.pdf?Status=Master&amp;sfvrsn=8a6fc653_1">DAVIS tax</a>.&nbsp; Data is based on the
+taxing entity's average value. Concerned citizens are invited to attend the public hearings listed. </p>
+                    <p class="text-center">
+                        <a href="https://www.daviscountyutah.gov/docs/librariesprovider8/news-documents/2025-davis-county-combined-ads.pdf?Status=Master&amp;sfvrsn=896fc653_1" class="btn btn-animated btn-default-transparent">View Notice<i class="fa fa-arrow-right pl-10"></i></a>
+                    </p>                    
+				</div>		               
+			</article>
+			<!-- blogpost end -->
+            <sf:ContentBrowseAndEditToolbar ID="BrowseAndEditToolbar" runat="server" Mode="Edit,Delete,Unpublish"></sf:ContentBrowseAndEditToolbar>		
+		</div>
+		<!-- masonry grid item end -->
+        <!-- masonry grid item start -->
+		<div class="masonry-grid-item col-md-3 col-sm-6">
+			<!-- blogpost start -->
+			<article class="blogpost shadow dark-bg bordered object-non-visible" data-animation-effect="fadeInUpSmall" data-effect-delay="200">               
+                    <img style="width:100%" src='https://www.daviscountyutah.gov/images/librariesprovider8/cities/without.tmb-.jpg?Culture=en&amp;sfvrsn=ab6efe53_1' alt='' title='without' />
+				<header>
+					<h2>Evening Commission Meetings Pilot Program</h2>
+					<div class="post-info">
+						<span class="post-date">
+							<i class="fas fa-calendar" aria-hidden="true"></i>
+							<span class="day" style="width:50px;overflow:hidden;">2/21/2025</span>							
+						</span>
+						<span class="submitted"><i class="fas fa-user" aria-hidden="true"></i> by <a href="#">Webmaster</a></span>						
+					</div>
+				</header>
+				<div class="blogpost-content">
+					<p>The commissioners are piloting a new meeting time&mdash;moving the second Tuesday meeting from 10:00 AM to 6:00 PM for three months&mdash;to see if it better accommodates citizens' needs. They will review attendance and gather feedback to assess if the later time improves participation.</p>
+                    <p class="text-center">
+                        <a href="https://www.daviscountyutah.gov/commission-announcement" class="btn btn-animated btn-default-transparent">Learn More<i class="fa fa-arrow-right pl-10"></i></a>
+                    </p>                    
+				</div>		               
+			</article>
+			<!-- blogpost end -->
+            <sf:ContentBrowseAndEditToolbar ID="BrowseAndEditToolbar" runat="server" Mode="Edit,Delete,Unpublish"></sf:ContentBrowseAndEditToolbar>		
+		</div>
+		<!-- masonry grid item end -->
+        <!-- masonry grid item start -->
+		<div class="masonry-grid-item col-md-3 col-sm-6">
+			<!-- blogpost start -->
+			<article class="blogpost shadow dark-bg bordered object-non-visible" data-animation-effect="fadeInUpSmall" data-effect-delay="200">               
+                    <img style="width:100%" src='https://www.daviscountyutah.gov/images/librariesprovider8/news/dog.tmb-.jpg?Culture=en&amp;sfvrsn=1503e653_4' alt='dog' title='dog' />
+				<header>
+					<h2>Volunteer Opportunities</h2>
+					<div class="post-info">
+						<span class="post-date">
+							<i class="fas fa-calendar" aria-hidden="true"></i>
+							<span class="day" style="width:50px;overflow:hidden;">6/6/2023</span>							
+						</span>
+						<span class="submitted"><i class="fas fa-user" aria-hidden="true"></i> by <a href="#">Webmaster</a></span>						
+					</div>
+				</header>
+				<div class="blogpost-content">
+					<p><p>Animal Care of Davis County is seeing unprecedented&nbsp;numbers of dogs entering our care in the past few months.  With this many dogs coming in we are in desperate need of assistance with dog walking and temporary caregivers, as well as adopters.&nbsp;</p></p>
+                    <p class="text-center">
+                        <a href="https://www.daviscountyutah.gov/animalcare/get-involved" class="btn btn-animated btn-default-transparent">Learn more<i class="fa fa-arrow-right pl-10"></i></a>
+                    </p>                    
+				</div>		               
+			</article>
+			<!-- blogpost end -->
+            <sf:ContentBrowseAndEditToolbar ID="BrowseAndEditToolbar" runat="server" Mode="Edit,Delete,Unpublish"></sf:ContentBrowseAndEditToolbar>		
+		</div>
+		<!-- masonry grid item end -->
+        <!-- masonry grid item start -->
+		<div class="masonry-grid-item col-md-3 col-sm-6">
+			<!-- blogpost start -->
+			<article class="blogpost shadow dark-bg bordered object-non-visible" data-animation-effect="fadeInUpSmall" data-effect-delay="200">               
+                    <img style="width:100%" src='https://www.daviscountyutah.gov/images/librariesprovider8/news/mystery.tmb-.jpg?Culture=en&amp;sfvrsn=7c38e653_1' alt='magnifying glass' title='mystery' />
+				<header>
+					<h2>Lost Items?</h2>
+					<div class="post-info">
+						<span class="post-date">
+							<i class="fas fa-calendar" aria-hidden="true"></i>
+							<span class="day" style="width:50px;overflow:hidden;">6/5/2023</span>							
+						</span>
+						<span class="submitted"><i class="fas fa-user" aria-hidden="true"></i> by <a href="#">Webmaster</a></span>						
+					</div>
+				</header>
+				<div class="blogpost-content">
+					<p>The Davis County Sheriff's office has a list of found property.&nbsp; Found property are grouped into jewelry, bikes, tools, bags, electronics, currency... To view the list of items visit our new site.<p>&nbsp;</p></p>
+                    <p class="text-center">
+                        <a href="/sheriff/found-property" class="btn btn-animated btn-default-transparent">Learn more<i class="fa fa-arrow-right pl-10"></i></a>
+                    </p>                    
+				</div>		               
+			</article>
+			<!-- blogpost end -->
+            <sf:ContentBrowseAndEditToolbar ID="BrowseAndEditToolbar" runat="server" Mode="Edit,Delete,Unpublish"></sf:ContentBrowseAndEditToolbar>		
+		</div>
+		<!-- masonry grid item end -->
+    </div>
+
+
+</div>
+
+</div><div id="ContentArea_C042_Col00" class="sf_colsIn sfs-tabitem tab-pane" role="tabpanel" data-sf-element="Tab Content" data-placeholder-label="Tab Content">
+<div>
+    <div class="masonry-grid row" id="Events">
+            <!-- masonry grid item start -->
+            <div class="masonry-grid-item col-md-4 col-sm-6">
+            <!-- event start -->
+            <article class="blogpost shadow dark-bg bordered">
+            <img sf-image-responsive="true" src="/images/librariesprovider8/cities/event-gslbf2026.jpg?sfvrsn=7a68c053_1" height="448" style="max-width:100%;height:auto;" title="Great Salt Lake Bird Festival " width="750" alt="" sf-size="252883" /><br />
+                <header>
+                    <h2>2026 | Bird Festival</h2>
+                    <div class="separator-2"></div>
+                    <div class="post-info">
+                        <span class="post-date">
+                            <i class="fas fa-calendar" aria-hidden="true"></i>
+                            <span class="day">
+
+                                Thu, May 14                                        <span>-</span>
+Sun, May 17                            </span>
+                        </span><br />                       
+                        <span class="submitted"><i class="fa fa-map-marker" aria-hidden="true"></i>
+                            Western Sports Park</span> <br />
+                        <span class="comments"><i class="fa fa-map" aria-hidden="true"></i>&nbsp;Farmington
+                            Utah</span><br />
+                        <span class="comments" runat="server"
+                            visible='(801) 451-3237 != null'><i
+                                class="fa fa-phone" aria-hidden="true"></i>(801) 451-3237</span>
+                    </div>
+                </header>
+                <div class="blogpost-content">
+                    <p>Experience immersive field trips, engaging workshops, and captivating featured events that showcase the region’s diverse bird life and natural beauty. Celebrate with fellow bird enthusiasts and discover why our festival is one of the nation’s premier nature events.</p>
+                    <p class="text-center">
+                        <a href="https://www.daviscountyutah.gov/greatsaltlakebirdfest"
+                            class="btn btn-animated btn-default-transparent">Learn more<i
+                                class="fa fa-arrow-right pl-10"></i></a>
+                    </p>
+                </div>
+            </article>
+            <!-- event end -->
+        </div>
+        <!-- masonry grid item end -->
+            <!-- masonry grid item start -->
+            <div class="masonry-grid-item col-md-4 col-sm-6">
+            <!-- event start -->
+            <article class="blogpost shadow dark-bg bordered">
+            <img sf-image-responsive="true" src="/images/librariesprovider8/cities/2026-amb.jpg?sfvrsn=1c68c053_1" height="592" style="max-width:100%;height:auto;" title="2026-AMB" width="1019" alt="" sf-size="190921" /><p></p>
+                <header>
+                    <h2>2026 | Moonlight Bike Ride</h2>
+                    <div class="separator-2"></div>
+                    <div class="post-info">
+                        <span class="post-date">
+                            <i class="fas fa-calendar" aria-hidden="true"></i>
+                            <span class="day">
+
+                                                            </span>
+                        </span><br />                       
+                        <span class="submitted"><i class="fa fa-map-marker" aria-hidden="true"></i>
+                            4528 W 1700 S</span> <br />
+                        <span class="comments"><i class="fa fa-map" aria-hidden="true"></i>&nbsp;Syracuse
+                            Utah</span><br />
+                        <span class="comments" runat="server"
+                            visible=' != null'><i
+                                class="fa fa-phone" aria-hidden="true"></i></span>
+                    </div>
+                </header>
+                <div class="blogpost-content">
+                    <p>Get ready for an epic night as we ride across the majestic Antelope Island State Park at night by glow of the bright Summer full moon! Antelope by Moonlight Bike Ride, July 31, 2026</p>
+                    <p class="text-center">
+                        <a href="https://www.daviscountyutah.gov/moonlight"
+                            class="btn btn-animated btn-default-transparent">Buy Tickets<i
+                                class="fa fa-arrow-right pl-10"></i></a>
+                    </p>
+                </div>
+            </article>
+            <!-- event end -->
+        </div>
+        <!-- masonry grid item end -->
+    </div>
+</div>
+
+
+
+</div>
+    </div>
+</div>
+
+        </div>
+    </div>
+</div>
+        </div>
+    </div>
+</div><div class='sfContentBlock'><section class="pv-40 stats padding-bottom-clear fixed-bg dark-translucent-bg hovered" style="background-image:url('/Sitefinity/WebsiteTemplates/resource/images/learnmore_paralax1.jpg');background-position:50% 21%;">
+    <div class="row">
+        <div class="col-lg-2 col-6 text-center">
+            <div class="hc-item-box hc-element-invisible" data-animation-effect="fadeIn" data-effect-delay="300">
+                <span class="icon default-bg large circle"><i class="fas fa-map-signs"></i></span>
+                <h3><strong>Cities</strong></h3>
+                <span class="counter" data-to="15" data-speed="5000">15</span>
+            </div>
+        </div>
+        <div class="col-lg-2 col-6 text-center">
+            <div class="hc-item-box hc-element-invisible" data-animation-effect="fadeIn" data-effect-delay="300">
+                <span class="icon default-bg large circle"><i class="fa fa-users"></i></span>
+                <h3><strong>Residents</strong></h3>
+                <span class="counter" data-to="368621" data-speed="5000">368621</span></div>
+        </div>
+        <div class="col-md-4 p-40 col-xs-12 col-sm-3 text-center">
+            <div class="feature-box object-non-visible" data-animation-effect="fadeIn" data-effect-delay="300">
+                <h2><strong>Curious about what we do?</strong></h2>
+                <p>Learn more about what our elected offices provide to Davis County citizens.</p>
+                <p><a href="/learnaboutus" class="btn btn-default btn-lg">Learn More</a></p>
+            </div>
+        </div>
+        <div class="col-lg-2 col-6 text-center">
+            <div class="hc-item-box hc-element-invisible" data-animation-effect="fadeIn" data-effect-delay="300">
+                <span class="icon default-bg large circle"><i class="fas fa-building"></i></span>
+                <h3><strong>County Employees</strong></h3>
+                <span class="counter" data-to="1020" data-speed="5000">1020</span>
+            </div>
+        </div>
+        <div class="col-lg-2 col-6 text-center">
+            <div class="hc-item-box hc-element-invisible" data-animation-effect="fadeIn" data-effect-delay="300">
+                <span class="icon default-bg large circle"><i class="fas fa-users-cog"></i></span>
+                <h3><strong>County Departments</strong></h3>
+                <span class="counter" data-to="34" data-speed="5000">34</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+</div>
+            </section>
+            </main>
+            <footer id="footer" class="clearfix dark">
+                <!-- .footer start -->
+                <!-- ================ -->
+                <div class="footer">
+                    <div class="container">
+                        <div class="footer-inner">
+                            <div class="row">
+                                <div class="col-lg-8">
+                                    <div class="footer-content">
+                                        <div class="row">
+                                            <div class="col-lg-6">
+                                                <div class="logo-footer">
+                                                    <img id="logo-footer"
+                                                        src="/Sitefinity/WebsiteTemplates/DavisCounty/App_Themes/DavisCounty/img/dc_logo_footer.png"
+                                                        alt="Davis County Government"></div>
+                                                <p>
+                                                    Davis County is Utah's smallest county in land area. It is a narrow
+                                                    strip of land only 223 square miles but is the third largest county
+                                                    in population. An estimated 342,281 residents live in the County's
+                                                    fifteen communities.<br><a href="/county-info/county-history">Learn
+                                                        More<i class="fas fa-long-arrow-alt-right pl-1" aria-hidden="true"></i></a>
+                                                </p>
+                                                <div class="separator-2"></div>
+                                                <nav>
+                                                    <ul class="nav flex-column">
+                                                        <li class="nav-item"><a class="nav-link"
+                                                                href="/privacy-policy"><i class="fas fa-shield-alt pr-2" aria-hidden="true"></i>Web Privacy Policy</a></li>
+                                                        <li class="nav-item"><a class="nav-link"
+                                                                href="/directory"><i class="fas fa-sitemap pr-2" aria-hidden="true"></i>County Directory</a></li>                                                        
+                                                    </ul>
+                                                </nav>
+                                            </div>
+                                            <div class="col-lg-6">
+                                                <iframe
+                                                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3012.103349161251!2d-111.88910578428177!3d40.979217729160894!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8752ff3bef1d00d9%3A0x2c81778e3d590e2a!2sDavis%20County%20Administrative%20Office!5e0!3m2!1sen!2sus!4v1611765501494!5m2!1sen!2sus"
+                                                    width="100%" height="300" frameborder="0" style="border:0;"
+                                                    allowfullscreen="" aria-hidden="false" tabindex="0"></iframe>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-4">
+                                    <div class="footer-content">
+                                        <!-- START FOOTER CONTAINER -->
+                                        <h2 class="title">Contact Us</h2>
+                                        <div class="separator-2"></div>
+                                        <p class="mb-2">
+                                            <i class="fas fa-map-marker pr-10 text-default" aria-hidden="true"></i>61 South Main Street
+                                            Farmington, Utah 84025<br>
+                                            <i class="fas fa-phone pr-10 text-default" aria-hidden="true"></i><a href="/directory">Phone Directory</a><br>
+                                            <i class="fas fa-calendar-week pr-10 text-default" aria-hidden="true"></i>Monday - Friday<br>
+                                            <i class="fas fa-clock pr-10 text-default" aria-hidden="true"></i>8:00 a.m. to 5:00 p.m.
+                                        </p>
+                                        <button type="button" onclick="window.location.href = '/contact-us';"
+                                            class="btn btn-default btn-sm">
+                                            Questions or Comments?</button>
+                                        <br />
+                                        <br />
+                                        <h2 class="title">Follow Us</h2>
+                                        <div class="separator-2"></div>
+                                        <p>Davis County uses many social media channels to share information and
+                                            interact with residents and non-residents. </p>
+                                        <ul class="social-links circle animated-effect-1">
+                                            <li class="facebook"><a target="_blank" rel="norefeerer" href="/social-media-connections"
+                                                    aria-label="facebook"><i class="fab fa-facebook" aria-hidden="true"></i></a></li>
+                                            <li class="twitter"><a target="_blank" rel="norefeerer" href="/social-media-connections"
+                                                    aria-label="twitter"><i class="fab fa-twitter" aria-hidden="true"></i></a></li>
+                                            <li class="pinterest"><a target="_blank" rel="norefeerer" href="/social-media-connections"
+                                                    aria-label="pinterest"><i class="fab fa-pinterest" aria-hidden="true"></i></a></li>
+                                            <li class="youtube"><a target="_blank" rel="norefeerer" href="/social-media-connections"
+                                                    aria-label="youtube"><i class="fab fa-youtube" aria-hidden="true"></i></a></li>
+                                            <li class="linkedin"><a target="_blank" rel="norefeerer" href="/social-media-connections"
+                                                    aria-label="linkedin"><i class="fab fa-linkedin" aria-hidden="true"></i></a></li>
+                                            <li class="flickr"><a target="_blank" rel="norefeerer" href="/social-media-connections"
+                                                    aria-label="flickr"><i class="fab fa-flickr" aria-hidden="true"></i></a></li>
+                                        </ul>
+                                        <!-- END FOOTER CONTAINER -->
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- .footer end -->
+
+                <!-- .subfooter start -->
+                <!-- ================ -->
+                <div class="subfooter">
+                    <div class="container">
+                        <div class="subfooter-inner">
+                            <div class="row">
+                                <div class="col-md-12">
+                                    <p class="text-center">Copyright &copy; Davis County Government. All Rights Reserved
+                                    </p>
+                                    <br>
+                                    <div class="separator-2"></div>
+                                    <nav>
+                                        <ul class="nav flex-column text-center">
+                                            <li>
+                                            <a href="/privacy-policy"><i class="fas fa-shield-alt pr-2" aria-hidden="true"></i>Web Privacy Policy</a></li>                                                                                                            
+                                        </ul>
+                                    </nav>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- .subfooter end -->
+            </footer>
+        </div>
+
+        
+
+
+<div class="dark-bg">
+
+
+</div>
+<script src="/Sitefinity/WebsiteTemplates/resource/resource2.1/plugins/PopupOverlay/jquery.popupoverlay.js"></script>
+
+
+<style>
+#overlay-message {
+    display: none;
+}
+.well2 {
+    display: none;
+    margin: 1em;
+    max-width: 740px;
+    border-radius: 5px;
+    padding: 1em;
+      -webkit-box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.06);
+    box-shadow: 0 6px 8px rgba(0, 0, 0, 0.6);    
+}
+
+.well2 .popup_close {
+    position: absolute;
+    top: 0;
+    right: 0px;
+    border-radius: 2px;
+    background: none;
+    border: 0;
+    font-size: 25px;
+    padding: 0 10px;
+    cursor: pointer;
+}
+
+.img-centered {
+    display: block;
+    margin-left: auto;
+    margin-right: auto
+}
+</style>
+<!-- Polymorphic embed section + modal with spinners, loading message, and auto-resize -->
+<style>
+  .poli-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0,0,0,0.66);
+    z-index: 10000000;
+  }
+  .poli-modal {
+    position: relative;
+    width: 90%;
+    max-width: 800px;
+    height: 80vh;
+    margin: 5vh auto;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    overflow: hidden;
+  }
+  .poli-close {
+    position: absolute;
+    right: 15px;
+    top: 15px;
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+    color: #fff;
+    background: #000;
+    border-radius: 50%;
+    border: 0;
+    z-index: 10000001;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    transition: transform .2s;
+  }
+  .poli-close:hover { transform: scale(1.1); }
+  .poli-close svg { width: 30px; height: 30px; }
+
+  .poli-iframe-wrapper {
+    margin-top: -226px;
+    position: relative;
+    z-index: 999;
+  }
+  .poli-iframe {
+    width: 100%;
+    height: 300px;
+    background: #fff;
+    border: 0;
+    transition: height .2s ease;
+    border-radius: 8px;
+  }
+
+  .poli-loading,
+  .poli-loading-modal {
+    position: absolute;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    font-size: 1.25rem;
+    color: #0181c8;
+    z-index: 1000;
+    text-align: center;
+    pointer-events: none;
+  }
+  .poli-loading i,
+  .poli-loading-modal i {
+    font-size: 3rem;
+    margin-bottom: 0.5rem;
+  }
+</style>
+
+
+<div class="poli-overlay" id="poliOverlay">
+  <button class="poli-close" onclick="closePoliModal()" aria-label="Close">
+    <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+      stroke-linecap="round" stroke-linejoin="round">
+      <line x1="18" y1="6" x2="6" y2="18"></line>
+      <line x1="6" y1="6" x2="18" y2="18"></line>
+    </svg>
+  </button>
+  <div class="poli-modal">
+    <div class="poli-loading-modal">
+      <div>
+        <i class="fas fa-spinner fa-spin" aria-hidden="true"></i><br>
+        Loading AI Search...
+      </div>
+    </div>
+    <iframe
+      id="poli-iframe"
+      title="Polymorphic Search"
+      aria-label="Polymorphic Search"
+      allowtransparency="true"
+      style="width:100%; height:100%; border:0; border-radius:8px; min-height:300px;"
+      src="https://app.polimorphic.com/organizations/davis_county_ut/query?embed"
+      frameborder="0">
+    </iframe>
+  </div>
+</div>
+
+<script>
+  function closePoliModal() {
+    var overlay = document.getElementById('poliOverlay');
+    if (overlay) overlay.style.display = 'none';
+    document.body.style.overflow = 'auto';
+  }
+  function openPoliModal() {
+    var overlay = document.getElementById('poliOverlay');
+    if (overlay) overlay.style.display = 'block';
+    document.body.style.overflow = 'hidden';
+  }
+
+  document.addEventListener('DOMContentLoaded', function () {
+    var overlay = document.getElementById('poliOverlay');
+    if (overlay) {
+      overlay.addEventListener('click', function (e) {
+        if (e.target === overlay) closePoliModal();
+      });
+    }
+
+    var previewIframe = document.getElementById('poli-modal-iframe');
+    if (previewIframe) {
+      previewIframe.addEventListener('click', function (e) {
+        e.preventDefault();
+        e.stopPropagation();
+        openPoliModal();
+      });
+    }
+
+    var previewLoader = document.querySelector('.poli-loading');
+    if (previewIframe && previewLoader) {
+      previewIframe.addEventListener('load', function () {
+        previewLoader.style.display = 'none';
+      });
+    }
+
+    var modalIframe = document.getElementById('poli-iframe');
+    var modalLoader = document.querySelector('.poli-loading-modal');
+    if (modalIframe && modalLoader) {
+      modalIframe.addEventListener('load', function () {
+        modalLoader.style.display = 'none';
+      });
+    }
+
+    var searchBtn = document.getElementById('search-site-button');
+    if (searchBtn) {
+      searchBtn.id = 'poli-launch-button';
+      searchBtn.addEventListener('click', function (e) {
+        e.preventDefault();
+        e.stopPropagation();
+        openPoliModal();
+      });
+    }
+    <!-- Add support for mobile search button -->
+    var searchBtnMobile = document.getElementById('search-button');
+    if (searchBtnMobile) {
+      searchBtnMobile.id = 'poli-launch-button';
+      searchBtnMobile.addEventListener('click', function (e) {
+        e.preventDefault();
+        e.stopPropagation();
+        openPoliModal();
+      });
+    }
+  });
+
+  window.addEventListener('message', function (event) {
+    if (!/^https:\/\/([a-zA-Z0-9-]+\.)*polimorphic\.com$/.test(event.origin)) return;
+
+    var h = event.data && event.data.scrollHeight;
+    if (!h) return;
+
+    ['poli-modal-iframe', 'poli-iframe'].forEach(function (id) {
+      var el = document.getElementById(id);
+      if (el) el.style.height = h + 'px';
+    });
+
+    var previewLoader = document.querySelector('.poli-loading');
+    if (previewLoader) previewLoader.style.display = 'none';
+    var modalLoader = document.querySelector('.poli-loading-modal');
+    if (modalLoader) modalLoader.style.display = 'none';
+  });
+</script>
+
+        
+
+<div>
+    <div class="modal fade" id="myModal" tabindex="-1" role="dialog" aria-labelledby="myholidayModal"
+            aria-hidden="true">
+            <div class="modal-dialog" role="document">
+                <div class="modal-content">
+                    <div class="modal-header" style="border-bottom: 1px solid #2b2b2b;">
+                        <p style="font-size: x-large" class="modal-title" id="myModalLabel">Davis County Holidays</p>
+                        <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span
+                                aria-hidden="true">&times;</span><span class="sr-only">Close</span></button>
+                    </div>
+                    <div class="modal-body dark-bg">
+        <div style="padding: 8px 10px" class="mb-2 hc-item-box dark-bg bordered">
+           <p style="font-weight:bold; font-size: large; margin-bottom:5px" class="white-fg">
+              New Year&#39;s Day
+          </p>             
+          <div>
+              
+              <span >
+                  Thursday, Jan 01
+              </span>
+                          
+           </div>
+           <span style="background-color: #3697d9;
+            border-radius: 50%;
+            color: white;
+            height: 50px;
+            float: right;
+            font-size: 30px;
+            width: 50px;
+            text-align: center;
+            vertical-align: middle;
+            padding-top: 3px;
+            display: block;
+            border: 1px solid #2c82bd;
+            top: -64px;
+            margin-top: -51px;">01</span>
+        </div>
+        <div style="padding: 8px 10px" class="mb-2 hc-item-box dark-bg bordered">
+           <p style="font-weight:bold; font-size: large; margin-bottom:5px" class="white-fg">
+              Martin Luther King Jr. Day
+          </p>             
+          <div>
+              
+              <span >
+                  Monday, Jan 19
+              </span>
+                          
+           </div>
+           <span style="background-color: #3697d9;
+            border-radius: 50%;
+            color: white;
+            height: 50px;
+            float: right;
+            font-size: 30px;
+            width: 50px;
+            text-align: center;
+            vertical-align: middle;
+            padding-top: 3px;
+            display: block;
+            border: 1px solid #2c82bd;
+            top: -64px;
+            margin-top: -51px;">19</span>
+        </div>
+        <div style="padding: 8px 10px" class="mb-2 hc-item-box dark-bg bordered">
+           <p style="font-weight:bold; font-size: large; margin-bottom:5px" class="white-fg">
+              President&#39;s Day
+          </p>             
+          <div>
+              
+              <span >
+                  Monday, Feb 16
+              </span>
+                          
+           </div>
+           <span style="background-color: #3697d9;
+            border-radius: 50%;
+            color: white;
+            height: 50px;
+            float: right;
+            font-size: 30px;
+            width: 50px;
+            text-align: center;
+            vertical-align: middle;
+            padding-top: 3px;
+            display: block;
+            border: 1px solid #2c82bd;
+            top: -64px;
+            margin-top: -51px;">16</span>
+        </div>
+        <div style="padding: 8px 10px" class="mb-2 hc-item-box dark-bg bordered">
+           <p style="font-weight:bold; font-size: large; margin-bottom:5px" class="white-fg">
+              Memorial Day
+          </p>             
+          <div>
+              
+              <span >
+                  Monday, May 25
+              </span>
+                          
+           </div>
+           <span style="background-color: #3697d9;
+            border-radius: 50%;
+            color: white;
+            height: 50px;
+            float: right;
+            font-size: 30px;
+            width: 50px;
+            text-align: center;
+            vertical-align: middle;
+            padding-top: 3px;
+            display: block;
+            border: 1px solid #2c82bd;
+            top: -64px;
+            margin-top: -51px;">25</span>
+        </div>
+        <div style="padding: 8px 10px" class="mb-2 hc-item-box dark-bg bordered">
+           <p style="font-weight:bold; font-size: large; margin-bottom:5px" class="white-fg">
+              Juneteenth
+          </p>             
+          <div>
+              
+              <span >
+                  Monday, Jun 15
+              </span>
+                          
+           </div>
+           <span style="background-color: #3697d9;
+            border-radius: 50%;
+            color: white;
+            height: 50px;
+            float: right;
+            font-size: 30px;
+            width: 50px;
+            text-align: center;
+            vertical-align: middle;
+            padding-top: 3px;
+            display: block;
+            border: 1px solid #2c82bd;
+            top: -64px;
+            margin-top: -51px;">15</span>
+        </div>
+        <div style="padding: 8px 10px" class="mb-2 hc-item-box dark-bg bordered">
+           <p style="font-weight:bold; font-size: large; margin-bottom:5px" class="white-fg">
+              Independence Day
+          </p>             
+          <div>
+              
+              <span >
+                  Saturday, Jul 04
+              </span>
+                          
+           </div>
+           <span style="background-color: #3697d9;
+            border-radius: 50%;
+            color: white;
+            height: 50px;
+            float: right;
+            font-size: 30px;
+            width: 50px;
+            text-align: center;
+            vertical-align: middle;
+            padding-top: 3px;
+            display: block;
+            border: 1px solid #2c82bd;
+            top: -64px;
+            margin-top: -51px;">04</span>
+        </div>
+        <div style="padding: 8px 10px" class="mb-2 hc-item-box dark-bg bordered">
+           <p style="font-weight:bold; font-size: large; margin-bottom:5px" class="white-fg">
+              Pioneer Day
+          </p>             
+          <div>
+              
+              <span >
+                  Friday, Jul 24
+              </span>
+                          
+           </div>
+           <span style="background-color: #3697d9;
+            border-radius: 50%;
+            color: white;
+            height: 50px;
+            float: right;
+            font-size: 30px;
+            width: 50px;
+            text-align: center;
+            vertical-align: middle;
+            padding-top: 3px;
+            display: block;
+            border: 1px solid #2c82bd;
+            top: -64px;
+            margin-top: -51px;">24</span>
+        </div>
+        <div style="padding: 8px 10px" class="mb-2 hc-item-box dark-bg bordered">
+           <p style="font-weight:bold; font-size: large; margin-bottom:5px" class="white-fg">
+              Labor Day
+          </p>             
+          <div>
+              
+              <span >
+                  Monday, Sep 07
+              </span>
+                          
+           </div>
+           <span style="background-color: #3697d9;
+            border-radius: 50%;
+            color: white;
+            height: 50px;
+            float: right;
+            font-size: 30px;
+            width: 50px;
+            text-align: center;
+            vertical-align: middle;
+            padding-top: 3px;
+            display: block;
+            border: 1px solid #2c82bd;
+            top: -64px;
+            margin-top: -51px;">07</span>
+        </div>
+        <div style="padding: 8px 10px" class="mb-2 hc-item-box dark-bg bordered">
+           <p style="font-weight:bold; font-size: large; margin-bottom:5px" class="white-fg">
+              Veterans&#39; Day
+          </p>             
+          <div>
+              
+              <span >
+                  Wednesday, Nov 11
+              </span>
+                          
+           </div>
+           <span style="background-color: #3697d9;
+            border-radius: 50%;
+            color: white;
+            height: 50px;
+            float: right;
+            font-size: 30px;
+            width: 50px;
+            text-align: center;
+            vertical-align: middle;
+            padding-top: 3px;
+            display: block;
+            border: 1px solid #2c82bd;
+            top: -64px;
+            margin-top: -51px;">11</span>
+        </div>
+        <div style="padding: 8px 10px" class="mb-2 hc-item-box dark-bg bordered">
+           <p style="font-weight:bold; font-size: large; margin-bottom:5px" class="white-fg">
+              Thanksgiving
+          </p>             
+          <div>
+              
+              <span >
+                  Thursday, Nov 26
+              </span>
+                            <span >
+                 &amp; Friday, Nov 27
+              </span>
+            
+           </div>
+           <span style="background-color: #3697d9;
+            border-radius: 50%;
+            color: white;
+            height: 50px;
+            float: right;
+            font-size: 30px;
+            width: 50px;
+            text-align: center;
+            vertical-align: middle;
+            padding-top: 3px;
+            display: block;
+            border: 1px solid #2c82bd;
+            top: -64px;
+            margin-top: -51px;">26</span>
+        </div>
+        <div style="padding: 8px 10px" class="mb-2 hc-item-box dark-bg bordered">
+           <p style="font-weight:bold; font-size: large; margin-bottom:5px" class="white-fg">
+              Christmas Day
+          </p>             
+          <div>
+              
+              <span >
+                  Friday, Dec 25
+              </span>
+                          
+           </div>
+           <span style="background-color: #3697d9;
+            border-radius: 50%;
+            color: white;
+            height: 50px;
+            float: right;
+            font-size: 30px;
+            width: 50px;
+            text-align: center;
+            vertical-align: middle;
+            padding-top: 3px;
+            display: block;
+            border: 1px solid #2c82bd;
+            top: -64px;
+            margin-top: -51px;">25</span>
+        </div>
+                          </div>
+                    <div class="modal-footer dark-bg" style="border-top: 1px solid #2b2b2b;">
+                        <button type="button" class="btn btn-sm btn-default" data-dismiss="modal">Close</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+</div>
+    
+
+<script type="text/javascript">
+//<![CDATA[
+;(function() {
+                        function loadHandler() {
+                            var hf = $get('ctl24_TSSM');
+                            if (!hf._RSSM_init) { hf._RSSM_init = true; hf.value = ''; }
+                            hf.value += ';Telerik.Sitefinity.Resources, Version=15.3.8526.0, Culture=neutral, PublicKeyToken=b28c218413bdf563:en:64cc0ae4-6575-4c10-8367-0508e2ad9645:7a90d6a';
+                            Sys.Application.remove_load(loadHandler);
+                        };
+                        Sys.Application.add_load(loadHandler);
+                    })();Sys.Application.add_init(function() {
+    $create(Telerik.Web.UI.RadListView, {"UniqueID":"ctl00$AnnouncementArea$ctl03$ctl00$ctl00$dynamicContentListView","_clientSettings":{"DataBinding":{"ItemPlaceHolderID":"ctl00_AnnouncementArea_ctl03_ctl00_ctl00_dynamicContentListView_ItemsContainer","DataService":{}}},"clientStateFieldID":"ctl00_AnnouncementArea_ctl03_ctl00_ctl00_dynamicContentListView_ClientState","renderMode":1}, null, null, $get("ctl00_AnnouncementArea_ctl03_ctl00_ctl00_dynamicContentListView"));
+});
+//]]>
+</script>
+</form>
+
+
+    <!-- Jquery and Bootstap core js files -->
+    <script src="/Sitefinity/WebsiteTemplates/resource/resource2.1/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <!-- Google Maps https://maps.googleapis.com/maps/api/js?v=3.exp&amp;key=AIzaSyAmonmdvAYi0C083lgExwa5d5kkZzDfC3E-->
+    <script type="text/javascript"
+        src="https://maps.googleapis.com/maps/api/js?v=3.exp&amp;key=AIzaSyABrOyprlf9qPUnfuKQQ19WvkB3aSXTNf8"></script>
+    <script type="text/javascript" src="/Sitefinity/WebsiteTemplates/Health/App_Themes/Health2.0/google.map.config.js">
+    </script>
+    <!-- jQuery Revolution Slider  -->
+    <script
+        src="/Sitefinity/WebsiteTemplates/resource/resource2.1/plugins/rs-plugin-5/js/jquery.themepunch.tools.min.js">
+    </script>
+    <script
+        src="/Sitefinity/WebsiteTemplates/resource/resource2.1/plugins/rs-plugin-5/js/jquery.themepunch.revolution.min.js">
+    </script>
+    <!-- Isotope javascript -->
+    <script src="/Sitefinity/WebsiteTemplates/resource/resource2.1/plugins/isotope/imagesloaded.pkgd.min.js"></script>
+    <script src="/Sitefinity/WebsiteTemplates/resource/resource2.1/plugins/isotope/isotope.pkgd.min.js"></script>
+    <!-- Magnific Popup javascript -->
+    <script src="/Sitefinity/WebsiteTemplates/resource/resource2.1/plugins/magnific-popup/jquery.magnific-popup.min.js">
+    </script>
+    <!-- Appear javascript -->
+    <script src="/Sitefinity/WebsiteTemplates/resource/resource2.1/plugins/waypoints/jquery.waypoints.min.js"></script>
+    <script src="/Sitefinity/WebsiteTemplates/resource/resource2.1/plugins/waypoints/sticky.min.js"></script>
+    <!-- Count To javascript -->
+    <script src="/Sitefinity/WebsiteTemplates/resource/resource2.1/plugins/countTo/jquery.countTo.js"></script>
+    <!-- Slick carousel javascript -->
+    <script src="/Sitefinity/WebsiteTemplates/resource/resource2.1/plugins/slick/slick.min.js"></script>
+    <!-- Morphext -->
+    <script src="/Sitefinity/WebsiteTemplates/resource/resource2.1/plugins/typed/typed.min.js"></script>
+    <!-- Initialization of Plugins -->
+    <script src="/Sitefinity/WebsiteTemplates/resource/resource2.1/js/template.js"></script>
+    <!-- Custom Scripts -->
+    <script src="/Sitefinity/WebsiteTemplates/resource/resource2.1/js/custom.js"></script>
+    <!-- Search Functionality -->
+    <script type="text/javascript" src="/Sitefinity/WebsiteTemplates/resource/js/search.js"></script>
+
+</body>
+
+</html>

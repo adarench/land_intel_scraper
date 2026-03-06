@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Utah Zoning Intelligence Local</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <div class="eyebrow">Local App</div>
+          <h1>Utah Zoning Intelligence</h1>
+          <p>Query the ingested Utah zoning corpus with citations and raw-source provenance.</p>
+        </div>
+
+        <div class="panel">
+          <h2>Scope</h2>
+          <label for="jurisdiction">Jurisdiction</label>
+          <select id="jurisdiction">
+            <option value="">Statewide</option>
+          </select>
+          <label class="toggle">
+            <input id="use-llm" type="checkbox" />
+            <span>Use LLM synthesis if configured</span>
+          </label>
+        </div>
+
+        <div class="panel">
+          <h2>Examples</h2>
+          <button class="example" data-question="Are townhomes allowed in Eagle Mountain?">Are townhomes allowed in Eagle Mountain?</button>
+          <button class="example" data-question="What are the parking requirements in Bountiful?">What are the parking requirements in Bountiful?</button>
+          <button class="example" data-question="Does Centerville require a public hearing for a conditional use permit?">Does Centerville require a public hearing for a conditional use permit?</button>
+          <button class="example" data-question="What zoning districts have we extracted in Eagle Mountain?">What zoning districts have we extracted in Eagle Mountain?</button>
+        </div>
+
+        <div class="panel stats">
+          <h2>Corpus</h2>
+          <div id="stats-grid"></div>
+        </div>
+      </aside>
+
+      <main class="main">
+        <section class="composer">
+          <div class="composer-row">
+            <textarea id="question" placeholder="Ask a zoning question. Example: Are multifamily units allowed in Bountiful, and what approvals are referenced?"></textarea>
+          </div>
+          <div class="composer-actions">
+            <button id="ask">Ask</button>
+            <div id="status">Ready.</div>
+          </div>
+        </section>
+
+        <section class="results">
+          <div class="answer-card">
+            <div class="card-header">
+              <h2>Answer</h2>
+              <span id="answer-mode" class="pill">extractive</span>
+            </div>
+            <pre id="answer">Ask a question to generate an answer from stored evidence.</pre>
+          </div>
+
+          <div class="grid">
+            <section class="card">
+              <div class="card-header">
+                <h2>Evidence</h2>
+                <span id="evidence-count" class="pill">0</span>
+              </div>
+              <div id="evidence-list" class="evidence-list"></div>
+            </section>
+
+            <section class="card">
+              <div class="card-header">
+                <h2>Query Meta</h2>
+              </div>
+              <div id="meta" class="meta"></div>
+            </section>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>

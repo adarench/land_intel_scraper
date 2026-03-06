@@ -1,0 +1,294 @@
+jurisdiction,type,county_name,official_website_url,code_platform_family,planning_page_found,code_source_found,zoning_map_found,future_land_use_found,gis_found,districts_extracted,standards_extracted,permissions_extracted,approval_paths_extracted,district_count,standard_count,permission_count,approval_path_count,document_count,artifact_count
+Alpine,city,Utah,http://www.alpinecity.org,none,yes,no,yes,yes,no,no,no,no,no,0,0,0,0,13,13
+Alta,city,Salt Lake,https://www.townofalta.com,none,yes,no,no,no,yes,no,no,no,no,0,0,0,0,2,6
+Altamont,city,Duchesne,,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Alton,city,Kane,,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Amalga,city,Cache,http://www.amalgatown.com,none,no,no,no,no,no,no,no,no,no,0,0,0,0,2,2
+American Fork,city,Utah,https://www.americanfork.gov,none,no,no,no,no,no,no,no,no,no,0,0,0,0,2,2
+Annabella,city,Sevier,,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Antimony,city,Garfield,,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Apple Valley,city,Washington,,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Aurora,city,Sevier,http://www.auroracity.org,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,2
+Ballard,city,Uintah,https://ballardcity.org,none,no,no,no,no,no,no,no,no,no,0,0,0,0,2,2
+Bear River,city,Box Elder,,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Beaver,city,Beaver,https://beaverutah.net,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,2
+Beaver County,county,Beaver,https://beaver.utah.gov,amlegal,no,yes,no,no,no,no,no,no,no,0,0,0,0,4,4
+Bicknell,city,Wayne,,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Big Water,city,Kane,,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Blanding,city,San Juan,https://www.blanding-ut.gov,none,no,no,no,no,yes,no,no,no,no,0,0,0,0,4,4
+Bluff,city,San Juan,https://www.bluffutah.org,none,no,no,no,no,no,no,no,no,no,0,0,0,0,2,2
+Bluffdale,city,Salt Lake,https://www.bluffdale.com,none,no,no,no,no,no,no,no,no,no,0,0,0,0,2,2
+Boulder,city,Garfield,https://www.boulderutah.com,none,no,no,no,no,no,no,no,no,no,0,0,0,0,2,2
+Bountiful,city,Davis,https://www.bountifulutah.gov,custom_html,yes,yes,no,no,no,no,no,yes,yes,0,0,125,3,34,44
+Box Elder County,county,Box Elder,http://www.boxeldercounty.org,none,no,no,no,no,no,no,no,no,no,0,0,0,0,2,2
+Brian Head,city,Iron,http://brianheadtown.utah.gov,custom_html,yes,yes,no,no,no,no,no,no,no,0,0,0,0,11,11
+Brigham,city,Box Elder,,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Brighton,city,Salt Lake,https://www.brighton.utah.gov,none,no,no,no,no,no,no,no,no,no,0,0,0,0,2,2
+Cache County,county,Cache,https://www.cachecounty.org,civicplus_codification,yes,yes,no,no,yes,no,no,no,no,0,0,0,0,79,418
+Cannonville,city,Garfield,,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Carbon County,county,Carbon,https://www.carbon.utah.gov,none,yes,no,no,no,yes,no,no,no,no,0,0,0,0,3,3
+Castle Dale,city,Emery,https://www.visitcastledale.com,none,no,no,no,no,yes,no,no,no,no,0,0,0,0,2,2
+Castle Valley,city,Grand,http://www.castlevalleyutah.com,none,yes,no,yes,no,yes,no,no,no,no,0,0,0,0,4,4
+Cedar,city,Iron,,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Cedar Fort,city,Utah,http://www.townofcedarfort.com,none,yes,no,no,no,no,no,no,no,no,0,0,0,0,2,2
+Cedar Hills,city,Utah,http://www.cedarhills.org,custom_html,yes,yes,no,no,yes,no,no,no,no,0,0,0,0,32,32
+Centerfield,city,Sanpete,,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Centerville,city,Davis,https://www.centervilleutah.gov,custom_html,yes,yes,no,no,yes,no,no,yes,yes,0,0,310,19,98,98
+Central Valley,city,Sevier,,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Charleston,city,Wasatch,https://charlestontown.utah.gov,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,1
+Circleville,city,Piute,https://www.circlevilleutah.org,none,no,no,no,no,no,no,no,no,no,0,0,0,0,1,1
+Clarkston,city,Cache,,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Clawson,city,Emery,,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Clearfield,city,Davis,https://clearfield.city,amlegal,yes,yes,yes,no,no,no,no,yes,yes,0,0,4,1,6,6
+Cleveland,city,Emery,,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Clinton,city,Davis,https://www.clintoncity.net,none,no,no,no,no,yes,no,no,no,no,0,0,0,0,2,2
+Coalville,city,Summit,http://www.coalvillecity.org,none,no,no,no,no,no,no,no,no,no,0,0,0,0,1,1
+Copperton Metro Township,metro_township,Salt Lake,,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Coppertonship,city,Salt Lake,,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Corinne,city,Box Elder,https://www.corinnecity.com,custom_html,yes,yes,no,no,yes,no,no,no,no,0,0,0,0,5,5
+Cornish,city,Cache,,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Cottonwood Heights,city,Salt Lake,https://www.cottonwoodheights.utah.gov,none,no,no,no,no,no,no,no,no,no,0,0,0,0,1,1
+Daggett County,county,Daggett,https://www.daggettcounty.org,custom_html,yes,yes,no,no,yes,no,no,yes,no,0,0,1,0,4,4
+Daniel,city,Wasatch,http://danielutah.org,none,no,no,no,no,no,no,no,no,no,0,0,0,0,1,1
+Davis County,county,Davis,https://www.daviscountyutah.gov,civicplus_codification,yes,yes,no,no,no,no,no,no,no,0,0,0,0,41,41
+Delta,city,Millard,http://delta.utah.gov,none,yes,no,no,no,no,no,no,no,no,0,0,0,0,2,2
+Deweyville,city,Box Elder,https://www.townofdeweyville.org,custom_html,yes,yes,yes,no,no,no,no,no,no,0,0,0,0,8,8
+Draper,city,Salt Lake,https://www.draperutah.gov/,amlegal,yes,yes,no,no,yes,no,no,yes,no,0,0,4,0,7,7
+Duchesne,city,Duchesne,http://www.duchesnecity.com,custom_html,yes,yes,no,no,yes,no,no,yes,no,0,0,2,0,38,38
+Duchesne County,county,Duchesne,https://duchesne.utah.gov,amlegal,yes,yes,no,no,yes,no,no,no,no,0,0,0,0,4,4
+Dutch John,city,Daggett,https://dutchjohn.org,none,no,no,no,no,no,no,no,no,no,0,0,0,0,1,1
+Eagle Mountain,city,Utah,https://eaglemountain.gov/,amlegal,yes,yes,yes,yes,yes,yes,yes,yes,yes,10,5,195,48,199,199
+East Carbon,city,Carbon,,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Elk Ridge,city,Utah,https://www.elkridgecity.org,amlegal,no,yes,no,no,no,no,no,no,no,0,0,0,0,2,2
+Elmo,city,Emery,,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Elsinore,city,Sevier,,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Elwood,city,Box Elder,http://www.elwoodtown.com,custom_html,yes,yes,no,no,no,no,no,no,no,0,0,0,0,17,29
+Emery,city,Emery,,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Emery County,county,Emery,http://www.emerycounty.com,none,no,no,no,no,no,no,no,no,no,0,0,0,0,1,1
+Emigration Canyon Metro Township,metro_township,Salt Lake,,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Emigration Canyonship,city,Salt Lake,,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Enoch,city,Iron,,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Enterprise,city,Washington,https://www.enterpriseutah.org,none,no,no,no,no,no,no,no,no,no,0,0,0,0,1,1
+Ephraim,city,Sanpete,https://ephraimcity.org,none,yes,no,no,no,no,no,no,no,no,0,0,0,0,2,2
+Erda,city,Tooele,,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Escalante,city,Garfield,https://www.escalantecity-utah.com,none,no,no,no,no,no,no,no,no,no,0,0,0,0,1,1
+Eureka,city,Juab,https://www.eurekautah.org,none,yes,no,no,no,no,no,no,no,no,0,0,0,0,16,16
+Fairfield,city,Utah,,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Fairview,city,Sanpete,https://fairviewcity.com/cms,none,no,no,no,no,no,no,no,no,no,0,0,0,0,1,1
+Farmington,city,Davis,http://farmington.utah.gov,amlegal,yes,yes,no,no,yes,no,no,no,no,0,0,0,0,7,7
+Farr West,city,Weber,https://farrwestcity.net,none,no,no,no,no,no,no,no,no,no,0,0,0,0,1,1
+Fayette,city,Sanpete,,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Ferron,city,Emery,,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Fielding,city,Box Elder,,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Fillmore,city,Millard,http://www.fillmorecity.org,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Fountain Green,city,Sanpete,https://fountaingreencity.com,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Francis,city,Summit,,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Fruit Heights,city,Davis,https://www.fruitheightscity.com,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Garden,city,Rich,,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Garfield County,county,Garfield,https://www.garfield.utah.gov,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Garland,city,Box Elder,http://www.garlandutah.org,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Genola,city,Utah,http://genola.org,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Glendale,city,Kane,,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Glenwood,city,Sevier,,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Goshen,city,Utah,,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Grand County,county,Grand,https://www.grandcountyutah.net,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Grantsville,city,Tooele,https://www.grantsvilleut.gov,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Green River,city,Emery,https://www.greenriverutah.com,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Gunnison,city,Sanpete,http://www.gunnisoncity.org,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Hanksville,city,Wayne,https://www.hanksvilleutah.gov,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Harrisville,city,Weber,https://www.cityofharrisville.com,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Hatch,city,Garfield,,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Heber City,city,Wasatch,https://www.heberut.gov/,amlegal,yes,yes,no,no,yes,no,no,yes,no,0,0,1,0,5,5
+Helper,city,Carbon,https://www.helpercity.gov,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Henefer,city,Summit,http://www.heneferutah.org,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Henrieville,city,Garfield,,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Herriman,city,Salt Lake,https://www.herriman.gov/,amlegal,yes,yes,no,no,yes,no,no,no,no,0,0,0,0,10,10
+Hideout,city,Wasatch,https://www.hideoututah.gov,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Highland,city,Utah,https://www.highlandut.gov,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Hildale,city,Washington,http://hildalecity.com,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Hinckley,city,Millard,https://hinckleytown.org,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Holden,city,Millard,,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Holladay,city,Salt Lake,http://cityofholladay.com,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Honeyville,city,Box Elder,https://www.honeyvillecity.org,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Hooper,city,Weber,https://hoopercity.com,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Howell,city,Box Elder,,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Huntington,city,Emery,https://www.huntingtonut.com,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Huntsville,city,Weber,https://huntsvilletown.com,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Hurricane,city,Washington,http://www.cityofhurricane.com,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Hyde Park,city,Cache,http://hydepark.utahlinks.org,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Hyrum,city,Cache,https://hyrumcity.org,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Independence,city,Wasatch,https://www.independenceut.org,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Interlaken,city,Wasatch,,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Iron County,county,Iron,https://www.ironcounty.net,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Ivins,city,Washington,https://www.ivins.com,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Joseph,city,Sevier,,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Juab County,county,Juab,http://www.co.juab.ut.us,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Junction,city,Piute,"https://en.wikipedia.org/wiki/Junction,_Utah",none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Kamas,city,Summit,https://kamascityut.gov,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Kanab,city,Kane,https://kanab.utah.gov,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Kanarraville,city,Iron,,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Kane County,county,Kane,https://kane.utah.gov,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Kanosh,city,Millard,,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Kaysville,city,Davis,https://www.kaysville.gov,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Kearns Metro Township,metro_township,Salt Lake,,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Kearnsship,city,Salt Lake,,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Kingston,city,Piute,,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Koosharem,city,Sevier,,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+La Verkin,city,Washington,http://www.laverkin.org,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Lakepoint,city,Tooele,,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Laketown,city,Rich,https://laketownutah.com,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Layton,city,Davis,https://www.laytoncity.org,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Leamington,city,Millard,,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Leeds,city,Washington,http://www.leedstown.org,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Lehi,city,Utah,https://www.lehi-ut.gov/,amlegal,yes,yes,no,no,yes,no,no,no,no,0,0,0,0,10,10
+Levan,city,Juab,https://levantown.org,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Lewiston,city,Cache,http://www.lewiston-ut.org,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Lincoln,city,Tooele,,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Lindon,city,Utah,http://www.lindoncity.org,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Loa,city,Wayne,,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Logan,city,Cache,https://www.loganutah.org,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Lyman,city,Wayne,,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Lynndyl,city,Millard,http://lynndyl.utah.gov,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Magnaship,city,Salt Lake,,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Manila,city,Daggett,https://www.manilautah.com,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Manti,city,Sanpete,http://manticity.com,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Mantua,city,Box Elder,,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Mapleton,city,Utah,https://www.mapleton.org,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Marriott-Slaterville,city,Weber,https://www.marriott-slaterville.org,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Marysvale,city,Piute,https://www.marysvale.org,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Mayfield,city,Sanpete,http://www.mymayfield.org,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Meadow,city,Millard,,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Mendon,city,Cache,https://www.mendonutah.net,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Midvale,city,Salt Lake,https://www.midvalecity.org,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Midway,city,Wasatch,https://www.midwaycityut.org,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Milford,city,Beaver,https://www.milfordcityutah.com,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Millard County,county,Millard,https://www.millardcounty.org,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Millcreek,city,Salt Lake,https://millcreek.us,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Millville,city,Cache,,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Minersville,city,Beaver,,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Moab,city,Grand,https://moabcity.org,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Mona,city,Juab,,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Monroe,city,Sevier,https://www.littlegreenvalley.com,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Monticello,city,San Juan,https://www.monticelloutah.org,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Morgan,city,Morgan,https://morgancityut.org,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Morgan County,county,Morgan,https://www.morgancountyutah.gov,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Moroni,city,Sanpete,https://moronicity.org,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Mount Pleasant,city,Sanpete,http://mtpleasantcity.com,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Murray,city,Salt Lake,https://www.murray.utah.gov,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Myton,city,Duchesne,http://www.mytoncity.com,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Naples,city,Uintah,https://www.naplescityut.gov,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Nephi,city,Juab,https://www.nephi.utah.gov,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+New Harmony,city,Washington,,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Newton,city,Cache,https://newtonutah.org,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Nibley,city,Cache,https://www.nibleycity.com,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+North Logan,city,Cache,https://www.ci.north-logan.ut.us,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+North Ogden,city,Weber,https://www.northogdencity.com,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+North Salt Lake,city,Davis,https://www.nslcity.org,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Oak,city,Millard,,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Oakley,city,Summit,https://www.oakleycity.com,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Ogden,city,Weber,https://www.ogdencity.com,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Orangeville,city,Emery,https://orangevillecity.org,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Orderville,city,Kane,,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Orem,city,Utah,https://www.orem.org,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Panguitch,city,Garfield,https://panguitch.com,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Paradise,city,Cache,https://paradise.utah.gov,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Paragonah,city,Iron,,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Park,city,Summit,,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Parowan,city,Iron,,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Payson,city,Utah,https://www.paysonutah.org,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Perry,city,Box Elder,https://www.perrycityut.gov,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Piute County,county,Piute,http://www.piute.org,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Plain,city,Weber,,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Pleasant Grove,city,Utah,https://www.plgrove.org,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Pleasant View,city,Weber,https://www.pleasantviewcity.com,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Plymouth,city,Box Elder,,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Portage,city,Box Elder,,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Price,city,Carbon,https://www.pricecityutah.com,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Providence,city,Cache,http://providencecity.com,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Provo,city,Utah,https://www.provo.org,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Randolph,city,Rich,,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Redmond,city,Sevier,,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Rich County,county,Rich,https://www.richcountyut.org,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Richfield,city,Sevier,https://www.richfieldcity.com,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Richmond,city,Cache,https://richmondutah.org,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+River Heights,city,Cache,https://www.riverheights.org,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Riverdale,city,Weber,https://www.riverdalecity.com,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Riverton,city,Salt Lake,https://www.rivertonutah.gov/,amlegal,yes,yes,no,no,yes,no,no,no,no,0,0,0,0,10,10
+Rockville,city,Washington,https://rockvilleutah.org,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Rocky Ridge,city,Juab,,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Roosevelt,city,Duchesne,https://www.rooseveltcity.com,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Roy,city,Weber,https://www.royutah.org,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Rush Valley,city,Tooele,,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+SLC Convention Hotel,city,Salt Lake,,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Salem,city,Utah,http://www.salemcity.org,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Salina,city,Sevier,https://www.salinacity.org,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Salt Lake,city,Salt Lake,,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Salt Lake City,city,Salt Lake,https://www.slc.gov/,amlegal,yes,yes,no,no,yes,no,no,yes,yes,0,0,20,4,22,22
+Salt Lake County,county,Salt Lake,https://www.saltlakecounty.gov/,none,yes,no,no,no,yes,no,no,no,no,0,0,0,0,0,0
+San Juan County,county,San Juan,https://www.sanjuancounty.org,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Sandy,city,Salt Lake,https://www.sandy.utah.gov,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Sanpete County,county,Sanpete,https://sanpete.com,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Santa Clara,city,Washington,,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Santaquin,city,Utah,https://www.santaquin.org,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Saratoga Springs,city,Utah,https://www.saratogaspringsutah.gov/,amlegal,yes,yes,no,no,yes,no,no,no,no,0,0,0,0,1,4
+Scipio,city,Millard,,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Scofield,city,Carbon,,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Sevier County,county,Sevier,https://www.sevier.utah.gov,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Sigurd,city,Sevier,,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Smithfield,city,Cache,https://www.smithfieldcity.org,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Snowville,city,Box Elder,,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Snyderville Basin Tr,city,Summit,,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+South Jordan,city,Salt Lake,https://www.sjc.utah.gov/,amlegal,yes,yes,no,no,yes,no,no,no,no,0,0,0,0,5,5
+South Ogden,city,Weber,https://www.southogdencity.com,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+South Salt Lake,city,Salt Lake,https://sslc.gov,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+South Weber,city,Davis,http://southwebercity.com,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Spanish Fork,city,Utah,https://www.spanishfork.org,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Spring,city,Sanpete,,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Springdale,city,Washington,https://www.springdaletown.com,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Springville,city,Utah,https://www.springville.org,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+St. George,city,Washington,https://www.sgcity.org/,municode,yes,yes,no,no,yes,no,no,no,no,0,0,0,0,41,66
+Stansbury Park,city,Tooele,https://stansburypark.gov,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Sterling,city,Sanpete,https://www.sanpete.com/sterling.html,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Stockton,city,Tooele,https://www.stocktontown.org,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Summit County,county,Summit,https://www.summitcounty.org,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Sunset,city,Davis,http://www.sunset-ut.com,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Syracuse,city,Davis,https://syracuseut.gov,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Tabiona,city,Duchesne,,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Taylorsville,city,Salt Lake,https://www.taylorsvilleut.gov,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Tooele,city,Tooele,https://www.tooelecity.org,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Tooele County,county,Tooele,https://tooeleco.org,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Toquerville,city,Washington,https://www.toquerville.org,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Torrey,city,Wayne,,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Tremonton,city,Box Elder,http://tremontoncity.org,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Trenton,city,Cache,,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Tropic,city,Garfield,https://www.townoftropicut.gov,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Uintah,city,Weber,http://www.uintahcity.com,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Uintah County,county,Uintah,https://www.co.uintah.ut.us,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Utah County,county,Utah,https://www.utahcounty.gov/,none,yes,no,no,no,yes,no,no,no,no,0,0,0,0,0,0
+Utah Data Center SL Co.,city,Salt Lake,,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Vernal,city,Uintah,https://www.vernalcity.org,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Vernon,city,Tooele,,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Vineyard,city,Utah,https://www.vineyardutah.org,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Virgin,city,Washington,,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Wales,city,Sanpete,https://www.sanpete.com/other-communities.html,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Wallsburg,city,Wasatch,,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Wasatch County,county,Wasatch,https://www.wasatch.utah.gov,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Washington,city,Washington,https://www.washingtoncity.org,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Washington County,county,Washington,https://www.washco.utah.gov/,none,yes,no,no,no,yes,no,no,no,no,0,0,0,0,0,0
+Washington Terrace,city,Weber,https://wt.govoffice.com,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Wayne County,county,Wayne,https://www.waynecountyutah.org,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Weber County,county,Weber,http://www.webercountyutah.gov,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Wellington,city,Carbon,http://wellingtonutah.us,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Wellsville,city,Cache,https://www.wellsvillecity.com,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Wendover,city,Tooele,http://www.wendovercityutah.com,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+West Bountiful,city,Davis,http://www.wbcity.org,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+West Haven,city,Weber,https://www.westhavencity.com,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+West Jordan,city,Salt Lake,https://www.westjordan.utah.gov,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+West Point,city,Davis,https://www.westpointutah.gov,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+West Valley City,city,Salt Lake,https://www.wvc-ut.gov,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+White City Metro Township,metro_township,Salt Lake,https://www.whitecity-ut.org,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Whiteship,city,Salt Lake,,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Willard,city,Box Elder,,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Woodland Hills,city,Utah,https://www.woodlandhills-ut.gov,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Woodruff,city,Rich,,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0
+Woods Cross,city,Davis,https://www.woodscross.com,none,no,no,no,no,no,no,no,no,no,0,0,0,0,0,0

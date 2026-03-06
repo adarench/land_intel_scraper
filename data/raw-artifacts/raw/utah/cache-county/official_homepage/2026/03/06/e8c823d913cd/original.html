@@ -1,0 +1,841 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+  	<base href="https://www.cachecounty.gov/">
+  	<title>Official Site of Cache County, Utah - Home</title>
+  	<link rel="shortcut icon" type="image/x-icon" href="https://www.cachecounty.gov/favicon.ico">
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" type="text/css" href="https://www.cachecounty.gov/assets/template/fa5/css/all.css"/>	
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Cache County, Utah website">
+    <meta name="author" content="Cache County Information Technology">
+    <style>
+/* Header */
+#header {
+	margin-bottom: 0px;
+}
+#header .navbar-brand {
+	font-size: 18px;
+	line-height: 20px;
+	padding: 0px;
+	padding-right:5px;
+}
+#header .navbar-inverse {
+	/* background-image: url(/assets/template/images/global-navigation-bg.png);
+	background-color: #4C516D; /* #2487c2; /*#66023C;*/
+	background-image: linear-gradient(to right, #373b4f , #373b4f);
+	font-size: 15px;
+	color: #FFF;	
+	font-family: Tahoma, Geneva, sans-serif;
+  	z-index: 99999;
+}
+#header .navbar-inverse, #header .navbar-inverse .navbar-collapse, #header .navbar-inverse .navbar-form { border-color: transparent; }
+#header .navbar-inverse .navbar-brand, #header .navbar-inverse .navbar-nav > li > a  { color: #FFF; }
+#header .navbar-inverse .navbar-brand, #header .navbar-inverse .navbar-nav > li > a { text-shadow: none; }
+#header .navbar-inverse .navbar-nav > .active > a, #header .navbar-inverse .navbar-nav > .open > a {
+	background-repeat: repeat-x;
+	background-image: none;
+}
+#header .navbar-inverse .navbar-nav > .active > a, #header .navbar-inverse .navbar-nav > .active > a:focus, #header .navbar-inverse .navbar-nav > .active > a:hover,
+#header .navbar-inverse .navbar-nav > .open > a, #header .navbar-inverse .navbar-nav > .open > a:focus, #header .navbar-inverse .navbar-nav > .open > a:hover, 
+#header .navbar-inverse .navbar-nav > a:focus {
+	color: #FFF;
+	background-color: transparent;
+}
+#header .navbar-inverse .navbar-toggle {
+	border-color: #FFF;
+	background-color: #B5B5B6;
+}
+#header .navbar-inverse .navbar-toggle:focus, #header .navbar-inverse .navbar-toggle:hover { background-color: #B5B5B6; }
+#header .navbar-inverse .navbar-nav > .active > a, #header .navbar-inverse .navbar-nav > .open > a { box-shadow: none; }
+#slideshow {
+	margin-top:2px;
+	margin-left:-15px;
+	margin-bottom:0px;
+	margin-right:-15px;	
+}
+#slideshow img, nav.navbar-default{
+	border: 1px solid #373b4f;
+}
+.faqHeading {
+  background-color: #cccccc;
+  padding:10px;
+  font-weight:bold;
+}
+.divisionTitle {
+  padding-left:50px !important;
+}
+.pageTitle {
+	color:#373b4f;
+	font-family: "Candara";
+	font-weight:bold;
+	font-size:25px !important;
+	text-transform:capitalize;
+}
+ul li a.menuTitle {
+	font-family: "Candara";
+	font-size:17px !important;
+}
+/* Body */
+.blueBox {
+  background-color:#373b4f;
+  color:#fff;
+}
+#cachecounty { margin-top:59px;  } 
+/*
+#cachecounty h1, h2, h3, h4, h5, h6{font-family:Tahoma, Geneva, sans-serif;padding:5px;padding-left:-5px;margin-left:-5px;}
+#cachecounty h1{color:#2487c2;font-size:25px;font-weight:bold;margin-bottom:4px;}
+#cachecounty h2{color:#373B82;font-size:17px;text-shadow:1px 1px 1px #fff;font-weight:bold;}
+#cachecounty h3{font-size:15px;}
+#cachecounty h5{color:#1D1E49;font-size:13px;font-weight:normal;}
+#cachecounty h6{color:#8D8896;font-size:12px;text-transform:uppercase;font-weight:800;}
+*/
+body {
+    color: #333333;
+    background-color: #fff;
+}  
+.hitCount {
+  font-style:italic;
+  font-size:smaller;
+  position:absolute;
+  bottom:0;
+  right:10px;
+}
+.fb {
+  cursor:pointer;
+}
+div.desc{
+    background-image: linear-gradient(#373b4f , #373b4f);
+    bottom: 0;
+    color: #fff;
+    opacity: 1.0;
+	padding:2px;
+}
+.desc_content {
+	padding:5px;
+	margin-bottom:0px;
+	width:100%;
+}
+.fix{
+    width: 100%;
+    padding: 0px;
+}
+.blueBorder {
+  border:1px solid #373b4f;
+}
+.clear {
+  clear:both;
+}
+div.homebox {
+	max-height:250px;	
+}
+.homebox .img-responsive{
+	max-width: 100%;
+}
+#alertMessage {
+	margin-top:25px;
+	padding:5px;	
+	font-size:20px;
+}
+.upperThick {
+	color:#8D8896;
+	font-size:12px;
+	text-transform:uppercase;
+	font-weight:800;
+}
+#tileTitle {
+  height:60px;
+  line-height:60px;
+  font-size:25px;  
+}
+a.pad {
+  padding-left:15px !important;
+  padding-right:15px !important;
+}
+#navbarSupportedContent, #navbarSupportedContent a {
+    z-index:1000;
+}  
+.nav-tabs {
+  background-color:#373b4f;    
+}
+.nav-tabs .nav-item button, .nav-tabs .nav-item a {
+  font-weight:bold;
+}
+.nav-tabs .nav-item .active {
+  background-color:#373B4F;  
+}
+.card #eventTable {
+	background-color: white;
+  font-size:14px;
+  margin-bottom:0px;
+}
+.card img {
+    border:1px solid #dee2e6;
+	/*height:200px;*/
+  }  
+.card {
+    background-color:#373b4f;   
+    border:1px solid white;
+    color:#EFEFEF;
+    padding-left:0px !important;
+    padding-right:0px !important;
+    min-height:100%;
+}
+.card-body .card-text a {
+  color: #DFDFDF !important;
+}
+.calendar-card {
+  border-top:1px solid #f2f2f2;
+  margin-top:-2px;
+}
+
+@-moz-document url-prefix() {
+  .calendar-card {
+    border-top:7px solid #f2f2f2;
+    margin-top:-2px;
+  }
+}
+div.col-6.fb { 
+	height: 30px;
+	line-height: 30px;
+	background-color: #98D9E8;
+	font-size: 100%;
+}
+#fair div.mainContentLead { 
+	font-weight: normal;
+	color: #475376;
+}
+#fairBookSubNav div.col-6.fbSubSelected, .fbSelected { background-color: #C2E8F1 !important; }
+.fbSelected, .fbSubSelected { border: 1px solid #CC7A36 !important; }
+.fairBookHR {
+	display: block; height: 1px;
+    border: 0; border-top: 1px solid #999;
+    margin: 1em 0; padding: 0; 
+}
+#fairBookPageDisplay, #fairBookSubNav {
+	border-top: 1px solid #999;
+	padding-top: 10px;
+	padding-bottom: 10px;
+	min-height: 32px;
+}
+#fairBookPageDisplay { padding-top:15px; } 
+
+.accordion-header button { font-weight:bold; }
+.card-body .card-text {
+	padding-bottom:35px;
+}
+.card-body h4.card-title {
+	color:#EDEDED !important;
+}
+.card-body .btn {
+    bottom:15px;	
+	position:absolute;
+}
+  .card, .card-img-top {
+    border-radius:0 !important;
+  }
+  .tileTitleLink {
+    font-size:16px;
+    padding-left:10px;
+  }
+  a {
+    text-decoration: none;
+  }
+  .shadow{-moz-box-shadow:0px 0px 3px 1px #939598;-webkit-box-shadow:0px 0px 3px 1px #939598;box-shadow:0px 0px 3px 1px #939598;}
+  #navbar, .nav-tabs {
+    border-bottom:5px solid #CDCDCD;
+  }
+  .nav-tabs .nav-link.active {
+    border:none;
+  }
+  .highlight {
+    background-color: #fbeeac !important;
+    filter:sepia(50%);  
+  }
+  .craigLink {
+    color:yellow !important;
+    animation: blinker 3s linear infinite;
+    font-size:larger !important;
+  }
+  
+  @keyframes blinker {  
+    50% { opacity: 0.2; }
+  }
+
+  .nav-link {
+      white-space:nowrap;
+  }
+
+  .nav-link, #subNav a, .nav-link:active, .nav-link:visited, .nav-link:focus, .nav-tabs .nav-item .active {
+    color:#CDCDCD;
+  }
+  .nav-link:hover, #subNav a:hover {
+    color:#FEFEFE;
+  }
+  .search {
+    background: transparent;
+    position: relative;
+    width: 100%;
+  }
+  .search input {
+    width: 100%;
+    padding: 10px 30px 10px 10px;
+    display: block;	
+  }
+  .search button {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    display: inline-block;
+    font-size: 20px;
+    position: absolute;
+    top: 0;
+    right: 0;
+    padding: 10px 15px;
+    z-index: 2;
+  }
+  .search input:focus + button .search {
+    color: red;
+  }  
+  .deptInfo {
+    font-weight:bold;
+    font-size:larger;
+  }
+  .box {
+    height:40px;
+    background-color:#373b4f;  
+    font-size:15px;
+    line-height:40px;    
+    border:1px solid white;
+  }
+  .box a {
+    color:#CDCDCD;
+    text-decoration:none;
+    padding:5px;  
+    padding-left:15px;
+  }
+  .box a:hover {
+    color:#FEFEFE;
+  }  
+  #deptHome {
+    padding-top:20px;
+    font-size:18px;
+  }
+  #subNav .navbar-brand {
+    color:#CDCDCD;
+  }
+  #subNav a {
+    font-weight:bold;
+  }  
+  .menuDivider {
+    color:white;
+    width:100%;
+  }
+  .current, .card-text a {
+    color:#FFFF99 !important;   
+  }
+  
+  #managementFooter {
+    margin-bottom:35px;
+  }
+  table#managementFooter td, table#managementFooter th {
+    padding-left:5px;
+    padding-right:5px;
+  }
+  #homeBoxes {
+    padding-left:calc(var(--bs-gutter-x) * .5);
+    padding-right:calc(var(--bs-gutter-x) * .5);
+  }  
+  .tooltip > .tooltip-inner { background-color: #373b4f; }
+  .tooltip > .tooltip-arrow { border-color:#373b4f; color:#373b4f;  }
+  .tooltip { opacity: 1 !important; }
+  
+  .carousel  {
+    top:26px;
+    margin-bottom:26px;
+  }  
+  #visit-open, #visit, #facts, #booked {
+      margin-top: 15px;
+      padding-top: 10px;
+      padding-left: 10px;
+      padding-right: 10px;
+      padding-bottom: 10px;
+  }    
+  .gold-gradient {
+      background: #D4AF37;
+      background: -webkit-linear-gradient(#F3C253, #D4AF37);
+      background: -o-linear-gradient(#F3C253, #D4AF37);
+      background: -moz-linear-gradient(#F3C253, #D4AF37);
+      background: linear-gradient(#F3C253, #D4AF37);
+  }
+  .gold-gradient h2 {
+    font-weight:bold;
+    text-shadow:none !important;
+  }
+  #visit-open, #visit-closed, #facts  {
+      margin-top:15px;	
+      margin-bottom:10px;
+      padding-left:10px;
+      padding-right:10px;
+      padding-bottom:10px;
+  }
+  .visit-status {
+      color:#000;
+      font-size:15px;
+      font-weight:bold;
+  }
+  #visit-open #visit-text { color:#00FF00; }
+  #visit-closed #visit-text { color:#FF0000;	}
+  #visit-text {	
+      font-weight:bold;
+      padding-left:8px;
+      text-shadow:
+         3px 3px 0 #000,
+       -1px -1px 0 #000,  
+        1px -1px 0 #000,
+        -1px 1px 0 #000,
+         1px 1px 0 #000;
+  }
+  #facts h2 { border-bottom:1px solid #D4AF37; }
+.fancyDate, .stickyDate {
+  color: #FFF;
+  background-color: rgb(239, 146, 43) !important;
+  width:100%;
+  text-align:center;
+}
+
+.row-striped {
+    font-size: 1.1em;
+    margin-top: -1px;
+}
+
+.row-striped div {
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+}
+
+.row-striped:nth-of-type(even){
+  background-color: #f3f3f3;
+}
+
+.row-striped:nth-of-type(even) a {
+  color: #0264F7 !important;
+}
+
+.row-striped:nth-of-type(odd){
+  background-color: #ffffff;
+}
+
+
+/* Media Queries */
+/*
+	These are the breakpoints with respect to Bootstrap 5
+
+	$grid-breakpoints: (
+		xs: 0,
+		sm: 576px,
+		md: 768px,
+		lg: 992px,
+		xl: 1200px,
+		xxl: 1400px
+		);
+*/
+
+@media (min-width: 992px) and (max-width: 1200px){
+	#header .navbar-inverse {
+		font-size: 14px;
+	}
+}
+@media (min-width: 768px) and (max-width: 992px){	
+	#header .navbar-inverse {
+		font-size: 13px;
+	}
+	#header .form-control {
+		width:125px;
+	}
+  #visit {
+    margin-top:0px;
+  }
+}
+@media (max-width: 576px) {
+	#cachecounty h1 { font-size: 20px; }
+	#page { margin-top: 0px; }
+	#header .form-control {
+		width:85%;
+		margin-left:10px;
+		display:inline-block;
+	}
+	#searchBtn, #helpBtn {
+		margin-top:10px;
+	}
+	table tr td, table tr th  {
+		font-size:10px;
+	}	
+  .card-title {
+    font-size:16px;
+  }
+  .card-body {
+    font-size:12px;
+  }
+}
+
+@media (min-width: 992px) {
+    .nav-link {
+      font-size:14px;
+      padding-left:0.5rem;
+      padding-right:0.5rem;
+    }
+    .search {
+      width:300px;
+    }
+    #visit {
+      margin-top:0px;
+    }
+  }
+  
+  @media (min-width: 1200px) { 
+    .nav-link {
+      font-size:16px;
+      padding-left:1rem;
+      padding-right:1rem;
+    }
+    .box {
+      height:50px;
+      font-size:18px;
+      line-height:50px;    
+    }
+  }
+  
+  @media (min-width: 1400px) {
+    .box {
+      height:60px;
+      font-size:20px;
+      line-height:60px;    
+    }
+  }
+
+</style>
+</head>
+	<body>
+		<header id="header" data-aspect="Top Menu" data-editors="Information Technology" data-highlight="navbar">
+	<nav id="navbar" class="navbar navbar-expand-lg fixed-top nav-justified navbar-dark" style="background-image: linear-gradient(to right, #373b4f , #697399);">
+		<div class="container">
+    		<!--<a class="navbar-brand" href="https://www.cachecounty.gov"><img src="/assets/images/CacheCountyLogo1.png" class="img-responsive" style='height:50px' alt="Cache County Logo" /></a>-->
+    		<a class="navbar-brand" href="https://www.cachecounty.gov"><img src="/assets/images/cclogo-grey-sm.svg" class="img-responsive" alt="Cache County Logo" /></a>
+		  	<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation" style="background-color:#373b4f;">
+      			<span class="navbar-toggler-icon"></span>
+    		</button>
+    		<div class="collapse navbar-collapse" id="navbarSupportedContent">
+        		<a class="nav-link" href="https://www.cachecounty.gov/"><i class="fa fa-home d-inline"></i>&nbsp;Home</a>
+				<a class="nav-link" href="government.html"><i class="fa fa-address-book d-inline"></i>&nbsp;Government</a>
+				<!--<a class="nav-link" href="departments.html"><i class="fa fa-map d-inline"></i>&nbsp;Departments</a>-->
+				<a class="nav-link" href="news/"><i class="fa fa-newspaper d-inline"></i>&nbsp;News</a> <!-- ? &cate=`36` -->
+				<a class="nav-link" href="services.html"><i class="fa fa-cog d-inline"></i>&nbsp;Services</a>
+				<a class="nav-link" href="meetings.html"><i class="fa fa-calendar-day d-inline"></i>&nbsp;Meetings</a>
+				<a class="nav-link" href="countycouncil/"><i class="fa fa-users d-inline"></i>&nbsp;Council</a>
+				<a class="nav-link" href="clerk/county-code.html"><i class="fa fa-book d-inline"></i>&nbsp;Code</a>
+				<a class="nav-link" href="humanresources/emp-ops.html"><i class="fas fa-briefcase"></i>&nbsp;Jobs</a>
+				<div class="ms-auto search">
+				  <input class="me-1" type="search" id="searchBox" placeholder="Search" aria-label="Search" onkeyup="CheckForEnterSearch(event);">
+				  <button type="submit" id="searchSubmit" aria-labelledby="searchBox" onclick="LoadSearchResultsPage();"><i class="fa fa-search" title="Search icon"></i></button>
+				</div>
+			</div>
+		</div>
+	</nav>
+</header>
+		<section id="cachecounty" class="container" data-aspect="Main Content" data-editors="Information Technology" data-highlight="cachecounty">
+			<style>
+.slideshow-header {
+	width: 100%;
+	height: 300px;
+	background-image: url(assets/template/images/mobile/SwooplessBanner2-3.jpg);
+	background-position: center;
+	background-repeat: no-repeat;
+	background-size: fill;
+	margin-top: 10px;
+}
+
+@media only screen and (max-width: 768px;) {
+	.carousel-item {
+		height: 200px;
+	}
+}
+</style>
+<div class="carousel_row">
+  <div id="carousel" class="carousel slide" data-bs-ride="carousel" data-aspect="Carousel" data-editors="Information Technology" data-highlight="carousel">
+	<div class="carousel-inner">
+	  <div class="carousel-item active"><img src="assets/template/images/mobile/carousel/12.jpg" class="d-block w-100" alt="Slideshow Image 0"></div><div class="carousel-item "><img src="assets/template/images/mobile/carousel/1.jpg" class="d-block w-100" alt="Slideshow Image 1"></div><div class="carousel-item "><img src="assets/template/images/mobile/carousel/2.jpg" class="d-block w-100" alt="Slideshow Image 2"></div><div class="carousel-item "><img src="assets/template/images/mobile/carousel/6.jpg" class="d-block w-100" alt="Slideshow Image 3"></div><div class="carousel-item "><img src="assets/template/images/mobile/carousel/8.jpg" class="d-block w-100" alt="Slideshow Image 4"></div><div class="carousel-item "><img src="assets/template/images/mobile/carousel/5.jpg" class="d-block w-100" alt="Slideshow Image 5"></div><div class="carousel-item "><img src="assets/template/images/mobile/carousel/9.jpg" class="d-block w-100" alt="Slideshow Image 6"></div><div class="carousel-item "><img src="assets/template/images/mobile/carousel/4.jpg" class="d-block w-100" alt="Slideshow Image 7"></div><div class="carousel-item "><img src="assets/template/images/mobile/carousel/7.jpg" class="d-block w-100" alt="Slideshow Image 8"></div>
+  </div>
+</div>
+<div class="row">
+	<div class="col-lg-12">
+  		
+		<hr/>
+		
+  	</div>
+</div>
+		  	<div class="row" id="homeboxes" data-aspect="Homepage News Boxes" data-editors="Automatic by page ranking" data-highlight="homeboxes">
+		  	    <h1>Featured and Popular</h1>
+			  	<div class="col-xs-12 col-sm-12 col-md-6 col-lg-4 gx-0"><div class="card"><img src="assets/department/road/conditions.jpg" class="card-img-top" alt="Road conditions between Logan and Brigham City" height="284px" /><div class="card-body" data-count="507"><h4 class="card-title">Road Conditions Information</h4><p class="card-text"><a href="road/road-condition-information.html" class="stretched-link">Road conditions featuring UDOT cameras and other information regarding the commute between Logan and Brigham City</a></p><button class="btn btn-light">Go</button><p class="float-end hitCount">507 hits</p></div></div></div><div class="col-xs-12 col-sm-12 col-md-6 col-lg-4 gx-0"><div class="card"><img src="assets/department/gis/assets/parcel.png" class="card-img-top" alt="View Parcels and Zoning on an actively maintained GIS map." height="284px" /><div class="card-body" data-count="302"><h4 class="card-title">Parcel Viewer & Summary Tool</h4><p class="card-text"><a href="gis/property-/-parcel-viewer.html" class="stretched-link">View Parcels and Zoning on an actively maintained GIS map.</a></p><button class="btn btn-light">Go</button><p class="float-end hitCount">302 hits</p></div></div></div><div class="col-xs-12 col-sm-12 col-md-6 col-lg-4 gx-0"><div class="card"><!--*****Calendar Events*****-->
+		<div id="events" class="container">
+			<div id="eventsHeader">
+				<!--<h1 class="left">Calendar</h1>-->
+				<!--<div class="right mr-2 mt-2"><a href="calendar.html">View All</a></div>-->
+			</div>
+			<table class="table table-bordered table-striped" id="eventTable">
+			<thead class="d-none"><tr><th>Date</th><th>Event</th></tr></thead><tr><td width="70" style="text-align: center;">Mar 10</td><td><a href="calendar.html?eventID=8745&amp;m=03&amp;d=10&amp;y=2026">Cache County Council Meeting</a></td></tr><tr><td width="70" style="text-align: center;">Mar 24</td><td><a href="calendar.html?eventID=8739&amp;m=03&amp;d=24&amp;y=2026">Cache County Council Meeting</a></td></tr><tr><td width="70" style="text-align: center;">Apr 2</td><td><a href="calendar.html?eventID=8703&amp;m=04&amp;d=02&amp;y=2026">Planning Commission Meeting</a></td></tr><tr><td width="70" style="text-align: center;">Apr 6</td><td><a href="calendar.html?eventID=8722&amp;m=04&amp;d=06&amp;y=2026">Cache Open Space Advisory Committee (COSAC) Meeting</a></td></tr><tr><td width="70" style="text-align: center;">Apr 8</td><td><a href="calendar.html?eventID=8715&amp;m=04&amp;d=08&amp;y=2026">Cache County Library Meeting</a></td></tr><tr><td width="70" style="text-align: center;">May 7</td><td><a href="calendar.html?eventID=8712&amp;m=05&amp;d=07&amp;y=2026">Planning Commission Meeting</a></td></tr><tr><td width="70" style="text-align: center;">May 25</td><td><a href="calendar.html?eventID=12265&amp;m=05&amp;d=25&amp;y=2026">Memorial Day</a></td></tr><tr><td width="70" style="text-align: center;">Jun 4</td><td><a href="calendar.html?eventID=8705&amp;m=06&amp;d=04&amp;y=2026">Planning Commission Meeting</a></td></tr><tr><td width="70" style="text-align: center;">Jun 15</td><td><a href="calendar.html?eventID=12336&amp;m=06&amp;d=15&amp;y=2026">Juneteenth National Freedom Day (Observed)</a></td></tr></table></div><!----><div class="card-body calendar-card" data-count="pinned"><h4 class="card-title"><i class="fa fa-thumbtack float-end"></i>Calendar</h4><p class="card-text"><a href="https://www.cachecounty.gov/news/?filter=PR" class="btn btn-light" style="color:#000 !important;">Press Releases</a><a href="https://www.cachecounty.gov/news/?filter=PN" class="btn btn-light" style="left:160px; color:#000 !important;">Public Notices</a><a href="https://www.cachecounty.gov/news/?filter=NL" class="btn btn-light" style="left:300px; color:#000 !important;">Newsletters</a></p></div></div></div><div class="col-xs-12 col-sm-12 col-md-6 col-lg-4 gx-0"><div class="card"><img src="assets/department/sheriff/images/sheriffs/incidents.jpg" class="card-img-top" alt="The blotter for Cache County Sheriff's Office dispatch." height="284px" /><div class="card-body" data-count="185"><h4 class="card-title">Incidents Blotter</h4><p class="card-text"><a href="sheriffs-office/general-information/blotter.html?tab=blotter-tab" class="stretched-link">The blotter for Cache County Sheriff's Office dispatch. </a></p><button class="btn btn-light">Go</button><p class="float-end hitCount">185 hits</p></div></div></div><div class="col-xs-12 col-sm-12 col-md-6 col-lg-4 gx-0"><div class="card"><img src="assets/department/trails/assets/images/trails-card-image.png" class="card-img-top" alt="The Trails Cache is a good place to start when planning your next hike. View trail maps, volunteer, and see what is going on in your community." height="284px" /><div class="card-body" data-count="143"><h4 class="card-title">Trails Cache</h4><p class="card-text"><a href="trails/" class="stretched-link">The Trails Cache is a good place to start when planning your next hike. View trail maps, volunteer, and see what is going on in your community.</a></p><button class="btn btn-light">Go</button><p class="float-end hitCount">143 hits</p></div></div></div><div class="col-xs-12 col-sm-12 col-md-6 col-lg-4 gx-0"><div class="card"><img src="assets/department/sheriff/images/truck.png" class="card-img-top" alt=" Sheriff's Office is community protection, crime prevention" height="284px" /><div class="card-body" data-count="126"><h4 class="card-title">Sheriff's Office</h4><p class="card-text"><a href="sheriffs-office/" class="stretched-link">The mission of the Cache County Sheriff's Office is community protection, crime prevention, deputy safety, and a well-trained professional staff working cooperatively with the citizens we serve.</a></p><button class="btn btn-light">Go</button><p class="float-end hitCount">126 hits</p></div></div></div><div class="col-xs-12 col-sm-12 col-md-6 col-lg-4 gx-0"><div class="card"><img src="assets/images/services.jpg" class="card-img-top" alt="Services offered by Cache County" height="284px" /><div class="card-body" data-count="62"><h4 class="card-title">Services</h4><p class="card-text"><a href="services.html" class="stretched-link">Services offered by Cache County</a></p><button class="btn btn-light">Go</button><p class="float-end hitCount">62 hits</p></div></div></div><div class="col-xs-12 col-sm-12 col-md-6 col-lg-4 gx-0"><div class="card"><img src="assets/department/sheriff/images/about/info.jpg" class="card-img-top" alt="Sheriff's Office General Information" height="284px" /><div class="card-body" data-count="62"><h4 class="card-title">General Information</h4><p class="card-text"><a href="sheriffs-office/general-information/?tab=general-information-tab" class="stretched-link">Find answers to your most pertinent questions regarding the Cache County Sheriff's Office</a></p><button class="btn btn-light">Go</button><p class="float-end hitCount">62 hits</p></div></div></div><div class="col-xs-12 col-sm-12 col-md-6 col-lg-4 gx-0"><div class="card"><img src="assets/department/motorvehicle/car.jpg" class="card-img-top" alt="Register a vehicle" height="284px" /><div class="card-body" data-count="59"><h4 class="card-title">Division of Motor Vehicle</h4><p class="card-text"><a href="motorvehicle/" class="stretched-link">Register a vehicle</a></p><button class="btn btn-light">Go</button><p class="float-end hitCount">59 hits</p></div></div></div><div class="col-xs-12 col-sm-12 col-md-6 col-lg-4 gx-0"><div class="card"><img src="assets/department/recorder/recording.jpg" class="card-img-top" alt="Documents pertaining to real estate such as deeds, mortgages, liens, maps, plats, etc are recorded and indexed for public access." height="284px" /><div class="card-body" data-count="58"><h4 class="card-title">Recorder's Office</h4><p class="card-text"><a href="recorder/" class="stretched-link">Documents pertaining to real estate such as deeds, mortgages, liens, maps, plats, etc are recorded and indexed for public access.</a></p><button class="btn btn-light">Go</button><p class="float-end hitCount">58 hits</p></div></div></div><div class="col-xs-12 col-sm-12 col-md-6 col-lg-4 gx-0"><div class="card"><div class="card-body" data-count="53"><h4 class="card-title">Bids and Proposals</h4><p class="card-text"><a href="public-works/bids-and-proposals/" class="stretched-link">Cache County Public Works Bids and Proposals</a></p><button class="btn btn-light">Go</button><p class="float-end hitCount">53 hits</p></div></div></div><div class="col-xs-12 col-sm-12 col-md-6 col-lg-4 gx-0"><div class="card"><img src="assets/department/treasurer/images/newhouse.jpg" class="card-img-top" alt="Due November 30" height="284px" /><div class="card-body" data-count="46"><h4 class="card-title">Paying Property Taxes</h4><p class="card-text"><a href="treasurer/pay-property-taxes.html" class="stretched-link">Due November 30</a></p><button class="btn btn-light">Go</button><p class="float-end hitCount">46 hits</p></div></div></div>
+			</div>
+		</section>
+		<br>
+		<footer class="container" data-aspect="Footer" id="footer" data-editors="Information Technology" data-highlight="footer">
+  <hr/>
+  <div class="row align-items-center ">
+	<div id="logo" class="col-xs-12 col-sm-6 col-md-6 col-lg-3 text-center">
+	  <a href="https://www.cachecounty.gov/">
+		<img src="assets/images/CacheCountyLogo.png" class="img-fluid" id="bottomLogo" alt="Bigger Cache County Logo">
+	  </a>
+	  <hr class="d-block d-sm-none" />
+	</div>
+	<div id="address" class="col col-md-6 col-lg-3">
+	  <b>179 N Main & 199 N Main</b>
+	  <br/>
+	  Logan, UT 84321
+	  <br/>
+	</div>
+	<div id="feedback" class="col col-md-6 col-lg-2">
+  	  <p><a href="auditor/fraud.html?url=1" target="_blank"><span class="fa fa-bullhorn"></span> Report Fraud</a></p>
+	  <p class="pt-0"><a href="report.html?url=1"><span class="fa fa-envelope"></span> Help improve this site</a></p>
+	  <p class="pt-0"><a href="privacy.html"><span class="fa fa-user-lock"></span> Privacy Policy</a></p>
+	  © 2026 Cache County
+	</div>
+	<div class="col-sm-12 col-md-6 col-lg-4">
+		<hr class="d-block d-md-none" />
+		<div class="row align-items-center">
+			<div class="col-4">
+        		<a href="https://core.cachecounty.gov/" target="blank">
+        			<img src="https://core.cachecounty.gov/images/Logo.svg" class="img-fluid" title="CORE: Cache Online Records Express" alt="CORE logo">
+        	 	</a>
+			</div>
+			<div class="col-4">
+			    <a href="outreach.html" target="blank">
+			    	<img src="assets/template/images/social4_2.jpg" width=100 height=100 alt="County Outreach" class="img-fluid" loading="lazy">
+			    </a>
+		    </div>
+		    <div class="col-4">
+			    <a href="https://www.cachecounty.gov/executive/textmygov.html" target="blank">
+			    	<img src="assets/template/images/textmygov.png" height=100 alt="TextMyGov" class="img-fluid" loading="lazy">
+			    </a>
+		    </div>
+		</div>	
+	</div>	
+  </div>
+  <!--<div class="row visible-xs">
+  	<hr/>
+	<div id="feedback" class="col-xs-4">
+	  <!--<a href="contact-us.html">Feedback</a>-->
+	  <!--<a href="report.html?url=https://www.cachecounty.gov/">Report Page</a>
+	  <br/>
+	  Help us improve our site
+	</div>
+	<div class="col-xs-2">
+		<a href="http://www.twitter.com/cachecounty" target="blank">
+			<img src="assets/template/images/Twitter_Logo_White_On_Blue.png" class="img-responsive" title="Follow us on Twitter" style="border-radius:5px;">
+		</a>	
+	</div>
+	<div class="col-xs-2">
+		<a href="http://www.facebook.com/cachecounty" target="blank">
+			<img src="assets/template/images/FB-f-Logo__blue_144.png" class="img-responsive" title="Follow us on Facebook">
+		</a>
+	</div>
+	<div id="copyright" class="col-xs-4">
+	  <a class="e65-3 x-image" href="executive/textmygov.html" style="outline: currentcolor none medium;">
+		<img src="assets/template/images/textmygov.png" alt="TextMyGov logo" class="img-responsive" loading="lazy">
+	  </a>
+	</div>
+  </div>-->
+  <hr/>
+<!-- Google Analytics was here. Had to move 7/2/20 for Randy to verify certs apparently -->
+<!--<script type="text/javascript">
+  //var _gaq = _gaq || [];
+  //_gaq.push(['_setAccount', 'UA-7291726-5']);
+  //_gaq.push(['_trackPageview']);
+
+  //(function() {
+    //var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+    //ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+    //var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+  //})();
+</script>-->
+  <!-- Bootstrap core JavaScript-->
+  <!-- jQuery -->
+  <!-- 1.9.1 keeps Bootstrap from whining in the JavaScript console -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.9.1/jquery.min.js"></script>
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+	<script type="text/javascript">
+/**
+ * Prepare the management section of the page
+ */
+function PrepareManagement(){
+    $("[data-aspect!=''][data-aspect]").each(function(){
+        html = '<tr><td><a href="javascript:void(0);" onclick="HighlightSection(\'' + $(this).data('highlight')  + '\')">' + $(this).data('aspect') + '</a></td>';
+        html+= '<td>' + $(this).data('editors') + '</td></tr>';
+
+        // Append the row
+        $('#managementFooter').append(html);            
+	});
+}
+
+/**
+ * Highlight a section of the page 
+ * @param {string} id 
+ */
+function HighlightSection(id){
+    ClearHighlight();
+
+    // Highlight this section
+    $('#' + id).addClass('highlight');
+}
+
+function ClearHighlight(){
+    // Remove any other highlighting
+    $('*').removeClass('highlight');
+}
+
+$(document).ready(function() {    
+    if(typeof OnPageLoad === 'function'){
+        OnPageLoad();
+    }
+
+    if($('#mobileDepts').length > 0){
+        var tooltipTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="tooltip"]'))
+        var tooltipList = tooltipTriggerList.map(function (tooltipTriggerEl) {
+            return new bootstrap.Tooltip(tooltipTriggerEl)
+        });
+    }
+});    
+</script>
+	<script type="text/javascript">
+function Search(){
+    var terms = $('#searchTerms').val();
+
+    if(terms != '')
+    {
+        $.ajax({
+            type: "GET",
+            //url: "https://www.cachecounty.gov/assets/components/AJAX/CountySearch/search.php",
+            url: "/ajax/search.html",
+            data: 'terms=' + terms,
+            cache: false		
+        }).done(function(html){
+            // Slyly slip in the new content like a boss
+            $('#results').html(html);
+        }).fail(function(){
+            $('#calendarContent').html("Oopsies. Something is broken. My bad. :'(");
+        });
+    }    
+}
+
+function CheckForEnterSearch(e){
+    if(e.keyCode === 13)
+    {
+        LoadSearchResultsPage();
+        return false;
+    }
+}
+function CheckForEnterOnPageSearch(e){
+    if(e.keyCode === 13)
+    {
+        Search();
+    }
+}
+
+function LoadSearchResultsPage(){
+    var terms = $('#searchBox').val();
+    if(terms != '')
+    {
+        window.location.href = 'https://www.cachecounty.gov/search-results.html?terms=' + terms;
+    }
+}
+
+function ToggleHelp(){
+    // searchHelp
+    if($('#searchHelp').is(':visible')){
+        $('#searchHelp').hide();
+    }
+    else {
+        $('#searchHelp').show();
+    }
+}
+
+$(document).ready(function() {
+    let searchParams = new URLSearchParams(window.location.search);
+    if(searchParams.has('terms'))
+    {
+        let param = searchParams.get('terms');
+        if(param != '')
+        {
+            $('#searchTerms').val(param);
+            Search();
+        }
+    }    
+    
+    if (typeof ReadyUp === 'function') {
+        ReadyUp();
+    }
+});
+</script>
+</footer>
+
+
+
+		<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.9.1/jquery.min.js"></script>
+		<script type="text/javascript">
+/**
+ * Prepare the management section of the page
+ */
+function PrepareManagement(){
+    $("[data-aspect!=''][data-aspect]").each(function(){
+        html = '<tr><td><a href="javascript:void(0);" onclick="HighlightSection(\'' + $(this).data('highlight')  + '\')">' + $(this).data('aspect') + '</a></td>';
+        html+= '<td>' + $(this).data('editors') + '</td></tr>';
+
+        // Append the row
+        $('#managementFooter').append(html);            
+	});
+}
+
+/**
+ * Highlight a section of the page 
+ * @param {string} id 
+ */
+function HighlightSection(id){
+    ClearHighlight();
+
+    // Highlight this section
+    $('#' + id).addClass('highlight');
+}
+
+function ClearHighlight(){
+    // Remove any other highlighting
+    $('*').removeClass('highlight');
+}
+
+$(document).ready(function() {    
+    if(typeof OnPageLoad === 'function'){
+        OnPageLoad();
+    }
+
+    if($('#mobileDepts').length > 0){
+        var tooltipTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="tooltip"]'))
+        var tooltipList = tooltipTriggerList.map(function (tooltipTriggerEl) {
+            return new bootstrap.Tooltip(tooltipTriggerEl)
+        });
+    }
+});    
+</script>
+		<section class="container">
+			
+		</section>
+	</body>
+</html>

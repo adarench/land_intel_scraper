@@ -1,0 +1,45 @@
+{
+  "title": "Davis : County Code",
+  "document_type": "municipal_code_html",
+  "metadata": {
+    "format": "html"
+  },
+  "sections": [
+    {
+      "heading": "Davis : County Code",
+      "heading_level": 3,
+      "body_text": "Text Search",
+      "section_path": "html/0",
+      "section_number": null,
+      "page_start": null,
+      "page_end": null
+    },
+    {
+      "heading": "Document Creator: {{ BookDTO.SelectedOrdinance.ProposalName }}",
+      "heading_level": 3,
+      "body_text": "{{node.Name}}\nEXHIBIT {{alphabet[$index].toUpperCase()}}\nExhibit: {{ exhibit.FileName }}\n{{latestRevisionText}}",
+      "section_path": "html/1",
+      "section_number": null,
+      "page_start": null,
+      "page_end": null
+    },
+    {
+      "heading": "Representatives",
+      "heading_level": 3,
+      "body_text": "* This proposal has passed or has been sent for approval. Saving these settings will not affect any other current or future proposals.",
+      "section_path": "html/2",
+      "section_number": null,
+      "page_start": null,
+      "page_end": null
+    },
+    {
+      "heading": "Votes",
+      "heading_level": 3,
+      "body_text": "Member Vote\n{{member.memberName}} Missing Missing Yay Nay Absent Abstain",
+      "section_path": "html/3",
+      "section_number": null,
+      "page_start": null,
+      "page_end": null
+    }
+  ]
+}

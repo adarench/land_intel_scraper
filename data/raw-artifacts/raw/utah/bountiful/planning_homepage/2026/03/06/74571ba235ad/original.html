@@ -1,0 +1,347 @@
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+
+<head>
+	<title>
+		
+	
+ Bountiful City Planning  
+
+
+	</title>
+
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+	
+	
+		<meta name="keywords" content="Applications" /><meta name="description" content="Applications" />
+
+	
+	<base href="https://www.bountifulutah.gov/" />
+	<link type="text/css" rel="stylesheet" href="/File/Content/style/site.css" />
+	<link type="text/css" rel="stylesheet" href="/File/Content/style/nav.css" />
+	<link type="text/css" rel="stylesheet" href="/File/Content/style/responsive.css" />
+	<link type="text/css" rel="Stylesheet" href="https://ajax.googleapis.com/ajax/libs/jqueryui/1.10.3/themes/start/jquery-ui.css" />
+	<link href='https://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,700italic,800italic,700,300,600,800,400' rel='stylesheet' type='text/css'>
+	
+	
+	
+
+
+	<!--[if lt IE 8]>
+		<style type="text/css">
+			.dp20,.dp25,.dp33,.dp50,.dp66,.dp75{ margin-left:-0.05em; }
+			.cleared, .form_row, ul.menu a { zoom: 1; }
+		</style>
+		<![endif]-->
+	<script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js"></script>
+	<script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/swfobject/2.2/swfobject.js"></script>
+	<script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jqueryui/1.10.3/jquery-ui.min.js"></script>
+	<script type="text/javascript" src="/File/embedded/TitaniumCore/Assets/Scripts/json.js"></script>
+	<script type="text/javascript">
+		function TitaniumLocalize(resourceTypeName, resourceLookupName) {
+			var returnVal = resourceLookupName;
+
+			var data = {};
+
+			data.resourceTypeName = resourceTypeName;
+			data.resourceLookupName = resourceLookupName;
+
+			$.ajax({
+				type: "GET",
+				data: data,
+				async: false,
+				url: "/Localization/GetLocalizedResourceString",
+					success: function (localizedString) {
+						returnVal = localizedString;
+					},
+					error: function () {
+						alert("Unable to get translation for type: " + resourceTypeName + ", name: " + resourceLookupName);
+					}
+				});
+
+				return returnVal;
+			}
+	</script>
+
+	
+	
+
+	
+	
+	
+</head>
+<body>
+	
+	<div class="AccountStatus">
+		
+	</div>
+	<div id="bgImage">
+		<div id="container">
+			<div id="header">
+					<a id="logo" href="/">
+                        <img alt="Bountiful City" src="/file/content/image/logo.png" />
+                    </a>
+                <div id="phone"><a href="/Government-Contacts">
+                    <img src="File/Content/image/phone.png" /></a></div>
+                <div id="search">
+                    <form action="/Search" method="get">
+                        <input type="text" name="keyword" id="searchBox" placeholder="Search"/><input id="searchButton" value="go" type="button" />
+                    </form>
+                </div>
+            </div>
+			<!-- END #header -->
+			<div id="nav" class="cleared">
+				<ul class="menu">
+  <li class="page-1 first"><a href="/">Home</a></li>
+  <li class="page-6"><a href="/Government">Government<span class="child-marker"></span></a><ul>
+      <li class="page-12 first"><a href="/Mayor-City-Council">Mayor / City Council</a></li>
+      <li class="page-55"><a href="/Orders-and-Codes">Executive &amp; Legal</a></li>
+      <li class="page-11"><a href="/Government-Contacts">Bountiful City Phone Directory</a></li>
+      <li class="page-13"><a href="/Agenda-Minutes">Agendas, Minutes, Ordinances &amp; Public Notices</a></li>
+      <li class="page-14"><a href="/Bountiful-City-History">Bountiful City History</a></li>
+      <li class="page-17"><a href="/Organization-Chart">Organization Chart</a></li>
+      <li class="page-18"><a href="/Financial-Reports">Financial Reports</a></li>
+      <li class="page-19"><a href="/Election-Information">Election Information</a></li>
+      <li class="page-20"><a href="/Board-and-Commissions">City Board and Commissions</a></li>
+      <li class="page-262"><a href="/BCYC-Home">Bountiful City Youth Council<span class="child-marker"></span></a><ul>
+          <li class="page-264 first"><a href="/BCYC-Photos">BCYC Photos</a></li>
+          <li class="page-265 last"><a href="/BCYC-Contact-Us">BCYC Contact Us</a></li>
+        </ul>
+      </li>
+      <li class="page-332"><a href="/bountifulutah.gov/policies">Policies</a></li>
+      <li class="page-341 last"><a href="/bountifulridgegolf.com" target="_blank">Bountiful Ridge Golf Club</a></li>
+    </ul>
+  </li>
+  <li class="page-7"><a href="/Departments">Departments<span class="child-marker"></span></a><ul>
+      <li class="page-21 first"><a href="/Administrative-Services">Administrative Services</a></li>
+      <li class="page-338"><a href="https://bountifulridgegolf.com/" target="_blank">Bountiful Ridge Golf Club</a></li>
+      <li class="page-266"><a href="/Building">Building</a></li>
+      <li class="page-22"><a href="/Bountiful-City-Cemetery">Cemetery</a></li>
+      <li class="page-39"><a href="/Engineering">Engineering</a></li>
+      <li class="page-86"><a href="/Human-Resources">Human Resources</a></li>
+      <li class="page-42"><a href="/Landfill">Landfill</a></li>
+      <li class="page-43"><a href="/Parks">Parks <span class="child-marker"></span></a><ul>
+          <li class="page-250 first"><a href="/trails">Trails</a></li>
+        </ul>
+      </li>
+      <li class="page-249"><a href="/bountiful-city-planning">Planning<span class="child-marker"></span></a><ul>
+          <li class="page-51 first"><a href="/planning-and-zoning">Land Use Code</a></li>
+          <li class="page-248 selected"><a href="/planning-applications">Applications</a></li>
+          <li class="page-296"><a href="/Moderate-Income-Housing">Moderate Income Housing Plan</a></li>
+          <li class="page-297"><a href="/Code-Enforcement---How-to-File-a-Complaint">Code Enforcement</a></li>
+          <li class="page-298"><a href="/Business-Licensing">Business Licensing</a></li>
+          <li class="page-301"><a href="/Bountiful-City-Planning---ADU-Information">Accessory Dwelling Units</a></li>
+          <li class="page-306 last"><a href="/Landscaping-Information">Landscaping Information</a></li>
+        </ul>
+      </li>
+      <li class="page-336"><a href="/pd">Police Department </a></li>
+      <li class="page-56"><a href="/power">Power</a></li>
+      <li class="page-257"><a href="https://www.sdmetrofire.org/" target="_blank">South Davis Metro Fire Agency</a></li>
+      <li class="page-58"><a href="/Storm-Water">Storm Water</a></li>
+      <li class="page-57"><a href="/Sanitation">Streets, Sanitation &amp; Recycling</a></li>
+      <li class="page-171"><a href="/Utilities1">Utilities</a></li>
+      <li class="page-60"><a href="/Water-Department">Water</a></li>
+      <li class="page-339"><a href="https://bountifulridgegolf.com/" target="_blank">Bountiful Ridge Golf Club</a></li>
+      <li class="page-340 last"><a href="https://bountifulridgegolf.com/" target="_blank">Bountiful Ridge Golf Club</a></li>
+    </ul>
+  </li>
+  <li class="page-8"><a href="/Community">Community<span class="child-marker"></span></a><ul>
+      <li class="page-260 first"><a href="/Bountiful-Community-Service-Council">Bountiful Community Service Council</a></li>
+      <li class="page-291"><a href="/Day-of-Service">Day of Service</a></li>
+      <li class="page-61"><a href="/Deer-Plan">Deer/Raccoon Info</a></li>
+      <li class="page-62"><a href="/Emergency-Preparedness">Emergency Preparedness</a></li>
+      <li class="page-33"><a href="/Events-Calendar">Events Calendar</a></li>
+      <li class="page-272"><a href="/Farmers-Market">Farmers Market</a></li>
+      <li class="page-35"><a href="/Newsletter">Newsletter</a></li>
+      <li class="page-285"><a href="/Public-Art-Program">Public Art Program<span class="child-marker"></span></a><ul>
+          <li class="page-305 first"><a href="/Downtown-Sculptures">Downtown Sculptures</a></li>
+          <li class="page-307 last"><a href="/Bountiful-Bees-on-Main">Bountiful Bees on Main</a></li>
+        </ul>
+      </li>
+      <li class="page-63"><a href="/Related-Links">Related Links</a></li>
+      <li class="page-16"><a href="/scout-and-service-projects">Scout/Tour &amp; Volunteer Information</a></li>
+      <li class="page-68"><a href="/Bountiful-City-Style-Guide">Style Guide</a></li>
+      <li class="page-284"><a href="/Water-Conservation">Water Conservation</a></li>
+      <li class="page-318 last"><a href="/RAPtaxgrantinformation">RAP Tax Grant Information</a></li>
+    </ul>
+  </li>
+  <li class="page-9"><a href="/Doing-Business">Business<span class="child-marker"></span></a><ul>
+      <li class="page-50 first"><a href="/Applications-Forms">Applications</a></li>
+      <li class="page-231"><a href="https://www.bountifulutah.gov/Business-Licensing">On-line Business Licensing</a></li>
+      <li class="page-157 last"><a href="/Development">Development</a></li>
+    </ul>
+  </li>
+  <li class="page-234 last"><a href="/I-want-to-">I want to:<span class="child-marker"></span></a><ul>
+      <li class="page-295 first"><a href="https://www.bountifulutah.gov/Government-Contacts">Call the City</a></li>
+      <li class="page-236"><a href="https://www.bountifulutah.gov/Events-Calendar">Find visitor information</a></li>
+      <li class="page-328"><a href="https://www.bountifulutah.gov/Human-Resources" target="_blank">Apply for Employment</a></li>
+      <li class="page-237"><a href="https://www.bountifulutah.gov/Business-Licensing">Get a business license</a></li>
+      <li class="page-238"><a href="https://www.bountifulutah.gov/Applications-Forms">Get a permit</a></li>
+      <li class="page-239"><a href="https://www.bountifulutah.gov/Redevelopment">Learn about Redevelopment</a></li>
+      <li class="page-240"><a href="https://www.bountifulutah.gov/eServices-">Pay utility bills</a></li>
+      <li class="page-242"><a href="https://www.bountifulutah.gov/Deer-Plan">Deer in Bountiful</a></li>
+      <li class="page-313 last"><a href="https://mybountifulfiber.com/" target="_blank">Learn about Bountiful Fiber</a></li>
+    </ul>
+  </li>
+</ul>
+				<div id="mobileMenu">&#xe236;</div>
+			</div>
+			<div id="main" class="cleared">
+				
+	
+	<div id="mainImage">
+		
+<div id="module961" class="paragraphContainer module blue bar">
+<h1><a href="../../bountiful-city-planning" target="download">Bountiful City Planning&nbsp;</a></h1>
+</div>
+<div id="module1118" class="paragraphContainer module ">
+<p style="text-align: center;"><span style="color: #008000;"><strong><span style="font-size: 18pt;">LAND USE&nbsp;APPLICATION PROCESS</span></strong></span></p>
+<p style="text-align: center;"><strong><span style="font-size: 14pt;">The links to the applications listed below go to an online application&nbsp;</span></strong><strong><span style="font-size: 14pt;">process called CityInspect.&nbsp; You will need to create an account&nbsp;on CityInspect prior to filling out the application you want to submit.&nbsp;<br /></span></strong><strong><span style="font-size: 14pt;">If you have any questions, please see our contact information below.</span></strong></p>
+</div>
+	</div> <!-- END #mainImage -->
+	<div class="columns cleared">
+		<div id="left_col" class="dp33">
+			<div class="padding" id="leftCol">
+			
+<div id="module960" class="paragraphContainer module blueSide" style="background-color:#35647E;">
+<h6 style="text-align: center;">&nbsp;</h6>
+<p style="text-align: center;"><span style="color: #ffffff;"><strong><span style="font-size: 12pt;">Bountiful City Planning</span></strong></span><br /><span style="color: #ffffff;">795 South Main Street</span><br /><span style="color: #ffffff;">Bountiful, Utah 84010</span><br /><span style="color: #ffffff;">801.298.6190</span></p>
+<h6 style="text-align: center;"><span style="color: #ffffff;">&nbsp;&nbsp;</span></h6>
+<p style="text-align: center;"><span style="font-size: 12pt;">&nbsp;</span>&nbsp;</p>
+<p style="text-align: center;"><span style="color: #ffffff;"><span style="font-size: 12pt;">IF QUESTIONS ARISE, PLEASE CONTACT THE PLANNING DEPARTMENT AT<br /></span><span style="font-size: 12pt;"><strong><a href="mailto:planning@bountiful.gov" target="_blank"><span style="color: #ffffff;">PLANNING@BOUNTIFUL.GOV</span></a></strong></span></span><span style="font-size: 12pt; color: #ffffff;"><strong><br /><br /><br /></strong></span></p>
+</div>
+			</div>
+		</div> <!-- END #left_col -->
+		<div id="main_content_section" class="dp33">
+			<div class="padding" id="mainContent">
+			
+<div id="module1090" class="paragraphContainer module topLevelMenu" style="clear:both;">
+<h2 style="text-align: center;"><span style="font-size: 14pt;"><a href="https://utah.cityinspect.com/register?registration_id=mtpX64oVmk" target="_blank">Conditional Use Permit<br /></a><a href="https://utah.cityinspect.com/register?registration_id=mtpX64oVmk" target="_blank">Architectural and Site Plan Review<br /></a><a href="https://utah.cityinspect.com/register?registration_id=mtpX64oVmk" target="_blank">Zoning Map Amendment<br /></a><a href="https://utah.cityinspect.com/register?registration_id=mtpX64oVmk" target="_blank">Land Use Code Text Amendment<br /></a><a href="https://utah.cityinspect.com/register?registration_id=mtpX64oVmk" target="_blank">Variance Request<br /></a><a href="https://utah.cityinspect.com/register?registration_id=mtpX64oVmk" target="_blank">Appeal of Land Use Decision<br /></a><a href="https://utah.cityinspect.com/register?registration_id=mtpX64oVmk" target="_blank">Subdivision<br /></a><a href="https://utah.cityinspect.com/register?registration_id=mtpX64oVmk" target="_blank">Full Boundary Adjustment</a><br /></span></h2>
+</div>
+			</div>
+		</div> <!-- END #mainContentSection -->
+		<div id="right_col"  class="dp33">
+			<div class="padding" id="rightCol">
+			
+<div id="module1089" class="paragraphContainer module topLevelMenu" style="clear:both;">
+<h2 style="text-align: center;"><span style="font-size: 14pt;"><a href="https://utah.cityinspect.com/register?registration_id=mtpX64oVmk" target="_blank">Internal Accessory Dwelling Unit Permit<br /></a><a href="https://utah.cityinspect.com/register?registration_id=mtpX64oVmk" target="_blank">Detached Accessory Dwelling Unit Conditional Use Permit<br /></a><a href="https://utah.cityinspect.com/register?registration_id=mtpX64oVmk" target="_blank">Short-Term Rental Permit<br /></a><a href="https://utah.cityinspect.com/register?registration_id=mtpX64oVmk" target="_blank">Home Occupation Conditional Use Permit<br /></a><a href="https://utah.cityinspect.com/register?registration_id=mtpX64oVmk" target="_blank">Non-conforming/Non-complying Determination<br /></a></span></h2>
+<p style="text-align: center;"><span style="font-size: 14pt;"><a href="https://utah.cityinspect.com/register?registration_id=mtpX64oVmk" target="_blank">Additional Kitchen Deed Restriction</a><br /></span></p>
+</div>
+			</div>
+		</div> <!-- END #right_col -->
+		
+	</div> <!-- END #main_columns -->
+
+
+			</div>
+			<!-- END #main -->
+			<div id="ds_left">
+			</div>
+			<div id="ds_right">
+			</div>
+		</div>
+		<div id="bottom">
+			<div id="footer">
+				<div id="siteMap">
+					<h1>Site Map</h1>
+					<a href="/">Home</a><br />
+					<a href="Government">Government</a><br />
+					<a href="Departments">Departments</a><br />
+					<a href="Community-Links">Community Links</a><br />
+					<a href="eServices-">eServices</a><br />
+					<a href="Events-Calendar">Calendar</a><br />
+					<a href="/File/070ca8d7-25ae-458b-9ca1-b967354f759c" target="_blank">Privacy and Security Statement</a>
+				</div>
+				<div id="employee">
+					<h1>Employee Access</h1>
+					<!--<a href="https://mail.bountifulutah.gov/owa">Exchange Email Web Access</a><br />-->
+					<a href="https://ess.bountiful.gov/ess/login.aspx">ESS</a><br />
+					<a href="http://www.icmarc.org">Mission Square</a><br />										
+				</div>
+				<div id="cityHall">
+					<h1>City Hall</h1>
+					795 South Main Street<br />
+					Bountiful, Utah 84010<br />
+					801.298.6140<br />
+					<strong>Hours:</strong><br />
+					Monday - Thursday<br />
+					7:00 a.m. to 6:00 p.m.
+				</div>
+				<div id="copyright">
+					Copyright &copy; 2007 - 2026 - Bountiful City. <a href="https://www.i4.net/" target="_blank" >Web Design</a> by i4 Solutions
+				</div>
+				
+			</div>
+			<!-- END #footer -->
+		</div>
+	</div>
+	<div id="dialog">
+	</div>
+	<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-67584902-32"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'UA-67584902-32');
+</script>
+
+	<script type="text/javascript">
+		$("#mobileMenu").on("click", function () {
+			$(".menu li").toggle();
+		});
+
+		//on window resize above mobile width, display menu again.
+		$(window).resize(function () {
+			if (isMobileWidth()) {
+				$(".menu li").show();
+			}
+		});
+
+		//Tests to see if mobile width has triggered visibility of mobile menu
+		function isMobileWidth() {
+			return $('#mobileMenu').is(':hidden');
+		}
+
+	    //handle main image area width for herocenter class
+		$(window).on("resize", function () {
+		    var negativeLeftMargin;
+		    currentWindowWidth = $(window).width();
+		    if (currentWindowWidth > 1170 && currentWindowWidth < 1921) {
+		        negativeLeftMargin = (1170 - currentWindowWidth) / 2 + "px";
+		        $(".heroCenter").css({
+		            "margin-left": negativeLeftMargin,
+		            "width": currentWindowWidth,
+		            "left": "0px"
+		        });
+		    };
+		    if (currentWindowWidth < 1170) {
+		        $(".heroCenter").css({
+		            "margin-left": "0px",
+		            "width": "100%",
+		            "left": "0px"
+		        });
+		    }
+		});
+	</script>
+    <script type="text/javascript">
+        $(function () {
+            
+            //Search button
+            $("#searchButton").on("click", function () {
+                document.location.href = "bountiful-search?q=" + $("#searchBox").val();
+            });
+            //capture enter button
+            $('#searchBox').keydown(function (e) {
+                if (e.keyCode == 13) {
+                    document.location.href = "bountiful-search?q=" + $("#searchBox").val();
+                }
+            })
+        });
+    </script>
+</body>
+</html>

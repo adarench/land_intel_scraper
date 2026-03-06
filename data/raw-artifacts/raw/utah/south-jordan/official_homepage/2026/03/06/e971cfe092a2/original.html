@@ -1,0 +1,2589 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+	<meta http-equiv="Content-type" content="text/html; charset=UTF-8" />
+<!-- Google Tag Manager for GA4 -->
+				<script>(function(w,d,s,l,i){w.GAMeasurementID='G-NZCZF2T8HV';w[l]=w[l]||[];w[l].push({'gtm.start':
+				new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+				j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+				'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+				})(window,document,'script','cpDataLayerGA4','GTM-K73C5PS');</script>
+				<!-- End Google Tag Manager for GA4 -->
+				<script type='text/javascript'>
+					var enableTelemetry = 'false'
+					var aiConfig = {
+					instrumentationKey: '1cde048e-3185-4906-aa46-c92a7312b60f'						
+					}
+					var appInsights = window.appInsights || function (a) { function b(a) { c[a] = function () { var b = arguments; c.queue.push(function () { c[a].apply(c, b) }) } } var c = { config: a }, d = document, e = window; setTimeout(function () { var b = d.createElement('script'); b.src = a.url || 'https://js.monitor.azure.com/scripts/a/ai.0.js', d.getElementsByTagName('script')[0].parentNode.appendChild(b) }); try { c.cookie = d.cookie } catch (a) { } c.queue = []; for (var f = ['Event', 'Exception', 'Metric', 'PageView', 'Trace', 'Dependency']; f.length;)b('track' + f.pop()); if (b('setAuthenticatedUserContext'), b('clearAuthenticatedUserContext'), b('startTrackEvent'), b('stopTrackEvent'), b('startTrackPage'), b('stopTrackPage'), b('flush'), !a.disableExceptionTracking) { f = 'onerror', b('_' + f); var g = e[f]; e[f] = function (a, b, d, e, h) { var i = g && g(a, b, d, e, h); return !0 !== i && c['_' + f](a, b, d, e, h), i } } return c }(aiConfig);
+					window.appInsights = appInsights, appInsights.queue && 0 === appInsights.queue.length;
+					// Add telemetry initializer
+					appInsights.queue.push(function() {
+						appInsights.context.addTelemetryInitializer(function(envelope) {
+							var telemetryItem = envelope.data.baseData;
+							// To check the telemetry item’s type:
+							if (!false)
+							{
+								//If the telemetry is not enabled, we still want to capture Google map custom event, so only allow that
+								if (envelope.name.indexOf('.Event') == -1)
+									return false;
+							}
+						});
+					});						
+					appInsights.trackPageView();
+				</script>
+	<script>
+		function populateAntiForgery(token) {
+			var input = document.createElement("input");
+			input.name = "__RequestVerificationToken";
+			input.type = "hidden";
+			input.value = token;
+			var absPat = /^https?:\/\/|^\/\//i;
+			var forms = document.getElementsByTagName("form");
+			for (var i = 0; i < forms.length; i++) {
+				if (forms[i].method == "post" &&
+					!forms[i].querySelector('[name="__RequestVerificationToken"]') &&
+					!absPat.test(forms[i].getAttribute("action"))) {
+					forms[i].appendChild(input.cloneNode());
+				}
+			}
+		}
+
+		function getAntiForgeryToken(callback, error) {
+			var xhr = new XMLHttpRequest();
+			xhr.open("GET", "/antiforgery");
+			xhr.addEventListener("load", function() {
+				try {
+					if (this.status !== 200) {
+						throw Error("Invalid status. Could not retrieve antiforgery token.");
+		}
+					var obj = JSON.parse(this.responseText);
+					callback(obj.token);
+				} catch (e) {
+					typeof error === "function" && error(e);
+				}
+			});
+			xhr.send();
+		}
+
+		getAntiForgeryToken(function(token) {
+			if (document.readyState === "complete"
+				|| document.readyState === "loaded" 
+				|| document.readyState === "interactive") {
+				populateAntiForgery(token);
+				return;
+			}
+			document.addEventListener("DOMContentLoaded", function() {
+				populateAntiForgery(token);
+			}, false);
+		}, console.error);
+			</script>
+			
+
+	<script type="text/javascript">
+		window.departmentHeader = {};
+		window.pageSectionTracker = {"PageSectionTrackerId":1,"PageSectionTrackerName":"Home"};
+		window.isResponsiveEnabled = true;
+		window.isRemoveSetHeights= true;
+		if (window.isRemoveSetHeights) {
+			document.documentElement.className += ' removeSetHeights';
+		}
+		window.mainMenuMediaQuery = 'screen and (max-width: 40em)';
+		window.isMobileBrowserIncludingTablets = false;
+		window.fixedResponsiveMenu = false;
+		window.fullWidthResponsiveMenu = false;
+		window.responsiveMenuHeight = '';
+		window.responsiveMenuFontSize = '';
+		window.isContentAdvisor = false;
+		(function () {
+			window.setSizeCookie = function () {
+				document.cookie = "dpi=" + window.devicePixelRatio + "; path=/";
+				document.cookie = "viewportWidth=" + window.innerWidth + "; path=/";
+				document.cookie = "viewportHeight=" + window.innerHeight + "; path=/";
+				if (screen && screen.width && screen.height) {
+					document.cookie = "screenWidth=" + screen.width + "; path=/";
+					document.cookie = "screenHeight=" + screen.height + "; path=/";
+				}
+				document.cookie = "responsiveGhost=1; path=/";
+			};
+
+			setSizeCookie();
+		}());
+	</script>
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+
+	<script async src="https://docaccess.com/docbox.js"></script>
+	
+	<meta name="category0" content="Home" />
+
+	
+	<meta name="theme-color" content="rgb(0, 94, 44)">
+	<link rel="icon" href="/images/favicon.ico" type="image/x-icon" />
+	<link rel="shortcut icon" href="/images/favicon.ico" type="image/x-icon" />
+		<title>South Jordan, UT | Official Website</title>
+
+		<meta name="description" content="">
+		<meta name="keywords" content="Home">
+	<meta name="facebook-domain-verification" content="fw4u9i04ykz193q8efsyxw52yvdpxq" />		<script src="/Assets/Scripts/jQuery/jquery-3.7.1.min.js"></script>
+	<script src="/Assets/Scripts/jQuery/jquery-migrate-3.5.2.min.js" type="text/javascript"></script>
+	
+
+	<!--[if IE 6]><script language="JavaScript" type="text/javascript"> var isie6 = true; </script><![endif]-->
+	<!--[if IE 7]><script language="JavaScript" type="text/javascript"> var isie7 = true; </script><![endif]-->
+	<!--[if IE 8]><script language="JavaScript" type="text/javascript"> var isie8 = true; </script><![endif]-->
+	<!--[if IE 9]><script language="JavaScript" type="text/javascript"> var isie8 = true; </script><![endif]-->
+	<script type="text/javascript"><!--
+	var intCountryCode = 840;
+	var externalSiteDialogHeight = '390px';
+	var order = '';
+//--></script>
+	
+<link href="/-681783051.css" rel="stylesheet" type="text/css" />	<link href="/-1465647691.css" rel="stylesheet" type="text/css" />	<link href="/2002664897.css" rel="stylesheet" type="text/css" />
+
+	<link rel="stylesheet" type="text/css" href="/Assets/Styles/Print.css" media="print">
+	<script type="text/javascript">
+		window.Pages = window.Pages || {};
+		// FrontEnd RWD initialization
+		window.Pages.rwdReady = $.Deferred();
+		window.Pages.toolBarDeferred = $.Deferred();
+		window.Pages.rwdSetupComplete = $.Deferred();
+		window.Pages.megaMenuLoaded = $.Deferred();
+		window.Pages.angularToolbarComplete = $.Deferred();
+		window.Pages.frontEndToolbarComplete = $.Deferred();
+	</script>
+	<!--CPHeadContent-->
+	<script src="/739942322.js" type="text/javascript"></script>
+	
+	
+	
+	
+
+
+
+
+	<!--[if lte IE 8]><link rel="stylesheet" type="text/css" href="/App_Themes/ie8.css"><![endif]-->
+	<!--[if lte IE 7]><link rel="stylesheet" type="text/css" href="/App_Themes/ie7.css"><![endif]-->
+	<!--[if lte IE 6]><link rel="stylesheet" type="text/css" href="/App_Themes/ie6.css"><![endif]-->
+	<!--[if lt IE 9]><script type="text/javascript" src="/Scripts/html5.js"></script><![endif]-->
+
+	<script type="text/javascript">
+		setEditorVariables(false, 840);
+		function getPrintPreviewType() { return 0; } function printPreview() {pPreview(getPrintPreviewType()); }
+	</script>
+	<script src="/Assets/Scripts/AlpineJS/3.14.1/alpine.min.js" type="text/javascript" defer="defer"></script>
+</head>
+<body class="wide " >
+
+    <script>jQuery(document).click(function (event) {
+	var target = jQuery(event.target);
+	if (target.attr('src') && target.parents('.image').length && target.parents('.widget').length) {
+		var text = target.attr('title');
+		
+		if (!text.length) {
+			text = "N/A";
+		}
+		ga('send',
+			{
+				hitType: 'event',
+				eventCategory: 'Image',
+				eventAction: 'Image - ' + text,
+				eventLabel: window.location.href
+			});
+	}
+	if (target.is('button') || target.hasClass('button') || target.parents().hasClass('button')) {
+		var text = "";
+		if (target.parents('.button')[0]) {
+			text = target.parents('.button').first().text();
+		} else if (target.text().length) {
+			text = target.text();
+		} else if (target.attr('title').length) {
+			text = target.attr('title');
+		}
+		if (!text.length) {
+			text = "N/A";
+		}
+		ga('send',
+			{
+				hitType: 'event',
+				eventCategory: 'Button',
+				eventAction: 'Button - ' + text,
+				eventLabel: window.location.href
+			});
+	}
+	if (target.parents('.widgetCustomHtml').length) {
+		ga('send',
+			{
+				hitType: 'event',
+				eventCategory: 'Custom Html',
+				eventAction: 'Custom Html Clicked',
+				eventLabel: window.location.href
+			});
+	}
+	if (target.parents('.editor').length) {
+		ga('send',
+			{
+				hitType: 'event',
+				eventCategory: 'Editor',
+				eventAction: 'Editor Link Clicked',
+				eventLabel: window.location.href
+			});
+	}
+	if (target.parents('.GraphicLinks').length) {
+		var text = "";
+		var targetGraphicLink = target;
+		if (target.hasClass('widgetGraphicLinksLink')) {
+			targetGraphicLink = jQuery(target.children()[0]);
+		}
+		if (targetGraphicLink.hasClass('text')) {
+			text = targetGraphicLink.text();
+		} else if (targetGraphicLink.attr('src').length) {
+			if (targetGraphicLink.attr('alt').length) {
+				text = targetGraphicLink.attr('alt');
+			} else {
+				text = targetGraphicLink.attr('src');
+			}
+		} else {
+			text = "N/A";
+		}
+		ga('send',
+			{
+				hitType: 'event',
+				eventCategory: 'Graphic Links',
+				eventAction: 'Graphic Link - ' + text,
+				eventLabel: window.location.href
+			});
+	}
+	if (target.parents('.InfoAdvanced').length) {
+		ga('send',
+			{
+				hitType: 'event',
+				eventCategory: 'Info Advanced',
+				eventAction: 'Info Advanced Clicked',
+				eventLabel: window.location.href
+			});
+	}
+	if (target.parents('.list').length) {
+		ga('send',
+			{
+				hitType: 'event',
+				eventCategory: 'List',
+				eventAction: 'List Clicked',
+				eventLabel: window.location.href
+			});
+	}
+	if (target.parents('.megaMenuItem').length || target.parents('.topMenuItem').length) {
+		var megaMenuText = jQuery('.topMenuItem.mouseover').find('span').text();
+		var breadCrumbs = [];
+		jQuery('.breadCrumbs > li').each(function () {
+			 breadCrumbs.push(this.textContent);
+		});
+		var pageTitle = breadCrumbs.join('>');
+		var subTitleText = target.parents('.megaMenuItem').children('.widgetTitle').children().text();
+		var text = "";
+		if (pageTitle) {
+			text += pageTitle + " | ";
+		} else {
+			text += document.title + ' - ';
+		}
+		if (target.text() == "" && megaMenuText == "") {
+			text += "N/A";
+		} else if (target.text().length && megaMenuText.length) {
+			if (megaMenuText == target.text()) {
+				text += megaMenuText;
+			} else {
+				text += megaMenuText + " - " + subTitleText + " - " + target.text();
+			}
+		} else if (target.text() == "") {
+			text += megaMenuText;
+		} else {
+			text += target.text();
+		}
+		if (!text.length) {
+			text = "N/A";
+		}
+		ga('send',
+			{
+				hitType: 'event',
+				eventCategory: 'Mega Menu',
+				eventAction: 'Mega Menu : ' + text,
+				eventLabel: window.location.href
+			});
+	}
+	if (target.parents('.widgetNewsFlash').length && target.parents('.widgetItem').length) {
+		var text = jQuery(target.parents('.widgetItem')[0]).find('.widgetTitle').children().text();
+		if (!text.length) {
+			text = "N/A";
+		}
+		ga('send',
+			{
+				hitType: 'event',
+				eventCategory: 'News Flash',
+				eventAction: 'News Flash - ' + text,
+				eventLabel: window.location.href
+			});
+	}
+	if (target.hasClass('widgetQuickLinksLink') || target.find('.widgetQuickLinksLink').length) {
+		var text = target.text();
+		if (!text.length) {
+			text = "N/A";
+		}
+		ga('send',
+			{
+				hitType: 'event',
+				eventCategory: 'Quick Links',
+				eventAction: 'Quick Links - ' + text,
+				eventLabel: window.location.href
+			});
+	}
+	if (target.attr('src') && target.parents('.cpSlideshow').length) {
+		var text = target.attr('title');
+		if (!text.length) {
+			text = "N/A";
+		}
+		ga('send',
+			{
+				hitType: 'event',
+				eventCategory: 'Slideshow',
+				eventAction: 'Slideshow - ' + text,
+				eventLabel: window.location.href
+			});
+	}
+	if (target.parents('.widgetText').length) {
+		ga('send',
+			{
+				hitType: 'event',
+				eventCategory: 'Text',
+				eventAction: 'Text Link Clicked',
+				eventLabel: window.location.href
+			});
+	}
+});</script>
+	<div id="popoverModal" class="cp-PopOver cp-PopOver--modal cp-AdminWrap" style="position: fixed; display: none;">
+	<div class="cp-PopOver-header">
+		<h3 class="cp-PopOver-title"></h3>
+		<button class="cp-Btn cp-PopOver-close" onclick="closePopOverModal(event)">
+			<svg class="cp-Icon--close" alt="close" title="close">
+				<use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#iconClose"></use>
+			</svg>
+		</button>
+	</div>
+	<div id="cpPopOverBody" class="cp-PopOver-body">
+		<form id="cpPopOverForm" name="cpPopOverForm" novalidate></form>
+	</div>
+	<div id="cpPopOverFooter" class="cp-PopOver-footer">
+		<div class="cp-BtnGroup" id="actionButtons">
+			<!-- Action buttons will be dynamically added here -->
+		</div>
+	</div>
+</div>
+    <div id="fb-root"></div>
+<div id=skipToContentLinks>
+<a href="#cc55d4bb8d-60bd-43d8-ba80-fc896621c956" target="_self" class="skipToContentLink">Skip to Main Content</a>
+</div>
+    <form id="frmReferenceFormForTelerikEditorDialogs"></form>
+
+        <input type="hidden" id="GoogleMapsKey" value="AIzaSyDWUuE-ifkbhxblF920N8MjpBdTg1Wt784" />
+
+
+
+    <input type="hidden" id="cpcDomain" value="https://cp-civicplusuniversity2.civicplus.com">
+    <input type="hidden" id="hdnStructureID" value="10" />
+    <input type="hidden" id="hdnContentCollectionID" value="dc1e4d9f-1d91-4197-966a-e5b43610c68a" />
+    <input type="hidden" id="hdnWorkingCopyID" value="00000000-0000-0000-0000-000000000000" />
+    <input type="hidden" id="hdnThemeID" value="34" />
+    <input type="hidden" id="pageIsFrontEnd" value="true" />
+    <input type="hidden" id="pageModuleID" />
+    <input type="hidden" id="pagePageID" value="1" />
+
+            <img id="imgLogoPrintPreview" src="/ImageRepository/Document?documentID=7580" alt="South Jordan, UT" />
+<div id="stickyPlaceholder"></div>
+    <div id="outer-wrap" class="outer-wrap">
+        <div id="inner-wrap" class="inner-wrap">
+                <div id="divToolbars" class="cpToolbars newCP mui-fixed" style="">
+                    
+
+
+
+                </div>
+            <div id="bodyWrapper">
+                <div id="mainNavHolderMobile" class="mainNavHolderMobile"></div>
+                
+<div data-cpRole="structuralContainer" id="bodyContainerTS">
+<!-- Header Container --><header data-cpRole="structuralContainer" id="headerContainerTS" class="fixedTopTS"><div class="inner">
+<div class="siteWrap" id="flexHeaderTS"><div data-cpRole="banner" id="bannerLogoTS" class="bannerLogoTS empty">
+
+
+
+
+				<a id="bannerLogoTS-172" style="			display: block; text-align: center;
+" class="bannerObject" href="/" target="_self"><img alt="South Jordan Utah Homepage" class="bannerObject" height="180" src="/ImageRepository/Document?documentID=7585" width="320" /></a>
+</div><nav data-cpRole="nav" id="mainNav" class="siteNav mainNav" role="navigation">
+<ol id="mainNavMenu" data-parent="1" class="rootNavMenu" role="menu"><!--
+--><li id="MainItem27" class="topMenuItem" role="none" data-pageid="27" data-displaymegamenu="True"><!--
+			--><!--
+			--> <a role = "menuitem" aria-haspopup=true aria-expanded='false' id = "mainNavGovernment" class="navMainItem mainNavItem mainNavItem1 withArrows arrowDown" href="/27/Government" target = "_self" >   Government <span class="arrow"></span> </a>			<!--
+			--><!--
+			--></li><!----><li id="MainItem101" class="topMenuItem" role="none" data-pageid="101" data-displaymegamenu="True"><!--
+			--><!--
+			--> <a role = "menuitem" aria-haspopup=true aria-expanded='false' id = "mainNavDepartments" class="navMainItem mainNavItem mainNavItem2 withArrows arrowDown" href="/101/Departments" target = "_self" >   Departments <span class="arrow"></span> </a>			<!--
+			--><!--
+			--></li><!----><li id="MainItem35" class="topMenuItem" role="none" data-pageid="35" data-displaymegamenu="True"><!--
+			--><!--
+			--> <a role = "menuitem" aria-haspopup=true aria-expanded='false' id = "mainNavBusiness" class="navMainItem mainNavItem mainNavItem3 withArrows arrowDown" href="/35/Business" target = "_self" >   Business <span class="arrow"></span> </a>			<!--
+			--><!--
+			--></li><!----><li id="MainItem31" class="topMenuItem" role="none" data-pageid="31" data-displaymegamenu="True"><!--
+			--><!--
+			--> <a role = "menuitem" aria-haspopup=true aria-expanded='false' id = "mainNavAbout" class="navMainItem mainNavItem mainNavItem4 withArrows arrowDown" href="/31/About" target = "_self" >   About <span class="arrow"></span> </a>			<!--
+			--><!--
+			--></li><!----><li id="MainItem9" class="topMenuItem" role="none" data-pageid="9" data-displaymegamenu="True"><!--
+			--><!--
+			--> <a role = "menuitem" aria-haspopup=true aria-expanded='false' id = "mainNavIWantTo" class="navMainItem mainNavItem mainNavItem5 withArrows arrowDown" href="/9/I-Want-To" target = "_self" >   I Want To... <span class="arrow"></span> </a>			<!--
+			--><!--
+			--></li><!---->
+</ol>
+
+
+	<script type="text/javascript">
+		(function () {
+			function setupMenu() {
+				const menuID = 'mainNavMenu';
+				const menuType = MAIN_MENU;
+
+				//setup menu manager properties for main menu
+				if (!menuManager.mobileMainNav && true)
+					menuManager.adjustMainItemsWidth('#' + menuID);
+				menuManager.isMainMenuEditable = false;
+				menuManager.mainMenuMaxSubMenuLevels = 4;
+				menuManager.setMOMMode(2, menuType);
+
+				//Init main menu
+				const setupDraggable = menuManager.isMainMenuEditable;
+				const urlToGetHiddenMenus = '/Pages/MenuMain/HiddenMainSubMenus?pageID=1&moduleID=&themeID=34&menuContainerID=mainNav';
+
+				menuManager.setupMenu(menuID, 'mainNav', menuType, setupDraggable, urlToGetHiddenMenus);
+				menuManager.mainMenuInit = true;
+				menuManager.mainMenuTextResizer = true;
+				if (1.00 > 0)
+					menuManager.mainMenuTextResizerRatio = 1.00;
+				if (window.isResponsiveEnabled)
+					menuManager.mainMenuReady.resolve();
+
+			}
+
+			if (document.readyState === "complete"
+				|| document.readyState === "loaded"
+				|| document.readyState === "interactive") {
+				setupMenu();
+				return;
+			}
+
+			document.addEventListener("DOMContentLoaded", setupMenu);
+		})();
+	</script>
+
+
+<aside data-cpRole="megaMenu" id="megaMenu" class="megaMenu" style="display: none;"><input type="hidden" id="megaMenuPopupDirection" value="0"><input type="hidden" id="megaMenuWidthReference" value="1"><aside role="menu" data-cpRole="contentContainer" id="mainNavMegaMenu27" class="contentTop mainNavMegaMenu megaMenuContainer pageID_27 hidden" data-orientation="horizontal">	<div id="cc15124e93-b47f-4ea5-9278-3abe8fe23f2c" data-containerid="15124e93-b47f-4ea5-9278-3abe8fe23f2c" class="pageContent cpGrid cpGrid24">
+				                
+
+
+
+	</div>
+</aside><aside role="menu" data-cpRole="contentContainer" id="mainNavMegaMenu101" class="contentTop mainNavMegaMenu megaMenuContainer pageID_101 hidden" data-orientation="horizontal">	<div id="cc966964b7-a3ec-4cbc-aaa5-35e6bf8be23d" data-containerid="966964b7-a3ec-4cbc-aaa5-35e6bf8be23d" class="pageContent cpGrid cpGrid24">
+				                
+
+
+
+	</div>
+</aside><aside role="menu" data-cpRole="contentContainer" id="mainNavMegaMenu35" class="contentTop mainNavMegaMenu megaMenuContainer pageID_35 hidden" data-orientation="horizontal">	<div id="cc4631bdd2-bf1b-4d59-8632-0fae3f642db9" data-containerid="4631bdd2-bf1b-4d59-8632-0fae3f642db9" class="pageContent cpGrid cpGrid24">
+				                
+
+
+
+	</div>
+</aside><aside role="menu" data-cpRole="contentContainer" id="mainNavMegaMenu31" class="contentTop mainNavMegaMenu megaMenuContainer pageID_31 hidden" data-orientation="horizontal">	<div id="cc179fd344-f86c-4f00-b5e0-f70a5e6eabe7" data-containerid="179fd344-f86c-4f00-b5e0-f70a5e6eabe7" class="pageContent cpGrid cpGrid24">
+				                
+
+
+
+	</div>
+</aside><aside role="menu" data-cpRole="contentContainer" id="mainNavMegaMenu9" class="contentTop mainNavMegaMenu megaMenuContainer pageID_9 hidden" data-orientation="horizontal">	<div id="cc01b188fe-ee8e-4665-b64e-003b44c1397a" data-containerid="01b188fe-ee8e-4665-b64e-003b44c1397a" class="pageContent cpGrid cpGrid24">
+				                
+
+
+
+	</div>
+</aside></aside></nav><div data-cpRole="contentContainer" id="homeButtonTS">	<div id="cc2df525a1-c8e8-4a26-8a25-31c84d2a3ecf" data-containerid="2df525a1-c8e8-4a26-8a25-31c84d2a3ecf" class="pageContent cpGrid cpGrid24 isLockedContainer showInMobile">
+				                
+
+		<div class="row outer wide"><!--
+--><div class="outer col col24 first last" style="" data-widgetcontainerid="b606218c-d474-4f09-8cf0-a16f96f2b351">				
+	<div class="row nest first last wide">
+	
+	<div class="inner col col24 first last id38f17aa1-3b05-4e3c-a275-71b804c2abef" style="" data-widgetcontainerid="38f17aa1-3b05-4e3c-a275-71b804c2abef">	
+<div data-widget-id="305a4d1e-2cbe-46cd-9d14-1d8c1360cca3" data-widget-controller-path="/GraphicLinks/Widget">
+
+
+
+
+<div id="graphicLinkWidget305a4d1e-2cbe-46cd-9d14-1d8c1360cca3" class="widget widgetGraphicLinks skin112 widgetOptionSet4 wide" data-elementqueryclasses='{"wide-narrow":"min-width:25em"}' data-elementquerymatch='matchMultiColumn' data-elementqueryunmatch='unmatchMultiColumn' data-modulewidgettype="graphicLinks">
+	<div class="widgetHeader">
+		<div class="">
+				</div>
+	</div>
+	<div class="widgetBody cpGrid cpGrid1 "> 	
+				<ul class="semanticList"><!--
+	    --><li class="widgetItem GraphicLinks">
+
+<div>
+	<a href="/" target="_self" class="fancyButton fancyButton294 " >
+		<span>
+			<span><span class="text">City Home</span></span>
+		</span>
+	</a>
+</div>
+		<style scoped="scoped">.fancyButton294.fancyButton:link,.fancyButton294.fancyButton:visited, .fancyButton294div.fancyButton{
+	background-color: rgb(0, 94, 44);
+	padding-right: 15px;
+	padding-left: 90px;
+	-webkit-border-top-left-radius: 45px;
+	-moz-border-top-left-radius: 45px;
+	-khtml-border-top-left-radius: 45px;
+	border-top-left-radius: 45px;
+	-webkit-border-top-right-radius: 45px;
+	-moz-border-top-right-radius: 45px;
+	-khtml-border-top-right-radius: 45px;
+	border-top-right-radius: 45px;
+	-webkit-border-bottom-left-radius: 45px;
+	-moz-border-bottom-left-radius: 45px;
+	-khtml-border-bottom-left-radius: 45px;
+	border-bottom-left-radius: 45px;
+	-webkit-border-bottom-right-radius: 45px;
+	-moz-border-bottom-right-radius: 45px;
+	-khtml-border-bottom-right-radius: 45px;
+	border-bottom-right-radius: 45px;
+	background-image: url('/ImageRepository/Document?documentID=7589');
+	background-repeat: no-repeat;
+	background-position: 8px  center;
+transition: all .2s ease-in-out;}
+.fancyButton294.fancyButton:hover,.fancyButton294.fancyButton:focus,.fancyButton294.fancyButton:active,.fancyButton294.fancyButton.hover{
+	background-image: url('/ImageRepository/Document?documentID=7590');
+	background-repeat: no-repeat;
+}
+.fancyButton294.fancyButton:link > span,.fancyButton294.fancyButton:visited > span, .fancyButton294div.fancyButton > span{
+}
+.fancyButton294.fancyButton:hover > span,.fancyButton294.fancyButton:focus > span,.fancyButton294.fancyButton:active > span,.fancyButton294.fancyButton.hover > span{
+}
+.fancyButton294.fancyButton .text{
+	color: rgb(255, 255, 255);
+	font-size: 1.2em;
+	font-family: "Open Sans";
+	text-align: left;
+	font-weight: 700;
+	text-decoration: none;
+	background-repeat: no-repeat;
+	background-position: left top;
+height: 82px;
+}
+.fancyButton294.fancyButton:hover .text,.fancyButton294.fancyButton:focus .text,.fancyButton294.fancyButton:active .text,.fancyButton294.fancyButton.hover .text{
+	text-decoration: underline;
+	background-repeat: no-repeat;
+	background-position: left top;
+
+
+}
+</style>
+
+ </li><!--
+				--></ul>
+	</div>
+	<div class="widgetFooter">
+			</div>
+</div>
+
+</div>
+	</div> <!-- inner column -->
+
+	</div> <!-- inner row -->
+
+			</div><!-- outer column --><!--		--></div> <!-- outer row -->
+
+
+	</div>
+</div></div></div>
+</header><!-- Banner --><div data-cpRole="structuralContainer" id="bannerContainerTS" class="noOverflowTS">
+<div data-cpRole="banner" id="banner1"><div data-cpRole="structuralContainer" id="bannerSizingTS">
+<div data-cpRole="structuralContainer" id="bannerSearchTS">
+<div class="siteWrap2"><div data-cpRole="contentContainer" id="searchTS">	<div id="cccfd64b02-2ab2-470e-a7a6-2970e0a50b6a" data-containerid="cfd64b02-2ab2-470e-a7a6-2970e0a50b6a" class="pageContent cpGrid cpGrid24 isLockedContainer showInMobile">
+				                
+
+		<div class="row outer wide"><!--
+--><div class="outer col col24 first last" style="" data-widgetcontainerid="67c02a4c-6cf4-43fa-bd28-76e195a64126">				
+	<div class="row nest first last wide">
+	
+	<div class="inner col col24 first last iddfe07173-299f-4700-8773-ade1bebaa868" style="" data-widgetcontainerid="dfe07173-299f-4700-8773-ade1bebaa868">	
+<div data-widget-id="9377141d-5009-4516-b332-a600cedce234" data-widget-controller-path="/Layout/WidgetSearch">
+	
+	<script defer type="text/javascript" src="/Common/Controls/jquery-ui-1.14.1/jquery-ui.min.js"></script>
+	<script defer src="/Areas/Layout/Assets/Scripts/Search.js" type="text/javascript"></script>
+	<script defer type="text/javascript">
+
+		$(document).ready(function () {
+			try {
+				$(".widgetSearchButton.widgetSearchButton9377141d-5009-4516-b332-a600cedce234").click(function (e) {
+				e.preventDefault();
+					if (false||$("#ysnSearchOnlyDept9377141d-5009-4516-b332-a600cedce234").is(':checked'))
+					{
+						doWidgetSearch($(this).siblings(".widgetSearchBox").val(), Number(0));
+					}
+					else {
+						doWidgetSearch($(this).siblings(".widgetSearchBox").val(), 0);
+					}
+			});
+			$("#searchField9377141d-5009-4516-b332-a600cedce234").keypress(function (e) {
+				if (window.clipboardData) {
+					if (e.keyCode === 13) {
+						if ($("#ysnSearchOnlyDept9377141d-5009-4516-b332-a600cedce234").is(':checked') || false) {
+								doWidgetSearch($(this).val(), Number(0));
+							} else {
+								doWidgetSearch($(this).val(), 0);
+							}
+						return false;
+					}
+				} else {
+					if (e.which === 13) {
+						if ($("#ysnSearchOnlyDept9377141d-5009-4516-b332-a600cedce234").is(':checked') || false) {
+								doWidgetSearch($(this).val(), Number(0));
+							} else {
+								doWidgetSearch($(this).val(), 0);
+							}
+						return false;
+					}
+				}
+				return true;
+			});
+
+				if (true) {
+					var currentRequest = null;
+					var $searchField = $("#searchField9377141d-5009-4516-b332-a600cedce234").autocomplete({
+						source: function (request, response) {
+							currentRequest = $.ajax({
+								url: '/Search/AutoComplete' + ($("#ysnSearchOnlyDept9377141d-5009-4516-b332-a600cedce234").is(':checked') || false? '?departmentId=0' : ''),
+								dataType: "json",
+								timeout: 10000,
+								beforeSend: function () {
+									if (currentRequest != null) {
+										currentRequest.abort();
+									}
+								},
+								data:
+								{
+									term: request.term,
+								},
+								success: function (data) {
+									response(data);
+									$('.autoCompleteError').remove();
+								},
+								error: function (xmlhttprequest, textstatus, message) {
+									if (textstatus === "timeout") {
+										if ($("#searchField9377141d-5009-4516-b332-a600cedce234").siblings('.autoCompleteError').length == 0)
+											$('<span class="autoCompleteError"><p class="alert error">Search autocomplete is currently not responding. Please try again later.</p></span>').insertAfter($("#searchField9377141d-5009-4516-b332-a600cedce234"));
+									}
+								}
+							});
+						},
+						html: true,
+						delay: 500,
+						select: function (event, ui) {
+							$(this).val(ui.item.value);
+							$(this).next().click();
+						}
+					});
+
+					$searchField.data("ui-autocomplete")._renderItem = function (ul, item) {
+						return $("<li class=\"itemList\"></li>")
+							.data("ui-autocomplete-item", item)
+							.append("<a>" + item.label + "</a>")
+							.appendTo(ul);
+					};
+}
+}
+			catch(e) {} //we're going to eat this error. Autocomplete won't work but we dont wan't to break anything else on the page.
+		});
+	</script>
+
+	<section id="widgetPreviewSearch" class="widget widgetSearch skin112 widgetOptionSet59" style="display: block;" aria-label="Search">
+				<!-- For the button right and inside -->
+		<div class="widgetBody buttonRightInside">
+			<input class="widgetSearchBox widgetSearchBox9377141d-5009-4516-b332-a600cedce234" cp5ph="true" id="searchField9377141d-5009-4516-b332-a600cedce234" name="searchField" onchange="searchBtnApplyQuery();" placeholder="Search..." title="Search..." type="text" value="" />
+						<a href="/Search/Results" id="btnSearchIcon" class="widgetSearchButton widgetSearchButton9377141d-5009-4516-b332-a600cedce234" role="button"><img alt="Go to Site Search" class="imageHover" data-hover="/ImageRepository/Document?documentID=7587" data-image="/ImageRepository/Document?documentID=7586" src="/ImageRepository/Document?documentID=7586" /></a>
+
+			<label class="searchLabel" for="searchField9377141d-5009-4516-b332-a600cedce234">Search</label>
+		</div>
+
+	</section>
+
+
+<style scoped>
+	  
+		.widgetSearch ::-webkit-input-placeholder {
+		color: rgba(65, 75, 82, 1);
+	  }
+		.widgetSearch :-moz-placeholder { /* Firefox 18- */
+	   color: rgba(65, 75, 82, 1);
+	}
+		.widgetSearch ::-moz-placeholder {  /* Firefox 19+ */
+	   color: rgba(65, 75, 82, 1);
+	}
+	.widgetSearch :-ms-input-placeholder {
+	   color: rgba(65, 75, 82, 1);
+	}
+	
+
+	.widgetSearch .widgetBody .widgetSearchBox9377141d-5009-4516-b332-a600cedce234
+	{
+		color: rgba(65, 75, 82, 1);
+		background: rgba(255, 255, 255, 1);
+background-clip: padding-box;
+border: 8px solid rgba(255, 255, 255, 0.5);
+border-radius: 50px;
+height: 96px;
+padding: 0 95px 0 25px;
+font-family: Open Sans;
+font-weight: 600;
+font-size: 1.1em;
+	}
+	.widgetSearch .widgetBody .widgetSearchButton9377141d-5009-4516-b332-a600cedce234
+	{
+		margin: 16px 16px 0 0;
+	}
+	.widgetSearch .widgetSearch-onlyDept9377141d-5009-4516-b332-a600cedce234
+	{
+		display: inline-block;
+		color: #333;
+		
+		
+		 padding-top: 10px;
+	}
+	#ysnSearchOnlyDept9377141d-5009-4516-b332-a600cedce234
+	{
+		position: relative;
+		top: .125em;
+	}
+
+</style>
+
+<link rel="stylesheet" href="/Common/Controls/jquery-ui-1.14.1/jquery-ui.min.css">
+<link rel="stylesheet" href="/Common/Controls/jquery-ui-1.14.1/jquery-ui.theme.min.css">
+
+
+
+<script type="text/javascript">
+	//Updates search icons href to have the correct queryString
+	function searchBtnApplyQuery() {
+		document.getElementById("btnSearchIcon").href = "/Search?searchPhrase=" + document.getElementById("searchField9377141d-5009-4516-b332-a600cedce234").value;
+	}
+	</script>
+
+</div>
+	</div> <!-- inner column -->
+
+	</div> <!-- inner row -->
+
+			</div><!-- outer column --><!--		--></div> <!-- outer row -->
+
+
+	</div>
+</div></div>
+</div>
+</div>
+
+
+
+
+		<div id="bannerImagesJSON171" class="hidden"></div>
+		<div id="bannerSlideshowControls_banner1" class="bannerSlideshowControlsNew none " style="display:none">
+			<a id="arrowPrev_banner1" tabindex="0" class="arrowNew prev" aria-label="Banner Arrow Previous"><svg style=" " class=""><use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#iconSlideshowArrowLeft"></use></svg></a>
+			<a id="arrowNext_banner1" tabindex="0" class="arrowNew next" aria-label="Banner Arrow Next"><svg style=" " class=""><use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#iconSlideshowArrowRight"></use></svg></a>
+		</div>
+			<script type="text/javascript">
+				$(window).on("load", function () {
+					$.when(window.Pages.rwdSetupComplete)
+						.done(function () {
+							renderExternalBannerSlideshow('banner1',
+								{"BannerOptionID":171,"ThemeID":34,"SlotName":"banner1","Name":"Default","IsDefault":true,"BannerMode":2,"SlideShowSlideTiming":"5","SlideshowTransition":0,"SlideShowTransitionTiming":"1","ImageScale":true,"ImageAlignment":1,"ImageScroll":true,"MuteSound":true,"VideoType":0,"Status":40,"SlideshowControlsPosition":0,"SlideshowControlsAlignment":0,"SlideshowBannerControlsColorScheme":0,"DisplayVideoPauseButton":false,"VideoPauseButtonAlignment":1,"VideoPauseButtonControlsAlignment":0,"VideoPauseButtonStyle":"#FFFFFF","VideoPauseButtonBackgroundStyle":"#000000","VideoPauseButtonAlignmentClass":"alignRight viewport","DisplaySlideshowPauseButton":false,"SlideshowControlsColor":"#FFFFFF","SlideshowControlsBackgroundColor":"#000000","SlideshowPauseButtonClass":"isHidden","BannerImages":[{"BannerImageID":286,"BannerOptionID":171,"FileName":"/ImageRepository/Document?documentID=7606","Height":630,"Width":2200,"StartingOn":null,"StoppingOn":null,"IsLink":false,"LinkAddress":null,"Sequence":1,"RecordStatus":0,"ModifiedBy":0,"ModifiedOn":"\/Date(-62135575200000)\/","AltText":""},{"BannerImageID":287,"BannerOptionID":171,"FileName":"/ImageRepository/Document?documentID=7607","Height":630,"Width":2200,"StartingOn":null,"StoppingOn":null,"IsLink":false,"LinkAddress":null,"Sequence":2,"RecordStatus":0,"ModifiedBy":0,"ModifiedOn":"\/Date(-62135575200000)\/","AltText":""},{"BannerImageID":288,"BannerOptionID":171,"FileName":"/ImageRepository/Document?documentID=7608","Height":630,"Width":2200,"StartingOn":null,"StoppingOn":null,"IsLink":false,"LinkAddress":null,"Sequence":3,"RecordStatus":0,"ModifiedBy":0,"ModifiedOn":"\/Date(-62135575200000)\/","AltText":""},{"BannerImageID":289,"BannerOptionID":171,"FileName":"/ImageRepository/Document?documentID=7609","Height":630,"Width":2200,"StartingOn":null,"StoppingOn":null,"IsLink":false,"LinkAddress":null,"Sequence":4,"RecordStatus":0,"ModifiedBy":0,"ModifiedOn":"\/Date(-62135575200000)\/","AltText":""}],"BannerVideos":[],"RecordStatus":0,"ModifiedBy":0,"ModifiedOn":"\/Date(-62135575200000)\/"},
+								'/App_Themes/Home/Images/',
+								'Rotating');
+						});
+				});
+			</script>
+
+</div>
+</div><!-- GBs --><div data-cpRole="structuralContainer" id="gbsContainerTS">
+<div class="siteWrap2"><div data-cpRole="contentContainer" id="gbsTS">	<div id="cca0fcd6ac-77e8-4880-b1c4-6cb22c223d31" data-containerid="a0fcd6ac-77e8-4880-b1c4-6cb22c223d31" class="pageContent cpGrid cpGrid24 isLockedContainer showInMobile" data-contentcontainerbreakpoint="30">
+				                
+
+		<div class="row outer wide"><!--
+--><div class="outer col col8 first" style="" data-widgetcontainerid="97aca28b-a82c-446e-872d-71a50fba422b">				
+	<div class="row nest first last wide">
+	
+	<div class="inner col col8 first last id1d73617c-4d72-4c5c-bde4-74fd8848c567" style="" data-widgetcontainerid="1d73617c-4d72-4c5c-bde4-74fd8848c567">	
+<div data-widget-id="0acf1b8c-0141-42fe-b1e0-51751adb2dfa" data-widget-controller-path="/GraphicLinks/Widget">
+
+
+
+
+<div id="graphicLinkWidget0acf1b8c-0141-42fe-b1e0-51751adb2dfa" class="widget widgetGraphicLinks skin116 widgetOptionSet4 wide" data-elementqueryclasses='{"wide-narrow":"min-width:20em"}' data-elementquerymatch='matchMultiColumn' data-elementqueryunmatch='unmatchMultiColumn' data-modulewidgettype="graphicLinks">
+	<div class="widgetHeader">
+		<div class="">
+				</div>
+	</div>
+	<div class="widgetBody cpGrid cpGrid2 "> 	
+				<nav class="widgetGraphicLinksNav" aria-label="Graphic links">
+					<div class="row   wide"><!--
+--><div class="col col1 first "><ul class="semanticList"><!--
+	    --><li class="widgetItem GraphicLinks">
+
+<div>
+	<a href="https://ipn2.paymentus.com/cp/sjut" onkeypress="this.onclick();" onclick="return showExternalSiteDialog(this);" target="_self" class="fancyButton fancyButton295 " >
+		<span>
+			<span><span class="text">Pay Water Bill</span></span>
+		</span>
+	</a>
+</div>
+		<style scoped="scoped">.fancyButton295.fancyButton:link,.fancyButton295.fancyButton:visited, .fancyButton295div.fancyButton{
+	background-image: url('/ImageRepository/Document?documentID=7594');
+	background-repeat: no-repeat;
+	background-position: center 8px ;
+transition: all .3s ease-in-out;}
+.fancyButton295.fancyButton:hover,.fancyButton295.fancyButton:focus,.fancyButton295.fancyButton:active,.fancyButton295.fancyButton.hover{
+	background-image: url('/ImageRepository/Document?documentID=7595');
+	background-repeat: no-repeat;
+	background-position: center 0px ;
+}
+.fancyButton295.fancyButton:link > span,.fancyButton295.fancyButton:visited > span, .fancyButton295div.fancyButton > span{
+}
+.fancyButton295.fancyButton:hover > span,.fancyButton295.fancyButton:focus > span,.fancyButton295.fancyButton:active > span,.fancyButton295.fancyButton.hover > span{
+}
+.fancyButton295.fancyButton .text{
+	color: rgb(34, 34, 34);
+	font-size: 1.1em;
+	font-family: "Open Sans";
+	padding-top: 140px;
+	padding-right: 5px;
+	padding-left: 5px;
+	font-weight: 600;
+	text-decoration: none;
+	padding-top: 140px;
+	padding-right: 5px;
+	padding-left: 5px;
+	background-image: url('/ImageRepository/Document?documentID=7596');
+	background-repeat: no-repeat;
+	background-position: center 36px ;
+line-height: 1.2;
+transition: all .3s ease-in-out;
+}
+.fancyButton295.fancyButton:hover .text,.fancyButton295.fancyButton:focus .text,.fancyButton295.fancyButton:active .text,.fancyButton295.fancyButton.hover .text{
+	text-decoration: underline;
+	background-position: center 28px ;
+
+
+}
+</style>
+
+ </li><!--
+--></ul></div><!----><div class="col col1  last"><ul class="semanticList"><!--
+	    --><li class="widgetItem GraphicLinks">
+
+<div>
+	<a href="/233/Programs-Classes" target="_self" class="fancyButton fancyButton296 " >
+		<span>
+			<span><span class="text">Register for a Program</span></span>
+		</span>
+	</a>
+</div>
+		<style scoped="scoped">.fancyButton296.fancyButton:link,.fancyButton296.fancyButton:visited, .fancyButton296div.fancyButton{
+	background-image: url('/ImageRepository/Document?documentID=7594');
+	background-repeat: no-repeat;
+	background-position: center 8px ;
+transition: all .3s ease-in-out;}
+.fancyButton296.fancyButton:hover,.fancyButton296.fancyButton:focus,.fancyButton296.fancyButton:active,.fancyButton296.fancyButton.hover{
+	background-image: url('/ImageRepository/Document?documentID=7595');
+	background-repeat: no-repeat;
+	background-position: center 0px ;
+}
+.fancyButton296.fancyButton:link > span,.fancyButton296.fancyButton:visited > span, .fancyButton296div.fancyButton > span{
+}
+.fancyButton296.fancyButton:hover > span,.fancyButton296.fancyButton:focus > span,.fancyButton296.fancyButton:active > span,.fancyButton296.fancyButton.hover > span{
+}
+.fancyButton296.fancyButton .text{
+	color: rgb(34, 34, 34);
+	font-size: 1.1em;
+	font-family: "Open Sans";
+	padding-top: 140px;
+	padding-right: 5px;
+	padding-left: 5px;
+	font-weight: 600;
+	text-decoration: none;
+	padding-top: 140px;
+	padding-right: 5px;
+	padding-left: 5px;
+	background-image: url('/ImageRepository/Document?documentID=7597');
+	background-repeat: no-repeat;
+	background-position: center 36px ;
+line-height: 1.2;
+transition: all .3s ease-in-out;
+}
+.fancyButton296.fancyButton:hover .text,.fancyButton296.fancyButton:focus .text,.fancyButton296.fancyButton:active .text,.fancyButton296.fancyButton.hover .text{
+	text-decoration: underline;
+	background-position: center 28px ;
+
+
+}
+</style>
+
+ </li><!--
+--></ul></div><!--					--></div>
+				</nav>
+	</div>
+	<div class="widgetFooter">
+			</div>
+</div>
+
+</div>
+	</div> <!-- inner column -->
+
+	</div> <!-- inner row -->
+
+			</div><!-- outer column --><!----><div class="outer col col8" style="" data-widgetcontainerid="765efed0-26d3-490e-a637-1db7b782786b">				
+	<div class="row nest first last wide">
+	
+	<div class="inner col col8 first last id3eb67555-e3df-4b4e-b38e-e40d4d890366" style="" data-widgetcontainerid="3eb67555-e3df-4b4e-b38e-e40d4d890366">	
+<div data-widget-id="397a3393-e2d7-4185-a536-9821da20ce52" data-widget-controller-path="/GraphicLinks/Widget">
+
+
+
+
+<div id="graphicLinkWidget397a3393-e2d7-4185-a536-9821da20ce52" class="widget widgetGraphicLinks skin116 widgetOptionSet4 wide" data-elementqueryclasses='{"wide-narrow":"min-width:20em"}' data-elementquerymatch='matchMultiColumn' data-elementqueryunmatch='unmatchMultiColumn' data-modulewidgettype="graphicLinks">
+	<div class="widgetHeader">
+		<div class="">
+				</div>
+	</div>
+	<div class="widgetBody cpGrid cpGrid2 "> 	
+				<nav class="widgetGraphicLinksNav" aria-label="Graphic links">
+					<div class="row   wide"><!--
+--><div class="col col1 first "><ul class="semanticList"><!--
+	    --><li class="widgetItem GraphicLinks">
+
+<div>
+	<a href="https://southjordancity.applicantpro.com/jobs/" onkeypress="this.onclick();" onclick="return showExternalSiteDialog(this);" target="_self" class="fancyButton fancyButton301 " >
+		<span>
+			<span><span class="text">Apply for a City Job</span></span>
+		</span>
+	</a>
+</div>
+		<style scoped="scoped">.fancyButton301.fancyButton:link,.fancyButton301.fancyButton:visited, .fancyButton301div.fancyButton{
+	background-image: url('/ImageRepository/Document?documentID=7594');
+	background-repeat: no-repeat;
+	background-position: center 8px ;
+transition: all .3s ease-in-out;}
+.fancyButton301.fancyButton:hover,.fancyButton301.fancyButton:focus,.fancyButton301.fancyButton:active,.fancyButton301.fancyButton.hover{
+	background-image: url('/ImageRepository/Document?documentID=7595');
+	background-repeat: no-repeat;
+	background-position: center 0px ;
+}
+.fancyButton301.fancyButton:link > span,.fancyButton301.fancyButton:visited > span, .fancyButton301div.fancyButton > span{
+}
+.fancyButton301.fancyButton:hover > span,.fancyButton301.fancyButton:focus > span,.fancyButton301.fancyButton:active > span,.fancyButton301.fancyButton.hover > span{
+}
+.fancyButton301.fancyButton .text{
+	color: rgb(34, 34, 34);
+	font-size: 1.1em;
+	font-family: "Open Sans";
+	padding-top: 140px;
+	padding-right: 5px;
+	padding-left: 5px;
+	font-weight: 600;
+	text-decoration: none;
+	padding-top: 140px;
+	padding-right: 5px;
+	padding-left: 5px;
+	background-image: url('/ImageRepository/Document?documentID=7591');
+	background-repeat: no-repeat;
+	background-position: center 36px ;
+line-height: 1.2;
+transition: all .3s ease-in-out;
+}
+.fancyButton301.fancyButton:hover .text,.fancyButton301.fancyButton:focus .text,.fancyButton301.fancyButton:active .text,.fancyButton301.fancyButton.hover .text{
+	text-decoration: underline;
+	background-position: center 28px ;
+
+
+}
+</style>
+
+ </li><!--
+--></ul></div><!----><div class="col col1  last"><ul class="semanticList"><!--
+	    --><li class="widgetItem GraphicLinks">
+
+<div>
+	<a href="/FormCenter/General-10/Report-A-Problem-88" target="_self" class="fancyButton fancyButton302 " >
+		<span>
+			<span><span class="text">Report a Problem</span></span>
+		</span>
+	</a>
+</div>
+		<style scoped="scoped">.fancyButton302.fancyButton:link,.fancyButton302.fancyButton:visited, .fancyButton302div.fancyButton{
+	background-image: url('/ImageRepository/Document?documentID=7594');
+	background-repeat: no-repeat;
+	background-position: center 8px ;
+transition: all .3s ease-in-out;}
+.fancyButton302.fancyButton:hover,.fancyButton302.fancyButton:focus,.fancyButton302.fancyButton:active,.fancyButton302.fancyButton.hover{
+	background-image: url('/ImageRepository/Document?documentID=7595');
+	background-repeat: no-repeat;
+	background-position: center 0px ;
+}
+.fancyButton302.fancyButton:link > span,.fancyButton302.fancyButton:visited > span, .fancyButton302div.fancyButton > span{
+}
+.fancyButton302.fancyButton:hover > span,.fancyButton302.fancyButton:focus > span,.fancyButton302.fancyButton:active > span,.fancyButton302.fancyButton.hover > span{
+}
+.fancyButton302.fancyButton .text{
+	color: rgb(34, 34, 34);
+	font-size: 1.1em;
+	font-family: "Open Sans";
+	padding-top: 140px;
+	padding-right: 5px;
+	padding-left: 5px;
+	font-weight: 600;
+	text-decoration: none;
+	padding-top: 140px;
+	padding-right: 5px;
+	padding-left: 5px;
+	background-image: url('/ImageRepository/Document?documentID=7598');
+	background-repeat: no-repeat;
+	background-position: center 36px ;
+line-height: 1.2;
+transition: all .3s ease-in-out;
+}
+.fancyButton302.fancyButton:hover .text,.fancyButton302.fancyButton:focus .text,.fancyButton302.fancyButton:active .text,.fancyButton302.fancyButton.hover .text{
+	text-decoration: underline;
+	background-position: center 28px ;
+
+
+}
+</style>
+
+ </li><!--
+--></ul></div><!--					--></div>
+				</nav>
+	</div>
+	<div class="widgetFooter">
+			</div>
+</div>
+
+</div>
+	</div> <!-- inner column -->
+
+	</div> <!-- inner row -->
+
+			</div><!-- outer column --><!----><div class="outer col col8 last" style="" data-widgetcontainerid="eeb711bf-9c6d-4434-b4da-ef1c4deff049">				
+	<div class="row nest first last wide">
+	
+	<div class="inner col col8 first last idf50c91ed-05fd-41a7-ad55-3fb507ff116b" style="" data-widgetcontainerid="f50c91ed-05fd-41a7-ad55-3fb507ff116b">	
+<div data-widget-id="e25623d0-c5cc-4cc6-a9e2-9169f0e1bf04" data-widget-controller-path="/GraphicLinks/Widget">
+
+
+
+
+<div id="graphicLinkWidgete25623d0-c5cc-4cc6-a9e2-9169f0e1bf04" class="widget widgetGraphicLinks skin116 widgetOptionSet4 wide" data-elementqueryclasses='{"wide-narrow":"min-width:20em"}' data-elementquerymatch='matchMultiColumn' data-elementqueryunmatch='unmatchMultiColumn' data-modulewidgettype="graphicLinks">
+	<div class="widgetHeader">
+		<div class="">
+				</div>
+	</div>
+	<div class="widgetBody cpGrid cpGrid2 "> 	
+				<nav class="widgetGraphicLinksNav" aria-label="Graphic links">
+					<div class="row   wide"><!--
+--><div class="col col1 first "><ul class="semanticList"><!--
+	    --><li class="widgetItem GraphicLinks">
+
+<div>
+	<a href="https://cityview.southjordanutah.gov/cityviewportal/" onkeypress="this.onclick();" onclick="return showExternalSiteDialog(this);" target="_self" class="fancyButton fancyButton303 " >
+		<span>
+			<span><span class="text">Apply for a Permit</span></span>
+		</span>
+	</a>
+</div>
+		<style scoped="scoped">.fancyButton303.fancyButton:link,.fancyButton303.fancyButton:visited, .fancyButton303div.fancyButton{
+	background-image: url('/ImageRepository/Document?documentID=7594');
+	background-repeat: no-repeat;
+	background-position: center 8px ;
+transition: all .3s ease-in-out;}
+.fancyButton303.fancyButton:hover,.fancyButton303.fancyButton:focus,.fancyButton303.fancyButton:active,.fancyButton303.fancyButton.hover{
+	background-image: url('/ImageRepository/Document?documentID=7595');
+	background-repeat: no-repeat;
+	background-position: center 0px ;
+}
+.fancyButton303.fancyButton:link > span,.fancyButton303.fancyButton:visited > span, .fancyButton303div.fancyButton > span{
+}
+.fancyButton303.fancyButton:hover > span,.fancyButton303.fancyButton:focus > span,.fancyButton303.fancyButton:active > span,.fancyButton303.fancyButton.hover > span{
+}
+.fancyButton303.fancyButton .text{
+	color: rgb(34, 34, 34);
+	font-size: 1.1em;
+	font-family: "Open Sans";
+	padding-top: 140px;
+	padding-right: 5px;
+	padding-left: 5px;
+	font-weight: 600;
+	text-decoration: none;
+	padding-top: 140px;
+	padding-right: 5px;
+	padding-left: 5px;
+	background-image: url('/ImageRepository/Document?documentID=7592');
+	background-repeat: no-repeat;
+	background-position: center 36px ;
+line-height: 1.2;
+transition: all .3s ease-in-out;
+}
+.fancyButton303.fancyButton:hover .text,.fancyButton303.fancyButton:focus .text,.fancyButton303.fancyButton:active .text,.fancyButton303.fancyButton.hover .text{
+	text-decoration: underline;
+	background-position: center 28px ;
+
+
+}
+</style>
+
+ </li><!--
+--></ul></div><!----><div class="col col1  last"><ul class="semanticList"><!--
+	    --><li class="widgetItem GraphicLinks">
+
+<div>
+	<a href="/FormCenter/Utility-Billing-9/Resident-Utility-Application-67" target="_self" class="fancyButton fancyButton304 " >
+		<span>
+			<span><span class="text">Connect Utilities</span></span>
+		</span>
+	</a>
+</div>
+		<style scoped="scoped">.fancyButton304.fancyButton:link,.fancyButton304.fancyButton:visited, .fancyButton304div.fancyButton{
+	background-image: url('/ImageRepository/Document?documentID=7594');
+	background-repeat: no-repeat;
+	background-position: center 8px ;
+transition: all .3s ease-in-out;}
+.fancyButton304.fancyButton:hover,.fancyButton304.fancyButton:focus,.fancyButton304.fancyButton:active,.fancyButton304.fancyButton.hover{
+	background-image: url('/ImageRepository/Document?documentID=7595');
+	background-repeat: no-repeat;
+	background-position: center 0px ;
+}
+.fancyButton304.fancyButton:link > span,.fancyButton304.fancyButton:visited > span, .fancyButton304div.fancyButton > span{
+}
+.fancyButton304.fancyButton:hover > span,.fancyButton304.fancyButton:focus > span,.fancyButton304.fancyButton:active > span,.fancyButton304.fancyButton.hover > span{
+}
+.fancyButton304.fancyButton .text{
+	color: rgb(34, 34, 34);
+	font-size: 1.1em;
+	font-family: "Open Sans";
+	padding-top: 140px;
+	padding-right: 5px;
+	padding-left: 5px;
+	font-weight: 600;
+	text-decoration: none;
+	padding-top: 140px;
+	padding-right: 5px;
+	padding-left: 5px;
+	background-image: url('/ImageRepository/Document?documentID=7593');
+	background-repeat: no-repeat;
+	background-position: center 36px ;
+line-height: 1.2;
+transition: all .3s ease-in-out;
+}
+.fancyButton304.fancyButton:hover .text,.fancyButton304.fancyButton:focus .text,.fancyButton304.fancyButton:active .text,.fancyButton304.fancyButton.hover .text{
+	text-decoration: underline;
+	background-position: center 28px ;
+
+
+}
+</style>
+
+ </li><!--
+--></ul></div><!--					--></div>
+				</nav>
+	</div>
+	<div class="widgetFooter">
+			</div>
+</div>
+
+</div>
+	</div> <!-- inner column -->
+
+	</div> <!-- inner row -->
+
+			</div><!-- outer column --><!--		--></div> <!-- outer row -->
+
+
+	</div>
+</div></div>
+</div><!-- Content container --><div data-cpRole="structuralContainer" id="mainContainerTS">
+<div class="siteWrap2"><div data-cpRole="structuralContainer" id="mainWrapTS" class="mainWrap" role="main">
+<div data-cpRole="structuralContainer" id="outerContentWrapTS" class="outerContentWrap">
+<div data-cpRole="structuralContainer" id="contentWrapTS" class="contentWrap">
+<div data-cpRole="breadCrumbs" id="breadCrumbs" class="breadCrumbContainer"><script type='text/javascript'>$('#breadCrumbs').hide();</script></div><div data-cpRole="mainContentContainer" id="moduleContent">
+	
+	<div id="page" class="moduleContentNew">
+		
+
+	<input id="hdnPageID" name="hdnPageID" type="hidden" value="1" />
+	<input id="hdnParentID" name="hdnParentID" type="hidden" value="" />
+	<input id="hdnVersionID" name="hdnVersionID" type="hidden" value="9016" />
+	<input id="pageMenuTitle" name="pageMenuTitle" type="hidden" value="Home" />
+	<input id="pageShowFeatureColumn" name="pageShowFeatureColumn" type="hidden" value="True" />
+	<input id="hdnIsLayoutPage" name="hdnIsLayoutPage" type="hidden" value="False" />
+	<input id="hdnPageStatus" name="hdnPageStatus" type="hidden" value="Published" />
+
+			
+		<div id="cc55d4bb8d-60bd-43d8-ba80-fc896621c956" data-containerid="55d4bb8d-60bd-43d8-ba80-fc896621c956" class="pageContent cpGrid cpGrid24"  data-contentcontainerbreakpoint="30" >
+			
+
+
+
+		</div>
+
+	</div>
+
+	
+	<div class="newCP">
+
+	</div>
+</div>
+</div>
+</div>
+</div></div>
+</div><!-- Home --><div data-cpRole="structuralContainer" id="homeContainer1TS"><div class="inner">
+<div class="siteWrap2"><div data-cpRole="contentContainer" id="homeContent1TS">	<div id="cc31aed09a-95ec-4e6b-b8af-140b9b404323" data-containerid="31aed09a-95ec-4e6b-b8af-140b9b404323" class="pageContent cpGrid cpGrid24 showInMobile">
+				                
+
+		<div class="row outer wide"><!--
+--><div class="outer col col24 first last" style="" data-widgetcontainerid="60c1af80-97b7-4841-a49a-346769e8864f">				
+	<div class="row nest first last wide">
+	
+	<div class="inner col col24 first last id7b9b93e0-babd-4cde-bbc2-32773387605c" style="" data-widgetcontainerid="7b9b93e0-babd-4cde-bbc2-32773387605c">	
+    <div data-widget-id="49dca1dd-ba7c-4dbb-bfa6-801bfe871827" data-widget-controller-path="/InfoAdvanced/Widget">
+
+
+
+
+
+	<section id="divInfoAdv49dca1dd-ba7c-4dbb-bfa6-801bfe871827" class="widget widgetInfoAdvanced skin120 widgetOptionSet5 wide" data-modulewidgettype="infoAdv" data-elementqueryclasses='{"wide-narrow":"min-width:25em"}' data-elementquerymatch='matchMultiColumn' data-elementqueryunmatch='unmatchMultiColumn' aria-label="Info Advanced">
+			<header class="widgetHeader" id="header49dca1dd-ba7c-4dbb-bfa6-801bfe871827">
+		<div class="">
+								</div>
+	</header>
+	<div class="widgetBody  cpGrid cpGrid1 ">
+		<div class="row  wide">
+					<div class="col col1 first last">
+						<ol class="pageStyles semanticList">
+
+<li class="InfoAdvanced widgetItem fr-view">
+	<h1 class="headline">LATEST NEWS</h1><p>STAY UP TO DATE</p>
+</li>						</ol>
+					</div>
+		</div>
+	</div>
+	<div class="widgetFooter">
+
+	</div>
+
+	</section>
+
+
+
+<script type="text/javascript">
+	//Render slideshow if info advacned items contain one.
+	$(document).ready(function (e) {
+		$('#divInfoAdv49dca1dd-ba7c-4dbb-bfa6-801bfe871827 .InfoAdvanced.widgetItem').each(function () {
+			renderSlideshowIfApplicable($(this));		
+		});
+	});
+</script></div>	</div> <!-- inner column -->
+
+	</div> <!-- inner row -->
+
+			</div><!-- outer column --><!--		--></div> <!-- outer row -->
+		<div class="row outer wide"><!--
+--><div class="outer col col24 first last" style="" data-widgetcontainerid="5bdd85de-f579-4eeb-95c7-686e3e92e8e9">				
+	<div class="row nest first last wide">
+	
+	<div class="inner col col24 first last id3d925ea4-e158-41dc-9525-1de4fb7307e3" style="" data-widgetcontainerid="3d925ea4-e158-41dc-9525-1de4fb7307e3">	
+<div data-widget-id="fc55e53a-9b9c-45cb-a975-881e8c00f596" data-widget-controller-path="/NewsFlash/Widget">
+		<script defer src="/Areas/NewsFlash/Assets/Scripts/Carousel.jquery.js" type="text/javascript"></script>
+		<script defer src="/Areas/NewsFlash/Assets/Scripts/Easing.1.3.jquery.js" type="text/javascript"></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	<section class="widget widgetNewsFlash skin119 widgetOptionSet61 wide" data-modulewidgettype="newsFlash" id="widgetNewsFlashfc55e53a-9b9c-45cb-a975-881e8c00f596" data-elementqueryclasses='{"wide-narrow":"min-width:25em"}' data-elementquerymatch='matchMultiColumn' data-elementqueryunmatch='unmatchMultiColumn' aria-label="News Flash">
+			<div class="widgetBody cpGrid cpGrid1 ">
+
+
+
+
+<div class="cpCarousel cpCarouselfc55e53a-9b9c-45cb-a975-881e8c00f596">
+	<div class="cpWindow cpWindowfc55e53a-9b9c-45cb-a975-881e8c00f596">
+		<ol class="semanticList cpSlider">
+						<li class="widgetItem" data-index="0">
+								<a href="/CivicAlerts.aspx?AID=425" target="_self"><img class="media" src="/ImageRepository/Document?documentID=10997" alt="Horsley Ortho" data-delayed-image="" /></a>
+						<div class="text">
+								<h4 id="newsFlashItemHeader425" class="widgetTitle">
+		<a href="/CivicAlerts.aspx?AID=425" target="_self">Local Business Spotlight: Horsley Orthodontics </a>
+	</h4>
+	<div class="widgetDesc">
+For more than 20 years, Horsley Orthodontics has been part of the fabric of South Jordan, growing alongside the city and serving generations of families.						<a id="newsFlashReadOn425" href="/CivicAlerts.aspx?AID=425" target="_self" class="readOn" aria-labelledby="newsFlashItemHeader425 newsFlashReadOn425">Read on...</a>
+	</div>
+
+						</div>
+						</li>
+						<li class="widgetItem" data-index="1">
+								<a href="/CivicAlerts.aspx?AID=424" target="_self"><img class="media" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-delay-load="/ImageRepository/Document?documentID=6630" alt="portrait of mayor Dawn Ramsey with a teal and black accent background" data-delayed-image="" /></a>
+						<div class="text">
+								<h4 id="newsFlashItemHeader424" class="widgetTitle">
+		<a href="/CivicAlerts.aspx?AID=424" target="_self">Mayor's Corner </a>
+	</h4>
+	<div class="widgetDesc">
+Civic responsibility begins with participation. Our nation’s history teaches us that democracy is not self-sustaining—it depends on engaged, thoughtful, and compassionate citizens.						<a id="newsFlashReadOn424" href="/CivicAlerts.aspx?AID=424" target="_self" class="readOn" aria-labelledby="newsFlashItemHeader424 newsFlashReadOn424">Read on...</a>
+	</div>
+
+						</div>
+						</li>
+						<li class="widgetItem" data-index="2">
+								<a href="/CivicAlerts.aspx?AID=421" target="_self"><img class="media" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-delay-load="/ImageRepository/Document?documentID=9849" alt="" data-delayed-image="" /></a>
+						<div class="text">
+								<h4 id="newsFlashItemHeader421" class="widgetTitle">
+		<a href="/CivicAlerts.aspx?AID=421" target="_self">Tax Education 101 </a>
+	</h4>
+	<div class="widgetDesc">
+Learn what your City taxes pay for... and what they don't.						<a id="newsFlashReadOn421" href="/CivicAlerts.aspx?AID=421" target="_self" class="readOn" aria-labelledby="newsFlashItemHeader421 newsFlashReadOn421">Read on...</a>
+	</div>
+
+						</div>
+						</li>
+						<li class="widgetItem" data-index="3">
+								<a href="/CivicAlerts.aspx?AID=420" target="_self"><img class="media" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-delay-load="/ImageRepository/Document?documentID=9848" alt="Portrait of City Manager Dustin Lewis" data-delayed-image="" /></a>
+						<div class="text">
+								<h4 id="newsFlashItemHeader420" class="widgetTitle">
+		<a href="/CivicAlerts.aspx?AID=420" target="_self">City Manager's Message </a>
+	</h4>
+	<div class="widgetDesc">
+As South Jordan continues to grow, we remain focused on delivering services that make our city not just bigger, but better.						<a id="newsFlashReadOn420" href="/CivicAlerts.aspx?AID=420" target="_self" class="readOn" aria-labelledby="newsFlashItemHeader420 newsFlashReadOn420">Read on...</a>
+	</div>
+
+						</div>
+						</li>
+						<li class="widgetItem" data-index="4">
+								<a href="/CivicAlerts.aspx?AID=418" target="_self"><img class="media" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-delay-load="/ImageRepository/Document?documentID=9402" alt="Mayor Ramsey wearing a patriotic shirt talking to a veteran at the community center" data-delayed-image="" /></a>
+						<div class="text">
+								<h4 id="newsFlashItemHeader418" class="widgetTitle">
+		<a href="/CivicAlerts.aspx?AID=418" target="_self">Mayor's Address 2026 </a>
+	</h4>
+	<div class="widgetDesc">
+South Jordan has been my family’s home for more than 20 years, and every day I’m reminded what a privilege it is to help guide a community I love so much.						<a id="newsFlashReadOn418" href="/CivicAlerts.aspx?AID=418" target="_self" class="readOn" aria-labelledby="newsFlashItemHeader418 newsFlashReadOn418">Read on...</a>
+	</div>
+
+						</div>
+						</li>
+						<li class="widgetItem" data-index="5">
+								<a href="/CivicAlerts.aspx?AID=416" target="_self"><img class="media" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-delay-load="/ImageRepository/Document?documentID=9364" alt="red white and blue America250 logo" data-delayed-image="" /></a>
+						<div class="text">
+								<h4 id="newsFlashItemHeader416" class="widgetTitle">
+		<a href="/CivicAlerts.aspx?AID=416" target="_self">South Jordan Begins America250 Celebrations </a>
+	</h4>
+	<div class="widgetDesc">
+Throughout 2026, residents will see America250 themes woven into many of South Jordan’s signature programs.						<a id="newsFlashReadOn416" href="/CivicAlerts.aspx?AID=416" target="_self" class="readOn" aria-labelledby="newsFlashItemHeader416 newsFlashReadOn416">Read on...</a>
+	</div>
+
+						</div>
+						</li>
+						<li class="widgetItem" data-index="6">
+								<a href="/CivicAlerts.aspx?AID=415" target="_self"><img class="media" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-delay-load="/ImageRepository/Document?documentID=9350" alt="Photo of Mayor Ramsey Smiling" data-delayed-image="" /></a>
+						<div class="text">
+								<h4 id="newsFlashItemHeader415" class="widgetTitle">
+		<a href="/CivicAlerts.aspx?AID=415" target="_self">South Jordan's Annual State of the City 2026 </a>
+	</h4>
+	<div class="widgetDesc">
+South Jordan residents, community leaders, and partners gathered at The Ballpark at for the Mayor's annual State of the City address...						<a id="newsFlashReadOn415" href="/CivicAlerts.aspx?AID=415" target="_self" class="readOn" aria-labelledby="newsFlashItemHeader415 newsFlashReadOn415">Read on...</a>
+	</div>
+
+						</div>
+						</li>
+						<li class="widgetItem" data-index="7">
+								<a href="/CivicAlerts.aspx?AID=417" target="_self"><img class="media" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-delay-load="/ImageRepository/Document?documentID=9365" alt="Mayor ramsey stands in council chambers with her arm raised being sworn in by Gov Spencer Cox" data-delayed-image="" /></a>
+						<div class="text">
+								<h4 id="newsFlashItemHeader417" class="widgetTitle">
+		<a href="/CivicAlerts.aspx?AID=417" target="_self">Mayor and Council Oath of Office 2026 </a>
+	</h4>
+	<div class="widgetDesc">
+Oath of Office ceremony for Mayor Dawn Ramsey, Councilmember Jason McGuire, and Councilmember Donald Shelton.						<a id="newsFlashReadOn417" href="/CivicAlerts.aspx?AID=417" target="_self" class="readOn" aria-labelledby="newsFlashItemHeader417 newsFlashReadOn417">Read on...</a>
+	</div>
+
+						</div>
+						</li>
+						<li class="widgetItem" data-index="8">
+								<a href="/CivicAlerts.aspx?AID=408" target="_self"><img class="media" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-delay-load="/ImageRepository/Document?documentID=8722" alt="Graphic image in red, green and blue" data-delayed-image="" /></a>
+						<div class="text">
+								<h4 id="newsFlashItemHeader408" class="widgetTitle">
+		<a href="/CivicAlerts.aspx?AID=408" target="_self">What Your City Taxes Pay For...and What They Don’t </a>
+	</h4>
+	<div class="widgetDesc">
+Understanding how your city sales and property taxes are used can be confusing, especially when multiple government agencies provide services in the same area.						<a id="newsFlashReadOn408" href="/CivicAlerts.aspx?AID=408" target="_self" class="readOn" aria-labelledby="newsFlashItemHeader408 newsFlashReadOn408">Read on...</a>
+	</div>
+
+						</div>
+						</li>
+						<li class="widgetItem" data-index="9">
+								<a href="/CivicAlerts.aspx?AID=410" target="_self"><img class="media" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-delay-load="/ImageRepository/Document?documentID=6630" alt="portrait of mayor Dawn Ramsey with a teal and black accent background" data-delayed-image="" /></a>
+						<div class="text">
+								<h4 id="newsFlashItemHeader410" class="widgetTitle">
+		<a href="/CivicAlerts.aspx?AID=410" target="_self">Mayor's Corner: Winter Safety Starts with All of Us </a>
+	</h4>
+	<div class="widgetDesc">
+Personal preparation is key for winter safety, and so is kindness in action.						<a id="newsFlashReadOn410" href="/CivicAlerts.aspx?AID=410" target="_self" class="readOn" aria-labelledby="newsFlashItemHeader410 newsFlashReadOn410">Read on...</a>
+	</div>
+
+						</div>
+						</li>
+						<li class="widgetItem" data-index="10">
+								<a href="/CivicAlerts.aspx?AID=411" target="_self"><img class="media" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-delay-load="/ImageRepository/Document?documentID=8757" alt="towne center drive with trees decorated with holiday lights and businesses in the background" data-delayed-image="" /></a>
+						<div class="text">
+								<h4 id="newsFlashItemHeader411" class="widgetTitle">
+		<a href="/CivicAlerts.aspx?AID=411" target="_self">How Holiday Shopping Strengthens South Jordan's Community </a>
+	</h4>
+	<div class="widgetDesc">
+Every purchase made in South Jordan helps fund the city services and amenities that make this community a safe and vibrant place to live.						<a id="newsFlashReadOn411" href="/CivicAlerts.aspx?AID=411" target="_self" class="readOn" aria-labelledby="newsFlashItemHeader411 newsFlashReadOn411">Read on...</a>
+	</div>
+
+						</div>
+						</li>
+						<li class="widgetItem" data-index="11">
+								<a href="/CivicAlerts.aspx?AID=409" target="_self"><img class="media" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-delay-load="/ImageRepository/Document?documentID=6630" alt="portrait of mayor Dawn Ramsey with a teal and black accent background" data-delayed-image="" /></a>
+						<div class="text">
+								<h4 id="newsFlashItemHeader409" class="widgetTitle">
+		<a href="/CivicAlerts.aspx?AID=409" target="_self">Mayor's Corner: A New South Jordan Senior Center </a>
+	</h4>
+	<div class="widgetDesc">
+The new 17,000-square-foot Senior Center will be built at The District, with approximately 200 senior housing units next door.						<a id="newsFlashReadOn409" href="/CivicAlerts.aspx?AID=409" target="_self" class="readOn" aria-labelledby="newsFlashItemHeader409 newsFlashReadOn409">Read on...</a>
+	</div>
+
+						</div>
+						</li>
+
+		</ol>
+	</div>
+</div>
+<script type="text/javascript">
+	// <!--
+	window.$ = window.$ || window.parent.$;
+
+	$(window).on('load', function () {
+		//Wait for the DOM to load completely before executing carousel logic since its all based on carousel width which wont come out correct until the DOM has loaded. Vishal
+		if(!window.carouselsToInit){
+			window.carouselsToInit = new Array();
+		}
+		var widgetNewsFlashfc55e53a9b9c45cba975881e8c00f596 = function()
+		{
+			var widgetWindow = $('#widgetNewsFlashfc55e53a-9b9c-45cb-a975-881e8c00f596').find('.cpWindow')[0];
+			if(widgetWindow){
+				if(widgetWindow.clientWidth != 0){
+					window.setTimeout(function(){
+						$('#widgetNewsFlashfc55e53a-9b9c-45cb-a975-881e8c00f596').adaptiveCarousel({
+							minSlideWidth: 300,
+							maxSlideWidth: 400,
+							gutterWidth: 40,
+							circular: true,
+							teaser: false,
+							transitionTiming: 500,
+							noImageRequired: false
+							});
+					}, 250);
+					var index = window.carouselsToInit.indexOf(widgetNewsFlashfc55e53a9b9c45cba975881e8c00f596);
+					if (index > -1) {
+						window.carouselsToInit.splice(index, 1);
+					}
+				}
+			}
+		}
+		var indexCarouselsToInit = window.carouselsToInit.indexOf(widgetNewsFlashfc55e53a9b9c45cba975881e8c00f596);
+		if (indexCarouselsToInit === -1) {
+			window.carouselsToInit.push(widgetNewsFlashfc55e53a9b9c45cba975881e8c00f596);
+		}
+
+		if (window.carouselsToInit) {
+			window.carouselsToInit.forEach(function (carouselToInit) { carouselToInit(); });
+		}
+
+		if (window.Pages.onResizeHandlers){
+			window.Pages.onResizeHandlers.forEach(function(car){car();});
+		}
+	});
+
+	if (Modernizr.touch) {
+		var $pages = typeof window.Pages == 'undefined' ? window.parent.Pages : window.Pages;
+		$.when($pages.rwdReady).done(function () {
+			//only for responsive sites
+			if (typeof($$) !== 'undefined') {
+				$$('#widgetNewsFlashfc55e53a-9b9c-45cb-a975-881e8c00f596').on('swipeRight', function (e, a) {
+					$(this).adaptiveCarousel("moveBack");
+				});
+				$$('#widgetNewsFlashfc55e53a-9b9c-45cb-a975-881e8c00f596').on('swipeLeft', function (e) {
+					$(this).adaptiveCarousel("moveForward");
+				});
+			}
+		});
+	}
+	// -->
+</script>
+
+				<a id="newsFlashViewAllfc55e53a-9b9c-45cb-a975-881e8c00f596" class="widgetViewAll" style="" href="/CivicAlerts.aspx?CID=1" aria-label="News Flash View All">View All News</a>
+			</div>
+	<div class="widgetFooter">
+	</div>
+	<div class="addItemModal hidden">
+		<div class="url hidden">/CivicAlerts.aspx</div>
+	</div>
+
+	</section>
+
+
+
+
+
+
+
+
+</div>	</div> <!-- inner column -->
+
+	</div> <!-- inner row -->
+
+			</div><!-- outer column --><!--		--></div> <!-- outer row -->
+
+
+	</div>
+</div></div></div>
+</div><!-- Home --><div data-cpRole="structuralContainer" id="bannerContainer2TS" class="noOverflowTS">
+<div data-cpRole="banner" id="banner2"><div data-cpRole="structuralContainer" id="homeContainer2TS"><div class="inner">
+<div class="siteWrap2"><div data-cpRole="contentContainer" id="homeContent2TS">	<div id="cc5014d376-2221-4d3f-b4ca-a0afc7cf442a" data-containerid="5014d376-2221-4d3f-b4ca-a0afc7cf442a" class="pageContent cpGrid cpGrid24 showInMobile">
+				                
+
+		<div class="row outer wide"><!--
+--><div class="outer col col24 first last" style="" data-widgetcontainerid="7c663e6c-ae48-461d-bf29-28ff91e03e86">				
+	<div class="row nest first last wide">
+	
+	<div class="inner col col24 first last id8ffe779e-90b7-43c2-86bf-e7474d6f0232" style="" data-widgetcontainerid="8ffe779e-90b7-43c2-86bf-e7474d6f0232">	
+    <div data-widget-id="d2124fc7-5a85-429b-bc8c-991d53608d00" data-widget-controller-path="/InfoAdvanced/Widget">
+
+
+
+
+
+	<section id="divInfoAdvd2124fc7-5a85-429b-bc8c-991d53608d00" class="widget widgetInfoAdvanced skin120 widgetOptionSet5 wide" data-modulewidgettype="infoAdv" data-elementqueryclasses='{"wide-narrow":"min-width:25em"}' data-elementquerymatch='matchMultiColumn' data-elementqueryunmatch='unmatchMultiColumn' aria-label="Info Advanced">
+			<header class="widgetHeader" id="headerd2124fc7-5a85-429b-bc8c-991d53608d00">
+		<div class="">
+								</div>
+	</header>
+	<div class="widgetBody  cpGrid cpGrid1 ">
+		<div class="row  wide">
+					<div class="col col1 first last">
+						<ol class="pageStyles semanticList">
+
+<li class="InfoAdvanced widgetItem fr-view">
+	<h1 class="headline">CALENDAR</h1><p>EVENTS &amp; MEETINGS</p>
+</li>						</ol>
+					</div>
+		</div>
+	</div>
+	<div class="widgetFooter">
+
+	</div>
+
+	</section>
+
+
+
+<script type="text/javascript">
+	//Render slideshow if info advacned items contain one.
+	$(document).ready(function (e) {
+		$('#divInfoAdvd2124fc7-5a85-429b-bc8c-991d53608d00 .InfoAdvanced.widgetItem').each(function () {
+			renderSlideshowIfApplicable($(this));		
+		});
+	});
+</script></div>	</div> <!-- inner column -->
+
+	</div> <!-- inner row -->
+
+			</div><!-- outer column --><!--		--></div> <!-- outer row -->
+		<div class="row outer wide"><!--
+--><div class="outer col col24 first last" style="" data-widgetcontainerid="c0bd8cdf-7f51-4e84-b6d1-f19f94fa32e3">				
+	<div class="row nest first last wide">
+	
+	<div class="inner col col24 first last id6be243db-22fe-449b-a2ef-2bd4bc083b64" style="" data-widgetcontainerid="6be243db-22fe-449b-a2ef-2bd4bc083b64">	
+<div data-widget-id="9e3f753c-6ef9-4d4d-b439-ceaa33751447" data-widget-controller-path="/Calendar/Widget">
+	<script src="/Areas/Calendar/Assets/Scripts/Calendar.js"></script>
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div id="widgetCalendar9e3f753c-6ef9-4d4d-b439-ceaa33751447" class="widget widgetCalendar skin121 widgetOptionSet60 strip narrow" data-modulewidgettype="calendar" data-elementqueryclasses='{"wide-narrow":"min-width:60em"}' data-elementquerymatch='matchMultiColumn' data-elementqueryunmatch='unmatchMultiColumn'>
+	<div class="widgetBody cpGrid cpGrid5  ">
+			<div class="row  auto narrow">
+						<div class="col col1 first ">
+			<ol class="semanticList">
+					<li class="dateBlock" style="">
+		<abbr class="dateAbbr" title="March">Mar</abbr>
+2	</li>
+
+					<li class="widgetItem " data-event-i-d="1292">
+		<div style="" class="widgetDesc">
+
+
+				<h4><a href="/Calendar.aspx?EID=1292"><span>Museum Mashup: Colorful Caterpiller</span></a></h4>
+					</div>
+			<a href="/Calendar.aspx?EID=1292" class="readOn" style="display:block;"><span class="visuallyHidden">Museum Mashup: Colorful Caterpiller</span><span aria-hidden="true">Read On</span></a>
+	</li>
+
+			</ol>
+		</div>
+		<div class="col col1  ">
+			<ol class="semanticList">
+					<li class="dateBlock" style="">
+		<abbr class="dateAbbr" title="March">Mar</abbr>
+17	</li>
+
+					<li class="widgetItem " data-event-i-d="1273">
+		<div style="" class="widgetDesc">
+
+
+				<h4><a href="/Calendar.aspx?EID=1273"><span>City Council Meeting</span></a></h4>
+					</div>
+			<a href="/Calendar.aspx?EID=1273" class="readOn" style="display:block;"><span class="visuallyHidden">City Council Meeting</span><span aria-hidden="true">Read On</span></a>
+	</li>
+
+			</ol>
+		</div>
+		<div class="col col1  ">
+			<ol class="semanticList">
+					<li class="dateBlock" style="">
+		<abbr class="dateAbbr" title="March">Mar</abbr>
+31	</li>
+
+					<li class="widgetItem " data-event-i-d="1283">
+		<div style="" class="widgetDesc">
+
+
+				<h4><a href="/Calendar.aspx?EID=1283"><span>City Council Meeting</span></a></h4>
+					</div>
+			<a href="/Calendar.aspx?EID=1283" class="readOn" style="display:block;"><span class="visuallyHidden">City Council Meeting</span><span aria-hidden="true">Read On</span></a>
+	</li>
+
+			</ol>
+		</div>
+		<div class="col col1  ">
+			<ol class="semanticList">
+					<li class="dateBlock" style="">
+		<abbr class="dateAbbr" title="April">Apr</abbr>
+7	</li>
+
+					<li class="widgetItem " data-event-i-d="1263">
+		<div style="" class="widgetDesc">
+
+
+				<h4><a href="/Calendar.aspx?EID=1263"><span>City Council Meeting</span></a></h4>
+					</div>
+			<a href="/Calendar.aspx?EID=1263" class="readOn" style="display:block;"><span class="visuallyHidden">City Council Meeting</span><span aria-hidden="true">Read On</span></a>
+	</li>
+
+			</ol>
+		</div>
+		<div class="col col1  last">
+			<ol class="semanticList">
+					<li class="dateBlock" style="">
+		<abbr class="dateAbbr" title="May">May</abbr>
+5	</li>
+
+					<li class="widgetItem " data-event-i-d="1264">
+		<div style="" class="widgetDesc">
+
+
+				<h4><a href="/Calendar.aspx?EID=1264"><span>City Council Meeting</span></a></h4>
+					</div>
+			<a href="/Calendar.aspx?EID=1264" class="readOn" style="display:block;"><span class="visuallyHidden">City Council Meeting</span><span aria-hidden="true">Read On</span></a>
+	</li>
+
+			</ol>
+		</div>
+
+			</div>
+					<a id="calendarViewAll9e3f753c-6ef9-4d4d-b439-ceaa33751447" class="widgetViewAll" style="" href="/calendar.aspx?CID=14" aria-label="Calendar View All">View Full Calendar</a>
+					</div>
+	<div class="widgetFooter">
+		
+	</div>
+	<div class="addItemModal hidden">
+		<div class="url hidden">/Calendar.aspx</div>
+	</div>
+</div>
+</div>
+	</div> <!-- inner column -->
+
+	</div> <!-- inner row -->
+
+			</div><!-- outer column --><!--		--></div> <!-- outer row -->
+
+
+	</div>
+</div></div></div>
+</div>
+
+
+
+
+		<div id="banner2-173" style="display: none"></div>
+			<script type="text/javascript">
+				$(window).on("load", function () {
+					$.when(window.Pages.rwdSetupComplete)
+						.done(function () {
+							renderBanner('banner2-173',
+								'banner2',
+								{"BannerOptionID":173,"ThemeID":34,"SlotName":"banner2","Name":"Default","IsDefault":true,"BannerMode":1,"SlideShowSlideTiming":"5","SlideshowTransition":0,"SlideShowTransitionTiming":"1","ImageScale":true,"ImageAlignment":1,"ImageScroll":true,"MuteSound":true,"VideoType":0,"Status":40,"SlideshowControlsPosition":0,"SlideshowControlsAlignment":0,"SlideshowBannerControlsColorScheme":0,"DisplayVideoPauseButton":false,"VideoPauseButtonAlignment":1,"VideoPauseButtonControlsAlignment":0,"VideoPauseButtonStyle":"#FFFFFF","VideoPauseButtonBackgroundStyle":"#000000","VideoPauseButtonAlignmentClass":"alignRight viewport","DisplaySlideshowPauseButton":false,"SlideshowControlsColor":"#FFFFFF","SlideshowControlsBackgroundColor":"#000000","SlideshowPauseButtonClass":"isHidden","BannerImages":[{"BannerImageID":290,"BannerOptionID":173,"FileName":"/ImageRepository/Document?documentID=7610","Height":1050,"Width":2200,"StartingOn":null,"StoppingOn":null,"IsLink":false,"LinkAddress":null,"Sequence":1,"RecordStatus":0,"ModifiedBy":0,"ModifiedOn":"\/Date(-62135575200000)\/","AltText":null}],"BannerVideos":[{"BannerVideoID":11,"BannerOptionID":173,"VideoFileName":"","ImageFileName":"EmptyBannerBkg202504171030433925.png","IsLink":false,"LinkAddress":null,"ModifiedBy":0,"ModifiedOn":"\/Date(-62135575200000)\/","VideoFileID":"00000000-0000-0000-0000-000000000000","ImageFileID":"00000000-0000-0000-0000-000000000000","VideoWidth":0,"VideoHeight":0,"ImageWidth":0,"ImageHeight":0,"LinkedVideoUrl":"","RecordStatus":0,"AltText":null}],"RecordStatus":0,"ModifiedBy":0,"ModifiedOn":"\/Date(-62135575200000)\/"},
+								{"BannerImageID":290,"BannerOptionID":173,"FileName":"/ImageRepository/Document?documentID=7610","Height":1050,"Width":2200,"StartingOn":null,"StoppingOn":null,"IsLink":false,"LinkAddress":null,"Sequence":1,"RecordStatus":0,"ModifiedBy":0,"ModifiedOn":"\/Date(-62135575200000)\/","AltText":null},
+								'/App_Themes/Home/Images/',
+								'<img alt="" class="bannerObject" src="/ImageRepository/Document?documentID=7610" />');
+						});
+				});
+			</script>
+
+</div>
+</div><!-- Footer --><footer data-cpRole="structuralContainer" id="footerContainerTS">
+<div class="siteWrap2"><div data-cpRole="contentContainer" id="footerTS">	<div id="cc178ab5be-39ca-46c2-9300-22b1678128b3" data-containerid="178ab5be-39ca-46c2-9300-22b1678128b3" class="pageContent cpGrid cpGrid24 isLockedContainer showInMobile" data-contentcontainerbreakpoint="50">
+				                
+
+		<div class="row outer wide"><!--
+--><div class="outer col col6 first" style="" data-widgetcontainerid="52cd668e-e33a-44e8-96ef-1724f8cdb476">				
+	<div class="row nest first wide">
+	
+	<div class="inner col col6 first last id9b107af2-0672-48ac-af30-b4f02f4f85ee" style="" data-widgetcontainerid="9b107af2-0672-48ac-af30-b4f02f4f85ee">	
+    <div data-widget-id="223fbb9b-d2bb-4d45-b201-c10f91532ccb" data-widget-controller-path="/InfoAdvanced/Widget">
+
+
+
+
+
+	<section id="divInfoAdv223fbb9b-d2bb-4d45-b201-c10f91532ccb" class="widget widgetInfoAdvanced skin112 widgetOptionSet5 wide" data-modulewidgettype="infoAdv" data-elementqueryclasses='{"wide-narrow":"min-width:25em"}' data-elementquerymatch='matchMultiColumn' data-elementqueryunmatch='unmatchMultiColumn' aria-label="Info Advanced">
+			<header class="widgetHeader" id="header223fbb9b-d2bb-4d45-b201-c10f91532ccb">
+		<div class="">
+								</div>
+	</header>
+	<div class="widgetBody  cpGrid cpGrid1 ">
+		<div class="row  wide">
+					<div class="col col1 first last">
+						<ol class="pageStyles semanticList">
+
+<li class="InfoAdvanced widgetItem fr-view">
+	<p><a href="/"><img src="/ImageRepository/Document?documentId=7588" class="fr-dib" alt="South Jordan Utah Homepage"></a></p>
+</li>						</ol>
+					</div>
+		</div>
+	</div>
+	<div class="widgetFooter">
+
+	</div>
+
+	</section>
+
+
+
+<script type="text/javascript">
+	//Render slideshow if info advacned items contain one.
+	$(document).ready(function (e) {
+		$('#divInfoAdv223fbb9b-d2bb-4d45-b201-c10f91532ccb .InfoAdvanced.widgetItem').each(function () {
+			renderSlideshowIfApplicable($(this));		
+		});
+	});
+</script></div>	</div> <!-- inner column -->
+
+	</div> <!-- inner row -->
+	<div class="row nest wide">
+	
+	<div class="inner col col6 first last id922cedad-1274-4443-bf68-3117421585a2" style="" data-widgetcontainerid="922cedad-1274-4443-bf68-3117421585a2">	
+<div data-widget-id="da1d6a8c-f984-4463-9ee4-f2917a2bd108" data-widget-controller-path="/GraphicLinks/Widget">
+
+
+
+
+<div id="graphicLinkWidgetda1d6a8c-f984-4463-9ee4-f2917a2bd108" class="widget widgetGraphicLinks skin117 widgetOptionSet16 wide" data-elementqueryclasses='{"wide-narrow":"min-width:1em"}' data-elementquerymatch='matchMultiColumn' data-elementqueryunmatch='unmatchMultiColumn' data-modulewidgettype="graphicLinks">
+	<div class="widgetHeader">
+		<div class="">
+				</div>
+	</div>
+	<div class="widgetBody cpGrid cpGrid4 "> 	
+				<nav class="widgetGraphicLinksNav" aria-label="Graphic links">
+					<div class="row autoWidths center wide"><!--
+--><div class="col col1 first "><ul class="semanticList"><!--
+	    --><li class="widgetItem GraphicLinks"><a class="widgetDesc widgetGraphicLinksLink" href="/facebook" target="_self"  aria-label="Visit South Jordan's Facebook Page graphic"><img src="/ImageRepository/Document?documentID=48" 
+     class="graphicButtonLink" alt="Visit South Jordan&#39;s Facebook Page" 
+     onmouseover="this.src='/ImageRepository/Document?documentID=48'" 
+	onmouseout="this.src='/ImageRepository/Document?documentID=48'"
+     onfocus="this.src='/ImageRepository/Document?documentID=48'" 
+	onblur="this.src='/ImageRepository/Document?documentID=48'"> </a></li><!--
+--></ul></div><!----><div class="col col1  "><ul class="semanticList"><!--
+	    --><li class="widgetItem GraphicLinks"><a class="widgetDesc widgetGraphicLinksLink" href="https://www.linkedin.com/company/cityofsouthjordan" onkeypress="this.onclick();" onclick="return showExternalSiteDialog(this);" target="_self"  aria-label="Visit South Jordan's Linkedin Page graphic"><img src="/ImageRepository/Document?documentID=52" 
+     class="graphicButtonLink" alt="Visit South Jordan&#39;s Linkedin Page" 
+     onmouseover="this.src='/ImageRepository/Document?documentID=52'" 
+	onmouseout="this.src='/ImageRepository/Document?documentID=52'"
+     onfocus="this.src='/ImageRepository/Document?documentID=52'" 
+	onblur="this.src='/ImageRepository/Document?documentID=52'"> </a></li><!--
+--></ul></div><!----><div class="col col1  "><ul class="semanticList"><!--
+	    --><li class="widgetItem GraphicLinks"><a class="widgetDesc widgetGraphicLinksLink" href="/instagram" target="_self"  aria-label="Visit South Jordan's Instagram Page graphic"><img src="/ImageRepository/Document?documentID=49" 
+     class="graphicButtonLink" alt="Visit South Jordan&#39;s Instagram Page" 
+     onmouseover="this.src='/ImageRepository/Document?documentID=49'" 
+	onmouseout="this.src='/ImageRepository/Document?documentID=49'"
+     onfocus="this.src='/ImageRepository/Document?documentID=49'" 
+	onblur="this.src='/ImageRepository/Document?documentID=49'"> </a></li><!--
+--></ul></div><!----><div class="col col1  last"><ul class="semanticList"><!--
+	    --><li class="widgetItem GraphicLinks"><a class="widgetDesc widgetGraphicLinksLink" href="/youtube" target="_self"  aria-label=" Visit South Jordan's YouTube Channel graphic"><img src="/ImageRepository/Document?documentID=51" 
+     class="graphicButtonLink" alt=" Visit South Jordan&#39;s YouTube Channel" 
+     onmouseover="this.src='/ImageRepository/Document?documentID=51'" 
+	onmouseout="this.src='/ImageRepository/Document?documentID=51'"
+     onfocus="this.src='/ImageRepository/Document?documentID=51'" 
+	onblur="this.src='/ImageRepository/Document?documentID=51'"> </a></li><!--
+--></ul></div><!--					--></div>
+				</nav>
+	</div>
+	<div class="widgetFooter">
+			</div>
+</div>
+
+</div>
+	</div> <!-- inner column -->
+
+	</div> <!-- inner row -->
+	<div class="row nest last wide">
+	
+	<div class="inner col col6 first last ide957d788-ce3f-4a80-84bc-6e7d0b1eb120" style="" data-widgetcontainerid="e957d788-ce3f-4a80-84bc-6e7d0b1eb120">	
+
+<div class="widget image pageStyles" id="divImageOutere605f3b3-0a82-4bca-a3d1-3dd733f9379d" data-widget-id="e605f3b3-0a82-4bca-a3d1-3dd733f9379d">
+    
+	<div class="widgetBody " id="divImagee605f3b3-0a82-4bca-a3d1-3dd733f9379d">				<a href="https://www.sjc.utah.gov/1712/10805/America250" target="_self"><img src="/ImageRepository/Document?documentID=9399" alt="South Jordan's America 250 Web Page" title="South Jordan's America 250 Web Page"/></a>
+	</div></div>
+	</div> <!-- inner column -->
+
+	</div> <!-- inner row -->
+
+			</div><!-- outer column --><!----><div class="outer col col1" style="" data-widgetcontainerid="543f1292-f408-4d11-9d17-b71d753fdf54">				
+	<div class="row nest first last wide">
+	
+	<div class="inner col col1 first last idc2232fbe-d5db-4149-bedf-8fa079da9f3a" style="" data-widgetcontainerid="c2232fbe-d5db-4149-bedf-8fa079da9f3a">	
+
+<div class="widget widgetSpacer" id="7e6319bc-61f0-40e8-930f-92ac7f69c68b"></div>	</div> <!-- inner column -->
+
+	</div> <!-- inner row -->
+
+			</div><!-- outer column --><!----><div class="outer col col5" style="" data-widgetcontainerid="bf5e7443-12fb-48aa-b19f-8404914be2b8">				
+	<div class="row nest first last wide">
+	
+	<div class="inner col col5 first last ida56e53d3-f5b7-4f89-933c-4357ec365d4a" style="" data-widgetcontainerid="a56e53d3-f5b7-4f89-933c-4357ec365d4a">	
+    <div data-widget-id="b0a5c194-32c2-4118-a239-35ab8c25e649" data-widget-controller-path="/InfoAdvanced/Widget">
+
+
+
+
+
+	<section id="divInfoAdvb0a5c194-32c2-4118-a239-35ab8c25e649" class="widget widgetInfoAdvanced skin114 widgetOptionSet5 wide" data-modulewidgettype="infoAdv" data-elementqueryclasses='{"wide-narrow":"min-width:25em"}' data-elementquerymatch='matchMultiColumn' data-elementqueryunmatch='unmatchMultiColumn' aria-labelledby="headerb0a5c194-32c2-4118-a239-35ab8c25e649">
+			<header class="widgetHeader" id="headerb0a5c194-32c2-4118-a239-35ab8c25e649">
+		<div class="">
+					<h3 >Contact Us</h3>
+								</div>
+	</header>
+	<div class="widgetBody  cpGrid cpGrid1 ">
+		<div class="row  wide">
+					<div class="col col1 first last">
+						<ol class="pageStyles semanticList">
+
+<li class="InfoAdvanced widgetItem fr-view">
+	<p>City of South Jordan</p>
+</li>
+<li class="InfoAdvanced widgetItem fr-view">
+	<p>1600 W Towne Center Drive</p>
+</li>
+<li class="InfoAdvanced widgetItem fr-view">
+	<p>South Jordan, UT 84095</p>
+</li>
+<li class="InfoAdvanced widgetItem fr-view">
+	<p>Phone: <a href="tel:801-446-HELP">801-446-HELP</a></p>
+</li>						</ol>
+					</div>
+		</div>
+	</div>
+	<div class="widgetFooter">
+
+	</div>
+
+	</section>
+
+
+
+<script type="text/javascript">
+	//Render slideshow if info advacned items contain one.
+	$(document).ready(function (e) {
+		$('#divInfoAdvb0a5c194-32c2-4118-a239-35ab8c25e649 .InfoAdvanced.widgetItem').each(function () {
+			renderSlideshowIfApplicable($(this));		
+		});
+	});
+</script></div>	</div> <!-- inner column -->
+
+	</div> <!-- inner row -->
+
+			</div><!-- outer column --><!----><div class="outer col col1" style="" data-widgetcontainerid="58a823e0-7393-464c-9977-d109eb6d0fbb">				
+	<div class="row nest first last wide">
+	
+	<div class="inner col col1 first last id853d7e11-4fc0-45eb-b785-8bccf382c59b" style="" data-widgetcontainerid="853d7e11-4fc0-45eb-b785-8bccf382c59b">	
+
+<div class="widget widgetSpacer" id="0296980f-7841-43c9-bf98-0a76f37447fb"></div>	</div> <!-- inner column -->
+
+	</div> <!-- inner row -->
+
+			</div><!-- outer column --><!----><div class="outer col col5" style="" data-widgetcontainerid="52c13e5d-5073-46dd-998f-42cc22a57522">				
+	<div class="row nest first last wide">
+	
+	<div class="inner col col5 first last idfd837825-72c8-497e-b84a-7c705e7f8f6c" style="" data-widgetcontainerid="fd837825-72c8-497e-b84a-7c705e7f8f6c">	
+	<div data-widget-id="df5ab23c-f531-4c29-9918-d7d6520d1d2b" data-widget-controller-path="/QuickLinks/Widget">
+
+
+
+
+
+ 
+
+
+	<section id="widgetQuicklinkdf5ab23c-f531-4c29-9918-d7d6520d1d2b" class="widget widgetQuickLinks skin114 widgetOptionSet40 narrow" data-modulewidgettype="quickLinks" data-elementqueryclasses='{"wide-narrow":"min-width:25em"}' data-elementquerymatch='matchMultiColumn' data-elementqueryunmatch='unmatchMultiColumn' aria-labelledby="quickLinksHeaderdf5ab23c-f531-4c29-9918-d7d6520d1d2b">
+			<header class="widgetHeader" id="quickLinksHeaderdf5ab23c-f531-4c29-9918-d7d6520d1d2b">
+		<div class="">
+					<h3><a  style="" href="/QuickLinks.aspx?CID=15" >Quick Links</a></h3>
+						</div>
+	</header>
+	<div class="widgetBody cpGrid cpGrid1 ">
+        <div class="row  narrow">
+				<div class="col col1 first last">
+					<ol class="semanticList">
+
+    <li style="position:relative" class="widgetItem QuickLinks">
+        <a class="widgetDesc widgetQuickLinksLink" href="/280/Business-Licenses" target="_self" >Business Licenses</a>
+        <div class="widgetMeta"></div>
+    </li>
+
+    <li style="position:relative" class="widgetItem QuickLinks">
+        <a class="widgetDesc widgetQuickLinksLink" href="/197/City-Events" target="_self" >City Events</a>
+        <div class="widgetMeta"></div>
+    </li>
+
+    <li style="position:relative" class="widgetItem QuickLinks">
+        <a class="widgetDesc widgetQuickLinksLink" href="/229/Courts" target="_self" >Courts</a>
+        <div class="widgetMeta"></div>
+    </li>
+
+    <li style="position:relative" class="widgetItem QuickLinks">
+        <a class="widgetDesc widgetQuickLinksLink" href="/209/Golf-Courses" target="_self" >Golf Courses</a>
+        <div class="widgetMeta"></div>
+    </li>
+
+    <li style="position:relative" class="widgetItem QuickLinks">
+        <a class="widgetDesc widgetQuickLinksLink" href="/306/Recycling-Service" target="_self" >Recycling</a>
+        <div class="widgetMeta"></div>
+    </li>
+
+    <li style="position:relative" class="widgetItem QuickLinks">
+        <a class="widgetDesc widgetQuickLinksLink" href="/358/Subscribe-to-City-Updates" target="_self" >Subscribe to City Updates</a>
+        <div class="widgetMeta"></div>
+    </li>
+					</ol>
+				</div>
+		</div>
+        
+	</div>
+	<div class="widgetFooter">
+	</div>
+	<div class="addItemModal hidden">
+		<div class="url hidden">/QuickLinks.aspx</div>
+	</div>
+
+	</section>
+</div>
+	</div> <!-- inner column -->
+
+	</div> <!-- inner row -->
+
+			</div><!-- outer column --><!----><div class="outer col col1" style="" data-widgetcontainerid="e42e829b-c535-453f-9aed-79bd6a57ce7e">				
+	<div class="row nest first last wide">
+	
+	<div class="inner col col1 first last id93e45880-86e0-4870-9e37-30aae1139958" style="" data-widgetcontainerid="93e45880-86e0-4870-9e37-30aae1139958">	
+
+<div class="widget widgetSpacer" id="177e09a5-35bb-4b62-8404-62b923eab8f5"></div>	</div> <!-- inner column -->
+
+	</div> <!-- inner row -->
+
+			</div><!-- outer column --><!----><div class="outer col col5 last" style="" data-widgetcontainerid="b612f064-90c1-432c-bf79-916b751e44f8">				
+	<div class="row nest first last wide">
+	
+	<div class="inner col col5 first last idb5412927-03c8-48a3-906c-18acd66ba8a6" style="" data-widgetcontainerid="b5412927-03c8-48a3-906c-18acd66ba8a6">	
+	<div data-widget-id="546f3674-80bb-4b4f-ba14-b795b845a04c" data-widget-controller-path="/QuickLinks/Widget">
+
+
+
+
+
+ 
+
+
+	<section id="widgetQuicklink546f3674-80bb-4b4f-ba14-b795b845a04c" class="widget widgetQuickLinks skin114 widgetOptionSet40 narrow" data-modulewidgettype="quickLinks" data-elementqueryclasses='{"wide-narrow":"min-width:25em"}' data-elementquerymatch='matchMultiColumn' data-elementqueryunmatch='unmatchMultiColumn' aria-labelledby="quickLinksHeader546f3674-80bb-4b4f-ba14-b795b845a04c">
+			<header class="widgetHeader" id="quickLinksHeader546f3674-80bb-4b4f-ba14-b795b845a04c">
+		<div class="">
+					<h3><a  style="" href="/QuickLinks.aspx?CID=16" >Site Links</a></h3>
+						</div>
+	</header>
+	<div class="widgetBody cpGrid cpGrid1 ">
+        <div class="row  narrow">
+				<div class="col col1 first last">
+					<ol class="semanticList">
+
+    <li style="position:relative" class="widgetItem QuickLinks">
+        <a class="widgetDesc widgetQuickLinksLink" href="/" target="_self" >Home</a>
+        <div class="widgetMeta"></div>
+    </li>
+
+    <li style="position:relative" class="widgetItem QuickLinks">
+        <a class="widgetDesc widgetQuickLinksLink" href="/sitemap" target="_self" >Site Map</a>
+        <div class="widgetMeta"></div>
+    </li>
+
+    <li style="position:relative" class="widgetItem QuickLinks">
+        <a class="widgetDesc widgetQuickLinksLink" href="/directory.aspx" target="_self" >Contact Us</a>
+        <div class="widgetMeta"></div>
+    </li>
+
+    <li style="position:relative" class="widgetItem QuickLinks">
+        <a class="widgetDesc widgetQuickLinksLink" href="/accessibility" target="_self" >Accessibility</a>
+        <div class="widgetMeta"></div>
+    </li>
+
+    <li style="position:relative" class="widgetItem QuickLinks">
+        <a class="widgetDesc widgetQuickLinksLink" href="/copyright" target="_self" >Copyright Notices</a>
+        <div class="widgetMeta"></div>
+    </li>
+
+    <li style="position:relative" class="widgetItem QuickLinks">
+        <a class="widgetDesc widgetQuickLinksLink" href="/351/Terms-and-Conditions" target="_self" >Online Payment Terms and Conditions</a>
+        <div class="widgetMeta"></div>
+    </li>
+
+    <li style="position:relative" class="widgetItem QuickLinks">
+        <a class="widgetDesc widgetQuickLinksLink" href="/596/Mobile-Messaging-Terms-and-Conditions" target="_self" >Mobile Messaging Terms and Conditions</a>
+        <div class="widgetMeta"></div>
+    </li>
+
+    <li style="position:relative" class="widgetItem QuickLinks">
+        <a class="widgetDesc widgetQuickLinksLink" href="/privacy" target="_self" >Privacy Policy</a>
+        <div class="widgetMeta"></div>
+    </li>
+					</ol>
+				</div>
+		</div>
+        
+	</div>
+	<div class="widgetFooter">
+	</div>
+	<div class="addItemModal hidden">
+		<div class="url hidden">/QuickLinks.aspx</div>
+	</div>
+
+	</section>
+</div>
+	</div> <!-- inner column -->
+
+	</div> <!-- inner row -->
+
+			</div><!-- outer column --><!--		--></div> <!-- outer row -->
+
+
+	</div>
+</div><div data-cpRole="contentContainer" id="poweredByTS">	<div id="cc0fd39b14-7006-4769-ba10-0c90c67b5261" data-containerid="0fd39b14-7006-4769-ba10-0c90c67b5261" class="pageContent cpGrid cpGrid24 isLockedContainer showInMobile">
+				                
+
+		<div class="row outer wide"><!--
+--><div class="outer col col24 first last" style="" data-widgetcontainerid="a5057ec2-4066-4e86-8c8d-fcf8eb0305f6">				
+	<div class="row nest first last wide">
+	
+	<div class="inner col col24 first last id610eee3f-43f5-434b-87fb-d5e479cc21f1" style="" data-widgetcontainerid="610eee3f-43f5-434b-87fb-d5e479cc21f1">	
+ 
+	<div data-widget-id='109b03bd-eef5-43f9-870b-80367781599d' data-moduleName="customHtml" id='widgetCustomHtml109b03bd-eef5-43f9-870b-80367781599d' class="widget widgetCustomHtml skin115 narrow" >
+	<div class="widgetBody pageStyles" id="widgetBody109b03bd-eef5-43f9-870b-80367781599d">
+		<div id="customHtml109b03bd-eef5-43f9-870b-80367781599d"><div><style>
+  /* CP icon */
+  .cpBylineIconTS {
+  }
+  /* CP Text */
+  .cpBylineTextTS,
+  .cpBylineTextTS a:link {
+  }
+
+  .cpBylineTS {
+  }
+  
+  .cpBylineIconTS {
+    fill: currentColor;
+    width: 39px;
+    height: 26px;
+    display: inline;
+    vertical-align: middle;
+  }
+</style>
+
+<div class="widgetItem cpBylineTS">
+  <svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 100 100" class="cpBylineIconTS">
+    <path class="c" d="M73.4,23.2h-19v16.7h19c2.8,0,5,2.2,5,5c0,2.8-2.2,5-5,5h-19v28.4h5.5l11.3-11.7h2.2c11.9,0,21.6-9.7,21.6-21.6C95,33,85.3,23.2,73.4,23.2"></path>
+    <path class="p" d="M45.8,66.5H26.6C14.7,66.5,5,56.8,5,44.9C5,33,14.7,23.2,26.6,23.2h19.1v16.7H26.6c-2.8,0-5,2.2-5,5c0,2.8,2.2,5,5,5h19.1V66.5z"></path>
+  </svg>
+  <span class="cpBylineTextTS">Government Websites by <a href="https://connect.civicplus.com/referral" onkeypress="this.onclick();" onclick="return showExternalSiteDialog(this);">CivicPlus&reg;</a></span>
+</div>
+</div></div>
+	</div>
+	</div>
+	</div> <!-- inner column -->
+
+	</div> <!-- inner row -->
+
+			</div><!-- outer column --><!--		--></div> <!-- outer row -->
+
+
+	</div>
+</div></div>
+</footer>
+</div>
+
+            </div>
+        </div>
+    </div>
+
+<link href="/745732998.css" rel="stylesheet" type="text/css" />
+
+<div tabindex="0"></div>
+<div id="SplashMessageWrapper" class="cp-Splash-wrapper">
+	<div role="dialog" aria-labelledby="cp-Splash-title" aria-describedby="editorContentDesc" aria-modal="true" tabindex="-1" id="SplashMessage" class="hidden cp-Splash cp-Splash--modal is-open">
+		<div class="cp-Splash-header">
+			<span class="cp-Splash-title" id="cp-Splash-title">Loading</span>
+			<button class="cp-Splash-Btn cp-Splash-close" aria-label="Close this modal" title="Close this window">
+				<svg id="iconClose" viewBox="0 0 25 25">
+					<polygon style="fill:currentcolor"
+							 points="18.806,6.98 18.075,6.248 12.532,11.792 6.989,6.248 6.257,6.98 11.786,12.508 6.212,18.084 6.943,18.815 12.532,13.224 18.12,18.815 18.851,18.084 13.277,12.508"></polygon>
+				</svg>
+			</button>
+		</div>
+		<div class="cp-Splash-body">
+			<div class="cp-Splash-Prose editorContent fr-view" id="editorContentDesc">
+				<!-- Content from the Froala Editor will go here. -->
+				Loading
+			</div>
+		</div>
+		<div class="cp-Splash-footer">
+			<button class="cp-Splash-Btn cp-Splash-Btn--NoShow">Do Not Show Again</button>
+			<button class="cp-Splash-Btn cp-Splash-Btn--Close">Close</button>
+		</div>
+	</div>
+</div>
+<div tabindex="0"></div>
+
+<script src="/Assets/Scripts/APIClient.js"></script>
+<script src="/Assets/Mystique/Shared/Scripts/Moment/Moment.min.js"></script>
+<script src="/Assets/Scripts/SplashModal/SplashModalRender.js"></script>
+<script>
+
+		$(document).ready(function () {
+			var filter = {
+				targetId: '1',
+				targetType: 1
+			}
+
+			new SplashModalRender().triggerRender(filter);
+		});
+</script>
+
+
+	
+	
+	
+	
+
+
+
+	
+
+
+
+
+
+
+    <script src="/183417125.js" type="text/javascript"></script>
+    <!-- Fixed Nav Adjustment -->
+<script>
+  function getValueTS(elem, attr) {
+    var val = elem.css(attr);
+    if (val === undefined) return undefined;
+    var num = parseInt(val, 10);
+    if (num === NaN) return undefined;
+    return num;
+  }
+
+  function clampTS(number, min, max) {
+    return Math.min(Math.max(number, min), max);
+  }
+
+  function isPageEditingTS() {
+    return (
+      $("#doneEditing").length > 0 || // In live edit
+      typeof DesignCenter !== "undefined" // In theme manager
+    );
+  }
+
+  var bgColorRegexTS = new RegExp("rgba\((\d+), (\d+), (\d+), (\d*\.?\d*)\)");
+  function isTransparentTS(elem) {
+    var bg = elem.css('background-color');
+    if (typeof bg !== "string") return false;
+    if (bg === "transparent") return true;
+    if (!bg.startsWith('rgba(')) return false;
+    var matchState = bg.match(bgColorRegexTS);
+    if (!matchState || matchState.length !== 5) return false;
+    var alpha = parseFloat(matchState[4], 10);
+    if (!(alpha >= 0 && alpha < 1)) return false;
+    return true;
+  }
+
+  function iterateLeftpads(cb) {
+    var containersTS = $("[class^='siteWrap'],[class*=' siteWrap']");
+    for (var i = 0; i < containersTS.length; i++) {
+      var containerTS = containersTS[i];
+      // Skip the body container and anything with data-skip-leftpad
+      if (
+        containerTS.id !== "bodyContainerTS" &&
+        containerTS.getAttribute('data-skip-leftpad') === null
+      ) {
+        cb(containerTS);
+      }
+    }
+  }
+
+  function iterateRightpads(cb) {
+    var containersTS = $("[class^='siteWrap'],[class*=' siteWrap']");
+    for (var i = 0; i < containersTS.length; i++) {
+      var containerTS = containersTS[i];
+      // Skip the body container and anything with data-skip-rightpad
+      if (
+        containerTS.id !== "bodyContainerTS" &&
+        containerTS.getAttribute('data-skip-rightpad') === null
+      ) {
+        cb(containerTS);
+      }
+    }
+  }
+
+  var anchor = $("#divToolbars");
+  var bodyContainerTS = $("#bodyContainerTS");
+
+  // Outer banner padding (push banner down)
+  var outerSizingTS = $("#bannerContainerTS");
+  // Inner banner padding (push banner content down) - Transparent header OR on attaching headers
+  var innerSizingTS = $("#bannerSizingTS");
+
+  var forceUnfixClassTS = "forceUnfixTS";
+
+  var fixedTopTS = $(".fixedTopTS");
+  var fixedBottomTS = $(".fixedBottomTS");
+  var fixedLeftTS = $(".fixedLeftTS");
+  var fixedRightTS = $(".fixedRightTS");
+
+  var initialTopTS;
+  var topAttachTS;
+  if (fixedTopTS && fixedTopTS.length === 1) {
+    initialTopTS = getValueTS(fixedTopTS, 'top');
+    var attachment = fixedTopTS.attr('data-attach');
+    if (attachment) topAttachTS = $("#" + attachment);
+    if (!topAttachTS || topAttachTS.length !== 1) topAttachTS = undefined;
+  }
+
+  function resizeAdjustmentTS() {
+    var editing = isPageEditingTS();
+
+    // Fixed top script
+    (function () {
+      if (!fixedTopTS || fixedTopTS.length !== 1 || initialTopTS === undefined) return;
+
+      if (editing) {
+        fixedTopTS[0].classList.add(forceUnfixClassTS);
+      } else {
+        fixedTopTS[0].classList.remove(forceUnfixClassTS);
+      }
+
+      var topPosition = fixedTopTS.css('position');
+      if (topPosition === 'fixed') {
+        if (topAttachTS) {
+          scrollAdjustmentTS();
+        } else {
+          var anchorHeight = anchor.outerHeight() - 1;
+          fixedTopTS.css('top', anchorHeight + initialTopTS);
+        }
+      } else {
+        fixedTopTS.css('top', initialTopTS);
+      }
+
+      if (topPosition === 'fixed' || topPosition === 'absolute') {
+        // Bump the banner content down
+        if (isTransparentTS(fixedTopTS)) {
+          innerSizingTS.css('padding-top', initialTopTS + fixedTopTS.outerHeight());
+          outerSizingTS.css('padding-top', '');
+
+          try {
+            window.Pages.onResizeHandlersExecute();
+          } catch (e) { }
+        } else {
+          outerSizingTS.css('padding-top', fixedTopTS.outerHeight() - 1);
+          innerSizingTS.css('padding-top', '');
+        }
+      } else {
+        innerSizingTS.css('padding-top', '');
+        outerSizingTS.css('padding-top', '');
+      }
+    })();
+
+    // Fixed bottom script
+    (function () {
+      if (!fixedBottomTS || fixedBottomTS.length === 0) return;
+
+      // If the widget has gone narrow, force unfix
+      if (editing || fixedBottomTS.outerHeight() > 200) {
+        fixedBottomTS[0].classList.add(forceUnfixClassTS);
+      } else {
+        fixedBottomTS[0].classList.remove(forceUnfixClassTS);
+      }
+
+      if (fixedBottomTS.css('position') === 'fixed') {
+        bodyContainerTS.css('padding-bottom', fixedBottomTS.outerHeight());
+      } else {
+        bodyContainerTS.css('padding-bottom', '');
+      }
+    })();
+
+    // Fixed left script
+    (function () {
+      if (!fixedLeftTS || fixedLeftTS.length === 0) return;
+
+      if (editing) {
+        fixedLeftTS[0].classList.add(forceUnfixClassTS);
+      } else {
+        fixedLeftTS[0].classList.remove(forceUnfixClassTS);
+      }
+
+      if (fixedLeftTS.css('position') === 'fixed') {
+        var anchorHeight = anchor.outerHeight() - 1;
+        fixedLeftTS.css('top', anchorHeight);
+        var leftBoundingTS = fixedLeftTS[0].getBoundingClientRect();
+        iterateLeftpads(function (containerTS) {
+          var containerBoundingTS = containerTS.getBoundingClientRect();
+          if (containerBoundingTS.left <= leftBoundingTS.right) {
+            $(containerTS).css('padding-left', leftBoundingTS.width + 16);
+          } else {
+            $(containerTS).css('padding-left', '');
+          }
+        });
+      } else {
+        fixedLeftTS.css('top', '');
+        iterateLeftpads(function (containerTS) {
+          $(containerTS).css('padding-left', '');
+        });
+      }
+    })();
+
+    // Fixed right script
+    (function () {
+      if (!fixedRightTS || fixedRightTS.length === 0) return;
+
+      if (editing) {
+        fixedRightTS[0].classList.add(forceUnfixClassTS);
+      } else {
+        fixedRightTS[0].classList.remove(forceUnfixClassTS);
+      }
+
+      if (fixedRightTS.css('position') === 'fixed') {
+        var anchorHeight = anchor.outerHeight() - 1;
+        fixedRightTS.css('top', anchorHeight);
+        var rightBoundingTS = fixedRightTS[0].getBoundingClientRect();
+        iterateRightpads(function (containerTS) {
+          var containerBoundingTS = containerTS.getBoundingClientRect();
+          if (containerBoundingTS.right >= rightBoundingTS.left) {
+            $(containerTS).css('padding-right', rightBoundingTS.width + 16);
+          }
+        });
+      } else {
+        fixedRightTS.css('top', '');
+        iterateRightpads(function (containerTS) {
+          $(containerTS).css('padding-right', '');
+        });
+      }
+    })();
+  }
+
+  function scrollAdjustmentTS() {
+    if (!fixedTopTS || fixedTopTS.length !== 1 || !topAttachTS || topAttachTS.length !== 1) return;
+    var topPosition = fixedTopTS.css('position');
+    if (topPosition === 'fixed' || topPosition === 'absolute') {
+      var anchorBounding = anchor[0].getBoundingClientRect();
+      var attachBounding = topAttachTS[0].getBoundingClientRect();
+      var scrollTop = $(window).scrollTop();
+
+      fixedTopTS.css('top', Math.max(anchorBounding.bottom - 1, attachBounding.bottom));
+    } else {
+      fixedTopTS.css('top', initialTopTS);
+    }
+  }
+
+  $(window).load(function () {
+    setTimeout(function () {
+      try {
+        resizeAdjustmentTS();
+      } catch (e) {
+        console.error(e);
+      }
+    }, 350);
+
+    $(window).scroll(function () {
+      try {
+        scrollAdjustmentTS();
+      } catch (e) {
+        console.error(e);
+      }
+    });
+
+    var adjustTimeoutTS;
+    $(window).resize(function () {
+      clearTimeout(adjustTimeoutTS);
+      adjustTimeoutTS = setTimeout(function () {
+        try {
+          resizeAdjustmentTS();
+        } catch (e) {
+          console.error(e);
+        }
+      }, 350);
+    });
+
+    $.when(window.Pages.angularToolbarComplete).done(function () {
+      try {
+        resizeAdjustmentTS();
+      } catch (e) {
+        console.error(e);
+      }
+    });
+  });
+</script>
+<!-- End Fixed Nav Adjustment -->
+
+
+    <script type="text/javascript">
+        $(function () {
+            document.cookie = "responsiveGhost=0; path=/";
+        });
+        $(window).on("load", function () {
+            $('body').addClass('doneLoading').removeClass('hideContent');
+
+            if ($('#404Content').length > 0)
+                $('div#bodyWrapper').css('padding', '0px');
+        });
+    </script>
+
+    <noscript>
+        <style>
+            body.hideContent {
+                opacity: 1 !important;
+            }
+        </style>
+    </noscript>
+
+        
+<div style="display: none;">
+	<svg xmlns="http://www.w3.org/2000/svg" style="display:none;">
+
+		<symbol id="iconArrow--left" viewbox="0 0 25 25">
+			<title>Arrow Left</title>
+			<polygon style="fill:currentcolor" points="18.044,25 19.498,23.545 8.409,12.454 19.408,1.455 17.954,0 5.502,12.452"></polygon>
+		</symbol>
+
+		<symbol id="iconArrow--right" viewbox="0 0 25 25">
+			<title>Arrow Right</title>
+			<polygon style="fill:currentcolor" points="6.957,0 5.502,1.455 16.591,12.546 5.592,23.545 7.047,25 19.498,12.548"></polygon>
+		</symbol>
+
+	</svg>
+</div>
+    <script type="text/javascript">loadCSS('//fonts.googleapis.com/css?family=Lato:700,700italic,900,900italic,italic,regular|Open+Sans:500,500italic,600,600italic,700,700italic,italic,regular|');</script>
+    
+
+    <div class="hidden activeWidgetSkinComponentsOnPageJson">[]</div>
+        <div style="display: none;">
+            <svg xmlns="http://www.w3.org/2000/svg" style="display: none;">
+                <symbol id="iconSlideshowArrowLeft" viewBox="0 0 22.68 40">
+                    <title>Slideshow Left Arrow</title>
+                    <g>
+                        <path style="fill:currentcolor;" d="M20,40a2.67,2.67,0,0,1-1.9-.79L.79,21.9a2.68,2.68,0,0,1,0-3.79L18.1.79a2.68,2.68,0,1,1,3.79,3.79L6.47,20,21.89,35.42A2.68,2.68,0,0,1,20,40Z"></path>
+                    </g>
+                </symbol>
+                <symbol id="iconSlideshowArrowRight" viewBox="0 0 22.68 40">
+                    <title>Slideshow Right Arrow</title>
+                    <g>
+                        <path style="fill:currentcolor;" d="M2.68,0a2.67,2.67,0,0,1,1.9.79L21.89,18.1a2.68,2.68,0,0,1,0,3.79L4.58,39.21A2.68,2.68,0,0,1,.79,35.42L16.21,20,.79,4.58A2.68,2.68,0,0,1,2.68,0Z"></path>
+                    </g>
+                </symbol>
+            </svg>
+        </div>
+    
+	
+
+    <div id="root-picker-outlet"></div>
+</body>
+</html>

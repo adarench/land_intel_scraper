@@ -1,0 +1,7 @@
+76 N 200 W
+Delta, UT 84624
+Phone: (435) 864-2759
+Wondering if something is allowed on a property:
+1 - [Find the Zone](https://deltacitycorp.maps.arcgis.com/apps/webappviewer/index.html?id=6877ef2f1dc944008a8850062c8fc7ea). The map may take a moment to load. To find the property you can use the mouse to scroll around or type the address in the search.
+2 - [Check Use Table](https://delta.municipalcodeonline.com/book?type=ordinances#name=18.16_USES), for the zone to see if what you want to do is allowed
+3 - [Check the Code](https://delta.municipalcodeonline.com/book?type=ordinances#name=18_LAND_USE_REGULATIONS), for the zone details (min requirements, set backs, etc)

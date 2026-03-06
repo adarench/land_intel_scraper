@@ -1,0 +1,819 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+  	<base href="https://www.cachecounty.gov/">
+  	<title>Official Site of Cache County, Utah - Parcel Viewer & Summary Tool</title>
+  	<link rel="shortcut icon" type="image/x-icon" href="https://www.cachecounty.gov/favicon.ico">
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" type="text/css" href="https://www.cachecounty.gov/assets/template/fa5/css/all.css"/>	
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="">
+    <meta name="author" content="Cache County Information Technology">
+    <style>
+/* Header */
+#header {
+	margin-bottom: 0px;
+}
+#header .navbar-brand {
+	font-size: 18px;
+	line-height: 20px;
+	padding: 0px;
+	padding-right:5px;
+}
+#header .navbar-inverse {
+	/* background-image: url(/assets/template/images/global-navigation-bg.png);
+	background-color: #4C516D; /* #2487c2; /*#66023C;*/
+	background-image: linear-gradient(to right, #373b4f , #373b4f);
+	font-size: 15px;
+	color: #FFF;	
+	font-family: Tahoma, Geneva, sans-serif;
+  	z-index: 99999;
+}
+#header .navbar-inverse, #header .navbar-inverse .navbar-collapse, #header .navbar-inverse .navbar-form { border-color: transparent; }
+#header .navbar-inverse .navbar-brand, #header .navbar-inverse .navbar-nav > li > a  { color: #FFF; }
+#header .navbar-inverse .navbar-brand, #header .navbar-inverse .navbar-nav > li > a { text-shadow: none; }
+#header .navbar-inverse .navbar-nav > .active > a, #header .navbar-inverse .navbar-nav > .open > a {
+	background-repeat: repeat-x;
+	background-image: none;
+}
+#header .navbar-inverse .navbar-nav > .active > a, #header .navbar-inverse .navbar-nav > .active > a:focus, #header .navbar-inverse .navbar-nav > .active > a:hover,
+#header .navbar-inverse .navbar-nav > .open > a, #header .navbar-inverse .navbar-nav > .open > a:focus, #header .navbar-inverse .navbar-nav > .open > a:hover, 
+#header .navbar-inverse .navbar-nav > a:focus {
+	color: #FFF;
+	background-color: transparent;
+}
+#header .navbar-inverse .navbar-toggle {
+	border-color: #FFF;
+	background-color: #B5B5B6;
+}
+#header .navbar-inverse .navbar-toggle:focus, #header .navbar-inverse .navbar-toggle:hover { background-color: #B5B5B6; }
+#header .navbar-inverse .navbar-nav > .active > a, #header .navbar-inverse .navbar-nav > .open > a { box-shadow: none; }
+#slideshow {
+	margin-top:2px;
+	margin-left:-15px;
+	margin-bottom:0px;
+	margin-right:-15px;	
+}
+#slideshow img, nav.navbar-default{
+	border: 1px solid #373b4f;
+}
+.faqHeading {
+  background-color: #cccccc;
+  padding:10px;
+  font-weight:bold;
+}
+.divisionTitle {
+  padding-left:50px !important;
+}
+.pageTitle {
+	color:#373b4f;
+	font-family: "Candara";
+	font-weight:bold;
+	font-size:25px !important;
+	text-transform:capitalize;
+}
+ul li a.menuTitle {
+	font-family: "Candara";
+	font-size:17px !important;
+}
+/* Body */
+.blueBox {
+  background-color:#373b4f;
+  color:#fff;
+}
+#cachecounty { margin-top:59px;  } 
+/*
+#cachecounty h1, h2, h3, h4, h5, h6{font-family:Tahoma, Geneva, sans-serif;padding:5px;padding-left:-5px;margin-left:-5px;}
+#cachecounty h1{color:#2487c2;font-size:25px;font-weight:bold;margin-bottom:4px;}
+#cachecounty h2{color:#373B82;font-size:17px;text-shadow:1px 1px 1px #fff;font-weight:bold;}
+#cachecounty h3{font-size:15px;}
+#cachecounty h5{color:#1D1E49;font-size:13px;font-weight:normal;}
+#cachecounty h6{color:#8D8896;font-size:12px;text-transform:uppercase;font-weight:800;}
+*/
+body {
+    color: #333333;
+    background-color: #fff;
+}  
+.hitCount {
+  font-style:italic;
+  font-size:smaller;
+  position:absolute;
+  bottom:0;
+  right:10px;
+}
+.fb {
+  cursor:pointer;
+}
+div.desc{
+    background-image: linear-gradient(#373b4f , #373b4f);
+    bottom: 0;
+    color: #fff;
+    opacity: 1.0;
+	padding:2px;
+}
+.desc_content {
+	padding:5px;
+	margin-bottom:0px;
+	width:100%;
+}
+.fix{
+    width: 100%;
+    padding: 0px;
+}
+.blueBorder {
+  border:1px solid #373b4f;
+}
+.clear {
+  clear:both;
+}
+div.homebox {
+	max-height:250px;	
+}
+.homebox .img-responsive{
+	max-width: 100%;
+}
+#alertMessage {
+	margin-top:25px;
+	padding:5px;	
+	font-size:20px;
+}
+.upperThick {
+	color:#8D8896;
+	font-size:12px;
+	text-transform:uppercase;
+	font-weight:800;
+}
+#tileTitle {
+  height:60px;
+  line-height:60px;
+  font-size:25px;  
+}
+a.pad {
+  padding-left:15px !important;
+  padding-right:15px !important;
+}
+#navbarSupportedContent, #navbarSupportedContent a {
+    z-index:1000;
+}  
+.nav-tabs {
+  background-color:#373b4f;    
+}
+.nav-tabs .nav-item button, .nav-tabs .nav-item a {
+  font-weight:bold;
+}
+.nav-tabs .nav-item .active {
+  background-color:#373B4F;  
+}
+.card #eventTable {
+	background-color: white;
+  font-size:14px;
+  margin-bottom:0px;
+}
+.card img {
+    border:1px solid #dee2e6;
+	/*height:200px;*/
+  }  
+.card {
+    background-color:#373b4f;   
+    border:1px solid white;
+    color:#EFEFEF;
+    padding-left:0px !important;
+    padding-right:0px !important;
+    min-height:100%;
+}
+.card-body .card-text a {
+  color: #DFDFDF !important;
+}
+.calendar-card {
+  border-top:1px solid #f2f2f2;
+  margin-top:-2px;
+}
+
+@-moz-document url-prefix() {
+  .calendar-card {
+    border-top:7px solid #f2f2f2;
+    margin-top:-2px;
+  }
+}
+div.col-6.fb { 
+	height: 30px;
+	line-height: 30px;
+	background-color: #98D9E8;
+	font-size: 100%;
+}
+#fair div.mainContentLead { 
+	font-weight: normal;
+	color: #475376;
+}
+#fairBookSubNav div.col-6.fbSubSelected, .fbSelected { background-color: #C2E8F1 !important; }
+.fbSelected, .fbSubSelected { border: 1px solid #CC7A36 !important; }
+.fairBookHR {
+	display: block; height: 1px;
+    border: 0; border-top: 1px solid #999;
+    margin: 1em 0; padding: 0; 
+}
+#fairBookPageDisplay, #fairBookSubNav {
+	border-top: 1px solid #999;
+	padding-top: 10px;
+	padding-bottom: 10px;
+	min-height: 32px;
+}
+#fairBookPageDisplay { padding-top:15px; } 
+
+.accordion-header button { font-weight:bold; }
+.card-body .card-text {
+	padding-bottom:35px;
+}
+.card-body h4.card-title {
+	color:#EDEDED !important;
+}
+.card-body .btn {
+    bottom:15px;	
+	position:absolute;
+}
+  .card, .card-img-top {
+    border-radius:0 !important;
+  }
+  .tileTitleLink {
+    font-size:16px;
+    padding-left:10px;
+  }
+  a {
+    text-decoration: none;
+  }
+  .shadow{-moz-box-shadow:0px 0px 3px 1px #939598;-webkit-box-shadow:0px 0px 3px 1px #939598;box-shadow:0px 0px 3px 1px #939598;}
+  #navbar, .nav-tabs {
+    border-bottom:5px solid #CDCDCD;
+  }
+  .nav-tabs .nav-link.active {
+    border:none;
+  }
+  .highlight {
+    background-color: #fbeeac !important;
+    filter:sepia(50%);  
+  }
+  .craigLink {
+    color:yellow !important;
+    animation: blinker 3s linear infinite;
+    font-size:larger !important;
+  }
+  
+  @keyframes blinker {  
+    50% { opacity: 0.2; }
+  }
+
+  .nav-link {
+      white-space:nowrap;
+  }
+
+  .nav-link, #subNav a, .nav-link:active, .nav-link:visited, .nav-link:focus, .nav-tabs .nav-item .active {
+    color:#CDCDCD;
+  }
+  .nav-link:hover, #subNav a:hover {
+    color:#FEFEFE;
+  }
+  .search {
+    background: transparent;
+    position: relative;
+    width: 100%;
+  }
+  .search input {
+    width: 100%;
+    padding: 10px 30px 10px 10px;
+    display: block;	
+  }
+  .search button {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    display: inline-block;
+    font-size: 20px;
+    position: absolute;
+    top: 0;
+    right: 0;
+    padding: 10px 15px;
+    z-index: 2;
+  }
+  .search input:focus + button .search {
+    color: red;
+  }  
+  .deptInfo {
+    font-weight:bold;
+    font-size:larger;
+  }
+  .box {
+    height:40px;
+    background-color:#373b4f;  
+    font-size:15px;
+    line-height:40px;    
+    border:1px solid white;
+  }
+  .box a {
+    color:#CDCDCD;
+    text-decoration:none;
+    padding:5px;  
+    padding-left:15px;
+  }
+  .box a:hover {
+    color:#FEFEFE;
+  }  
+  #deptHome {
+    padding-top:20px;
+    font-size:18px;
+  }
+  #subNav .navbar-brand {
+    color:#CDCDCD;
+  }
+  #subNav a {
+    font-weight:bold;
+  }  
+  .menuDivider {
+    color:white;
+    width:100%;
+  }
+  .current, .card-text a {
+    color:#FFFF99 !important;   
+  }
+  
+  #managementFooter {
+    margin-bottom:35px;
+  }
+  table#managementFooter td, table#managementFooter th {
+    padding-left:5px;
+    padding-right:5px;
+  }
+  #homeBoxes {
+    padding-left:calc(var(--bs-gutter-x) * .5);
+    padding-right:calc(var(--bs-gutter-x) * .5);
+  }  
+  .tooltip > .tooltip-inner { background-color: #373b4f; }
+  .tooltip > .tooltip-arrow { border-color:#373b4f; color:#373b4f;  }
+  .tooltip { opacity: 1 !important; }
+  
+  .carousel  {
+    top:26px;
+    margin-bottom:26px;
+  }  
+  #visit-open, #visit, #facts, #booked {
+      margin-top: 15px;
+      padding-top: 10px;
+      padding-left: 10px;
+      padding-right: 10px;
+      padding-bottom: 10px;
+  }    
+  .gold-gradient {
+      background: #D4AF37;
+      background: -webkit-linear-gradient(#F3C253, #D4AF37);
+      background: -o-linear-gradient(#F3C253, #D4AF37);
+      background: -moz-linear-gradient(#F3C253, #D4AF37);
+      background: linear-gradient(#F3C253, #D4AF37);
+  }
+  .gold-gradient h2 {
+    font-weight:bold;
+    text-shadow:none !important;
+  }
+  #visit-open, #visit-closed, #facts  {
+      margin-top:15px;	
+      margin-bottom:10px;
+      padding-left:10px;
+      padding-right:10px;
+      padding-bottom:10px;
+  }
+  .visit-status {
+      color:#000;
+      font-size:15px;
+      font-weight:bold;
+  }
+  #visit-open #visit-text { color:#00FF00; }
+  #visit-closed #visit-text { color:#FF0000;	}
+  #visit-text {	
+      font-weight:bold;
+      padding-left:8px;
+      text-shadow:
+         3px 3px 0 #000,
+       -1px -1px 0 #000,  
+        1px -1px 0 #000,
+        -1px 1px 0 #000,
+         1px 1px 0 #000;
+  }
+  #facts h2 { border-bottom:1px solid #D4AF37; }
+.fancyDate, .stickyDate {
+  color: #FFF;
+  background-color: rgb(239, 146, 43) !important;
+  width:100%;
+  text-align:center;
+}
+
+.row-striped {
+    font-size: 1.1em;
+    margin-top: -1px;
+}
+
+.row-striped div {
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+}
+
+.row-striped:nth-of-type(even){
+  background-color: #f3f3f3;
+}
+
+.row-striped:nth-of-type(even) a {
+  color: #0264F7 !important;
+}
+
+.row-striped:nth-of-type(odd){
+  background-color: #ffffff;
+}
+
+
+/* Media Queries */
+/*
+	These are the breakpoints with respect to Bootstrap 5
+
+	$grid-breakpoints: (
+		xs: 0,
+		sm: 576px,
+		md: 768px,
+		lg: 992px,
+		xl: 1200px,
+		xxl: 1400px
+		);
+*/
+
+@media (min-width: 992px) and (max-width: 1200px){
+	#header .navbar-inverse {
+		font-size: 14px;
+	}
+}
+@media (min-width: 768px) and (max-width: 992px){	
+	#header .navbar-inverse {
+		font-size: 13px;
+	}
+	#header .form-control {
+		width:125px;
+	}
+  #visit {
+    margin-top:0px;
+  }
+}
+@media (max-width: 576px) {
+	#cachecounty h1 { font-size: 20px; }
+	#page { margin-top: 0px; }
+	#header .form-control {
+		width:85%;
+		margin-left:10px;
+		display:inline-block;
+	}
+	#searchBtn, #helpBtn {
+		margin-top:10px;
+	}
+	table tr td, table tr th  {
+		font-size:10px;
+	}	
+  .card-title {
+    font-size:16px;
+  }
+  .card-body {
+    font-size:12px;
+  }
+}
+
+@media (min-width: 992px) {
+    .nav-link {
+      font-size:14px;
+      padding-left:0.5rem;
+      padding-right:0.5rem;
+    }
+    .search {
+      width:300px;
+    }
+    #visit {
+      margin-top:0px;
+    }
+  }
+  
+  @media (min-width: 1200px) { 
+    .nav-link {
+      font-size:16px;
+      padding-left:1rem;
+      padding-right:1rem;
+    }
+    .box {
+      height:50px;
+      font-size:18px;
+      line-height:50px;    
+    }
+  }
+  
+  @media (min-width: 1400px) {
+    .box {
+      height:60px;
+      font-size:20px;
+      line-height:60px;    
+    }
+  }
+
+</style>
+</head>
+	<body>
+		<header id="header" data-aspect="Top Menu" data-editors="Information Technology" data-highlight="navbar">
+	<nav id="navbar" class="navbar navbar-expand-lg fixed-top nav-justified navbar-dark" style="background-image: linear-gradient(to right, #373b4f , #697399);">
+		<div class="container">
+    		<!--<a class="navbar-brand" href="https://www.cachecounty.gov"><img src="/assets/images/CacheCountyLogo1.png" class="img-responsive" style='height:50px' alt="Cache County Logo" /></a>-->
+    		<a class="navbar-brand" href="https://www.cachecounty.gov"><img src="/assets/images/cclogo-grey-sm.svg" class="img-responsive" alt="Cache County Logo" /></a>
+		  	<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation" style="background-color:#373b4f;">
+      			<span class="navbar-toggler-icon"></span>
+    		</button>
+    		<div class="collapse navbar-collapse" id="navbarSupportedContent">
+        		<a class="nav-link" href="https://www.cachecounty.gov/"><i class="fa fa-home d-inline"></i>&nbsp;Home</a>
+				<a class="nav-link" href="government.html"><i class="fa fa-address-book d-inline"></i>&nbsp;Government</a>
+				<!--<a class="nav-link" href="departments.html"><i class="fa fa-map d-inline"></i>&nbsp;Departments</a>-->
+				<a class="nav-link" href="news/"><i class="fa fa-newspaper d-inline"></i>&nbsp;News</a> <!-- ? &cate=`36` -->
+				<a class="nav-link" href="services.html"><i class="fa fa-cog d-inline"></i>&nbsp;Services</a>
+				<a class="nav-link" href="meetings.html"><i class="fa fa-calendar-day d-inline"></i>&nbsp;Meetings</a>
+				<a class="nav-link" href="countycouncil/"><i class="fa fa-users d-inline"></i>&nbsp;Council</a>
+				<a class="nav-link" href="clerk/county-code.html"><i class="fa fa-book d-inline"></i>&nbsp;Code</a>
+				<a class="nav-link" href="humanresources/emp-ops.html"><i class="fas fa-briefcase"></i>&nbsp;Jobs</a>
+				<div class="ms-auto search">
+				  <input class="me-1" type="search" id="searchBox" placeholder="Search" aria-label="Search" onkeyup="CheckForEnterSearch(event);">
+				  <button type="submit" id="searchSubmit" aria-labelledby="searchBox" onclick="LoadSearchResultsPage();"><i class="fa fa-search" title="Search icon"></i></button>
+				</div>
+			</div>
+		</div>
+	</nav>
+</header>
+		<section id="cachecounty" class="container">
+		    <br>
+			<div class="row">
+				<div id="vertNav" class="col-12 col-lg-4" data-aspect="Menu (Vertical)" data-editors="I.T. for structure, Content Editors for content" data-highlight="vertNav">
+					<nav class="navbar flex-column align-items-start navbar-expand-lg navbar-dark " style="background-color:#373b4f;" id="subNav"><button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSubmenu" aria-controls="navbarSubmenu" aria-expanded="false" aria-label="Toggle navigation" style="background-color:#373b4f; margin-left:10px;">	<span class="navbar-toggler-icon" style="color:white;"></span></button><div class="collapse navbar-collapse" id="navbarSubmenu"><ul class="nav flex-column"><li class="nav-item"><a class="nav-link" id="deptHome" href="devserv/"><i class="fa fa-home"></i>&nbsp;Development Services</a></li><li class="nav-item"><a class="nav-link divisionTitle" href="gis/"><i class="far fa-dot-circle"></i>&nbsp;GIS - Mapping Home</a></li><hr class="menuDivider" /><li class="nav-item"><a class="nav-link " href="gis/drainage-districts.html" >Cache Drainage Districts</a><li class="nav-item"><a class="nav-link " href="gis/canal-interactive-web-maps.html" >Canal Maps</a><li class="nav-item"><a class="nav-link " href="gis/faqs.html" >FAQs </a><li class="nav-item"><a class="nav-link " href="gis/gis-data-downloads.html" >GIS Data Downloads / Static Maps</a><li class="nav-item"><a class="nav-link " href="gis/map-viewers.html" >Interactive Web Maps</a><li class="nav-item"><a class="nav-link " href="gis/offline-recreation-mapping.html" >Offline Trails Map</a><li class="nav-item"><a class="nav-link " href="gis/historical-maps.html" >Plats, Imagery, Topo Maps</a><li class="nav-item"><a class="nav-link " href="gis/rapz-tax-projects-viewer.html" >Rapz Tax Projects Viewer</a><li class="nav-item"><a class="nav-link " href="gis/historical-road-maintenance-maps.html" >Road Maps</a><li class="nav-item"><a class="nav-link " href="gis/contact.html" >Staff</a><li class="nav-item"><a class="nav-link " href="gis/surveyor.html" >Surveyor's Office</a><hr class="menuDivider" /><li class="nav-item"><a class="nav-link" href="department-contact.html?d=2033"><i class="fa fa-envelope"></i>&nbsp;Contact</a></nav>
+					<hr />
+				</div>
+				<div id="content" class="col" data-aspect="Main Content" data-editors="Content Editors" data-highlight="content">
+					<h1 class="pageTitle">Parcel Viewer & Summary Tool</h1>
+					<hr />
+					<h4>Description</h4>
+
+<p style="text-align: justify;">The map below contains information about parcels, subdivisions, county zoning, city zoning, annexations, sensitive areas, and other county planning layers. The data contained in this map is updated on a <strong>monthly</strong> basis. &nbsp;Questions about the map functionality or map data please contact the GIS <a href="gis/contact.html">staff</a>.</p>
+
+<p style="text-align: justify;">Curious where the GIS data comes from? Here are the&nbsp;<a href="assets/department/gis/gis_data_links/Parcel Review GIS Metadata.pdf" rel="noopener" target="_blank">most asked about GIS layers</a>&nbsp;within the Parcel &amp; Zoning Viewer.</p>
+
+<p style="text-align: justify;"><span style="color: #ff0000;">All questions about CITY ZONING should be directed to the respective cities.&nbsp;<span style="color: #ff0000;">All questions about COUNTY ZONING should be directed to <a href="pz/" rel="noopener" target="_blank">County Planning and Zoning.</a></span></span></p>
+
+<p>&nbsp;</p>
+
+<p><strong style="text-align: center; line-height: 1.5em;">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Click on Map to Enter Parcel &amp; Zoning Viewer</strong></p>
+
+<h3><strong style="text-align: center; line-height: 1.5em;">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<span style="color:#ff0000;">Clear Web Browsers Cache if you are getting errors</span></strong></h3>
+
+<p><span style="color: #00bfff;"><a href="https://gis.cachecounty.gov/Websites/Parcel%20and%20Zoning%20Viewer/" rel="noopener" target="_blank"><img alt="" class="img-fluid d-block mx-auto" height="447" src="assets/department/gis/assets/Parcel%20Zoning%20Viewer%20New.png" style="border: 2px solid black;" width="852" /></a></span></p>
+
+<p>&nbsp;</p>
+
+<hr />
+<p style="margin: 0in 0in 10pt;"><span style="font-size: 11pt;"><span style="line-height: 42.65pt;"><span style="font-family: Calibri,sans-serif;"><v:group coordorigin="2441,967" coordsize="8687,2" id="_x0000_s1031" style="position: absolute; left: 0; text-align: left; margin-left: 122.05pt; margin-top: 48.35pt; width: 434.35pt; height: .1pt; z-index: -251657728;"> <v:shape coordorigin="2441,967" coordsize="8687,0" filled="f" id="_x0000_s1032" path="m2441,967r8687,e" strokeweight="2.25pt" style="position: absolute; left: 2441; top: 967; width: 8687; height: 2;"> <v:path arrowok="t"> </v:path></v:shape><w:wrap anchorx="page"> </w:wrap></v:group><span style="position: absolute; margin-left: 161px; margin-top: 62px; width: 583px;"><span style="z-index: -1895824896;"><span style="left: 0px;"><span style="height: 4px;"><img alt="" src="file:///C:\Users\cjenkins\AppData\Local\Temp\msohtmlclip1\01\clip_image003.gif" style="width: 583px; height: 4px;" /></span></span></span></span><b><span style="font-size: 36.0pt;"><span style="font-family: 'Century Gothic',sans-serif;"><span style="position: relative;"><span style="top: 2.0pt;"><img alt="" height="64" src="assets/department/gis/assets/Checklist Icon.png" width="64" />&nbsp;</span></span></span></span></b></span></span></span><b><span style="font-size: 36.0pt;"><span style="line-height: 115%;"><span style="font-family: 'Century Gothic',sans-serif;"><span style="position: relative;"><span style="top: 2.0pt;">P</span></span></span></span></span></b><span style="font-size: 11pt;"><span style="line-height: 42.65pt;"><span style="font-family: Calibri,sans-serif;"><b><span style="font-size: 29.0pt;"><span style="position: relative;"><span style="top: 2.0pt;">A<span style="letter-spacing: -.05pt;">R</span><span style="letter-spacing: .05pt;">CE</span>L </span></span></span></b><b><span style="font-size: 36.0pt;"><span style="position: relative;"><span style="top: 2.0pt;">S</span></span></span></b><b><span style="font-size: 29.0pt;"><span style="position: relative;"><span style="top: 2.0pt;">U<span style="letter-spacing: -.1pt;">M</span><span style="letter-spacing: .05pt;">M</span><span style="letter-spacing: -.1pt;">A</span><span style="letter-spacing: -.05pt;">R</span>Y </span></span></span></b><b><span style="font-size: 36.0pt;"><span style="position: relative;"><span style="top: 2.0pt;">T</span></span></span></b><b><span style="font-size: 29.0pt;"><span style="position: relative;"><span style="top: 2.0pt;"><span style="letter-spacing: -.05pt;">OOL</span></span></span></span></b></span></span></span></p>
+
+<p style="text-align: justify; margin: 1.95pt 3.05pt .0001pt 6.0pt;"><span style="font-size: 11pt;"><span style="line-height: 114%;"><span style="font-family: Calibri,sans-serif;"><span style="font-size: 13.0pt;"><span style="line-height: 114%;"><span style="letter-spacing: .05pt;">T</span></span></span><span style="font-size: 13.0pt;"><span style="line-height: 114%;">he <span style="letter-spacing: .05pt;">P</span><span style="letter-spacing: -.15pt;">a</span><span style="letter-spacing: .05pt;">r</span><span style="letter-spacing: -.05pt;">ce</span>l Summ<span style="letter-spacing: -.05pt;">a</span><span style="letter-spacing: .05pt;">r</span>y <span style="letter-spacing: .05pt;">T</span>ool <span style="letter-spacing: -.05pt;">a</span>llo<span style="letter-spacing: -.05pt;">w</span>s <span style="letter-spacing: -.05pt;">y</span>ou <span style="letter-spacing: -.1pt;">t</span>o <b><span style="color: red;"><span style="letter-spacing: -.1pt;">q</span></span><span style="color: red;">uickly a<span style="letter-spacing: -.1pt;">n</span>d con<span style="letter-spacing: -.05pt;">s</span>i<span style="letter-spacing: -.05pt;">s</span><span style="letter-spacing: .05pt;">t</span><span style="letter-spacing: -.15pt;">e</span>n<span style="letter-spacing: .05pt;">t</span>ly id<span style="letter-spacing: -.15pt;">e</span>n<span style="letter-spacing: .05pt;">t</span>ify <span style="letter-spacing: -.05pt;">m</span>any <span style="letter-spacing: -.05pt;">s</span>en<span style="letter-spacing: -.05pt;">s</span>i<span style="letter-spacing: -.1pt;">t</span>i<span style="letter-spacing: -.05pt;">v</span>e a<span style="letter-spacing: .05pt;">r</span>eas and o<span style="letter-spacing: .05pt;">t</span><span style="letter-spacing: -.1pt;">h</span><span style="letter-spacing: -.15pt;">e</span>r geog<span style="letter-spacing: -.05pt;">r</span>ap<span style="letter-spacing: -.1pt;">h</span>ic fea<span style="letter-spacing: -.1pt;">t</span>u<span style="letter-spacing: .05pt;">r</span>es </span></b><span style="color: black;">on a p<span style="letter-spacing: .05pt;">r</span>op<span style="letter-spacing: -.05pt;">e</span><span style="letter-spacing: -.1pt;">r</span>t<span style="letter-spacing: -.05pt;">y</span>. <span style="letter-spacing: .05pt;">I</span>t <span style="letter-spacing: -.05pt;">wa</span>s <span style="letter-spacing: -.15pt;">c</span><span style="letter-spacing: .05pt;">r</span><span style="letter-spacing: -.05pt;">ea</span>t<span style="letter-spacing: -.05pt;">e</span>d <span style="letter-spacing: -.05pt;">w</span>ith </span><b><span style="color: red;">Sec<span style="letter-spacing: .05pt;">t</span>i<span style="letter-spacing: -.1pt;">o</span>ns <span style="letter-spacing: -.05pt;">1</span>7.<span style="letter-spacing: -.05pt;">1</span>0, <span style="letter-spacing: -.05pt;">1</span>7.<span style="letter-spacing: -.05pt;">1</span>7, and <span style="letter-spacing: -.05pt;">1</span>7.<span style="letter-spacing: -.05pt;">1</span>8 </span></b><span style="color: black;">of the <span style="letter-spacing: -.05pt;">Cac</span>he <span style="letter-spacing: -.05pt;">C</span>oun<span style="letter-spacing: -.1pt;">t</span>y <span style="letter-spacing: .05pt;">L</span><span style="letter-spacing: -.05pt;">a</span>nd <span style="letter-spacing: -.05pt;">U</span><span style="letter-spacing: .05pt;">s</span>e O<span style="letter-spacing: .05pt;">r</span>d<span style="letter-spacing: -.15pt;">i</span>n<span style="letter-spacing: -.05pt;">a</span>n<span style="letter-spacing: -.05pt;">c</span>e in mind. <span style="letter-spacing: .05pt;">I</span>t mo<span style="letter-spacing: .05pt;">s</span>t l<span style="letter-spacing: -.15pt;">i</span>k<span style="letter-spacing: -.05pt;">e</span>ly<span style="letter-spacing: -.05pt;"> <i>d</i></span><i><span style="letter-spacing: .05pt;">o</span>es <span style="letter-spacing: -.15pt;">n</span><span style="letter-spacing: .05pt;">o</span>t </i>in<span style="letter-spacing: -.05pt;">c</span>lude<span style="letter-spacing: -.05pt;"> a</span><span style="letter-spacing: -.15pt;">l</span>l the topi<span style="letter-spacing: -.15pt;">c</span>s<span style="letter-spacing: .05pt;"> r</span><span style="letter-spacing: -.05pt;">e</span>qu<span style="letter-spacing: -.15pt;">i</span><span style="letter-spacing: .05pt;">r</span><span style="letter-spacing: -.05pt;">e</span>d by oth<span style="letter-spacing: -.15pt;">e</span>r muni<span style="letter-spacing: -.05pt;">c</span>ip<span style="letter-spacing: -.05pt;">a</span>liti<span style="letter-spacing: -.15pt;">e</span><span style="letter-spacing: .05pt;">s</span>’ o<span style="letter-spacing: .05pt;">r</span>d<span style="letter-spacing: -.15pt;">i</span>n<span style="letter-spacing: -.05pt;">a</span>n<span style="letter-spacing: -.05pt;">ce</span><span style="letter-spacing: .05pt;">s</span>.</span></span></span></span></span></span></p>
+
+<p style="margin: 0in 0in 10pt;"><span style="font-size: 11pt;"><span style="line-height: normal;"><span style="font-family: Calibri,sans-serif;"><b><span style="font-size: 16.0pt;"><span style="font-family: 'Century Gothic',sans-serif;">US<span style="letter-spacing: .1pt;">I</span><span style="letter-spacing: -.05pt;">N</span>G <span style="letter-spacing: .15pt;">T</span><span style="letter-spacing: -.05pt;">H</span>E T<span style="letter-spacing: .05pt;">O</span><span style="letter-spacing: .15pt;">O</span>L</span></span></b></span></span></span></p>
+
+<p style="text-align: justify; margin: 2.95pt 237.05pt .0001pt 6.0pt;"><span style="font-size: 11pt;"><span style="line-height: 115%;"><span style="font-family: Calibri,sans-serif;"><v:group coordorigin="7069,65" coordsize="4055,2774" id="_x0000_s1026" style="position: absolute; left: 0; text-align: left; margin-left: 353.45pt; margin-top: 3.25pt; width: 202.75pt; height: 138.7pt; z-index: -251659776;"> <v:shape id="_x0000_s1027" style="position: absolute; left: 7114; top: 110; width: 3965; height: 2684;" type="#_x0000_t75"> </v:shape><v:group coordorigin="7092,87" coordsize="4010,2729" id="_x0000_s1028" style="position: absolute; left: 7092; top: 87; width: 4010; height: 2729;"> <v:shape coordorigin="7092,87" coordsize="4010,2729" filled="f" id="_x0000_s1029" path="m7092,87r4010,l11102,2816r-4010,l7092,87xe" strokeweight="2.25pt" style="position: absolute; left: 7092; top: 87; width: 4010; height: 2729;"> <v:path arrowok="t"> </v:path></v:shape></v:group><w:wrap anchorx="page"> </w:wrap></v:group><span style="font-size: 13.0pt;"><span style="line-height: 115%;"><span style="letter-spacing: -.05pt;">E</span></span></span><span style="font-size: 13.0pt;"><span style="line-height: 115%;">nt<span style="letter-spacing: -.05pt;">e</span>r a <b><span style="color: red;"><span style="letter-spacing: -.05pt;">v</span></span><span style="color: red;">alid pa<span style="letter-spacing: .05pt;">r</span>cel n<span style="letter-spacing: -.1pt;">u</span><span style="letter-spacing: .05pt;">m</span><span style="letter-spacing: -.1pt;">b</span>er </span></b><span style="color: black;">in the box l<span style="letter-spacing: -.05pt;">a</span>b<span style="letter-spacing: -.05pt;">e</span>l<span style="letter-spacing: -.05pt;">e</span>d “<span style="letter-spacing: .05pt;">P</span><span style="letter-spacing: -.05pt;">a</span><span style="letter-spacing: .05pt;">r</span><span style="letter-spacing: -.05pt;">ce</span>l” <span style="letter-spacing: -.05pt;">a</span>nd <span style="letter-spacing: -.05pt;">c</span>li<span style="letter-spacing: -.05pt;">c</span>k </span><b><span style="color: red;"><span style="letter-spacing: -.05pt;">E</span></span><span style="color: red;">xecu<span style="letter-spacing: .05pt;">t</span>e</span></b><span style="color: black;">. <span style="letter-spacing: .05pt;">T</span>he tool <span style="letter-spacing: .05pt;">s</span><span style="letter-spacing: -.1pt;">h</span>ould<span style="letter-spacing: .05pt;"> s</span><span style="letter-spacing: -.05pt;">w</span>it<span style="letter-spacing: -.05pt;">c</span>h to the Ou<span style="letter-spacing: -.1pt;">t</span>put <span style="letter-spacing: -.1pt;">t</span><span style="letter-spacing: -.05pt;">a</span>b <span style="letter-spacing: -.05pt;">a</span>nd <span style="letter-spacing: .05pt;">s</span>how the <span style="letter-spacing: -.1pt;">p</span><span style="letter-spacing: .05pt;">r</span>og<span style="letter-spacing: .05pt;">r</span><span style="letter-spacing: -.15pt;">e</span><span style="letter-spacing: .05pt;">s</span>s <span style="letter-spacing: -.05pt;">a</span>nim<span style="letter-spacing: -.05pt;">a</span>ti<span style="letter-spacing: -.1pt;">o</span>n <span style="letter-spacing: -.05pt;">w</span>hile it <span style="letter-spacing: -.05pt;">w</span>o<span style="letter-spacing: .05pt;">r</span><span style="letter-spacing: -.15pt;">k</span><span style="letter-spacing: .05pt;">s</span>.<span style="letter-spacing: .05pt;"> P</span>l<span style="letter-spacing: -.05pt;">ea</span><span style="letter-spacing: .05pt;">s</span>e be p<span style="letter-spacing: -.05pt;">a</span>ti<span style="letter-spacing: -.05pt;">e</span>nt; it’s <span style="letter-spacing: -.05pt;">c</span>h<span style="letter-spacing: -.05pt;">ec</span>king ov<span style="letter-spacing: -.15pt;">e</span>r 20 d<span style="letter-spacing: -.15pt;">i</span><span style="letter-spacing: .05pt;">ff</span><span style="letter-spacing: -.05pt;">e</span><span style="letter-spacing: .05pt;">r</span><span style="letter-spacing: -.15pt;">e</span>nt d<span style="letter-spacing: -.05pt;">a</span>ta <span style="letter-spacing: -.05pt;">s</span>ou<span style="letter-spacing: .05pt;">r</span><span style="letter-spacing: -.05pt;">ce</span><span style="letter-spacing: .05pt;">s</span>. </span><b><span style="color: red;"><span style="letter-spacing: -.2pt;">I</span></span><span style="color: red;">t <span style="letter-spacing: -.05pt;">s</span>h<span style="letter-spacing: -.1pt;">o</span>uldn<span style="letter-spacing: -.15pt;">’</span>t ta<span style="letter-spacing: -.1pt;">k</span>e <span style="letter-spacing: .05pt;">m</span>o<span style="letter-spacing: .05pt;">r</span>e than <span style="letter-spacing: -.15pt;">a</span>bo<span style="letter-spacing: -.1pt;">u</span>t half a <span style="letter-spacing: -.05pt;">m</span>inute, </span></b><span style="color: black;"><span style="letter-spacing: -.15pt;">u</span></span><span style="color: black;">nl<span style="letter-spacing: -.05pt;">es</span>s the <span style="letter-spacing: .05pt;">s</span><span style="letter-spacing: -.05pt;">e</span><span style="letter-spacing: .05pt;">r</span>v<span style="letter-spacing: -.15pt;">e</span>r is <span style="letter-spacing: -.1pt;">b</span><span style="letter-spacing: -.05pt;">e</span>gging <span style="letter-spacing: .05pt;">f</span>or m<span style="letter-spacing: -.15pt;">e</span><span style="letter-spacing: .05pt;">r</span><span style="letter-spacing: -.05pt;">cy</span>.</span></span></span><span style="font-family: 'Garamond',serif;"><span style="color: black;">&nbsp;<img alt="" height="217" src="assets/department/gis/assets/parcel summary tool image.JPG" style="float:right" width="302" /></span></span></span></span></span></p>
+
+<p style="margin: .2pt 0in .0001pt 0in;"><span style="font-size: 11pt;"><span style="line-height: 115%;"><span style="font-family: Calibri,sans-serif;"><span style="font-size: 13.0pt;"><span style="line-height: 115%;">On<span style="letter-spacing: -.05pt;">c</span>e i<span style="letter-spacing: -.1pt;">t’</span>s <span style="letter-spacing: .05pt;">f</span><span style="letter-spacing: -.15pt;">i</span>ni<span style="letter-spacing: .05pt;">s</span>h<span style="letter-spacing: -.05pt;">e</span>d, it <span style="letter-spacing: -.05pt;">w</span>ill d<span style="letter-spacing: -.15pt;">i</span><span style="letter-spacing: .05pt;">s</span><span style="letter-spacing: -.1pt;">p</span>l<span style="letter-spacing: -.05pt;">a</span>y a m<span style="letter-spacing: -.05pt;">es</span><span style="letter-spacing: .05pt;">s</span><span style="letter-spacing: -.05pt;">a</span>ge <span style="letter-spacing: -.05pt;">a</span>nd <span style="letter-spacing: -.1pt;">p</span><span style="letter-spacing: .05pt;">r</span>ovide a link to the <span style="letter-spacing: .05pt;">P</span><span style="letter-spacing: -.05pt;">a</span><span style="letter-spacing: .05pt;">r</span><span style="letter-spacing: -.05pt;">ce</span>l Summ<span style="letter-spacing: -.05pt;">a</span><span style="letter-spacing: .05pt;">r</span>y <span style="letter-spacing: .05pt;">P</span>D<span style="letter-spacing: .05pt;">F</span>. <b><span style="color: red;"><span style="letter-spacing: -.05pt;">C</span></span><span style="color: red;">lick on <span style="letter-spacing: .05pt;">t</span>his li<span style="letter-spacing: -.1pt;">n</span>k </span></b><span style="color: black;">to op<span style="letter-spacing: -.05pt;">e</span>n the <span style="letter-spacing: .05pt;">f</span>ile or<span style="letter-spacing: .05pt;"> r</span>ig<span style="letter-spacing: -.1pt;">h</span>t <span style="letter-spacing: -.05pt;">c</span>li<span style="letter-spacing: -.05pt;">c</span>k to do<span style="letter-spacing: -.15pt;">w</span>nlo<span style="letter-spacing: -.05pt;">a</span>d it.</span></span></span></span></span></span></p>
+
+<p style="text-align: justify; margin: 0in 413.0pt .0001pt 6.0pt;"><span style="font-size: 11pt;"><span style="line-height: normal;"><span style="font-family: Calibri,sans-serif;"><b><span style="font-size: 16.0pt;"><span style="letter-spacing: .05pt;">L</span></span></b><b><span style="font-size: 16.0pt;"><span style="letter-spacing: -.05pt;">I</span></span></b><b><span style="font-size: 16.0pt;"><span style="letter-spacing: .05pt;">M</span></span></b><b><span style="font-size: 16.0pt;"><span style="letter-spacing: -.05pt;">I</span></span></b><b><span style="font-size: 16.0pt;">T<span style="letter-spacing: -.05pt;">A</span>T<span style="letter-spacing: -.05pt;">I</span><span style="letter-spacing: .15pt;">O</span><span style="letter-spacing: -.05pt;">N</span>S</span></b></span></span></span></p>
+
+<p style="text-align: justify; margin: 2.95pt 3.15pt .0001pt 6.0pt;"><span style="font-size: 11pt;"><span style="line-height: 115%;"><span style="font-family: Calibri,sans-serif;"><span style="font-size: 13.0pt;"><span style="line-height: 115%;"><span style="letter-spacing: -.05pt;">A</span></span></span><span style="font-size: 13.0pt;"><span style="line-height: 115%;">s not<span style="letter-spacing: -.05pt;">e</span>d in o<span style="letter-spacing: -.15pt;">u</span>r <span style="letter-spacing: -.1pt;">o</span><span style="letter-spacing: .05pt;">ff</span>i<span style="letter-spacing: -.05pt;">c</span>i<span style="letter-spacing: -.05pt;">a</span>l d<span style="letter-spacing: -.15pt;">i</span><span style="letter-spacing: .05pt;">s</span><span style="letter-spacing: -.05pt;">c</span>l<span style="letter-spacing: -.05pt;">a</span>im<span style="letter-spacing: -.05pt;">e</span>r on the <span style="letter-spacing: -.1pt;">P</span>D<span style="letter-spacing: .05pt;">F</span>, <b><span style="color: red;"><span style="letter-spacing: -.05pt;">w</span></span><span style="color: red;">e don’t <span style="letter-spacing: .05pt;">(</span><span style="letter-spacing: -.15pt;">a</span>nd c<span style="letter-spacing: -.15pt;">a</span>n’<span style="letter-spacing: -.1pt;">t</span>) <span style="letter-spacing: -.1pt;">g</span>ua<span style="letter-spacing: .05pt;">r</span><span style="letter-spacing: -.15pt;">a</span><span style="letter-spacing: -.1pt;">n</span><span style="letter-spacing: .05pt;">t</span>ee <span style="letter-spacing: .05pt;">t</span>he acc<span style="letter-spacing: -.1pt;">u</span><span style="letter-spacing: .05pt;">r</span>acy of <span style="letter-spacing: .05pt;">t</span>he da<span style="letter-spacing: .05pt;">t</span>a p<span style="letter-spacing: .05pt;">r</span>e<span style="letter-spacing: -.05pt;">s</span>en<span style="letter-spacing: .05pt;">t</span><span style="letter-spacing: -.15pt;">e</span>d </span></b><span style="color: black;"><span style="letter-spacing: -.1pt;">o</span></span><span style="color: black;">n th<span style="letter-spacing: -.15pt;">i</span>s <span style="letter-spacing: .05pt;">s</span>u<span style="letter-spacing: -.1pt;">m</span>m<span style="letter-spacing: -.05pt;">a</span><span style="letter-spacing: .05pt;">r</span><span style="letter-spacing: -.15pt;">y</span>. <span style="letter-spacing: -.05pt;">W</span>e obvio<span style="letter-spacing: -.15pt;">u</span><span style="letter-spacing: .05pt;">s</span>ly do our b<span style="letter-spacing: -.05pt;">e</span><span style="letter-spacing: .05pt;">s</span>t, but <span style="letter-spacing: -.05pt;">w</span>e <span style="letter-spacing: -.05pt;">a</span><span style="letter-spacing: .05pt;">r</span>e not g<span style="letter-spacing: -.05pt;">e</span><span style="letter-spacing: -.1pt;">o</span>t<span style="letter-spacing: -.05pt;">ec</span>hni<span style="letter-spacing: -.05pt;">ca</span>l <span style="letter-spacing: -.05pt;">ex</span>p<span style="letter-spacing: -.05pt;">e</span><span style="letter-spacing: .05pt;">r</span>ts or <span style="letter-spacing: .05pt;">f</span>i<span style="letter-spacing: .05pt;">r</span>e di<span style="letter-spacing: -.05pt;">s</span>t<span style="letter-spacing: .05pt;">r</span>i<span style="letter-spacing: -.05pt;">c</span>t o<span style="letter-spacing: .05pt;">ff</span><span style="letter-spacing: -.15pt;">i</span><span style="letter-spacing: -.05pt;">c</span>i<span style="letter-spacing: -.05pt;">a</span>l<span style="letter-spacing: .05pt;">s</span>. <span style="letter-spacing: .05pt;">T</span>he p<span style="letter-spacing: .05pt;">r</span><span style="letter-spacing: -.15pt;">e</span><span style="letter-spacing: .05pt;">s</span><span style="letter-spacing: -.05pt;">e</span>n<span style="letter-spacing: -.05pt;">c</span>e of <span style="letter-spacing: -.05pt;">a</span>n <span style="letter-spacing: -.15pt;">a</span><span style="letter-spacing: .05pt;">r</span><span style="letter-spacing: -.05pt;">e</span>a in <span style="letter-spacing: -.1pt;">t</span>he <span style="letter-spacing: .05pt;">s</span>umm<span style="letter-spacing: -.15pt;">a</span><span style="letter-spacing: .05pt;">r</span>y m<span style="letter-spacing: -.05pt;">ea</span>ns </span><b><span style="color: red;"><span style="letter-spacing: .05pt;">m</span></span><span style="color: red;"><span style="letter-spacing: -.1pt;">o</span></span><span style="color: red;"><span style="letter-spacing: .05pt;">r</span></span><span style="color: red;">e i<span style="letter-spacing: -.1pt;">n</span>ve<span style="letter-spacing: -.05pt;">s</span><span style="letter-spacing: .05pt;">t</span>iga<span style="letter-spacing: .05pt;">t</span><span style="letter-spacing: -.1pt;">i</span>on <span style="letter-spacing: .05pt;">m</span>ay be need<span style="letter-spacing: -.15pt;">e</span><span style="letter-spacing: .05pt;">d</span></span></b><span style="color: black;">.</span></span></span></span></span></span></p>
+
+<p style="margin: .15pt 0in .0001pt 0in;"><span style="font-size: 11pt;"><span style="line-height: 114%;"><span style="font-family: Calibri,sans-serif;"><span style="font-size: 13.0pt;"><span style="line-height: 114%;"><span style="letter-spacing: .05pt;">T</span></span></span><span style="font-size: 13.0pt;"><span style="line-height: 114%;">he tool <span style="letter-spacing: -.15pt;">i</span>s ov<span style="letter-spacing: -.05pt;">e</span><span style="letter-spacing: .05pt;">r</span>l<span style="letter-spacing: -.05pt;">y</span><span style="letter-spacing: .05pt;">-</span><span style="letter-spacing: -.05pt;">ca</span>ut<span style="letter-spacing: -.15pt;">i</span>ou<span style="letter-spacing: .05pt;">s</span>: it <b><span style="color: red;">checks f<span style="letter-spacing: -.1pt;">o</span>r any<span style="letter-spacing: -.1pt;">t</span>hi<span style="letter-spacing: -.1pt;">n</span>g <span style="letter-spacing: -.1pt;">o</span>n <span style="letter-spacing: .05pt;">t</span>he p<span style="letter-spacing: -.15pt;">a</span><span style="letter-spacing: .05pt;">r</span>cel <span style="letter-spacing: -.1pt;">i</span><span style="letter-spacing: .05pt;">t</span><span style="letter-spacing: -.05pt;">s</span>elf a<span style="letter-spacing: -.1pt;">n</span>d <span style="letter-spacing: -.05pt;">w</span><span style="letter-spacing: -.1pt;">i</span><span style="letter-spacing: .05pt;">t</span>hin <span style="letter-spacing: -.05pt;">1</span>00 fe<span style="letter-spacing: -.15pt;">e</span>t of <span style="letter-spacing: -.1pt;">t</span>he p<span style="letter-spacing: -.15pt;">a</span><span style="letter-spacing: .05pt;">r</span>cel</span></b><span style="color: black;">. <span style="letter-spacing: .05pt;">T</span>his m<span style="letter-spacing: -.05pt;">a</span>k<span style="letter-spacing: -.05pt;">e</span>s<span style="letter-spacing: .05pt;"> s</span><span style="letter-spacing: -.15pt;">u</span><span style="letter-spacing: .05pt;">r</span>e<span style="letter-spacing: -.05pt;"> y</span>ou don<span style="letter-spacing: -.15pt;">’</span>t m<span style="letter-spacing: -.15pt;">i</span><span style="letter-spacing: .05pt;">s</span>s <span style="letter-spacing: -.15pt;">a</span>n<span style="letter-spacing: -.05pt;">y</span>thing th<span style="letter-spacing: -.05pt;">a</span>t m<span style="letter-spacing: -.05pt;">a</span>y be imp<span style="letter-spacing: -.1pt;">o</span><span style="letter-spacing: .05pt;">r</span>t<span style="letter-spacing: -.15pt;">a</span>nt to <span style="letter-spacing: -.1pt;">t</span>he p<span style="letter-spacing: .05pt;">r</span><span style="letter-spacing: -.1pt;">o</span>p<span style="letter-spacing: -.05pt;">e</span><span style="letter-spacing: .05pt;">r</span>t<span style="letter-spacing: -.05pt;">y</span>.</span></span></span></span></span></span></p>
+
+<p style="margin: .4pt 0in .0001pt 0in;"><span style="font-size: 11pt;"><span style="line-height: normal;"><span style="font-family: Calibri,sans-serif;"><span style="font-size: 13.0pt;"><span style="letter-spacing: .05pt;">T</span></span><span style="font-size: 13.0pt;">he tool <span style="letter-spacing: -.05pt;">c</span>h<span style="letter-spacing: -.05pt;">ec</span>ks t<span style="letter-spacing: -.15pt;">w</span>o <span style="letter-spacing: .05pt;">s</span>o<span style="letter-spacing: -.15pt;">u</span><span style="letter-spacing: .05pt;">r</span><span style="letter-spacing: -.05pt;">ce</span>s <span style="letter-spacing: .05pt;">f</span>or <b><span style="color: red;">pa<span style="letter-spacing: .05pt;">r</span>cel l<span style="letter-spacing: -.15pt;">e</span>gal<span style="letter-spacing: -.1pt;">i</span><span style="letter-spacing: .05pt;">t</span>y</span></b><span style="color: black;">. <span style="letter-spacing: .05pt;">F</span>i<span style="letter-spacing: -.1pt;">r</span><span style="letter-spacing: .05pt;">s</span>t, it <span style="letter-spacing: -.05pt;">c</span>h<span style="letter-spacing: -.05pt;">ec</span>ks to <span style="letter-spacing: .05pt;">s</span><span style="letter-spacing: -.05pt;">e</span>e if the p<span style="letter-spacing: -.05pt;">a</span><span style="letter-spacing: .05pt;">r</span><span style="letter-spacing: -.05pt;">c</span><span style="letter-spacing: -.15pt;">e</span>l’s <span style="letter-spacing: -.05pt;">ce</span>nt<span style="letter-spacing: -.05pt;">e</span>r is i<span style="letter-spacing: -.1pt;">n</span><span style="letter-spacing: .05pt;">s</span>ide <span style="letter-spacing: -.05pt;">a</span>n <span style="letter-spacing: -.05pt;">e</span><span style="letter-spacing: .05pt;">s</span>t<span style="letter-spacing: -.05pt;">a</span>bl<span style="letter-spacing: -.15pt;">i</span><span style="letter-spacing: .05pt;">s</span>h<span style="letter-spacing: -.05pt;">e</span>d</span> <b><span style="color: red;"><span style="letter-spacing: -.05pt;">s</span></span><span style="color: red;">ubdi<span style="letter-spacing: -.05pt;">v</span>i<span style="letter-spacing: -.05pt;">s</span><span style="letter-spacing: -.1pt;">i</span>on b<span style="letter-spacing: -.1pt;">o</span>un<span style="letter-spacing: -.1pt;">d</span>a<span style="letter-spacing: .05pt;">r</span>y</span></b><span style="color: black;">. S<span style="letter-spacing: -.05pt;">ec</span>ond, it <span style="letter-spacing: -.05pt;">c</span>h<span style="letter-spacing: -.05pt;">ec</span>ks to <span style="letter-spacing: .05pt;">s</span><span style="letter-spacing: -.05pt;">e</span>e if the </span><b><span style="color: red;"><span style="letter-spacing: -.05pt;">s</span></span><span style="color: red;"><span style="letter-spacing: -.1pt;">i</span></span><span style="color: red;">ze or conf<span style="letter-spacing: -.1pt;">i</span>g<span style="letter-spacing: -.1pt;">u</span><span style="letter-spacing: .05pt;">r</span>a<span style="letter-spacing: .05pt;">t</span><span style="letter-spacing: -.1pt;">i</span>on </span></b><span style="color: black;">h<span style="letter-spacing: -.05pt;">a</span>s <span style="letter-spacing: .05pt;">s</span>igni<span style="letter-spacing: .05pt;">f</span>i<span style="letter-spacing: -.05pt;">ca</span>ntly<span style="letter-spacing: -.05pt;"> c</span>h<span style="letter-spacing: -.05pt;">a</span>ng<span style="letter-spacing: -.05pt;">e</span>d <span style="letter-spacing: .05pt;">s</span>in<span style="letter-spacing: -.05pt;">c</span>e 8 <span style="letter-spacing: -.05pt;">A</span>ugu<span style="letter-spacing: -.05pt;">s</span>t</span> 2006. <span style="letter-spacing: .05pt;">T</span>h<span style="letter-spacing: -.15pt;">e</span><span style="letter-spacing: .05pt;">s</span>e <span style="letter-spacing: -.05pt;">c</span>h<span style="letter-spacing: -.05pt;">ec</span>ks <span style="letter-spacing: -.05pt;">a</span><span style="letter-spacing: .05pt;">r</span>e <b><span style="color: red;">n<span style="letter-spacing: -.1pt;">o</span>t pe<span style="letter-spacing: .05pt;">r</span><span style="letter-spacing: -.1pt;">f</span>ec<span style="letter-spacing: .05pt;">t</span></span></b><span style="color: black;">; in p<span style="letter-spacing: -.05pt;">a</span><span style="letter-spacing: .05pt;">r</span>ti<span style="letter-spacing: -.05pt;">c</span>ul<span style="letter-spacing: -.05pt;">a</span><span style="letter-spacing: .05pt;">r</span>, the <span style="letter-spacing: -.05pt;">s</span>i<span style="letter-spacing: -.05pt;">z</span>e or <span style="letter-spacing: -.05pt;">c</span>o<span style="letter-spacing: -.1pt;">n</span><span style="letter-spacing: .05pt;">f</span>igu<span style="letter-spacing: .05pt;">r</span><span style="letter-spacing: -.05pt;">a</span>ti<span style="letter-spacing: -.1pt;">o</span>n of a p<span style="letter-spacing: -.15pt;">a</span><span style="letter-spacing: .05pt;">r</span><span style="letter-spacing: -.05pt;">ce</span>l <span style="letter-spacing: -.05pt;">c</span>ould h<span style="letter-spacing: -.05pt;">a</span>ve <span style="letter-spacing: -.05pt;">c</span>h<span style="letter-spacing: -.05pt;">a</span>ng<span style="letter-spacing: -.05pt;">e</span>d <span style="letter-spacing: -.15pt;">i</span>n a <span style="letter-spacing: -.05pt;">wa</span>y <span style="letter-spacing: -.05pt;">c</span>on<span style="letter-spacing: .05pt;">s</span>i<span style="letter-spacing: -.05pt;">s</span>t<span style="letter-spacing: -.05pt;">e</span>nt <span style="letter-spacing: -.05pt;">w</span>ith <span style="letter-spacing: -.05pt;">C</span>ounty <span style="letter-spacing: -.05pt;">C</span>o<span style="letter-spacing: -.1pt;">d</span>e but the t<span style="letter-spacing: -.1pt;">o</span>ol <span style="letter-spacing: -.05pt;">s</span>till <span style="letter-spacing: .05pt;">f</span>l<span style="letter-spacing: -.05pt;">a</span>gs the <span style="letter-spacing: -.1pt;">p</span><span style="letter-spacing: -.05pt;">a</span><span style="letter-spacing: .05pt;">r</span><span style="letter-spacing: -.05pt;">ce</span>l <span style="letter-spacing: -.05pt;">a</span>s <span style="letter-spacing: .05pt;">r</span><span style="letter-spacing: -.05pt;">e</span><span style="letter-spacing: .05pt;">s</span><span style="letter-spacing: -.1pt;">t</span><span style="letter-spacing: .05pt;">r</span>i<span style="letter-spacing: -.05pt;">c</span>t<span style="letter-spacing: -.05pt;">e</span>d. <span style="letter-spacing: -.05pt;">Cac</span>he <span style="letter-spacing: -.05pt;">C</span>ounty </span><b><span style="color: red;">pla<span style="letter-spacing: -.1pt;">n</span>ni<span style="letter-spacing: -.1pt;">n</span>g a<span style="letter-spacing: -.1pt;">n</span>d zo<span style="letter-spacing: -.1pt;">n</span>ing <span style="letter-spacing: -.15pt;">s</span>ta<span style="letter-spacing: -.1pt;">f</span>f </span></b><span style="color: black;"><span style="letter-spacing: -.05pt;">ca</span></span><span style="color: black;">n v<span style="letter-spacing: -.05pt;">e</span><span style="letter-spacing: .05pt;">r</span>i<span style="letter-spacing: .05pt;">f</span>y the l<span style="letter-spacing: -.05pt;">e</span>g<span style="letter-spacing: -.05pt;">a</span>lity <span style="letter-spacing: .05pt;">s</span>t<span style="letter-spacing: -.05pt;">a</span><span style="letter-spacing: -.1pt;">t</span>u<span style="letter-spacing: .05pt;">s</span>.</span></span></span></span></span></p>
+
+<p style="margin: .2pt 0in .0001pt 0in;"><span style="font-size: 11pt;"><span style="line-height: 114%;"><span style="font-family: Calibri,sans-serif;"><b><span style="font-size: 13.0pt;"><span style="line-height: 114%;"><span style="color: red;"><span style="letter-spacing: .05pt;">J</span></span></span></span></b><b><span style="font-size: 13.0pt;"><span style="line-height: 114%;"><span style="color: red;">u<span style="letter-spacing: -.05pt;">r</span>i<span style="letter-spacing: -.05pt;">s</span>dic<span style="letter-spacing: -.1pt;">t</span>ion </span></span></span></b><span style="font-size: 13.0pt;"><span style="line-height: 114%;"><span style="color: black;"><span style="letter-spacing: -.15pt;">i</span></span></span></span><span style="font-size: 13.0pt;"><span style="line-height: 114%;"><span style="color: black;">s d<span style="letter-spacing: -.05pt;">e</span>t<span style="letter-spacing: -.05pt;">e</span><span style="letter-spacing: -.1pt;">r</span>min<span style="letter-spacing: -.05pt;">e</span>d by <span style="letter-spacing: -.05pt;">a</span>ny </span></span></span><b><span style="font-size: 13.0pt;"><span style="line-height: 114%;"><span style="color: red;">ci<span style="letter-spacing: .05pt;">t</span>y b<span style="letter-spacing: -.1pt;">o</span>und<span style="letter-spacing: -.15pt;">a</span><span style="letter-spacing: .05pt;">r</span>ies <span style="letter-spacing: -.1pt;">t</span>h<span style="letter-spacing: -.15pt;">a</span>t c<span style="letter-spacing: .05pt;">r</span>o<span style="letter-spacing: -.05pt;">s</span>s <span style="letter-spacing: -.1pt;">t</span>he p<span style="letter-spacing: -.15pt;">a</span><span style="letter-spacing: .05pt;">r</span>ce<span style="letter-spacing: .1pt;">l</span>’s b<span style="letter-spacing: -.1pt;">o</span><span style="letter-spacing: .05pt;">r</span>d<span style="letter-spacing: -.15pt;">e</span><span style="letter-spacing: -.05pt;">rs</span></span></span></span></b><span style="font-size: 13.0pt;"><span style="line-height: 114%;"><span style="color: black;">. <span style="letter-spacing: .05pt;">I</span>f th<span style="letter-spacing: -.15pt;">i</span>s <span style="letter-spacing: .05pt;">r</span><span style="letter-spacing: -.15pt;">e</span><span style="letter-spacing: .05pt;">s</span>ult <span style="letter-spacing: -.1pt;">d</span>o<span style="letter-spacing: -.05pt;">e</span><span style="letter-spacing: .05pt;">s</span>n’t <span style="letter-spacing: -.05pt;">a</span><span style="letter-spacing: -.1pt;">p</span>p<span style="letter-spacing: -.05pt;">ea</span>r to be<span style="letter-spacing: -.05pt;"> c</span>o<span style="letter-spacing: .05pt;">rr</span><span style="letter-spacing: -.05pt;">ec</span>t, it is <span style="letter-spacing: -.1pt;">p</span>o<span style="letter-spacing: -.05pt;">s</span><span style="letter-spacing: .05pt;">s</span>ible th<span style="letter-spacing: -.05pt;">a</span>t th<span style="letter-spacing: -.05pt;">e</span><span style="letter-spacing: .05pt;">r</span>e is a <span style="letter-spacing: .05pt;">s</span>lig<span style="letter-spacing: -.1pt;">h</span>t mi<span style="letter-spacing: -.05pt;">s</span>m<span style="letter-spacing: -.05pt;">a</span>t<span style="letter-spacing: -.05pt;">c</span>h b<span style="letter-spacing: -.15pt;">e</span>t<span style="letter-spacing: -.05pt;">wee</span>n our p<span style="letter-spacing: -.05pt;">a</span><span style="letter-spacing: .05pt;">r</span><span style="letter-spacing: -.05pt;">ce</span>l l<span style="letter-spacing: -.05pt;">aye</span>r <span style="letter-spacing: -.05pt;">a</span>nd <span style="letter-spacing: -.1pt;">t</span>he<span style="letter-spacing: -.05pt;"> c</span>ity bound<span style="letter-spacing: -.05pt;">a</span><span style="letter-spacing: .05pt;">r</span>y l<span style="letter-spacing: -.05pt;">aye</span><span style="letter-spacing: .05pt;">r</span>. </span></span></span><b><span style="font-size: 13.0pt;"><span style="line-height: 114%;"><span style="color: red;"><span style="letter-spacing: .05pt;">P</span></span></span></span></b><b><span style="font-size: 13.0pt;"><span style="line-height: 114%;"><span style="color: red;">le<span style="letter-spacing: -.15pt;">a</span><span style="letter-spacing: -.05pt;">s</span>e let us know </span></span></span></b><span style="font-size: 13.0pt;"><span style="line-height: 114%;"><span style="color: black;">(435<span style="letter-spacing: .05pt;">-</span>755<span style="letter-spacing: .05pt;">-</span><span style="letter-spacing: -.15pt;">1</span>640) <span style="letter-spacing: -.05pt;">a</span><span style="letter-spacing: -.1pt;">n</span>d <span style="letter-spacing: -.05pt;">we</span>’ll <span style="letter-spacing: .05pt;">f</span>ix it <span style="letter-spacing: -.05pt;">a</span>s <span style="letter-spacing: .05pt;">s</span>oon <span style="letter-spacing: -.05pt;">a</span>s <span style="letter-spacing: -.05pt;">w</span>e <span style="letter-spacing: -.05pt;">ca</span>n.</span></span></span></span></span></span></p>
+
+<p style="margin: .35pt 0in .0001pt 0in;"><span style="font-size: 11pt;"><span style="line-height: 114%;"><span style="font-family: Calibri,sans-serif;"><span style="font-size: 13.0pt;"><span style="line-height: 114%;"><span style="letter-spacing: .05pt;">T</span></span></span><span style="font-size: 13.0pt;"><span style="line-height: 114%;">he tool <span style="letter-spacing: -.05pt;">w</span>ill <span style="letter-spacing: -.15pt;">i</span>d<span style="letter-spacing: -.05pt;">e</span>nti<span style="letter-spacing: .05pt;">f</span>y <span style="letter-spacing: -.05pt;">a</span>ny <b><span style="color: red;"><span style="letter-spacing: -.05pt;">s</span></span><span style="color: red;"><span style="letter-spacing: -.1pt;">o</span></span><span style="color: red;">u<span style="letter-spacing: .05pt;">r</span>ce <span style="letter-spacing: -.05pt;">w</span>a<span style="letter-spacing: .05pt;">t</span><span style="letter-spacing: -.15pt;">e</span>r <span style="letter-spacing: -.1pt;">p</span><span style="letter-spacing: .05pt;">r</span>o<span style="letter-spacing: .05pt;">t</span><span style="letter-spacing: -.15pt;">e</span>c<span style="letter-spacing: .05pt;">t</span>i<span style="letter-spacing: -.1pt;">o</span>n zo<span style="letter-spacing: -.1pt;">n</span>es </span></b><span style="color: black;">1 or 2 on <span style="letter-spacing: -.1pt;">t</span>he p<span style="letter-spacing: .05pt;">r</span><span style="letter-spacing: -.1pt;">o</span>p<span style="letter-spacing: -.05pt;">e</span><span style="letter-spacing: .05pt;">r</span>ty b<span style="letter-spacing: -.15pt;">u</span>t </span><b><span style="color: red;">does n<span style="letter-spacing: -.1pt;">o</span>t di<span style="letter-spacing: -.15pt;">s</span>play <span style="letter-spacing: -.1pt;">t</span>hem <span style="letter-spacing: -.1pt;">o</span>n t<span style="letter-spacing: -.1pt;">h</span>e <span style="letter-spacing: .05pt;">m</span>ap</span></b><span style="color: black;">, nor <span style="letter-spacing: -.05pt;">a</span><span style="letter-spacing: .05pt;">r</span>e th<span style="letter-spacing: -.05pt;">e</span>y <span style="letter-spacing: -.05pt;">a</span>v<span style="letter-spacing: -.05pt;">a</span>il<span style="letter-spacing: -.05pt;">a</span>ble on the <span style="letter-spacing: -.05pt;">we</span>b m<span style="letter-spacing: -.05pt;">a</span>p. <span style="letter-spacing: .05pt;">P</span>l<span style="letter-spacing: -.05pt;">ea</span><span style="letter-spacing: .05pt;">s</span>e <span style="letter-spacing: -.05pt;">c</span><span style="letter-spacing: -.1pt;">o</span>me to the D<span style="letter-spacing: -.05pt;">e</span>v<span style="letter-spacing: -.05pt;">e</span>lopm<span style="letter-spacing: -.05pt;">e</span>nt S<span style="letter-spacing: -.05pt;">e</span><span style="letter-spacing: -.1pt;">r</span>vi<span style="letter-spacing: -.05pt;">ce</span>s o<span style="letter-spacing: -.1pt;">f</span><span style="letter-spacing: .05pt;">f</span>i<span style="letter-spacing: -.05pt;">c</span>e <span style="letter-spacing: -.1pt;">o</span>r <span style="letter-spacing: -.05pt;">c</span>o<span style="letter-spacing: -.1pt;">n</span>t<span style="letter-spacing: -.05pt;">ac</span>t the Ut<span style="letter-spacing: -.05pt;">a</span>h D<span style="letter-spacing: -.05pt;">e</span>p<span style="letter-spacing: -.05pt;">a</span><span style="letter-spacing: .05pt;">r</span>tm<span style="letter-spacing: -.05pt;">e</span>nt of <span style="letter-spacing: -.05pt;">E</span>nv<span style="letter-spacing: -.15pt;">i</span><span style="letter-spacing: .05pt;">r</span>o<span style="letter-spacing: -.1pt;">n</span>m<span style="letter-spacing: -.05pt;">e</span><span style="letter-spacing: -.1pt;">n</span>t<span style="letter-spacing: -.05pt;">a</span>l Qu<span style="letter-spacing: -.05pt;">a</span>lity if <span style="letter-spacing: -.05pt;">y</span>ou h<span style="letter-spacing: -.05pt;">a</span>ve qu<span style="letter-spacing: -.15pt;">e</span><span style="letter-spacing: .05pt;">s</span>t<span style="letter-spacing: -.15pt;">i</span>on<span style="letter-spacing: .05pt;">s</span>.</span></span></span></span></span></span></p>
+
+<p style="text-align: justify; margin: 0in 448.75pt .0001pt 6.0pt;"><span style="font-size: 11pt;"><span style="line-height: normal;"><span style="font-family: Calibri,sans-serif;"><b><span style="font-size: 16.0pt;">ERR<span style="letter-spacing: .05pt;">O</span><span style="letter-spacing: .1pt;">R</span>S</span></b></span></span></span></p>
+
+<p style="text-align: justify; margin: 2.95pt 3.1pt .0001pt 6.0pt;"><span style="font-size: 11pt;"><span style="line-height: 114%;"><span style="font-family: Calibri,sans-serif;"><span style="font-size: 13.0pt;"><span style="line-height: 114%;">N<span style="letter-spacing: -.05pt;">a</span>tu<span style="letter-spacing: .05pt;">r</span><span style="letter-spacing: -.05pt;">a</span>ll<span style="letter-spacing: -.05pt;">y</span>, th<span style="letter-spacing: -.15pt;">i</span>s t<span style="letter-spacing: -.1pt;">o</span>ol <span style="letter-spacing: -.05pt;">w</span>ill <span style="letter-spacing: .05pt;">r</span><span style="letter-spacing: -.15pt;">u</span>n p<span style="letter-spacing: -.05pt;">e</span><span style="letter-spacing: .05pt;">rf</span><span style="letter-spacing: -.05pt;">ec</span>tl<span style="letter-spacing: -.05pt;">y</span>, <span style="letter-spacing: -.05pt;">e</span>v<span style="letter-spacing: -.05pt;">e</span><span style="letter-spacing: .05pt;">r</span>y t<span style="letter-spacing: -.15pt;">i</span>m<span style="letter-spacing: -.05pt;">e</span>, <span style="letter-spacing: -.1pt;">f</span><span style="letter-spacing: .05pt;">r</span>om now to <span style="letter-spacing: -.15pt;">A</span><span style="letter-spacing: .05pt;">r</span>m<span style="letter-spacing: -.05pt;">a</span>g<span style="letter-spacing: -.05pt;">e</span>ddo<span style="letter-spacing: .05pt;">n</span>. <span style="letter-spacing: -.05pt;">I</span>f <span style="letter-spacing: -.15pt;">c</span>o<span style="letter-spacing: .05pt;">s</span>mic <span style="letter-spacing: .05pt;">r</span><span style="letter-spacing: -.05pt;">ay</span>s <span style="letter-spacing: -.05pt;">s</span>t<span style="letter-spacing: .05pt;">r</span>ike <span style="letter-spacing: -.05pt;">a</span>nd it <span style="letter-spacing: .05pt;">s</span><span style="letter-spacing: -.1pt;">o</span>m<span style="letter-spacing: -.05pt;">e</span>how <span style="letter-spacing: .05pt;">f</span><span style="letter-spacing: -.05pt;">a</span>il<span style="letter-spacing: .05pt;">s</span>, it <span style="letter-spacing: -.05pt;">w</span>ill give <span style="letter-spacing: -.05pt;">a</span>n <span style="letter-spacing: -.05pt;">e</span><span style="letter-spacing: .05pt;">rr</span>or m<span style="letter-spacing: -.05pt;">e</span><span style="letter-spacing: .05pt;">ss</span><span style="letter-spacing: -.05pt;">a</span>ge in the Ou<span style="letter-spacing: -.1pt;">t</span>put t<span style="letter-spacing: -.15pt;">a</span>b. <span style="letter-spacing: .05pt;">T</span>he t<span style="letter-spacing: -.05pt;">w</span>o m<span style="letter-spacing: -.1pt;">o</span><span style="letter-spacing: .05pt;">s</span>t <span style="letter-spacing: -.05pt;">c</span>om<span style="letter-spacing: -.1pt;">m</span>on <span style="letter-spacing: -.05pt;">e</span><span style="letter-spacing: .05pt;">rr</span>o<span style="letter-spacing: -.1pt;">r</span>s <span style="letter-spacing: -.05pt;">c</span>ome <span style="letter-spacing: .05pt;">fr</span><span style="letter-spacing: -.1pt;">o</span>m <span style="letter-spacing: -.05pt;">e</span>nt<span style="letter-spacing: -.05pt;">e</span><span style="letter-spacing: .05pt;">r</span>i<span style="letter-spacing: -.1pt;">n</span>g <b><span style="color: red;">an i<span style="letter-spacing: .05pt;">m</span><span style="letter-spacing: -.1pt;">p</span><span style="letter-spacing: .05pt;">r</span>op<span style="letter-spacing: -.15pt;">e</span><span style="letter-spacing: .05pt;">r</span>ly <span style="letter-spacing: -.1pt;">f</span>o<span style="letter-spacing: -.05pt;">r</span><span style="letter-spacing: .05pt;">m</span>a<span style="letter-spacing: -.1pt;">t</span><span style="letter-spacing: .05pt;">t</span>ed <span style="letter-spacing: .05pt;">P</span>a<span style="letter-spacing: -.05pt;">r</span>cel <span style="letter-spacing: -.05pt;">I</span>D </span></b><span style="color: black;">(<span style="letter-spacing: -.05pt;">w</span>hi<span style="letter-spacing: -.05pt;">c</span>h <span style="letter-spacing: -.05pt;">s</span>hould l<span style="letter-spacing: -.1pt;">o</span>ok <span style="letter-spacing: .05pt;">s</span>om<span style="letter-spacing: -.05pt;">e</span>th<span style="letter-spacing: -.15pt;">i</span>ng like 06<span style="letter-spacing: .05pt;">-</span>019<span style="letter-spacing: .05pt;">-</span>0<span style="letter-spacing: -.15pt;">00</span>9) or</span></span></span> <span style="font-size: 13.0pt;"><span style="line-height: 114%;"><span style="color: black;"><span style="letter-spacing: -.05pt;">e</span></span></span></span><span style="font-size: 13.0pt;"><span style="line-height: 114%;"><span style="color: black;">nt<span style="letter-spacing: -.15pt;">e</span><span style="letter-spacing: .05pt;">r</span>ing a </span></span></span><b><span style="font-size: 13.0pt;"><span style="line-height: 114%;"><span style="color: red;"><span style="letter-spacing: .05pt;">P</span></span></span></span></b><b><span style="font-size: 13.0pt;"><span style="line-height: 114%;"><span style="color: red;"><span style="letter-spacing: -.15pt;">a</span></span></span></span></b><b><span style="font-size: 13.0pt;"><span style="line-height: 114%;"><span style="color: red;"><span style="letter-spacing: .05pt;">r</span></span></span></span></b><b><span style="font-size: 13.0pt;"><span style="line-height: 114%;"><span style="color: red;">cel <span style="letter-spacing: -.05pt;">I</span>D <span style="letter-spacing: .05pt;">t</span>hat</span></span></span></b><span style="font-size: 13.0pt;"><span style="line-height: 114%;"> <b><span style="color: red;"><span style="position: relative;"><span style="top: .5pt;">does n<span style="letter-spacing: -.1pt;">o</span>t exi<span style="letter-spacing: -.05pt;">s</span><span style="letter-spacing: .05pt;">t</span></span></span></span></b><span style="color: black;"><span style="position: relative;"><span style="top: .5pt;">.</span></span></span></span></span></span></span></span></p>
+
+<p style="text-align: justify; margin: 2.95pt 3.1pt .0001pt 6.0pt;">&nbsp;</p>
+
+<p style="text-align: justify; margin: 2.95pt 3.1pt .0001pt 6.0pt;">&nbsp;</p>
+
+<p style="text-align: justify; margin: 2.95pt 3.1pt .0001pt 6.0pt;">&nbsp;</p>
+
+<p style="text-align: justify; margin: 2.95pt 3.1pt .0001pt 6.0pt;">&nbsp;</p>
+
+			  	</div>
+			</div>	
+		</section>
+		<footer class="container" data-aspect="Footer" id="footer" data-editors="Information Technology" data-highlight="footer">
+  <hr/>
+  <div class="row align-items-center ">
+	<div id="logo" class="col-xs-12 col-sm-6 col-md-6 col-lg-3 text-center">
+	  <a href="https://www.cachecounty.gov/">
+		<img src="assets/images/CacheCountyLogo.png" class="img-fluid" id="bottomLogo" alt="Bigger Cache County Logo">
+	  </a>
+	  <hr class="d-block d-sm-none" />
+	</div>
+	<div id="address" class="col col-md-6 col-lg-3">
+	  <b>179 N Main & 199 N Main</b>
+	  <br/>
+	  Logan, UT 84321
+	  <br/>
+	</div>
+	<div id="feedback" class="col col-md-6 col-lg-2">
+  	  <p><a href="auditor/fraud.html?url=891" target="_blank"><span class="fa fa-bullhorn"></span> Report Fraud</a></p>
+	  <p class="pt-0"><a href="report.html?url=891"><span class="fa fa-envelope"></span> Help improve this site</a></p>
+	  <p class="pt-0"><a href="privacy.html"><span class="fa fa-user-lock"></span> Privacy Policy</a></p>
+	  © 2026 Cache County
+	</div>
+	<div class="col-sm-12 col-md-6 col-lg-4">
+		<hr class="d-block d-md-none" />
+		<div class="row align-items-center">
+			<div class="col-4">
+        		<a href="https://core.cachecounty.gov/" target="blank">
+        			<img src="https://core.cachecounty.gov/images/Logo.svg" class="img-fluid" title="CORE: Cache Online Records Express" alt="CORE logo">
+        	 	</a>
+			</div>
+			<div class="col-4">
+			    <a href="outreach.html" target="blank">
+			    	<img src="assets/template/images/social4_2.jpg" width=100 height=100 alt="County Outreach" class="img-fluid" loading="lazy">
+			    </a>
+		    </div>
+		    <div class="col-4">
+			    <a href="https://www.cachecounty.gov/executive/textmygov.html" target="blank">
+			    	<img src="assets/template/images/textmygov.png" height=100 alt="TextMyGov" class="img-fluid" loading="lazy">
+			    </a>
+		    </div>
+		</div>	
+	</div>	
+  </div>
+  <!--<div class="row visible-xs">
+  	<hr/>
+	<div id="feedback" class="col-xs-4">
+	  <!--<a href="contact-us.html">Feedback</a>-->
+	  <!--<a href="report.html?url=gis/property-/-parcel-viewer.html">Report Page</a>
+	  <br/>
+	  Help us improve our site
+	</div>
+	<div class="col-xs-2">
+		<a href="http://www.twitter.com/cachecounty" target="blank">
+			<img src="assets/template/images/Twitter_Logo_White_On_Blue.png" class="img-responsive" title="Follow us on Twitter" style="border-radius:5px;">
+		</a>	
+	</div>
+	<div class="col-xs-2">
+		<a href="http://www.facebook.com/cachecounty" target="blank">
+			<img src="assets/template/images/FB-f-Logo__blue_144.png" class="img-responsive" title="Follow us on Facebook">
+		</a>
+	</div>
+	<div id="copyright" class="col-xs-4">
+	  <a class="e65-3 x-image" href="executive/textmygov.html" style="outline: currentcolor none medium;">
+		<img src="assets/template/images/textmygov.png" alt="TextMyGov logo" class="img-responsive" loading="lazy">
+	  </a>
+	</div>
+  </div>-->
+  <hr/>
+<!-- Google Analytics was here. Had to move 7/2/20 for Randy to verify certs apparently -->
+<!--<script type="text/javascript">
+  //var _gaq = _gaq || [];
+  //_gaq.push(['_setAccount', 'UA-7291726-5']);
+  //_gaq.push(['_trackPageview']);
+
+  //(function() {
+    //var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+    //ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+    //var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+  //})();
+</script>-->
+  <!-- Bootstrap core JavaScript-->
+  <!-- jQuery -->
+  <!-- 1.9.1 keeps Bootstrap from whining in the JavaScript console -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.9.1/jquery.min.js"></script>
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+	<script type="text/javascript">
+/**
+ * Prepare the management section of the page
+ */
+function PrepareManagement(){
+    $("[data-aspect!=''][data-aspect]").each(function(){
+        html = '<tr><td><a href="javascript:void(0);" onclick="HighlightSection(\'' + $(this).data('highlight')  + '\')">' + $(this).data('aspect') + '</a></td>';
+        html+= '<td>' + $(this).data('editors') + '</td></tr>';
+
+        // Append the row
+        $('#managementFooter').append(html);            
+	});
+}
+
+/**
+ * Highlight a section of the page 
+ * @param {string} id 
+ */
+function HighlightSection(id){
+    ClearHighlight();
+
+    // Highlight this section
+    $('#' + id).addClass('highlight');
+}
+
+function ClearHighlight(){
+    // Remove any other highlighting
+    $('*').removeClass('highlight');
+}
+
+$(document).ready(function() {    
+    if(typeof OnPageLoad === 'function'){
+        OnPageLoad();
+    }
+
+    if($('#mobileDepts').length > 0){
+        var tooltipTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="tooltip"]'))
+        var tooltipList = tooltipTriggerList.map(function (tooltipTriggerEl) {
+            return new bootstrap.Tooltip(tooltipTriggerEl)
+        });
+    }
+});    
+</script>
+	<script type="text/javascript">
+function Search(){
+    var terms = $('#searchTerms').val();
+
+    if(terms != '')
+    {
+        $.ajax({
+            type: "GET",
+            //url: "https://www.cachecounty.gov/assets/components/AJAX/CountySearch/search.php",
+            url: "/ajax/search.html",
+            data: 'terms=' + terms,
+            cache: false		
+        }).done(function(html){
+            // Slyly slip in the new content like a boss
+            $('#results').html(html);
+        }).fail(function(){
+            $('#calendarContent').html("Oopsies. Something is broken. My bad. :'(");
+        });
+    }    
+}
+
+function CheckForEnterSearch(e){
+    if(e.keyCode === 13)
+    {
+        LoadSearchResultsPage();
+        return false;
+    }
+}
+function CheckForEnterOnPageSearch(e){
+    if(e.keyCode === 13)
+    {
+        Search();
+    }
+}
+
+function LoadSearchResultsPage(){
+    var terms = $('#searchBox').val();
+    if(terms != '')
+    {
+        window.location.href = 'https://www.cachecounty.gov/search-results.html?terms=' + terms;
+    }
+}
+
+function ToggleHelp(){
+    // searchHelp
+    if($('#searchHelp').is(':visible')){
+        $('#searchHelp').hide();
+    }
+    else {
+        $('#searchHelp').show();
+    }
+}
+
+$(document).ready(function() {
+    let searchParams = new URLSearchParams(window.location.search);
+    if(searchParams.has('terms'))
+    {
+        let param = searchParams.get('terms');
+        if(param != '')
+        {
+            $('#searchTerms').val(param);
+            Search();
+        }
+    }    
+    
+    if (typeof ReadyUp === 'function') {
+        ReadyUp();
+    }
+});
+</script>
+</footer>
+
+
+
+		<section class="container">
+			
+		</section>
+	</body>
+</html>

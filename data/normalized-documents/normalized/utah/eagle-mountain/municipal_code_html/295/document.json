@@ -1,0 +1,45 @@
+{
+  "title": "Eagle Mountain Municipal Code",
+  "document_type": "municipal_code_html",
+  "metadata": {
+    "format": "html"
+  },
+  "sections": [
+    {
+      "heading": "Eagle Mountain Municipal Code",
+      "heading_level": 2,
+      "body_text": "Help\nText Size: -A +A",
+      "section_path": "html/0",
+      "section_number": null,
+      "page_start": null,
+      "page_end": null
+    },
+    {
+      "heading": "Contents",
+      "heading_level": 5,
+      "body_text": "Click the plus (+) or minus (-) symbols to expand or collapse the entries. Click the checkboxes to select sections for saving or printing.\n+ Title 1 GENERAL PROVISIONS\n+ Title 2 ADMINISTRATION AND PERSONNEL\n+ Title 3 REVENUE AND FINANCE\n+ Title 4 ADMINISTRATIVE CODE ENFORCEMENT HEARING PROGRAM\n+ Title 5 BUSINESS LICENSES AND REGULATIONS\n+ Title 6 ANIMALS\n+ Title 7 PARKS, TRAILS AND SPECIAL EVENTS\n+ Title 8 HEALTH AND SAFETY\n+ Title 9 PUBLIC PEACE, MORALS AND WELFARE\n+ Title 10 VEHICLES AND TRAFFIC\n\u2013 Title 11 (Reserved)\n+ Title 12 STREETS, SIDEWALKS AND PUBLIC PLACES\n+ Title 13 PUBLIC UTILITIES AND SERVICES\n\u2013 Title 14 (Reserved)\n+ Title 15 BUILDINGS AND CONSTRUCTION\n+ Title 16 SUBDIVISIONS\n+ Title 17 ZONING\n+ STATUTORY REFERENCES FOR UTAH CITIES AND TOWNS\n\u2013 ORDINANCE TABLE\nThe Eagle Mountain Municipal Code is current through Ordinance O-36-2025, passed August 19, 2025.\nDisclaimer: The City Recorder\u2019s office has the official version of the Eagle Mountain Municipal Code. Users should contact the City Recorder\u2019s office for ordinances passed subsequent to the ordinance cited above.\nCity Website: http://eaglemountain.gov/ City Telephone: (801) 789-6610\nCodification services provided by General Code",
+      "section_path": "html/1",
+      "section_number": null,
+      "page_start": null,
+      "page_end": null
+    },
+    {
+      "heading": "Advanced Search Features",
+      "heading_level": 5,
+      "body_text": "Stemming extends a search to cover grammatical variations on a word. For example, a search for fish would also find fishing . A search for applied would also find applying , applies , and apply .\nFuzzy searching will find a word even if it is misspelled. For example, a fuzzy search for apple will find appple . Select a fuzziness level from the drop-down menu to set how many characters off a word can be from your search term and still count as a hit.\nSynonym searching looks for words that have the same meaning as the word you entered. For example, a synonym search for eleventh will also find 11th .",
+      "section_path": "html/2",
+      "section_number": null,
+      "page_start": null,
+      "page_end": null
+    },
+    {
+      "heading": "Boolean Searches",
+      "heading_level": null,
+      "body_text": "A Boolean search request consists of words or phrases linked by connectors such as and and or that indicate the relationship between them. Examples:\napple and pear Both words must be present\napple and pear\nBoth words must be present\napple or pear Either word can be present\napple or pear\nEither word can be present\napple w/5 pear Apple must occur within 5 words of pear\napple w/5 pear\nApple must occur within 5 words of pear\napple not w/5 pear Apple must not occur within 5 words of pear\napple not w/5 pear\nApple must not occur within 5 words of pear\napple and not pear Only apple must be present\napple and not pear\nOnly apple must be present\nIf you use more than one connector, you should use parentheses to indicate precisely what you want to search for. For example, apple and pear or orange juice could mean (apple and pear) or orange , or it could mean apple and (pear or orange) .\nNoise words, such as if and the, are ignored in searches.\nSearch terms may include the following special characters:\n? Matches any single character. Example: appl? matches apply or apple.\n?\nMatches any single character. Example: appl? matches apply or apple.\n* Matches any number of characters. Example: appl* matches application\n*\nMatches any number of characters. Example: appl* matches application\n~ Stemming. Example: apply~ matches apply , applies , applied .\n~\nStemming. Example: apply~ matches apply , applies , applied .\n% Fuzzy search. Example: ba%nana matches banana , bananna .\n%\nFuzzy search. Example: ba%nana matches banana , bananna .\n# Phonic search. Example: #smith matches smith , smythe .\n#\nPhonic search. Example: #smith matches smith , smythe .\n~~ Numeric range. Example: 12~~24 matches 18 .\n~~\nNumeric range. Example: 12~~24 matches 18 .\n: Variable term weighting. Example: apple:4 w/5 pear:1\n:\nVariable term weighting. Example: apple:4 w/5 pear:1",
+      "section_path": "html/3",
+      "section_number": null,
+      "page_start": null,
+      "page_end": null
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "title": "Maps - Castle Dale City",
+  "document_type": "arcgis_hub",
+  "metadata": {
+    "format": "html"
+  },
+  "sections": [
+    {
+      "heading": "Maps - Castle Dale City",
+      "heading_level": 2,
+      "body_text": "Home\nEvents\nMaps\nCommunity\nLodging\nBlue Sage Arena\nContact Us\nElected Officials\nElection\nNewsletter",
+      "section_path": "html/0",
+      "section_number": null,
+      "page_start": null,
+      "page_end": null
+    },
+    {
+      "heading": "HAPPY TRAILS!",
+      "heading_level": null,
+      "body_text": "P.O. Box 728, Castle Dale, Utah 84513 Castle Dale City...The best place to live ever!\nHome\nEvents\nMaps\nCommunity\nLodging\nBlue Sage Arena\nContact Us\nElected Officials\nElection\nNewsletter",
+      "section_path": "html/1",
+      "section_number": null,
+      "page_start": null,
+      "page_end": null
+    }
+  ]
+}

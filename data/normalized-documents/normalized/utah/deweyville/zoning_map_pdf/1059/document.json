@@ -1,0 +1,19 @@
+{
+  "title": "zoning_map_pdf",
+  "document_type": "zoning_map_pdf",
+  "metadata": {
+    "format": "pdf",
+    "page_count": 1
+  },
+  "sections": [
+    {
+      "heading": "Page 1",
+      "heading_level": 1,
+      "body_text": "",
+      "section_path": "pdf/1",
+      "section_number": null,
+      "page_start": 1,
+      "page_end": 1
+    }
+  ]
+}

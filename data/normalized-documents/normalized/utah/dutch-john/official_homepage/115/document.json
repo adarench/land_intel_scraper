@@ -1,0 +1,18 @@
+{
+  "title": "Official Web Site of Town of Dutch John",
+  "document_type": "official_homepage",
+  "metadata": {
+    "format": "html"
+  },
+  "sections": [
+    {
+      "heading": "Latest News",
+      "heading_level": 2,
+      "body_text": "Subscribe to our texting service to get updates from the Town!\nUintah County Library will be here Feb 26 from 2-4PM\nCome learn about HB 48 and how it will impact us\nFollow the Town on Facebook",
+      "section_path": "html/0",
+      "section_number": null,
+      "page_start": null,
+      "page_end": null
+    }
+  ]
+}

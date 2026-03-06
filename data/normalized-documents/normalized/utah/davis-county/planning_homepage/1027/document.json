@@ -1,0 +1,28 @@
+{
+  "title": "planning_homepage",
+  "document_type": "planning_homepage",
+  "metadata": {
+    "format": "pdf",
+    "page_count": 2
+  },
+  "sections": [
+    {
+      "heading": "Page 1",
+      "heading_level": 1,
+      "body_text": "DAVIS COUNTY \nSUBDIVISION/PRIVATE RIGHT-OF-WAY \nAPPLICATION \nReference Davis County Code: 15.24.209A \nDate Submitted:  _____________________ \nSubdivision Name:  ________________________________________ \nLocation (Approx. Street Address):  ____________________________________________________ \nParcel ID number:  ____________________________   Sec.  _____ Township ______ Range_____ \nNumber of Lots:  ____________   Total Acreage:  ______________   Zone:  _____________ \nDeveloper(s) Name:  ____________________________________  Phone:  _______________________ \nAddress:_____________________________________________________________________________ \nProperty Owner:  ________________________________________Phone:  _______________________ \nAddress:  ____________________________________________________________________________ \nEngineer:  ______________________________________________Phone:  _______________________ \nAddress:  ____________________________________________________________________________ \nPreliminary Plat/P.U.D. Fee - $500 + $40/lot _________  Date paid: _______ Receipt______ \nFinal Plat/P.U.D. Fee - $500 + $50/lot _________Date paid: _______ Receipt _______ ",
+      "section_path": "pdf/1",
+      "section_number": null,
+      "page_start": 1,
+      "page_end": 1
+    },
+    {
+      "heading": "Page 2",
+      "heading_level": 1,
+      "body_text": "Petitioner is:    [ ] Owner        [ ] Owner\u2019s Agent      [ ] Prospective Buyer\n[ ] Other, please specify ___________________________________________________\nDated this _______________ day of _____________________________, 20____.\n_______________________________________\nSignature\n_______________________________________\nSignature\nSTATE OF UTAH        )\n               ) SS.\nCOUNTY OF DAVIS  ) \nOn the ____________________ day of _________________________, 20____, personally \nappeared before me ________________________________________ the signer(s) of the above \ninstrument who duly acknowledged to me that ____________________ executed the same.\n_______________________________________\nNotary Public\n_______________________________________\nSeal",
+      "section_path": "pdf/2",
+      "section_number": null,
+      "page_start": 2,
+      "page_end": 2
+    }
+  ]
+}

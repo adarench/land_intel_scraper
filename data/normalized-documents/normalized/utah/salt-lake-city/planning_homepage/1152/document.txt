@@ -1,0 +1,16 @@
+Zoning
+The Planning Division can only provide information related to properties within the Salt Lake City Jurisdictional Boundaries. View the [Salt Lake County Jurisdiction Boundaries Map](https://www.slco.org/assessor/new/ParcelViewer/index.html?query=Parcel_Viewer_external_3634_5,parcel_id,1623251016) to learn if your property is located within Salt Lake City’s boundaries.
+Where Can I Locate My Business?
+You can use the [online zoning map](https://slcgov.maps.arcgis.com/apps/instant/sidebar/index.html?appid=fa801b661ce14222a6c1f7d42ce21636¢er=-111.8869;40.7595&level=15&hiddenLayers=Groundwater_Source_Protection_Overlay_5010) to find the zoning of any property in the City.
+Note: The permitted land uses for each zone are listed in the Land Use Tables in Chapter 21A.33 of the Zoning Ordinance. These tables were modified on October 8, 2025. For the most current information, [please refer to the PDF linked here](https://gcc02.safelinks.protection.outlook.com/?url=http%3A%2F%2Fwww.slcdocs.com%2FPlanning%2FProjects%2FMU%2520Consolidation%2FAdoptedLegislation%2F047A_LandUseTablesAdopted_OCT2025.pdf&data=05%7C02%7CBrian.Maya%40slc.gov%7Cf0c4cd7e2e944086e27f08de10034e6f%7C9fa2c952dd504b06ba6a4b9bd7adda03%7C0%7C0%7C638965803567584830%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=yn0S%2Bt8IVjDHE71Eu1kjRf8agq%2FWVNgjlcHaUSNEiFo%3D&reserved=0).
+What is the Zoning for My Property?
+The [online zoning map](https://slcgov.maps.arcgis.com/apps/instant/sidebar/index.html?appid=fa801b661ce14222a6c1f7d42ce21636¢er=-111.8869;40.7595&level=15&hiddenLayers=Groundwater_Source_Protection_Overlay_5010) is an interactive map for identifying zoning within Salt Lake City.
+Where Can I Find Application Information for a Property?
+The [Citizens Access Portal](https://aca-prod.accela.com/SLCREF) is a direct connection to Salt Lake City’s permitting database. Here you can research property information, view the progress of a petition in real-time, and submit your online applications.
+Ordinances
+[Zoning Ordinance](https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-63406)– Title 21A
+[Subdivisions & Condominiums Ordinance](https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-62674)– Title 20
+Note: Please note that the City Zoning Code was recently amended by [Ordinance 47 of 2025](https://www.slcdocs.com/Planning/Projects/MU%20Consolidation/AdoptedLegislation/047A%20of%202025%20-%20Zoning%20Text%20Amendment%20Mixed-Use%20(MU)%20Zoning%20Consolidation.pdf), known as the “Mixed Use Zoning Consolidation.” This ordinance adopted significant changes to several sections of the code and those changes are not yet reflected the online version of Title 21A Zoning. Please cross-check [Ordinance 47 of 2025](https://www.slcdocs.com/Planning/Projects/MU%20Consolidation/AdoptedLegislation/047A%20of%202025%20-%20Zoning%20Text%20Amendment%20Mixed-Use%20(MU)%20Zoning%20Consolidation.pdf), when verifying any applicable code requirements.
+Guidelines
+Zoning Maps
+If you require additional information, please contact us at [[email protected]](/cdn-cgi/l/email-protection#710b1e1f181f1631021d125f161e07) or 801-535-7700.

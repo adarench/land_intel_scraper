@@ -1,0 +1,18 @@
+{
+  "title": "404 - File or directory not found.",
+  "document_type": "arcgis_hub",
+  "metadata": {
+    "format": "html"
+  },
+  "sections": [
+    {
+      "heading": "404 - File or directory not found.",
+      "heading_level": 1,
+      "body_text": "Server Error\n404 - File or directory not found.\nThe resource you are looking for might have been removed, had its name changed, or is temporarily unavailable.",
+      "section_path": "html/0",
+      "section_number": null,
+      "page_start": null,
+      "page_end": null
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "title": "Private Site",
+  "document_type": "official_homepage",
+  "metadata": {
+    "format": "html"
+  },
+  "sections": [
+    {
+      "heading": "Private Site",
+      "heading_level": 1,
+      "body_text": "Private Site",
+      "section_path": "html/0",
+      "section_number": null,
+      "page_start": null,
+      "page_end": null
+    }
+  ]
+}

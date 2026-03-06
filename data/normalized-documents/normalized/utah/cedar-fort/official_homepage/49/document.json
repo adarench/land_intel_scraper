@@ -1,0 +1,36 @@
+{
+  "title": "Home",
+  "document_type": "official_homepage",
+  "metadata": {
+    "format": "html"
+  },
+  "sections": [
+    {
+      "heading": "Home",
+      "heading_level": 3,
+      "body_text": "Home\nPay your bill online Bill Pay\nBill Pay\nGovernment Leadership Agendas and Minutes Office Hours\nLeadership\nAgendas and Minutes\nOffice Hours\nServices Local Services Cedar Fort Fire Department Library Services Building Inspections Facility Rentals Cemetery Burn Permits\nLocal Services\nCedar Fort Fire Department\nLibrary Services\nBuilding Inspections\nFacility Rentals\nCemetery\nBurn Permits\nTown Documents Ordinances Building permit checklists Interactive Maps Business License and Renewal General Plan 2020-2025\nOrdinances\nBuilding permit checklists\nInteractive Maps\nBusiness License and Renewal\nGeneral Plan 2020-2025\nCommunity Historic Information Events Calendar Housing and Relocation Resource\nHistoric Information\nEvents Calendar\nHousing and Relocation Resource\nContact Us\nTown Meetings: - Meetings are held at City Hall- 50 East Center Street - Meeting Zoom Links - Minutes and Agendas",
+      "section_path": "html/0",
+      "section_number": null,
+      "page_start": null,
+      "page_end": null
+    },
+    {
+      "heading": "Town Meetings:",
+      "heading_level": 1,
+      "body_text": "News and Notices: WE HAVE STOP SIGN s NEW ELECTION BOX THATS WHAT I HEARD",
+      "section_path": "html/1",
+      "section_number": null,
+      "page_start": null,
+      "page_end": null
+    },
+    {
+      "heading": "News and Notices:",
+      "heading_level": 6,
+      "body_text": "Town of Cedar Fort- 50 East Center Street Cedar Fort, UT \u00a084013 (801) 768-2147",
+      "section_path": "html/2",
+      "section_number": null,
+      "page_start": null,
+      "page_end": null
+    }
+  ]
+}
