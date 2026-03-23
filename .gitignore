@@ -1,0 +1,12 @@
+
+# Generated/runtime artifacts
+.pgdata-subdivision/
+.pgrun/
+node_modules/
+.next/
+.pipeline-cache/
+*.db
+*.sqlite
+*.bin
+*.pkl
+*.pt
