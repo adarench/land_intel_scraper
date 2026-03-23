@@ -1,0 +1,1 @@
+{"currentVersion": 11.4, "folders": [], "services": [{"name": "Elections/Election_DropBox_PollingLocations", "type": "FeatureServer"}, {"name": "Elections/Election_DropBox_PollingLocations", "type": "MapServer"}, {"name": "Elections/Election_Precincts", "type": "FeatureServer"}, {"name": "Elections/Election_Precincts", "type": "MapServer"}]}

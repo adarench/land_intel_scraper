@@ -1,0 +1,14 @@
+{
+  "type": "FeatureCollection",
+  "features": [],
+  "metadata": [
+    {
+      "layer_name": "0",
+      "feature_count": 0,
+      "geometry_type": null,
+      "spatial_reference": null,
+      "service_url": "https://gis.hlplanning.com/server/rest/services/Hosted/Draper_Nonconformities_Parcels/FeatureServer",
+      "layer_url": "https://gis.hlplanning.com/server/rest/services/Hosted/Draper_Nonconformities_Parcels/FeatureServer/0"
+    }
+  ]
+}

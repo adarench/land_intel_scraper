@@ -1,0 +1,45 @@
+{
+  "city": "Saratoga Springs",
+  "city_slug": "saratoga-springs",
+  "county_name": "Utah",
+  "zoning_layers_found": 2,
+  "overlay_layers_found": 0,
+  "parcel_layers_found": 0,
+  "feature_count": 83,
+  "layer_sources": [
+    {
+      "name": "Potentail Solutions Land Use",
+      "category": "zoning",
+      "source_layer": "https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/NLS_LocalTransportationPlans/FeatureServer/19",
+      "feature_count": 3,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Pleasant Grove Transportation Plan",
+      "category": "zoning",
+      "source_layer": "https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/NLS_LocalTransportationPlans/FeatureServer/23",
+      "feature_count": 80,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    }
+  ],
+  "documents": [
+    {
+      "name": "Saratoga Springs municipal_code_html",
+      "source_url": "https://codelibrary.amlegal.com/codes/saratogaspringsut/latest/overview",
+      "format": "HTML",
+      "last_updated": "2026-03-11T20:34:19.453232",
+      "filename": "municipal_code_html_a7381cf060.html",
+      "text_extracted": true
+    }
+  ]
+}

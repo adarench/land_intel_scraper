@@ -1,0 +1,308 @@
+{
+  "city": "St. George",
+  "city_slug": "st-george",
+  "county_name": "Washington",
+  "zoning_layers_found": 10,
+  "overlay_layers_found": 0,
+  "parcel_layers_found": 1,
+  "feature_count": 984,
+  "layer_sources": [
+    {
+      "name": "Lot Labels - 1:400",
+      "category": "zoning",
+      "source_layer": "https://maps.sgcity.org/arcgisweb/rest/services/SGCityAddressing/MapServer/4",
+      "feature_count": 120,
+      "crs": null
+    },
+    {
+      "name": "USAIndianReserv",
+      "category": "zoning",
+      "source_layer": "https://services.arcgis.com/8df8p0NlLFEShl0r/arcgis/rest/services/USAIndianReserv/FeatureServer/0",
+      "feature_count": 120,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Parcels_Washington_LIR",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/99lidPhWCzftIe9K/ArcGIS/rest/services/Parcels_Washington_LIR/FeatureServer/0",
+      "feature_count": 120,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Parcels_Washington_LIR",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/99lidPhWCzftIe9K/arcgis/rest/services/Parcels_Washington_LIR/FeatureServer/0",
+      "feature_count": 120,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Parcels_Washington",
+      "category": "parcel",
+      "source_layer": "https://services1.arcgis.com/QsZ6YNp8DCrBlhlg/arcgis/rest/services/ParkerTenneyStGeorgeMap_WFL1/FeatureServer/7",
+      "feature_count": 120,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "PopulationCityAreaProjections",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/taguadKoI1XFwivx/arcgis/rest/services/Pop_Emp_Projections/FeatureServer/0",
+      "feature_count": 93,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "TypicalJobsCityAreaProjections",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/taguadKoI1XFwivx/arcgis/rest/services/Pop_Emp_Projections/FeatureServer/1",
+      "feature_count": 93,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "StatewidePopProjections_OutsideWFRCMAGRegion",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/taguadKoI1XFwivx/arcgis/rest/services/Pop_Emp_Projections/FeatureServer/2",
+      "feature_count": 30,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "StatewideTypJobsProjections_OutsideWFRCMAG",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/taguadKoI1XFwivx/arcgis/rest/services/Pop_Emp_Projections/FeatureServer/3",
+      "feature_count": 29,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Atlantic_Salmon_Habitat",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/yIxdYDwtUG29jfAN/arcgis/rest/services/BwH_Bangor/FeatureServer/0",
+      "feature_count": 120,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Downtown Character Areas",
+      "category": "zoning",
+      "source_layer": "https://services3.arcgis.com/sSyqU2G01sKVqGZA/arcgis/rest/services/Downtown_Character_Areas/FeatureServer/1",
+      "feature_count": 19,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    }
+  ],
+  "documents": [
+    {
+      "name": "St. George municipal_code_html",
+      "source_url": "https://library.municode.com/ut/st._george/codes/code_of_ordinances",
+      "format": "HTML",
+      "last_updated": "2026-03-11T20:28:04.941540",
+      "filename": "municipal_code_html_a376b099a2.html",
+      "text_extracted": true
+    },
+    {
+      "name": "City Codes and Ordinances",
+      "source_url": "http://www.codepublishing.com/UT/StGeorge/",
+      "format": "PDF",
+      "last_updated": "2026-03-11T20:28:06.165271",
+      "filename": "municipal_code_pdf_5b65521b5d.pdf",
+      "text_extracted": false
+    },
+    {
+      "name": "St. George planning_homepage",
+      "source_url": "https://www.sgcity.org/planning/",
+      "format": "HTML",
+      "last_updated": "2026-03-11T20:28:04.441501",
+      "filename": "planning_homepage_c0b087f7b4.html",
+      "text_extracted": true
+    },
+    {
+      "name": "Land Use Authority",
+      "source_url": "https://www.sgcity.org/planning/government/land_use_authority.php",
+      "format": "HTML",
+      "last_updated": "2026-03-11T20:28:06.425588",
+      "filename": "planning_homepage_6e04606b52.html",
+      "text_extracted": true
+    },
+    {
+      "name": "ADU Application Instruction Sheet Citizenserve",
+      "source_url": "https://www.sgcity.org/planning/ADU CitizenServe Instructions.pdf?t=202512091649420",
+      "format": "HTML",
+      "last_updated": "2026-03-11T20:28:07.863798",
+      "filename": "planning_homepage_f9f8da12fa.html",
+      "text_extracted": false
+    },
+    {
+      "name": "Government",
+      "source_url": "https://www.sgcity.org/planning/government/index.php",
+      "format": "HTML",
+      "last_updated": "2026-03-11T20:28:08.362879",
+      "filename": "planning_homepage_997b3e853c.html",
+      "text_extracted": true
+    },
+    {
+      "name": "City Council Meetings",
+      "source_url": "https://www.sgcity.org/planning/government/city_council/index.php",
+      "format": "HTML",
+      "last_updated": "2026-03-11T20:28:09.431407",
+      "filename": "planning_homepage_dc5433f70b.html",
+      "text_extracted": true
+    },
+    {
+      "name": "Agendas and Minutes",
+      "source_url": "https://www.sgcity.org/planning/government/city_council/agendas_and_minutes.php",
+      "format": "HTML",
+      "last_updated": "2026-03-11T20:28:10.365243",
+      "filename": "planning_homepage_84eca2552d.html",
+      "text_extracted": true
+    },
+    {
+      "name": "Public Comments",
+      "source_url": "https://www.sgcity.org/planning/government/city_council/public_comments.php",
+      "format": "HTML",
+      "last_updated": "2026-03-11T20:28:11.370464",
+      "filename": "planning_homepage_5b8521da1f.html",
+      "text_extracted": true
+    },
+    {
+      "name": "City Hall at Town Square",
+      "source_url": "https://www.sgcity.org/planning/government/city_hall_at_town_square.php",
+      "format": "HTML",
+      "last_updated": "2026-03-11T20:28:12.401601",
+      "filename": "planning_homepage_8a4d89ad51.html",
+      "text_extracted": true
+    },
+    {
+      "name": "City News",
+      "source_url": "https://www.sgcity.org/planning/government/city_news/index.php",
+      "format": "HTML",
+      "last_updated": "2026-03-11T20:28:13.415902",
+      "filename": "planning_homepage_b72fe52fc2.html",
+      "text_extracted": true
+    },
+    {
+      "name": "Inside St. George",
+      "source_url": "https://www.sgcity.org/planning/government/city_news/inside_st_george.php",
+      "format": "HTML",
+      "last_updated": "2026-03-11T20:28:14.468648",
+      "filename": "planning_homepage_7ae1ff533a.html",
+      "text_extracted": true
+    },
+    {
+      "name": "Inside St. George Newsletter",
+      "source_url": "https://www.sgcity.org/planning/government/city_news/inside_st_george_newsletter.php",
+      "format": "HTML",
+      "last_updated": "2026-03-11T20:28:15.476078",
+      "filename": "planning_homepage_f53447e612.html",
+      "text_extracted": true
+    },
+    {
+      "name": "Press Releases",
+      "source_url": "https://www.sgcity.org/planning/government/city_news/press_releases.php",
+      "format": "HTML",
+      "last_updated": "2026-03-11T20:28:16.486513",
+      "filename": "planning_homepage_879dee996e.html",
+      "text_extracted": true
+    },
+    {
+      "name": "Opt-In For City Alerts",
+      "source_url": "https://www.sgcity.org/planning/e-notify/index.php",
+      "format": "HTML",
+      "last_updated": "2026-03-11T20:28:17.441391",
+      "filename": "planning_homepage_68e8ca6d8e.html",
+      "text_extracted": true
+    },
+    {
+      "name": "Contact the City",
+      "source_url": "https://www.sgcity.org/planning/government/contact_the_city/index.php",
+      "format": "HTML",
+      "last_updated": "2026-03-11T20:28:18.480421",
+      "filename": "planning_homepage_1fa02b344b.html",
+      "text_extracted": true
+    },
+    {
+      "name": "City Directory",
+      "source_url": "https://www.sgcity.org/planning/government/contact_the_city/city_contact_directory.php",
+      "format": "HTML",
+      "last_updated": "2026-03-11T20:28:19.416329",
+      "filename": "planning_homepage_62c02496bf.html",
+      "text_extracted": true
+    },
+    {
+      "name": "Facility Directory",
+      "source_url": "https://www.sgcity.org/planning/government/contact_the_city/facility_directory/index.php",
+      "format": "HTML",
+      "last_updated": "2026-03-11T20:28:20.417110",
+      "filename": "planning_homepage_ef748c5aa2.html",
+      "text_extracted": true
+    },
+    {
+      "name": "Report an Issue or Outage",
+      "source_url": "https://www.sgcity.org/planning/government/contact_the_city/report_an_issue.php",
+      "format": "HTML",
+      "last_updated": "2026-03-06T21:36:30.964089",
+      "filename": "planning_homepage_fe264f8d66.html",
+      "text_extracted": true
+    },
+    {
+      "name": "Mayor and Council Members",
+      "source_url": "https://www.sgcity.org/planning/government/mayor_and_council/index.php",
+      "format": "HTML",
+      "last_updated": "2026-03-06T21:36:31.379716",
+      "filename": "planning_homepage_7c097d6547.html",
+      "text_extracted": true
+    },
+    {
+      "name": "Mayor Jimmie Hughes",
+      "source_url": "https://www.sgcity.org/planning/government/mayor_and_council/mayor_jimmie_hughes.php",
+      "format": "HTML",
+      "last_updated": "2026-03-06T21:36:31.764319",
+      "filename": "planning_homepage_2e38ca98df.html",
+      "text_extracted": true
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+{"currentVersion": 11.4, "folders": [], "services": [{"name": "PrintServices/DigiPlatHighQualityPrintingTitle", "type": "GPServer"}, {"name": "PrintServices/GetLayoutTemplatesInfo", "type": "GPServer"}, {"name": "PrintServices/PrintOnlineParcelMap", "type": "GPServer"}]}

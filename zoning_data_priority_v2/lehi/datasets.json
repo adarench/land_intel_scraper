@@ -1,0 +1,269 @@
+{
+  "city": "Lehi",
+  "jurisdiction": "Lehi",
+  "datasets": [
+    {
+      "type": "Document",
+      "name": "Lehi City General Plan Land Use Map",
+      "format": "PDF",
+      "source_url": "https://www.lehi-ut.gov/wp-content/uploads/2013/09/General_Plan.pdf",
+      "last_updated": "2026-03-11T20:33:20.098516",
+      "path": "zoning_data_priority_v2/lehi/documents/future_land_use_pdf_1801.pdf"
+    },
+    {
+      "type": "Document",
+      "name": "Lehi municipal_code_html",
+      "format": "HTML",
+      "source_url": "https://codelibrary.amlegal.com/codes/lehiut/latest/overview",
+      "last_updated": "2026-03-11T20:32:49.867700",
+      "path": "zoning_data_priority_v2/lehi/documents/municipal_code_html_1770.html"
+    },
+    {
+      "type": "Document",
+      "name": "Municipal Code",
+      "format": "HTML",
+      "source_url": "https://www.lehi-ut.gov/government/municipal-code/",
+      "last_updated": "2026-03-11T20:32:55.833848",
+      "path": "zoning_data_priority_v2/lehi/documents/municipal_code_html_1777.html"
+    },
+    {
+      "type": "Document",
+      "name": "Development Code",
+      "format": "HTML",
+      "source_url": "https://www.lehi-ut.gov/government/municipal-code/development-code/",
+      "last_updated": "2026-03-11T20:33:01.803565",
+      "path": "zoning_data_priority_v2/lehi/documents/municipal_code_html_1783.html"
+    },
+    {
+      "type": "Document",
+      "name": "Development Code Amendment",
+      "format": "PDF",
+      "source_url": "https://www.lehi-ut.gov/wp-content/uploads/2019/10/Development-Code-Amendment.pdf",
+      "last_updated": "2026-03-11T20:33:14.759079",
+      "path": "zoning_data_priority_v2/lehi/documents/municipal_code_html_1796.pdf"
+    },
+    {
+      "type": "Document",
+      "name": "Lehi planning_homepage",
+      "format": "HTML",
+      "source_url": "https://www.lehi-ut.gov/community-development/",
+      "last_updated": "2026-03-11T20:32:49.747446",
+      "path": "zoning_data_priority_v2/lehi/documents/planning_homepage_1769.html"
+    },
+    {
+      "type": "Document",
+      "name": "Planning & Zoning",
+      "format": "HTML",
+      "source_url": "https://www.lehi-ut.gov/government/public-meetings/planning/",
+      "last_updated": "2026-03-11T20:32:50.761557",
+      "path": "zoning_data_priority_v2/lehi/documents/planning_homepage_1772.html"
+    },
+    {
+      "type": "Document",
+      "name": "https://www.lehi-ut.gov/series/planning-commission-meeting/",
+      "format": "HTML",
+      "source_url": "https://www.lehi-ut.gov/series/planning-commission-meeting/",
+      "last_updated": "2026-03-11T20:32:52.760489",
+      "path": "zoning_data_priority_v2/lehi/documents/planning_homepage_1774.html"
+    },
+    {
+      "type": "Document",
+      "name": "Planning Commission Meeting",
+      "format": "HTML",
+      "source_url": "https://www.lehi-ut.gov/event/planning-commission-meeting-2015-10-08-2019-11-14-2-2/2026-03-12/",
+      "last_updated": "2026-03-11T20:32:53.786094",
+      "path": "zoning_data_priority_v2/lehi/documents/planning_homepage_1775.html"
+    },
+    {
+      "type": "Document",
+      "name": "Planning Commission Work Session",
+      "format": "HTML",
+      "source_url": "https://www.lehi-ut.gov/event/planning-commission-meeting-2015-10-08-2019-11-14-2-3/2026-04-02/",
+      "last_updated": "2026-03-11T20:32:54.785152",
+      "path": "zoning_data_priority_v2/lehi/documents/planning_homepage_1776.html"
+    },
+    {
+      "type": "Document",
+      "name": "Applications",
+      "format": "HTML",
+      "source_url": "https://www.lehi-ut.gov/government/public-meetings/planning/applications/",
+      "last_updated": "2026-03-11T20:32:56.750392",
+      "path": "zoning_data_priority_v2/lehi/documents/planning_homepage_1778.html"
+    },
+    {
+      "type": "Document",
+      "name": "Maps",
+      "format": "HTML",
+      "source_url": "https://www.lehi-ut.gov/government/public-meetings/planning/maps-2/",
+      "last_updated": "2026-03-11T20:32:57.768253",
+      "path": "zoning_data_priority_v2/lehi/documents/planning_homepage_1779.html"
+    },
+    {
+      "type": "Document",
+      "name": "PLANNING 101",
+      "format": "PDF",
+      "source_url": "https://www.lehi-ut.gov/wp-content/uploads/2018/08/PLANNING-101-FLIER.pdf",
+      "last_updated": "2026-03-11T20:32:58.732197",
+      "path": "zoning_data_priority_v2/lehi/documents/planning_homepage_1780.pdf"
+    },
+    {
+      "type": "Document",
+      "name": "Planning Commission Meeting Schedule 2026",
+      "format": "PDF",
+      "source_url": "https://www.lehi-ut.gov/wp-content/uploads/2025/12/Planning-Commission-meeting-schedule-for-2026.pdf",
+      "last_updated": "2026-03-11T20:32:59.709546",
+      "path": "zoning_data_priority_v2/lehi/documents/planning_homepage_1781.pdf"
+    },
+    {
+      "type": "Document",
+      "name": "Staff",
+      "format": "HTML",
+      "source_url": "https://www.lehi-ut.gov/government/public-meetings/planning/planning-division-staff/",
+      "last_updated": "2026-03-11T20:33:00.875849",
+      "path": "zoning_data_priority_v2/lehi/documents/planning_homepage_1782.html"
+    },
+    {
+      "type": "Document",
+      "name": "General Plan",
+      "format": "HTML",
+      "source_url": "https://www.lehi-ut.gov/government/public-meetings/planning/general-plan/",
+      "last_updated": "2026-03-11T20:33:02.785132",
+      "path": "zoning_data_priority_v2/lehi/documents/planning_homepage_1784.html"
+    },
+    {
+      "type": "Document",
+      "name": "Planning Commission",
+      "format": "HTML",
+      "source_url": "https://www.lehi-ut.gov/government/public-meetings/planning/planning-commission/",
+      "last_updated": "2026-03-11T20:33:03.770025",
+      "path": "zoning_data_priority_v2/lehi/documents/planning_homepage_1785.html"
+    },
+    {
+      "type": "Document",
+      "name": "Planning Commission Meeting",
+      "format": "HTML",
+      "source_url": "https://www.lehi-ut.gov/event/planning-commission-meeting-2015-10-08-2019-11-14-2-2/2026-04-09/",
+      "last_updated": "2026-03-11T20:33:04.777500",
+      "path": "zoning_data_priority_v2/lehi/documents/planning_homepage_1786.html"
+    },
+    {
+      "type": "Document",
+      "name": "Planning Commission Work Session",
+      "format": "HTML",
+      "source_url": "https://www.lehi-ut.gov/event/planning-commission-meeting-2015-10-08-2019-11-14-2-3/2026-05-07/",
+      "last_updated": "2026-03-11T20:33:05.804896",
+      "path": "zoning_data_priority_v2/lehi/documents/planning_homepage_1787.html"
+    },
+    {
+      "type": "Document",
+      "name": "Planning Commission Meeting",
+      "format": "HTML",
+      "source_url": "https://www.lehi-ut.gov/event/planning-commission-meeting-2015-10-08-2019-11-14-2-2/2026-05-14/",
+      "last_updated": "2026-03-11T20:33:06.848797",
+      "path": "zoning_data_priority_v2/lehi/documents/planning_homepage_1788.html"
+    },
+    {
+      "type": "Document",
+      "name": "Planning Commission Work Session",
+      "format": "HTML",
+      "source_url": "https://www.lehi-ut.gov/event/planning-commission-meeting-2015-10-08-2019-11-14-2-3/2026-06-04/",
+      "last_updated": "2026-03-11T20:33:07.889374",
+      "path": "zoning_data_priority_v2/lehi/documents/planning_homepage_1789.html"
+    },
+    {
+      "type": "Document",
+      "name": "Planning Commission Meeting",
+      "format": "HTML",
+      "source_url": "https://www.lehi-ut.gov/event/planning-commission-meeting-2015-10-08-2019-11-14-2-2/2026-06-11/",
+      "last_updated": "2026-03-11T20:33:08.801179",
+      "path": "zoning_data_priority_v2/lehi/documents/planning_homepage_1790.html"
+    },
+    {
+      "type": "Document",
+      "name": "Planning Commission Work Session",
+      "format": "HTML",
+      "source_url": "https://www.lehi-ut.gov/event/planning-commission-meeting-2015-10-08-2019-11-14-2-3/2026-07-02/",
+      "last_updated": "2026-03-11T20:33:09.792227",
+      "path": "zoning_data_priority_v2/lehi/documents/planning_homepage_1791.html"
+    },
+    {
+      "type": "Document",
+      "name": "Planning Commission Meeting",
+      "format": "HTML",
+      "source_url": "https://www.lehi-ut.gov/event/planning-commission-meeting-2015-10-08-2019-11-14-2-2/2026-07-09/",
+      "last_updated": "2026-03-11T20:33:10.815279",
+      "path": "zoning_data_priority_v2/lehi/documents/planning_homepage_1792.html"
+    },
+    {
+      "type": "Document",
+      "name": "Planning Commission Work Session",
+      "format": "HTML",
+      "source_url": "https://www.lehi-ut.gov/event/planning-commission-meeting-2015-10-08-2019-11-14-2-3/2026-08-06/",
+      "last_updated": "2026-03-11T20:33:11.878070",
+      "path": "zoning_data_priority_v2/lehi/documents/planning_homepage_1793.html"
+    },
+    {
+      "type": "Document",
+      "name": "Mink & Hog Farm location map",
+      "format": "PDF",
+      "source_url": "https://www.lehi-ut.gov/wp-content/uploads/2020/10/Planning-Map-Mink-Hog-Farms.pdf",
+      "last_updated": "2026-03-11T20:33:15.869320",
+      "path": "zoning_data_priority_v2/lehi/documents/planning_homepage_1797.pdf"
+    },
+    {
+      "type": "Document",
+      "name": "Figure 14 Sign Permit approved by Planning Commission",
+      "format": "PDF",
+      "source_url": "https://www.lehi-ut.gov/wp-content/uploads/2013/09/Figure-14-Sign-Permit-approved-by-Planning-Commission.pdf",
+      "last_updated": "2026-03-11T20:33:17.738847",
+      "path": "zoning_data_priority_v2/lehi/documents/planning_homepage_1799.pdf"
+    },
+    {
+      "type": "Document",
+      "name": "Lehi City Planning Zone Map",
+      "format": "PDF",
+      "source_url": "https://www.lehi-ut.gov/wp-content/uploads/2011/04/Lehi_Zoning1.pdf",
+      "last_updated": "2026-03-11T20:33:19.084242",
+      "path": "zoning_data_priority_v2/lehi/documents/planning_homepage_1800.pdf"
+    },
+    {
+      "type": "Document",
+      "name": "Planning Commission By-Laws 2025",
+      "format": "PDF",
+      "source_url": "https://www.lehi-ut.gov/wp-content/uploads/2025/02/BY-LAWS2025.pdf",
+      "last_updated": "2026-03-11T20:33:20.780015",
+      "path": "zoning_data_priority_v2/lehi/documents/planning_homepage_1802.pdf"
+    },
+    {
+      "type": "Document",
+      "name": "Planning Commission Meeting Schedule 2026",
+      "format": "PDF",
+      "source_url": "https://www.lehi-ut.gov/wp-content/uploads/2026/01/Planning-Commission-Meeting-Schedule-2026.pdf",
+      "last_updated": "2026-03-11T20:33:21.756045",
+      "path": "zoning_data_priority_v2/lehi/documents/planning_homepage_1803.pdf"
+    },
+    {
+      "type": "Document",
+      "name": "Zoning Map Amendment",
+      "format": "PDF",
+      "source_url": "https://www.lehi-ut.gov/wp-content/uploads/2019/10/Zoning-Map-Amendment.pdf",
+      "last_updated": "2026-03-11T20:33:13.760875",
+      "path": "zoning_data_priority_v2/lehi/documents/zoning_map_pdf_1795.pdf"
+    },
+    {
+      "type": "Document",
+      "name": "Figure 2 Amendment to Development Code & Zoning Map",
+      "format": "PDF",
+      "source_url": "https://www.lehi-ut.gov/wp-content/uploads/2013/09/Figure-2-Amendment-to-Development-Code-Zoning-Map.pdf",
+      "last_updated": "2026-03-11T20:33:16.799653",
+      "path": "zoning_data_priority_v2/lehi/documents/zoning_map_pdf_1798.pdf"
+    }
+  ],
+  "counts": {
+    "districts": 1,
+    "overlays": 3,
+    "development_standards": 0,
+    "gis_layers": 0,
+    "documents": 32
+  }
+}

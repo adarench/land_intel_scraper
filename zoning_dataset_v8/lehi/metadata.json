@@ -1,0 +1,31 @@
+{
+  "city": "Lehi",
+  "city_slug": "lehi",
+  "county_name": "Utah",
+  "feature_count": 28,
+  "geometry_validation": {
+    "input_feature_count": 588,
+    "input_invalid_geometry_count": 3,
+    "input_polygon_feature_count": 588,
+    "output_feature_count": 28,
+    "output_invalid_geometry_count": 0,
+    "total_union_area": 0.008440670640838971
+  },
+  "layer_sources": [
+    {
+      "category": "zoning",
+      "crs": {
+        "properties": {
+          "name": "EPSG:4326"
+        },
+        "type": "name"
+      },
+      "feature_count": 28,
+      "name": "Lehi Zoning Districts",
+      "source_layer": "https://maps.utahcounty.gov/arcgis/rest/services/Assessor/CommercialAppraiser/MapServer/25"
+    }
+  ],
+  "overlay_layers_found": 0,
+  "parcel_layers_found": 0,
+  "zoning_layers_found": 1
+}

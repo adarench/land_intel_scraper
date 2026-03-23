@@ -1,0 +1,1 @@
+{"type": "FeatureCollection", "crs": {"type": "name", "properties": {"name": "EPSG:4326"}}, "features": [{"type": "Feature", "id": 1, "geometry": {"type": "LineString", "coordinates": [[-85.3106125413132, 35.0911783767842], [-85.3107807050172, 35.091288943516]]}, "properties": {"OBJECTID": 1, "Name": "Ridgewood", "TypeSuffix": "Ave", "Shape__Length": 24.01473317704158}}]}

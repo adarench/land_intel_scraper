@@ -1,0 +1,27 @@
+{
+  "type": "FeatureCollection",
+  "features": [],
+  "metadata": [
+    {
+      "layer_name": "World_Transportation",
+      "feature_count": 0,
+      "geometry_type": "esriGeometryPolygon",
+      "spatial_reference": {
+        "wkid": 102100,
+        "latestWkid": 3857,
+        "xyTolerance": 0.001,
+        "zTolerance": 0.001,
+        "mTolerance": 0.001,
+        "falseX": -20037700,
+        "falseY": -30241100,
+        "xyUnits": 10000,
+        "falseZ": -100000,
+        "zUnits": 10000,
+        "falseM": -100000,
+        "mUnits": 10000
+      },
+      "service_url": "https://services.arcgisonline.com/ArcGIS/rest/services/Reference/World_Transportation/MapServer",
+      "layer_url": "https://services.arcgisonline.com/ArcGIS/rest/services/Reference/World_Transportation/MapServer/0"
+    }
+  ]
+}

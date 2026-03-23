@@ -1,0 +1,1237 @@
+{
+  "city": "Eagle Mountain",
+  "jurisdiction": "Eagle Mountain",
+  "datasets": [
+    {
+      "type": "Document",
+      "name": "17.25.020\u00a0\u00a0\u00a0\u00a0Future land uses and residential zones.",
+      "format": "PDF",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain17/EagleMountain1725.html#17.25.020",
+      "last_updated": "2026-03-11T20:25:27.848700",
+      "path": "zoning_data_priority/eagle-mountain/documents/future_land_use_pdf_1511.pdf"
+    },
+    {
+      "type": "Document",
+      "name": "Eagle Mountain municipal_code_html",
+      "format": "HTML",
+      "source_url": "https://codelibrary.amlegal.com/codes/eaglemtnut/latest/overview",
+      "last_updated": "2026-03-11T20:23:03.584065",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1383.html"
+    },
+    {
+      "type": "Document",
+      "name": "City Code",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/",
+      "last_updated": "2026-03-11T20:23:08.635608",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1390.html"
+    },
+    {
+      "type": "Document",
+      "name": "Check out our Development Code",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/#!/EagleMountain16/EagleMountain16.html",
+      "last_updated": "2026-03-11T20:23:12.534512",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1395.html"
+    },
+    {
+      "type": "Document",
+      "name": "City Code",
+      "format": "HTML",
+      "source_url": "https://eaglemountain.gov/government/zoning-in-eagle-mountain/#city-code",
+      "last_updated": "2026-03-11T20:23:15.323319",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1398.html"
+    },
+    {
+      "type": "Document",
+      "name": "Title 10 VEHICLES AND TRAFFIC",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/#!/EagleMountain10/EagleMountain10.html",
+      "last_updated": "2026-03-11T20:23:22.505724",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1406.html"
+    },
+    {
+      "type": "Document",
+      "name": "Title 11 (Reserved)",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/#!/EagleMountain11/EagleMountain11.html",
+      "last_updated": "2026-03-11T20:23:23.418074",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1407.html"
+    },
+    {
+      "type": "Document",
+      "name": "Title 17 ZONING",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/#!/EagleMountain17/EagleMountain17.html",
+      "last_updated": "2026-03-11T20:23:24.464926",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1408.html"
+    },
+    {
+      "type": "Document",
+      "name": "Title 10 VEHICLES AND TRAFFIC",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain10/EagleMountain10.html",
+      "last_updated": "2026-03-11T20:23:25.417588",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1409.html"
+    },
+    {
+      "type": "Document",
+      "name": "Title 11 (Reserved)",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain11/EagleMountain11.html",
+      "last_updated": "2026-03-11T20:23:26.461339",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1410.html"
+    },
+    {
+      "type": "Document",
+      "name": "Title 16 SUBDIVISIONS",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain16/EagleMountain16.html",
+      "last_updated": "2026-03-11T20:23:27.376674",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1411.html"
+    },
+    {
+      "type": "Document",
+      "name": "Title 17 ZONING",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain17/EagleMountain17.html",
+      "last_updated": "2026-03-11T20:23:28.412063",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1412.html"
+    },
+    {
+      "type": "Document",
+      "name": "Title 1 GENERAL PROVISIONS",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain01/EagleMountain01.html",
+      "last_updated": "2026-03-11T20:23:29.389365",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1413.html"
+    },
+    {
+      "type": "Document",
+      "name": "Title 2 ADMINISTRATION AND PERSONNEL",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain02/EagleMountain02.html",
+      "last_updated": "2026-03-11T20:23:30.389941",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1414.html"
+    },
+    {
+      "type": "Document",
+      "name": "Title 3 REVENUE AND FINANCE",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain03/EagleMountain03.html",
+      "last_updated": "2026-03-11T20:23:31.393262",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1415.html"
+    },
+    {
+      "type": "Document",
+      "name": "Title 4 ADMINISTRATIVE CODE ENFORCEMENT HEARING PROGRAM",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain04/EagleMountain04.html",
+      "last_updated": "2026-03-11T20:23:32.386036",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1416.html"
+    },
+    {
+      "type": "Document",
+      "name": "Title 5 BUSINESS LICENSES AND REGULATIONS",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain05/EagleMountain05.html",
+      "last_updated": "2026-03-11T20:23:33.394536",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1417.html"
+    },
+    {
+      "type": "Document",
+      "name": "Title 6 ANIMALS",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain06/EagleMountain06.html",
+      "last_updated": "2026-03-11T20:23:34.401766",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1418.html"
+    },
+    {
+      "type": "Document",
+      "name": "Title 7 PARKS, TRAILS AND SPECIAL EVENTS",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain07/EagleMountain07.html",
+      "last_updated": "2026-03-11T20:23:35.453909",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1419.html"
+    },
+    {
+      "type": "Document",
+      "name": "10.10\u00a0\u00a0\u00a0\u00a0Parking",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain10/EagleMountain1010.html#10.10",
+      "last_updated": "2026-03-11T20:23:38.887959",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1424.html"
+    },
+    {
+      "type": "Document",
+      "name": "16.30\u00a0\u00a0\u00a0\u00a0General Requirements for All Subdivisions",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain16/EagleMountain1630.html#16.30",
+      "last_updated": "2026-03-11T20:23:39.910305",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1425.html"
+    },
+    {
+      "type": "Document",
+      "name": "17.46\u00a0\u00a0\u00a0\u00a0Transfer of Development Rights Overlay Zone",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain17/EagleMountain1746.html#17.46",
+      "last_updated": "2026-03-11T20:23:40.906548",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1426.html"
+    },
+    {
+      "type": "Document",
+      "name": "17.47\u00a0\u00a0\u00a0\u00a0Outdoor Shooting Range Overlay Zone",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain17/EagleMountain1747.html#17.47",
+      "last_updated": "2026-03-11T20:23:41.915964",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1427.html"
+    },
+    {
+      "type": "Document",
+      "name": "17.48\u00a0\u00a0\u00a0\u00a0Regional Technology and Industry Overlay Zone",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain17/EagleMountain1748.html#17.48",
+      "last_updated": "2026-03-11T20:23:42.916359",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1428.html"
+    },
+    {
+      "type": "Document",
+      "name": "17.49\u00a0\u00a0\u00a0\u00a0Wildlife Corridor Overlay Zone",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain17/EagleMountain1749.html#17.49",
+      "last_updated": "2026-03-11T20:23:43.916221",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1429.html"
+    },
+    {
+      "type": "Document",
+      "name": "17.50\u00a0\u00a0\u00a0\u00a0Water Source Protection Overlay Zone",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain17/EagleMountain1750.html#17.50",
+      "last_updated": "2026-03-11T20:23:44.922722",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1430.html"
+    },
+    {
+      "type": "Document",
+      "name": "17.51\u00a0\u00a0\u00a0\u00a0Warehouse Farming Overlay Zone",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain17/EagleMountain1751.html#17.51",
+      "last_updated": "2026-03-11T20:23:45.927768",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1431.html"
+    },
+    {
+      "type": "Document",
+      "name": "17.52\u00a0\u00a0\u00a0\u00a0Equine Overlay Zone",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain17/EagleMountain1752.html#17.52",
+      "last_updated": "2026-03-11T20:23:46.991794",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1432.html"
+    },
+    {
+      "type": "Document",
+      "name": "17.53\u00a0\u00a0\u00a0\u00a0Sweetwater Industrial Overlay Zone",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain17/EagleMountain1753.html#17.53",
+      "last_updated": "2026-03-11T20:23:47.955283",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1433.html"
+    },
+    {
+      "type": "Document",
+      "name": "17.54\u00a0\u00a0\u00a0\u00a0Extractive Industries Overlay Zone",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain17/EagleMountain1754.html#17.54",
+      "last_updated": "2026-03-11T20:23:49.009628",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1434.html"
+    },
+    {
+      "type": "Document",
+      "name": "17.55\u00a0\u00a0\u00a0\u00a0Off-Street Parking",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain17/EagleMountain1755.html#17.55",
+      "last_updated": "2026-03-11T20:23:49.927881",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1435.html"
+    },
+    {
+      "type": "Document",
+      "name": "17.58\u00a0\u00a0\u00a0\u00a0Historical Preservation Overlay Zone",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain17/EagleMountain1758.html#17.58",
+      "last_updated": "2026-03-11T20:23:50.940843",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1436.html"
+    },
+    {
+      "type": "Document",
+      "name": "17.61\u00a0\u00a0\u00a0\u00a0Land Use Compatibility With Military Use",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain17/EagleMountain1761.html#17.61",
+      "last_updated": "2026-03-11T20:23:51.935427",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1437.html"
+    },
+    {
+      "type": "Document",
+      "name": "17.63\u00a0\u00a0\u00a0\u00a0Ridgeline Protection Overlay Zone",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain17/EagleMountain1763.html#17.63",
+      "last_updated": "2026-03-11T20:23:52.939472",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1438.html"
+    },
+    {
+      "type": "Document",
+      "name": "17.90\u00a0\u00a0\u00a0\u00a0Rezoning of Property",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain17/EagleMountain1790.html#17.90",
+      "last_updated": "2026-03-11T20:23:53.942480",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1439.html"
+    },
+    {
+      "type": "Document",
+      "name": "17.95\u00a0\u00a0\u00a0\u00a0Conditional Uses",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain17/EagleMountain1795.html#17.95",
+      "last_updated": "2026-03-11T20:23:54.951154",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1440.html"
+    },
+    {
+      "type": "Document",
+      "name": "6.10\u00a0\u00a0\u00a0\u00a0Animal Zoning Regulations",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain06/EagleMountain0610.html#6.10",
+      "last_updated": "2026-03-11T20:23:56.958216",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1442.html"
+    },
+    {
+      "type": "Document",
+      "name": "10.10.010\u00a0\u00a0\u00a0\u00a0\u201cNo parking\u201d zones.",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain10/EagleMountain1010.html#10.10.010",
+      "last_updated": "2026-03-11T20:23:57.992959",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1443.html"
+    },
+    {
+      "type": "Document",
+      "name": "10.10.030\u00a0\u00a0\u00a0\u00a0Parking on public streets without being moved.",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain10/EagleMountain1010.html#10.10.030",
+      "last_updated": "2026-03-11T20:23:58.971478",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1444.html"
+    },
+    {
+      "type": "Document",
+      "name": "10.10.050\u00a0\u00a0\u00a0\u00a0Parking prohibited when snow accumulates.",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain10/EagleMountain1010.html#10.10.050",
+      "last_updated": "2026-03-11T20:24:00.012997",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1445.html"
+    },
+    {
+      "type": "Document",
+      "name": "10.10.100\u00a0\u00a0\u00a0\u00a0Parking prohibited on public streets \u2013 Exceptions.",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain10/EagleMountain1010.html#10.10.100",
+      "last_updated": "2026-03-11T20:24:00.955463",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1446.html"
+    },
+    {
+      "type": "Document",
+      "name": "16.30.080\u00a0\u00a0\u00a0\u00a0Rural residential subdivisions.",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain16/EagleMountain1630.html#16.30.080",
+      "last_updated": "2026-03-11T20:24:01.955872",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1447.html"
+    },
+    {
+      "type": "Document",
+      "name": "17.48.030\u00a0\u00a0\u00a0\u00a0Land use table.",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain17/EagleMountain1748.html#17.48.030",
+      "last_updated": "2026-03-11T20:24:02.960809",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1448.html"
+    },
+    {
+      "type": "Document",
+      "name": "17.49.040\u00a0\u00a0\u00a0\u00a0Land use regulations.",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain17/EagleMountain1749.html#17.49.040",
+      "last_updated": "2026-03-11T20:24:03.955669",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1449.html"
+    },
+    {
+      "type": "Document",
+      "name": "17.49.070\u00a0\u00a0\u00a0\u00a0Development recommendations adjacent to the wildlife corridor overlay zone.",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain17/EagleMountain1749.html#17.49.070",
+      "last_updated": "2026-03-11T20:24:04.978274",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1450.html"
+    },
+    {
+      "type": "Document",
+      "name": "17.49.080\u00a0\u00a0\u00a0\u00a0Wildlife corridor overlay zone protection.",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain17/EagleMountain1749.html#17.49.080",
+      "last_updated": "2026-03-11T20:24:05.972822",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1451.html"
+    },
+    {
+      "type": "Document",
+      "name": "17.49.090\u00a0\u00a0\u00a0\u00a0Noncompliance with a wildlife corridor overlay zone.",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain17/EagleMountain1749.html#17.49.090",
+      "last_updated": "2026-03-11T20:24:06.972718",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1452.html"
+    },
+    {
+      "type": "Document",
+      "name": "17.52.030\u00a0\u00a0\u00a0\u00a0Land use regulations.",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain17/EagleMountain1752.html#17.52.030",
+      "last_updated": "2026-03-11T20:24:07.976060",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1453.html"
+    },
+    {
+      "type": "Document",
+      "name": "17.52.060\u00a0\u00a0\u00a0\u00a0Land use table.",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain17/EagleMountain1752.html#17.52.060",
+      "last_updated": "2026-03-11T20:24:09.005435",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1454.html"
+    },
+    {
+      "type": "Document",
+      "name": "17.53.040\u00a0\u00a0\u00a0\u00a0Land uses.",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain17/EagleMountain1753.html#17.53.040",
+      "last_updated": "2026-03-11T20:24:10.051273",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1455.html"
+    },
+    {
+      "type": "Document",
+      "name": "17.54.060\u00a0\u00a0\u00a0\u00a0Permit application and reclamation plan.",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain17/EagleMountain1754.html#17.54.060",
+      "last_updated": "2026-03-11T20:24:11.068204",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1456.html"
+    },
+    {
+      "type": "Document",
+      "name": "17.55.110\u00a0\u00a0\u00a0\u00a0Required parking by land use.",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain17/EagleMountain1755.html#17.55.110",
+      "last_updated": "2026-03-11T20:24:12.079948",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1457.html"
+    },
+    {
+      "type": "Document",
+      "name": "17.55.030\u00a0\u00a0\u00a0\u00a0Off-street parking required.",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain17/EagleMountain1755.html#17.55.030",
+      "last_updated": "2026-03-11T20:24:12.985571",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1458.html"
+    },
+    {
+      "type": "Document",
+      "name": "17.55.040\u00a0\u00a0\u00a0\u00a0General provisions for nonresidential and multifamily off-street parking facilities.",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain17/EagleMountain1755.html#17.55.040",
+      "last_updated": "2026-03-11T20:24:13.998906",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1459.html"
+    },
+    {
+      "type": "Document",
+      "name": "17.55.050\u00a0\u00a0\u00a0\u00a0Submittal and approval of parking areas.",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain17/EagleMountain1755.html#17.55.050",
+      "last_updated": "2026-03-11T20:24:15.011058",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1460.html"
+    },
+    {
+      "type": "Document",
+      "name": "17.55.060\u00a0\u00a0\u00a0\u00a0Dimensions for parking stalls.",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain17/EagleMountain1755.html#17.55.060",
+      "last_updated": "2026-03-11T20:24:16.007110",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1461.html"
+    },
+    {
+      "type": "Document",
+      "name": "17.55.070\u00a0\u00a0\u00a0\u00a0Handicapped accessible parking.",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain17/EagleMountain1755.html#17.55.070",
+      "last_updated": "2026-03-11T20:24:17.013165",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1462.html"
+    },
+    {
+      "type": "Document",
+      "name": "17.55.080\u00a0\u00a0\u00a0\u00a0Landscaping in parking and drive lane areas.",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain17/EagleMountain1755.html#17.55.080",
+      "last_updated": "2026-03-11T20:24:18.010746",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1463.html"
+    },
+    {
+      "type": "Document",
+      "name": "17.55.100\u00a0\u00a0\u00a0\u00a0Shared parking and curb cuts.",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain17/EagleMountain1755.html#17.55.100",
+      "last_updated": "2026-03-11T20:24:19.016161",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1464.html"
+    },
+    {
+      "type": "Document",
+      "name": "17.58.060\u00a0\u00a0\u00a0\u00a0Establishment of a historic preservation overlay zone.",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain17/EagleMountain1758.html#17.58.060",
+      "last_updated": "2026-03-11T20:24:20.016755",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1465.html"
+    },
+    {
+      "type": "Document",
+      "name": "17.58.070\u00a0\u00a0\u00a0\u00a0Boundaries of a proposed historical preservation overlay zone.",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain17/EagleMountain1758.html#17.58.070",
+      "last_updated": "2026-03-11T20:24:21.069806",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1466.html"
+    },
+    {
+      "type": "Document",
+      "name": "17.63.040\u00a0\u00a0\u00a0\u00a0Land use regulations.",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain17/EagleMountain1763.html#17.63.040",
+      "last_updated": "2026-03-11T20:24:22.031344",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1467.html"
+    },
+    {
+      "type": "Document",
+      "name": "17.90.080\u00a0\u00a0\u00a0\u00a0Disapproval/denial of rezoning applications.",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain17/EagleMountain1790.html#17.90.080",
+      "last_updated": "2026-03-11T20:24:23.081065",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1468.html"
+    },
+    {
+      "type": "Document",
+      "name": "17.90.020\u00a0\u00a0\u00a0\u00a0Purpose of rezoning of property.",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain17/EagleMountain1790.html#17.90.020",
+      "last_updated": "2026-03-11T20:24:24.028816",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1469.html"
+    },
+    {
+      "type": "Document",
+      "name": "17.90.030\u00a0\u00a0\u00a0\u00a0Property eligibility for rezoning.",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain17/EagleMountain1790.html#17.90.030",
+      "last_updated": "2026-03-11T20:24:25.031705",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1470.html"
+    },
+    {
+      "type": "Document",
+      "name": "17.90.040\u00a0\u00a0\u00a0\u00a0Application.",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain17/EagleMountain1790.html#17.90.040",
+      "last_updated": "2026-03-11T20:24:26.029811",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1471.html"
+    },
+    {
+      "type": "Document",
+      "name": "17.95.030\u00a0\u00a0\u00a0\u00a0Conditional use permit required.",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain17/EagleMountain1795.html#17.95.030",
+      "last_updated": "2026-03-11T20:24:27.043377",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1472.html"
+    },
+    {
+      "type": "Document",
+      "name": "17.95.040\u00a0\u00a0\u00a0\u00a0Application.",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain17/EagleMountain1795.html#17.95.040",
+      "last_updated": "2026-03-11T20:24:28.052568",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1473.html"
+    },
+    {
+      "type": "Document",
+      "name": "17.95.070\u00a0\u00a0\u00a0\u00a0General standards and considerations governing conditional uses.",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain17/EagleMountain1795.html#17.95.070",
+      "last_updated": "2026-03-11T20:24:29.055558",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1474.html"
+    },
+    {
+      "type": "Document",
+      "name": "17.95.120\u00a0\u00a0\u00a0\u00a0Existing conditional uses.",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain17/EagleMountain1795.html#17.95.120",
+      "last_updated": "2026-03-11T20:24:30.050313",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1475.html"
+    },
+    {
+      "type": "Document",
+      "name": "https://www.codepublishing.com/UT/EagleMountain",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain",
+      "last_updated": "2026-03-11T20:24:32.178948",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1477.html"
+    },
+    {
+      "type": "Document",
+      "name": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain02/EagleMountain0218.html",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain02/EagleMountain0218.html",
+      "last_updated": "2026-03-11T20:24:33.135223",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1478.html"
+    },
+    {
+      "type": "Document",
+      "name": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain02/EagleMountain0220.html",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain02/EagleMountain0220.html",
+      "last_updated": "2026-03-11T20:24:34.087635",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1479.html"
+    },
+    {
+      "type": "Document",
+      "name": "2.19.010\u00a0\u00a0\u00a0\u00a0Position created.",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain02/EagleMountain0219.html#2.19.010",
+      "last_updated": "2026-03-11T20:24:35.139388",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1480.html"
+    },
+    {
+      "type": "Document",
+      "name": "2.19.030\u00a0\u00a0\u00a0\u00a0Authority and duties.",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain02/EagleMountain0219.html#2.19.030",
+      "last_updated": "2026-03-11T20:24:36.078563",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1481.html"
+    },
+    {
+      "type": "Document",
+      "name": "2.19.040\u00a0\u00a0\u00a0\u00a0Removal.",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain02/EagleMountain0219.html#2.19.040",
+      "last_updated": "2026-03-11T20:24:37.074975",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1482.html"
+    },
+    {
+      "type": "Document",
+      "name": "2.19.050\u00a0\u00a0\u00a0\u00a0Review of duties.",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain02/EagleMountain0219.html#2.19.050",
+      "last_updated": "2026-03-11T20:24:38.082266",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1483.html"
+    },
+    {
+      "type": "Document",
+      "name": "2.17",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain02/EagleMountain0217.html#2.17",
+      "last_updated": "2026-03-11T20:24:39.091141",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1484.html"
+    },
+    {
+      "type": "Document",
+      "name": "2.27",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain02/EagleMountain0227.html#2.27",
+      "last_updated": "2026-03-11T20:24:40.079946",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1485.html"
+    },
+    {
+      "type": "Document",
+      "name": "10-3b-104",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/cgi-bin/uca.pl?cite=10-3b-104",
+      "last_updated": "2026-03-11T20:24:44.431731",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1486.html"
+    },
+    {
+      "type": "Document",
+      "name": "2.16.070",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain02/EagleMountain0216.html#2.16.070",
+      "last_updated": "2026-03-11T20:24:44.588532",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1487.html"
+    },
+    {
+      "type": "Document",
+      "name": "O-21-2024",
+      "format": "PDF",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/ords/O-21-2024.pdf",
+      "last_updated": "2026-03-11T20:24:50.725564",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1488.pdf"
+    },
+    {
+      "type": "Document",
+      "name": "O-06-2023",
+      "format": "PDF",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/ords/O-06-2023.pdf",
+      "last_updated": "2026-03-11T20:25:06.130984",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1489.pdf"
+    },
+    {
+      "type": "Document",
+      "name": "10-3b-105",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/cgi-bin/uca.pl?cite=10-3b-105",
+      "last_updated": "2026-03-11T20:25:06.910166",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1490.html"
+    },
+    {
+      "type": "Document",
+      "name": "6.10.070\u00a0\u00a0\u00a0\u00a0General animal regulations for the residential zones \u2013 Conditional uses.",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain06/EagleMountain0610.html#6.10.070",
+      "last_updated": "2026-03-11T20:25:07.777801",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1491.html"
+    },
+    {
+      "type": "Document",
+      "name": "Residential Development Standards Table",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain17/EagleMountain1725.html",
+      "last_updated": "2026-03-11T20:25:08.782584",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1492.html"
+    },
+    {
+      "type": "Document",
+      "name": "ORDINANCE TABLE",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountainOT.html",
+      "last_updated": "2026-03-11T20:25:09.840196",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1493.html"
+    },
+    {
+      "type": "Document",
+      "name": "Title 8 HEALTH AND SAFETY",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain08/EagleMountain08.html",
+      "last_updated": "2026-03-11T20:25:10.862696",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1494.html"
+    },
+    {
+      "type": "Document",
+      "name": "Title 9 PUBLIC PEACE, MORALS AND WELFARE",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain09/EagleMountain09.html",
+      "last_updated": "2026-03-11T20:25:11.844338",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1495.html"
+    },
+    {
+      "type": "Document",
+      "name": "Title 12 STREETS, SIDEWALKS AND PUBLIC PLACES",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain12/EagleMountain12.html",
+      "last_updated": "2026-03-11T20:25:12.891521",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1496.html"
+    },
+    {
+      "type": "Document",
+      "name": "16.35\u00a0\u00a0\u00a0\u00a0Development Standards for Required Public Facilities",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain16/EagleMountain1635.html#16.35",
+      "last_updated": "2026-03-11T20:25:13.809566",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1497.html"
+    },
+    {
+      "type": "Document",
+      "name": "17.48.080\u00a0\u00a0\u00a0\u00a0Development standards.",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain17/EagleMountain1748.html#17.48.080",
+      "last_updated": "2026-03-11T20:25:14.801917",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1498.html"
+    },
+    {
+      "type": "Document",
+      "name": "17.49.060\u00a0\u00a0\u00a0\u00a0Development standards and regulations.",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain17/EagleMountain1749.html#17.49.060",
+      "last_updated": "2026-03-11T20:25:15.811867",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1499.html"
+    },
+    {
+      "type": "Document",
+      "name": "17.52.040\u00a0\u00a0\u00a0\u00a0Development standards.",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain17/EagleMountain1752.html#17.52.040",
+      "last_updated": "2026-03-11T20:25:16.820652",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1500.html"
+    },
+    {
+      "type": "Document",
+      "name": "17.53.060\u00a0\u00a0\u00a0\u00a0Development standards.",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain17/EagleMountain1753.html#17.53.060",
+      "last_updated": "2026-03-11T20:25:17.814344",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1501.html"
+    },
+    {
+      "type": "Document",
+      "name": "17.55.120\u00a0\u00a0\u00a0\u00a0Tables.",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain17/EagleMountain1755.html#17.55.120",
+      "last_updated": "2026-03-11T20:25:18.847717",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1502.html"
+    },
+    {
+      "type": "Document",
+      "name": "17.63.050\u00a0\u00a0\u00a0\u00a0Ridgeline development standards.",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain17/EagleMountain1763.html#17.63.050",
+      "last_updated": "2026-03-11T20:25:19.831136",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1503.html"
+    },
+    {
+      "type": "Document",
+      "name": "Site Map",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/sitemap.htm",
+      "last_updated": "2026-03-11T20:25:26.840001",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1510.html"
+    },
+    {
+      "type": "Document",
+      "name": "17.25.030\u00a0\u00a0\u00a0\u00a0Land use table.",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain17/EagleMountain1725.html#17.25.030",
+      "last_updated": "2026-03-11T20:25:28.854040",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1512.html"
+    },
+    {
+      "type": "Document",
+      "name": "17.25.040\u00a0\u00a0\u00a0\u00a0Residential development standards.",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain17/EagleMountain1725.html#17.25.040",
+      "last_updated": "2026-03-11T20:25:29.853904",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1513.html"
+    },
+    {
+      "type": "Document",
+      "name": "16.35.040\u00a0\u00a0\u00a0\u00a0Potable water.",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain16/EagleMountain1635.html#16.35.040",
+      "last_updated": "2026-03-11T20:25:30.863193",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1514.html"
+    },
+    {
+      "type": "Document",
+      "name": "16.35.130\u00a0\u00a0\u00a0\u00a0Tables.",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain16/EagleMountain1635.html#16.35.130",
+      "last_updated": "2026-03-11T20:25:31.855928",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1515.html"
+    },
+    {
+      "type": "Document",
+      "name": "ADU requirements",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain17/EagleMountain1770.html",
+      "last_updated": "2026-03-11T20:25:33.950630",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1517.html"
+    },
+    {
+      "type": "Document",
+      "name": "Title 13 PUBLIC UTILITIES AND SERVICES",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain13/EagleMountain13.html",
+      "last_updated": "2026-03-11T20:25:34.905647",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1518.html"
+    },
+    {
+      "type": "Document",
+      "name": "Title 14 (Reserved)",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain14/EagleMountain14.html",
+      "last_updated": "2026-03-11T20:25:35.963059",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1519.html"
+    },
+    {
+      "type": "Document",
+      "name": "Title 15 BUILDINGS AND CONSTRUCTION",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain15/EagleMountain15.html",
+      "last_updated": "2026-03-11T20:25:36.865345",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1520.html"
+    },
+    {
+      "type": "Document",
+      "name": "STATUTORY REFERENCES FOR UTAH CITIES AND TOWNS",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountainSR.html",
+      "last_updated": "2026-03-11T20:25:37.860483",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1521.html"
+    },
+    {
+      "type": "Document",
+      "name": "10.10\u00a0\u00a0\u00a0\u00a0Parking",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain10/EagleMountain1010.html",
+      "last_updated": "2026-03-11T20:25:38.864249",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1522.html"
+    },
+    {
+      "type": "Document",
+      "name": "16.30\u00a0\u00a0\u00a0\u00a0General Requirements for All Subdivisions",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain16/EagleMountain1630.html",
+      "last_updated": "2026-03-11T20:25:39.880601",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1523.html"
+    },
+    {
+      "type": "Document",
+      "name": "16.35\u00a0\u00a0\u00a0\u00a0Development Standards for Required Public Facilities",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain16/EagleMountain1635.html",
+      "last_updated": "2026-03-11T20:25:40.892595",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1524.html"
+    },
+    {
+      "type": "Document",
+      "name": "17.46\u00a0\u00a0\u00a0\u00a0Transfer of Development Rights Overlay Zone",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain17/EagleMountain1746.html",
+      "last_updated": "2026-03-11T20:25:41.886324",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1525.html"
+    },
+    {
+      "type": "Document",
+      "name": "17.47\u00a0\u00a0\u00a0\u00a0Outdoor Shooting Range Overlay Zone",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain17/EagleMountain1747.html",
+      "last_updated": "2026-03-11T20:25:42.885964",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1526.html"
+    },
+    {
+      "type": "Document",
+      "name": "17.48\u00a0\u00a0\u00a0\u00a0Regional Technology and Industry Overlay Zone",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain17/EagleMountain1748.html",
+      "last_updated": "2026-03-11T20:25:43.904554",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1527.html"
+    },
+    {
+      "type": "Document",
+      "name": "17.49\u00a0\u00a0\u00a0\u00a0Wildlife Corridor Overlay Zone",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain17/EagleMountain1749.html",
+      "last_updated": "2026-03-11T20:25:44.954802",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1528.html"
+    },
+    {
+      "type": "Document",
+      "name": "17.50\u00a0\u00a0\u00a0\u00a0Water Source Protection Overlay Zone",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain17/EagleMountain1750.html",
+      "last_updated": "2026-03-11T20:25:45.921625",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1529.html"
+    },
+    {
+      "type": "Document",
+      "name": "17.51\u00a0\u00a0\u00a0\u00a0Warehouse Farming Overlay Zone",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain17/EagleMountain1751.html",
+      "last_updated": "2026-03-11T20:25:46.968184",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1530.html"
+    },
+    {
+      "type": "Document",
+      "name": "17.52\u00a0\u00a0\u00a0\u00a0Equine Overlay Zone",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain17/EagleMountain1752.html",
+      "last_updated": "2026-03-11T20:25:47.908291",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1531.html"
+    },
+    {
+      "type": "Document",
+      "name": "17.53\u00a0\u00a0\u00a0\u00a0Sweetwater Industrial Overlay Zone",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain17/EagleMountain1753.html",
+      "last_updated": "2026-03-11T20:25:48.911505",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1532.html"
+    },
+    {
+      "type": "Document",
+      "name": "17.54\u00a0\u00a0\u00a0\u00a0Extractive Industries Overlay Zone",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain17/EagleMountain1754.html",
+      "last_updated": "2026-03-11T20:25:49.911041",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1533.html"
+    },
+    {
+      "type": "Document",
+      "name": "17.55\u00a0\u00a0\u00a0\u00a0Off-Street Parking",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain17/EagleMountain1755.html",
+      "last_updated": "2026-03-11T20:25:50.902749",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1534.html"
+    },
+    {
+      "type": "Document",
+      "name": "17.58\u00a0\u00a0\u00a0\u00a0Historical Preservation Overlay Zone",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain17/EagleMountain1758.html",
+      "last_updated": "2026-03-11T20:25:51.918972",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1535.html"
+    },
+    {
+      "type": "Document",
+      "name": "17.61\u00a0\u00a0\u00a0\u00a0Land Use Compatibility With Military Use",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain17/EagleMountain1761.html",
+      "last_updated": "2026-03-11T20:25:52.912879",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1536.html"
+    },
+    {
+      "type": "Document",
+      "name": "17.63\u00a0\u00a0\u00a0\u00a0Ridgeline Protection Overlay Zone",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain17/EagleMountain1763.html",
+      "last_updated": "2026-03-11T20:25:53.917516",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1537.html"
+    },
+    {
+      "type": "Document",
+      "name": "17.90\u00a0\u00a0\u00a0\u00a0Rezoning of Property",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain17/EagleMountain1790.html",
+      "last_updated": "2026-03-11T20:25:54.921852",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1538.html"
+    },
+    {
+      "type": "Document",
+      "name": "17.95\u00a0\u00a0\u00a0\u00a0Conditional Uses",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain17/EagleMountain1795.html",
+      "last_updated": "2026-03-11T20:25:55.953779",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1539.html"
+    },
+    {
+      "type": "Document",
+      "name": "17.100\u00a0\u00a0\u00a0\u00a0Site Plan Review",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain17/EagleMountain17100.html",
+      "last_updated": "2026-03-11T20:25:57.052311",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1540.html"
+    },
+    {
+      "type": "Document",
+      "name": "6.10\u00a0\u00a0\u00a0\u00a0Animal Zoning Regulations",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain06/EagleMountain0610.html",
+      "last_updated": "2026-03-11T20:25:58.925405",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1542.html"
+    },
+    {
+      "type": "Document",
+      "name": "2.17",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain02/EagleMountain0217.html",
+      "last_updated": "2026-03-11T20:25:59.915453",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1543.html"
+    },
+    {
+      "type": "Document",
+      "name": "2.27",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain02/EagleMountain0227.html",
+      "last_updated": "2026-03-11T20:26:00.925656",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1544.html"
+    },
+    {
+      "type": "Document",
+      "name": "2.16.070",
+      "format": "HTML",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain02/EagleMountain0216.html",
+      "last_updated": "2026-03-11T20:26:01.933902",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1545.html"
+    },
+    {
+      "type": "Document",
+      "name": "O-42-2023",
+      "format": "PDF",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/ords/O-42-2023.pdf",
+      "last_updated": "2026-03-11T20:26:03.853259",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_html_1546.pdf"
+    },
+    {
+      "type": "Document",
+      "name": "Eagle Mountain City Code",
+      "format": "PDF",
+      "source_url": "https://www.codepublishing.com/UT/EagleMountain/html/EagleMountain16/EagleMountain1605.html",
+      "last_updated": "2026-03-11T20:25:32.890632",
+      "path": "zoning_data_priority/eagle-mountain/documents/municipal_code_pdf_1516.pdf"
+    },
+    {
+      "type": "Document",
+      "name": "Eagle Mountain planning_homepage",
+      "format": "HTML",
+      "source_url": "https://eaglemountain.gov/departments/planning/",
+      "last_updated": "2026-03-11T20:23:03.392114",
+      "path": "zoning_data_priority/eagle-mountain/documents/planning_homepage_1382.html"
+    },
+    {
+      "type": "Document",
+      "name": "Planning Division",
+      "format": "HTML",
+      "source_url": "https://eaglemountain.gov/government/zoning-in-eagle-mountain/",
+      "last_updated": "2026-03-11T20:23:04.288626",
+      "path": "zoning_data_priority/eagle-mountain/documents/planning_homepage_1385.html"
+    },
+    {
+      "type": "Document",
+      "name": "Strategic Planning",
+      "format": "HTML",
+      "source_url": "https://eaglemountain.gov/priorities-plans/strategic-planning/",
+      "last_updated": "2026-03-11T20:23:05.343537",
+      "path": "zoning_data_priority/eagle-mountain/documents/planning_homepage_1386.html"
+    },
+    {
+      "type": "Document",
+      "name": "Planning Commission",
+      "format": "HTML",
+      "source_url": "https://eaglemountain.gov/government/planning-commission/",
+      "last_updated": "2026-03-11T20:23:06.300364",
+      "path": "zoning_data_priority/eagle-mountain/documents/planning_homepage_1387.html"
+    },
+    {
+      "type": "Document",
+      "name": "Community Development",
+      "format": "HTML",
+      "source_url": "https://eaglemountain.gov/government/eagle-mountain-community-development/",
+      "last_updated": "2026-03-11T20:23:07.329439",
+      "path": "zoning_data_priority/eagle-mountain/documents/planning_homepage_1388.html"
+    },
+    {
+      "type": "Document",
+      "name": "https://eaglemountain.gov/departments/planning/%permalink%",
+      "format": "HTML",
+      "source_url": "https://eaglemountain.gov/departments/planning/%permalink%",
+      "last_updated": "2026-03-11T20:23:09.205078",
+      "path": "zoning_data_priority/eagle-mountain/documents/planning_homepage_1391.html"
+    },
+    {
+      "type": "Document",
+      "name": "Planning Commission",
+      "format": "HTML",
+      "source_url": "https://eaglemountain.gov/departments/planning/#em-planning-commission",
+      "last_updated": "2026-03-11T20:23:10.469224",
+      "path": "zoning_data_priority/eagle-mountain/documents/planning_homepage_1392.html"
+    },
+    {
+      "type": "Document",
+      "name": "Get Involved",
+      "format": "HTML",
+      "source_url": "https://eaglemountain.gov/departments/planning/#h-plan-your-community",
+      "last_updated": "2026-03-11T20:23:11.453780",
+      "path": "zoning_data_priority/eagle-mountain/documents/planning_homepage_1393.html"
+    },
+    {
+      "type": "Document",
+      "name": "Meetings",
+      "format": "HTML",
+      "source_url": "https://eaglemountain.gov/departments/planning/#pc-meetings",
+      "last_updated": "2026-03-11T20:23:12.410941",
+      "path": "zoning_data_priority/eagle-mountain/documents/planning_homepage_1394.html"
+    },
+    {
+      "type": "Document",
+      "name": "Permits & Applications",
+      "format": "HTML",
+      "source_url": "https://eaglemountain.gov/government/zoning-in-eagle-mountain/#h-planning-made-easy",
+      "last_updated": "2026-03-11T20:23:13.350765",
+      "path": "zoning_data_priority/eagle-mountain/documents/planning_homepage_1396.html"
+    },
+    {
+      "type": "Document",
+      "name": "https://eaglemountain.gov/priorities-plans/strategic-planning/%permalink%",
+      "format": "HTML",
+      "source_url": "https://eaglemountain.gov/priorities-plans/strategic-planning/%permalink%",
+      "last_updated": "2026-03-11T20:23:16.224930",
+      "path": "zoning_data_priority/eagle-mountain/documents/planning_homepage_1399.html"
+    },
+    {
+      "type": "Document",
+      "name": "https://eaglemountain.gov/government/planning-commission/%permalink%",
+      "format": "HTML",
+      "source_url": "https://eaglemountain.gov/government/planning-commission/%permalink%",
+      "last_updated": "2026-03-11T20:23:17.279016",
+      "path": "zoning_data_priority/eagle-mountain/documents/planning_homepage_1400.html"
+    },
+    {
+      "type": "Document",
+      "name": "Planning Commission",
+      "format": "HTML",
+      "source_url": "https://eaglemountain.gov/government/planning-commission/#em-planning-commission",
+      "last_updated": "2026-03-11T20:23:18.401282",
+      "path": "zoning_data_priority/eagle-mountain/documents/planning_homepage_1401.html"
+    },
+    {
+      "type": "Document",
+      "name": "Get Involved",
+      "format": "HTML",
+      "source_url": "https://eaglemountain.gov/government/planning-commission/#h-plan-your-community",
+      "last_updated": "2026-03-11T20:23:19.329807",
+      "path": "zoning_data_priority/eagle-mountain/documents/planning_homepage_1402.html"
+    },
+    {
+      "type": "Document",
+      "name": "Meetings",
+      "format": "HTML",
+      "source_url": "https://eaglemountain.gov/government/planning-commission/#pc-meetings",
+      "last_updated": "2026-03-11T20:23:20.329060",
+      "path": "zoning_data_priority/eagle-mountain/documents/planning_homepage_1403.html"
+    },
+    {
+      "type": "Document",
+      "name": "Planning Division",
+      "format": "HTML",
+      "source_url": "https://eaglemountain.gov/planning-department/",
+      "last_updated": "2026-03-11T20:23:21.848840",
+      "path": "zoning_data_priority/eagle-mountain/documents/planning_homepage_1404.html"
+    },
+    {
+      "type": "Document",
+      "name": "Permits & Applications",
+      "format": "HTML",
+      "source_url": "https://eaglemountain.gov/planning-department/#h-planning-made-easy",
+      "last_updated": "2026-03-11T20:23:35.895776",
+      "path": "zoning_data_priority/eagle-mountain/documents/planning_homepage_1420.html"
+    },
+    {
+      "type": "Document",
+      "name": "https://eaglemountain.gov/planning-department/%permalink%",
+      "format": "HTML",
+      "source_url": "https://eaglemountain.gov/planning-department/%permalink%",
+      "last_updated": "2026-03-11T20:23:36.478462",
+      "path": "zoning_data_priority/eagle-mountain/documents/planning_homepage_1421.html"
+    },
+    {
+      "type": "Document",
+      "name": "City Code",
+      "format": "HTML",
+      "source_url": "https://eaglemountain.gov/planning-department/#city-code",
+      "last_updated": "2026-03-11T20:23:37.823525",
+      "path": "zoning_data_priority/eagle-mountain/documents/planning_homepage_1422.html"
+    },
+    {
+      "type": "Document",
+      "name": "Documents & Records",
+      "format": "HTML",
+      "source_url": "https://eaglemountain.gov/planning-department/#h-looking-for-more-details",
+      "last_updated": "2026-03-11T20:23:38.782967",
+      "path": "zoning_data_priority/eagle-mountain/documents/planning_homepage_1423.html"
+    },
+    {
+      "type": "Document",
+      "name": "Zoning Map",
+      "format": "PDF",
+      "source_url": "https://eaglemountain.gov/government/zoning-in-eagle-mountain/#h-looking-for-more-details",
+      "last_updated": "2026-03-11T20:23:14.421781",
+      "path": "zoning_data_priority/eagle-mountain/documents/zoning_map_pdf_1397.pdf"
+    }
+  ],
+  "counts": {
+    "districts": 40,
+    "overlays": 631,
+    "development_standards": 20,
+    "gis_layers": 0,
+    "documents": 153
+  }
+}

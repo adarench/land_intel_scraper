@@ -50,6 +50,10 @@ APPROVAL_RE = re.compile(
     r".{0,40}?\b(?P<trigger>required|approval required|shall review|must approve|shall approve|hearing required)\b",
     re.I,
 )
+OVERLAY_RE = re.compile(
+    r"\b(?P<name>[A-Z][A-Za-z0-9/&\-\s]{2,80}?\s+overlay(?:\s+(?:zone|district))?)\b",
+    re.I,
+)
 
 PERMISSION_MAP = {
     "permitted": "permitted",
@@ -109,6 +113,23 @@ def extract_facts(section_text: str, citation_label: Optional[str] = None) -> li
                     confidence=0.45,
                 )
             )
+    seen_overlays: set[str] = set()
+    for match in OVERLAY_RE.finditer(section_text):
+        name = " ".join(match.group("name").split())
+        normalized = name.lower()
+        if normalized in seen_overlays:
+            continue
+        seen_overlays.add(normalized)
+        code_match = re.search(r"\b([A-Z]{1,4}-?\d{0,2})\b", name)
+        facts.append(
+            ExtractedFact(
+                entity_type="zoning_overlay",
+                payload={"code": code_match.group(1) if code_match else None, "name": name},
+                quote_text=match.group(0),
+                citation_label=citation_label,
+                confidence=0.55,
+            )
+        )
     for match in LOT_SIZE_RE.finditer(section_text):
         facts.append(_standard_fact("min_lot_size", match.group("value"), match.group("unit"), match.group(0), citation_label, 0.65))
     for match in LOT_WIDTH_RE.finditer(section_text):

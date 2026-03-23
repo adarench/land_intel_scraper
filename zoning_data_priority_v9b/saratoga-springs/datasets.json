@@ -1,0 +1,31 @@
+{
+  "city": "Saratoga Springs",
+  "jurisdiction": "Saratoga Springs",
+  "datasets": [
+    {
+      "type": "GIS",
+      "category": "overlay",
+      "name": "Development_Mid_Valley_Road_Slope",
+      "format": "GeoJSON",
+      "features": 4,
+      "source_url": "https://gis.trustlands.utah.gov/hosting/rest/services/Hosted/Development_Mid_Valley_Road_Slope/FeatureServer/0",
+      "last_updated": "2026-03-11T22:05:38.531648",
+      "jurisdiction": "Saratoga Springs"
+    },
+    {
+      "type": "Document",
+      "name": "Saratoga Springs municipal_code_html",
+      "format": "HTML",
+      "source_url": "https://codelibrary.amlegal.com/codes/saratogaspringsut/latest/overview",
+      "last_updated": "2026-03-11T20:34:19.453232",
+      "path": "zoning_data_priority_v9b/saratoga-springs/documents/municipal_code_html_1848.html"
+    }
+  ],
+  "counts": {
+    "districts": 0,
+    "overlays": 0,
+    "development_standards": 0,
+    "gis_layers": 1,
+    "documents": 1
+  }
+}

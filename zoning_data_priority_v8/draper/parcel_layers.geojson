@@ -1,0 +1,14 @@
+{
+  "type": "FeatureCollection",
+  "features": [],
+  "metadata": [
+    {
+      "layer_name": "0",
+      "feature_count": 0,
+      "geometry_type": null,
+      "spatial_reference": null,
+      "service_url": "https://gisdata.draper.ut.us/drapergis/rest/services/Parcels/MapServer/0",
+      "layer_url": "https://gisdata.draper.ut.us/drapergis/rest/services/Parcels/MapServer/0"
+    }
+  ]
+}

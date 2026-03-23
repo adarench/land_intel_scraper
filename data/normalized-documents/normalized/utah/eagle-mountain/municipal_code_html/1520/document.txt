@@ -1,0 +1,19 @@
+Title 15
+BUILDINGS AND CONSTRUCTION
+Chapters:
+Division I. Standards and Specifications
+[15.05 General Improvement Requirements](../EagleMountain15/EagleMountain1505.html#15.05)
+[15.10 Improvement and Design Standards](../EagleMountain15/EagleMountain1510.html#15.10)
+[15.20 Prerequisites of Contractors](../EagleMountain15/EagleMountain1520.html#15.20)
+[15.30 Excavation and Backfill for Trenches](../EagleMountain15/EagleMountain1530.html#15.30)
+[15.55 Restoration of Surface Improvements](../EagleMountain15/EagleMountain1555.html#15.55)
+[15.65 Concrete Curb, Gutter, Sidewalks, and Trails](../EagleMountain15/EagleMountain1565.html#15.65)
+[15.70 General Specifications for Electrical Service](../EagleMountain15/EagleMountain1570.html#15.70)
+[15.75 General Specifications for Gas Service](../EagleMountain15/EagleMountain1575.html#15.75)
+[15.80 Hillside Site Development](../EagleMountain15/EagleMountain1580.html#15.80)
+[15.85 Surface Irrigation Systems](../EagleMountain15/EagleMountain1585.html#15.85)
+Division II. Codes and Regulations
+[15.90 Exempted Nonresidential Developments](../EagleMountain15/EagleMountain1590.html#15.90)
+[15.100 APWA Standard Specifications](../EagleMountain15/EagleMountain15100.html#15.100)
+[15.105 Flood Damage Prevention](../EagleMountain15/EagleMountain15105.html#15.105)
+Prior legislation: Ords. O-17-2003 and 99-26.

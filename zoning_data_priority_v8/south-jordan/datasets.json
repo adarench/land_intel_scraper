@@ -1,0 +1,109 @@
+{
+  "city": "South Jordan",
+  "jurisdiction": "South Jordan",
+  "datasets": [
+    {
+      "type": "GIS",
+      "category": "zoning",
+      "name": "Future Land Use 2020",
+      "format": "GeoJSON",
+      "features": 154,
+      "source_url": "https://gis2.southjordanutah.gov/server/rest/services/Development/LandUse/MapServer/2",
+      "last_updated": "2026-03-11T21:57:44.300213",
+      "jurisdiction": "South Jordan"
+    },
+    {
+      "type": "GIS",
+      "category": "zoning",
+      "name": "Zoning",
+      "format": "GeoJSON",
+      "features": 422,
+      "source_url": "https://gis2.southjordanutah.gov/server/rest/services/Development/Zoning/MapServer/0",
+      "last_updated": "2026-03-11T21:57:44.300216",
+      "jurisdiction": "South Jordan"
+    },
+    {
+      "type": "GIS",
+      "category": "overlay",
+      "name": "Profile Baselines 2025",
+      "format": "GeoJSON",
+      "features": 121,
+      "source_url": "https://gis2.southjordanutah.gov/server/rest/services/Emergency/FloodPlains/MapServer/0",
+      "last_updated": "2026-03-11T21:57:44.300218",
+      "jurisdiction": "South Jordan"
+    },
+    {
+      "type": "GIS",
+      "category": "overlay",
+      "name": "100 Year Flood Zone 2025",
+      "format": "GeoJSON",
+      "features": 1000,
+      "source_url": "https://gis2.southjordanutah.gov/server/rest/services/Emergency/FloodPlains/MapServer/1",
+      "last_updated": "2026-03-11T21:57:44.300219",
+      "jurisdiction": "South Jordan"
+    },
+    {
+      "type": "GIS",
+      "category": "overlay",
+      "name": "Floodway 2025",
+      "format": "GeoJSON",
+      "features": 1000,
+      "source_url": "https://gis2.southjordanutah.gov/server/rest/services/Emergency/FloodPlains/MapServer/2",
+      "last_updated": "2026-03-11T21:57:44.300220",
+      "jurisdiction": "South Jordan"
+    },
+    {
+      "type": "GIS",
+      "category": "overlay",
+      "name": "500 Year Flood Zone 2025",
+      "format": "GeoJSON",
+      "features": 1000,
+      "source_url": "https://gis2.southjordanutah.gov/server/rest/services/Emergency/FloodPlains/MapServer/3",
+      "last_updated": "2026-03-11T21:57:44.300222",
+      "jurisdiction": "South Jordan"
+    },
+    {
+      "type": "GIS",
+      "category": "overlay",
+      "name": "Special Flood Hazard Area 2025",
+      "format": "GeoJSON",
+      "features": 1000,
+      "source_url": "https://gis2.southjordanutah.gov/server/rest/services/Emergency/FloodPlains/MapServer/4",
+      "last_updated": "2026-03-11T21:57:44.300223",
+      "jurisdiction": "South Jordan"
+    },
+    {
+      "type": "GIS",
+      "category": "overlay",
+      "name": "FIRM Effective LOMR 2025",
+      "format": "GeoJSON",
+      "features": 35,
+      "source_url": "https://gis2.southjordanutah.gov/server/rest/services/Emergency/FloodPlains/MapServer/5",
+      "last_updated": "2026-03-11T21:57:44.300224",
+      "jurisdiction": "South Jordan"
+    },
+    {
+      "type": "Document",
+      "name": "South Jordan municipal_code_html",
+      "format": "HTML",
+      "source_url": "https://codelibrary.amlegal.com/codes/southjordanut/latest/overview",
+      "last_updated": "2026-03-11T20:26:35.352201",
+      "path": "zoning_data_priority_v8/south-jordan/documents/municipal_code_html_1549.html"
+    },
+    {
+      "type": "Document",
+      "name": "South Jordan planning_homepage",
+      "format": "HTML",
+      "source_url": "https://www.sjc.utah.gov/142/Planning-Zoning",
+      "last_updated": "2026-03-11T20:26:35.004579",
+      "path": "zoning_data_priority_v8/south-jordan/documents/planning_homepage_1548.html"
+    }
+  ],
+  "counts": {
+    "districts": 0,
+    "overlays": 0,
+    "development_standards": 0,
+    "gis_layers": 8,
+    "documents": 2
+  }
+}

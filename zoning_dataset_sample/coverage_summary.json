@@ -1,0 +1,31 @@
+{
+  "cities_processed": 3,
+  "cities_with_zoning_layers": 2,
+  "total_zoning_layers": 3,
+  "total_overlay_layers": 3,
+  "total_features": 379,
+  "coverage_percent_zoning_layers": 66.7,
+  "rows": [
+    {
+      "city_slug": "draper",
+      "city": "Draper",
+      "zoning_layers_found": 1,
+      "overlay_layers_found": 3,
+      "feature_count": 296
+    },
+    {
+      "city_slug": "lehi",
+      "city": "Lehi",
+      "zoning_layers_found": 2,
+      "overlay_layers_found": 0,
+      "feature_count": 83
+    },
+    {
+      "city_slug": "south-jordan",
+      "city": "South Jordan",
+      "zoning_layers_found": 0,
+      "overlay_layers_found": 0,
+      "feature_count": 0
+    }
+  ]
+}

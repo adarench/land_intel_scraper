@@ -1,0 +1,60 @@
+{
+  "city": "Heber City",
+  "city_slug": "heber-city",
+  "county_name": "Wasatch",
+  "zoning_layers_found": 0,
+  "overlay_layers_found": 0,
+  "parcel_layers_found": 0,
+  "feature_count": 0,
+  "layer_sources": [],
+  "documents": [
+    {
+      "name": "Heber City municipal_code_html",
+      "source_url": "https://codelibrary.amlegal.com/codes/hebercityut/latest/overview",
+      "format": "HTML",
+      "last_updated": "2026-03-11T20:27:57.151250",
+      "filename": "municipal_code_html_fc2ee9ad00.html",
+      "text_extracted": true
+    },
+    {
+      "name": "Heber City planning_homepage",
+      "source_url": "https://www.heberut.gov/149/Planning",
+      "format": "HTML",
+      "last_updated": "2026-03-11T20:27:56.988778",
+      "filename": "planning_homepage_419e7f94c7.html",
+      "text_extracted": true
+    },
+    {
+      "name": "Planning Commission",
+      "source_url": "https://www.heberut.gov/207/Planning-Commission",
+      "format": "HTML",
+      "last_updated": "2026-03-11T20:27:58.953425",
+      "filename": "planning_homepage_5c4769d196.html",
+      "text_extracted": true
+    },
+    {
+      "name": "2024 Deadline for Planning Application Submittal",
+      "source_url": "https://www.heberut.gov/DocumentCenter/View/1614/2024-Deadline-for-Planning-Application-Submittal",
+      "format": "PDF",
+      "last_updated": "2026-03-11T20:27:59.819881",
+      "filename": "planning_homepage_a845bcf554.pdf",
+      "text_extracted": true
+    },
+    {
+      "name": "2023 Planning Commission Meeting Dates",
+      "source_url": "https://www.heberut.gov/DocumentCenter/View/1615/2023-Planning-Commission-Meeting-Dates",
+      "format": "PDF",
+      "last_updated": "2026-03-11T20:28:00.843036",
+      "filename": "planning_homepage_8ff2b66b34.pdf",
+      "text_extracted": true
+    },
+    {
+      "name": "Bylaws - Planning Commission - Adopted March 8, 2012 (PDF)",
+      "source_url": "https://www.heberut.gov/DocumentCenter/View/418/Bylaws---Planning-Commission---Adopted-March-8-2012-PDF",
+      "format": "PDF",
+      "last_updated": "2026-03-11T20:28:01.831286",
+      "filename": "planning_homepage_4d35f6c9e5.pdf",
+      "text_extracted": true
+    }
+  ]
+}

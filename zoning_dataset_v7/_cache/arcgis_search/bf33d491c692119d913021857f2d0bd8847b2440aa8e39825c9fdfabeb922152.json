@@ -1,0 +1,1 @@
+{"currentVersion": 11.4, "folders": [], "services": [{"name": "Pictometry/POL_Assr_Cities", "type": "MapServer"}, {"name": "Pictometry/POL_Assr_HistoricalParcels", "type": "MapServer"}, {"name": "Pictometry/POL_Assr_TaxParcel", "type": "MapServer"}, {"name": "Pictometry/POL_LineLabels", "type": "MapServer"}, {"name": "Pictometry/POL_Roads", "type": "MapServer"}]}

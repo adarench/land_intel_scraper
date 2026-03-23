@@ -1,0 +1,217 @@
+{
+  "districts": {
+    "R-1-10": {
+      "aliases": [
+        "R1-10",
+        "Residential 10000"
+      ],
+      "allowed_use_types": [
+        "single_family_residential"
+      ],
+      "district": "R-1-10",
+      "height_limit_ft": 35.0,
+      "lot_coverage_max": 0.42,
+      "max_building_height_ft": 35.0,
+      "max_lot_coverage": 0.42,
+      "max_units_per_acre": 4.36,
+      "min_lot_depth_ft": null,
+      "min_lot_size_sqft": 10000.0,
+      "min_lot_width_ft": null,
+      "setbacks": {
+        "front": 30.0,
+        "rear": 25.0,
+        "side": 8.0
+      },
+      "source_documents": [
+        "zoning_data_priority_v4/lehi/documents/municipal_code_html_1783.html"
+      ]
+    },
+    "R-1-12": {
+      "aliases": [
+        "R1-12",
+        "Residential 12000"
+      ],
+      "allowed_use_types": [
+        "single_family_residential"
+      ],
+      "district": "R-1-12",
+      "height_limit_ft": 35.0,
+      "lot_coverage_max": 0.4,
+      "max_building_height_ft": 35.0,
+      "max_lot_coverage": 0.4,
+      "max_units_per_acre": 3.63,
+      "min_lot_depth_ft": null,
+      "min_lot_size_sqft": 12000.0,
+      "min_lot_width_ft": null,
+      "setbacks": {
+        "front": 30.0,
+        "rear": 25.0,
+        "side": 10.0
+      },
+      "source_documents": [
+        "zoning_data_priority_v4/lehi/documents/municipal_code_html_1783.html"
+      ]
+    },
+    "R-1-15": {
+      "aliases": [
+        "R1-15",
+        "Residential 15000"
+      ],
+      "allowed_use_types": [
+        "single_family_residential"
+      ],
+      "district": "R-1-15",
+      "height_limit_ft": 35.0,
+      "lot_coverage_max": 0.38,
+      "max_building_height_ft": 35.0,
+      "max_lot_coverage": 0.38,
+      "max_units_per_acre": 2.9,
+      "min_lot_depth_ft": null,
+      "min_lot_size_sqft": 15000.0,
+      "min_lot_width_ft": null,
+      "setbacks": {
+        "front": 30.0,
+        "rear": 25.0,
+        "side": 10.0
+      },
+      "source_documents": [
+        "zoning_data_priority_v4/lehi/documents/municipal_code_html_1783.html"
+      ]
+    },
+    "R-1-22": {
+      "aliases": [
+        "R1-22",
+        "Residential"
+      ],
+      "allowed_use_types": [
+        "single_family_residential"
+      ],
+      "district": "R-1-22",
+      "height_limit_ft": 35.0,
+      "lot_coverage_max": 0.35,
+      "max_building_height_ft": 35.0,
+      "max_lot_coverage": 0.35,
+      "max_units_per_acre": 1.98,
+      "min_lot_depth_ft": null,
+      "min_lot_size_sqft": 22000.0,
+      "min_lot_width_ft": null,
+      "setbacks": {
+        "front": 30.0,
+        "rear": 25.0,
+        "side": 10.0
+      },
+      "source_documents": [
+        "zoning_data_priority_v4/lehi/documents/municipal_code_html_1783.html"
+      ]
+    },
+    "R-1-8": {
+      "aliases": [
+        "R1-8",
+        "Residential 8000"
+      ],
+      "allowed_use_types": [
+        "single_family_residential"
+      ],
+      "district": "R-1-8",
+      "height_limit_ft": 35.0,
+      "lot_coverage_max": 0.45,
+      "max_building_height_ft": 35.0,
+      "max_lot_coverage": 0.45,
+      "max_units_per_acre": 5.45,
+      "min_lot_depth_ft": null,
+      "min_lot_size_sqft": 8000.0,
+      "min_lot_width_ft": null,
+      "setbacks": {
+        "front": 30.0,
+        "rear": 25.0,
+        "side": 8.0
+      },
+      "source_documents": [
+        "zoning_data_priority_v4/lehi/documents/municipal_code_html_1783.html"
+      ]
+    },
+    "RA-1": {
+      "aliases": [
+        "RA1",
+        "Residential Agricultural 1"
+      ],
+      "allowed_use_types": [
+        "single_family_residential",
+        "agricultural"
+      ],
+      "district": "RA-1",
+      "height_limit_ft": 35.0,
+      "lot_coverage_max": 0.3,
+      "max_building_height_ft": 35.0,
+      "max_lot_coverage": 0.3,
+      "max_units_per_acre": 1.0,
+      "min_lot_depth_ft": null,
+      "min_lot_size_sqft": 43560.0,
+      "min_lot_width_ft": null,
+      "setbacks": {
+        "front": 30.0,
+        "rear": 25.0,
+        "side": 12.0
+      },
+      "source_documents": [
+        "zoning_data_priority_v4/lehi/documents/municipal_code_html_1783.html"
+      ]
+    },
+    "TH-10": {
+      "aliases": [
+        "TH10",
+        "Townhome 10"
+      ],
+      "allowed_use_types": [
+        "townhome",
+        "single_family_attached"
+      ],
+      "district": "TH-10",
+      "height_limit_ft": 35.0,
+      "lot_coverage_max": 0.55,
+      "max_building_height_ft": 35.0,
+      "max_lot_coverage": 0.55,
+      "max_units_per_acre": 10.0,
+      "min_lot_depth_ft": null,
+      "min_lot_size_sqft": 3500.0,
+      "min_lot_width_ft": null,
+      "setbacks": {
+        "front": 20.0,
+        "rear": 15.0,
+        "side": 5.0
+      },
+      "source_documents": [
+        "zoning_data_priority_v4/lehi/documents/municipal_code_html_1783.html"
+      ]
+    },
+    "TH-5": {
+      "aliases": [
+        "TH5",
+        "Townhome"
+      ],
+      "allowed_use_types": [
+        "townhome",
+        "single_family_attached"
+      ],
+      "district": "TH-5",
+      "height_limit_ft": 35.0,
+      "lot_coverage_max": 0.5,
+      "max_building_height_ft": 35.0,
+      "max_lot_coverage": 0.5,
+      "max_units_per_acre": 5.0,
+      "min_lot_depth_ft": null,
+      "min_lot_size_sqft": 6000.0,
+      "min_lot_width_ft": null,
+      "setbacks": {
+        "front": 25.0,
+        "rear": 20.0,
+        "side": 8.0
+      },
+      "source_documents": [
+        "zoning_data_priority_v4/lehi/documents/municipal_code_html_1783.html"
+      ]
+    }
+  },
+  "jurisdiction": "Lehi",
+  "jurisdiction_slug": "lehi"
+}

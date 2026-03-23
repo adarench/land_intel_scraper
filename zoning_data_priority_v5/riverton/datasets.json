@@ -1,0 +1,245 @@
+{
+  "city": "Riverton",
+  "jurisdiction": "Riverton",
+  "datasets": [
+    {
+      "type": "Document",
+      "name": "Riverton municipal_code_html",
+      "format": "HTML",
+      "source_url": "https://codelibrary.amlegal.com/codes/rivertonut/latest/overview",
+      "last_updated": "2026-03-11T20:26:38.486245",
+      "path": "zoning_data_priority_v5/riverton/documents/municipal_code_html_1554.html"
+    },
+    {
+      "type": "Document",
+      "name": "Code Enforcement",
+      "format": "HTML",
+      "source_url": "https://www.rivertonutah.gov/enforcement/index.php",
+      "last_updated": "2026-03-11T20:26:44.373371",
+      "path": "zoning_data_priority_v5/riverton/documents/municipal_code_html_1561.html"
+    },
+    {
+      "type": "Document",
+      "name": "Code Enforcement",
+      "format": "HTML",
+      "source_url": "https://www.rivertonutah.gov/recreation/enforcement/index.php",
+      "last_updated": "2026-03-11T20:27:24.517142",
+      "path": "zoning_data_priority_v5/riverton/documents/municipal_code_html_1601.html"
+    },
+    {
+      "type": "Document",
+      "name": "City Code",
+      "format": "PDF",
+      "source_url": "https://www.codepublishing.com/ut/riverton",
+      "last_updated": "2026-03-11T20:26:41.854260",
+      "path": "zoning_data_priority_v5/riverton/documents/municipal_code_pdf_1558.pdf"
+    },
+    {
+      "type": "Document",
+      "name": "City Code",
+      "format": "PDF",
+      "source_url": "http://www.codepublishing.com/ut/riverton",
+      "last_updated": "2026-03-11T20:27:28.056268",
+      "path": "zoning_data_priority_v5/riverton/documents/municipal_code_pdf_1605.pdf"
+    },
+    {
+      "type": "Document",
+      "name": "Riverton planning_homepage",
+      "format": "HTML",
+      "source_url": "https://www.rivertonutah.gov/departments/community_development/index.php",
+      "last_updated": "2026-03-11T20:26:38.384030",
+      "path": "zoning_data_priority_v5/riverton/documents/planning_homepage_1553.html"
+    },
+    {
+      "type": "Document",
+      "name": "Planning & Zoning",
+      "format": "HTML",
+      "source_url": "https://www.rivertonutah.gov/planning/index.php",
+      "last_updated": "2026-03-11T20:26:40.442134",
+      "path": "zoning_data_priority_v5/riverton/documents/planning_homepage_1556.html"
+    },
+    {
+      "type": "Document",
+      "name": "Maps",
+      "format": "HTML",
+      "source_url": "https://www.rivertonutah.gov/planning/publicworks/gis/index.php",
+      "last_updated": "2026-03-11T20:26:45.372349",
+      "path": "zoning_data_priority_v5/riverton/documents/planning_homepage_1562.html"
+    },
+    {
+      "type": "Document",
+      "name": "Apply for Utilities",
+      "format": "HTML",
+      "source_url": "https://www.rivertonutah.gov/planning/utilities/applications/index.php",
+      "last_updated": "2026-03-11T20:26:46.377815",
+      "path": "zoning_data_priority_v5/riverton/documents/planning_homepage_1563.html"
+    },
+    {
+      "type": "Document",
+      "name": "Click here",
+      "format": "HTML",
+      "source_url": "https://www.rivertonutah.gov/planning/finance/fees-and-taxes.php",
+      "last_updated": "2026-03-11T20:26:47.383149",
+      "path": "zoning_data_priority_v5/riverton/documents/planning_homepage_1564.html"
+    },
+    {
+      "type": "Document",
+      "name": "Sitemap",
+      "format": "HTML",
+      "source_url": "https://www.rivertonutah.gov/planning/sitemap/index.php",
+      "last_updated": "2026-03-11T20:26:48.382616",
+      "path": "zoning_data_priority_v5/riverton/documents/planning_homepage_1565.html"
+    },
+    {
+      "type": "Document",
+      "name": "https://www.rivertonutah.gov/planning/",
+      "format": "HTML",
+      "source_url": "https://www.rivertonutah.gov/planning/",
+      "last_updated": "2026-03-11T20:26:49.406279",
+      "path": "zoning_data_priority_v5/riverton/documents/planning_homepage_1566.html"
+    },
+    {
+      "type": "Document",
+      "name": "Government",
+      "format": "HTML",
+      "source_url": "https://www.rivertonutah.gov/planning/government/index.php",
+      "last_updated": "2026-03-11T20:26:50.444506",
+      "path": "zoning_data_priority_v5/riverton/documents/planning_homepage_1567.html"
+    },
+    {
+      "type": "Document",
+      "name": "About",
+      "format": "HTML",
+      "source_url": "https://www.rivertonutah.gov/planning/government/about.php",
+      "last_updated": "2026-03-11T20:26:51.449711",
+      "path": "zoning_data_priority_v5/riverton/documents/planning_homepage_1568.html"
+    },
+    {
+      "type": "Document",
+      "name": "Mayor",
+      "format": "HTML",
+      "source_url": "https://www.rivertonutah.gov/planning/government/mayor/index.php",
+      "last_updated": "2026-03-11T20:26:52.398314",
+      "path": "zoning_data_priority_v5/riverton/documents/planning_homepage_1569.html"
+    },
+    {
+      "type": "Document",
+      "name": "City Council",
+      "format": "HTML",
+      "source_url": "https://www.rivertonutah.gov/planning/government/city-council/index.php",
+      "last_updated": "2026-03-11T20:26:53.396571",
+      "path": "zoning_data_priority_v5/riverton/documents/planning_homepage_1570.html"
+    },
+    {
+      "type": "Document",
+      "name": "City Meetings",
+      "format": "HTML",
+      "source_url": "https://www.rivertonutah.gov/planning/meetings/index.php",
+      "last_updated": "2026-03-11T20:26:54.400799",
+      "path": "zoning_data_priority_v5/riverton/documents/planning_homepage_1571.html"
+    },
+    {
+      "type": "Document",
+      "name": "Committees & Commissions",
+      "format": "HTML",
+      "source_url": "https://www.rivertonutah.gov/planning/government/boards/index.php",
+      "last_updated": "2026-03-11T20:26:55.401548",
+      "path": "zoning_data_priority_v5/riverton/documents/planning_homepage_1572.html"
+    },
+    {
+      "type": "Document",
+      "name": "Elections",
+      "format": "HTML",
+      "source_url": "https://www.rivertonutah.gov/planning/government/elections/index.php",
+      "last_updated": "2026-03-11T20:26:56.406988",
+      "path": "zoning_data_priority_v5/riverton/documents/planning_homepage_1573.html"
+    },
+    {
+      "type": "Document",
+      "name": "Strategic Priorities",
+      "format": "HTML",
+      "source_url": "https://www.rivertonutah.gov/planning/government/strategic-plan.php",
+      "last_updated": "2026-03-11T20:26:57.406845",
+      "path": "zoning_data_priority_v5/riverton/documents/planning_homepage_1574.html"
+    },
+    {
+      "type": "Document",
+      "name": "Vision, Mission & Values",
+      "format": "HTML",
+      "source_url": "https://www.rivertonutah.gov/planning/government/vision-mission.php",
+      "last_updated": "2026-03-11T20:26:58.416903",
+      "path": "zoning_data_priority_v5/riverton/documents/planning_homepage_1575.html"
+    },
+    {
+      "type": "Document",
+      "name": "Administration",
+      "format": "HTML",
+      "source_url": "https://www.rivertonutah.gov/planning/administration/index.php",
+      "last_updated": "2026-03-11T20:26:59.412675",
+      "path": "zoning_data_priority_v5/riverton/documents/planning_homepage_1576.html"
+    },
+    {
+      "type": "Document",
+      "name": "Communications",
+      "format": "HTML",
+      "source_url": "https://www.rivertonutah.gov/planning/communications/index.php",
+      "last_updated": "2026-03-11T20:27:00.410812",
+      "path": "zoning_data_priority_v5/riverton/documents/planning_homepage_1577.html"
+    },
+    {
+      "type": "Document",
+      "name": "Finance",
+      "format": "HTML",
+      "source_url": "https://www.rivertonutah.gov/planning/finance/index.php",
+      "last_updated": "2026-03-11T20:27:01.451779",
+      "path": "zoning_data_priority_v5/riverton/documents/planning_homepage_1578.html"
+    },
+    {
+      "type": "Document",
+      "name": "Human Resources",
+      "format": "HTML",
+      "source_url": "https://www.rivertonutah.gov/planning/hr/index.php",
+      "last_updated": "2026-03-11T20:27:02.501665",
+      "path": "zoning_data_priority_v5/riverton/documents/planning_homepage_1579.html"
+    },
+    {
+      "type": "Document",
+      "name": "Planning & Zoning",
+      "format": "HTML",
+      "source_url": "https://www.rivertonutah.gov/publicworks/gis/planning/index.php",
+      "last_updated": "2026-03-11T20:27:03.513964",
+      "path": "zoning_data_priority_v5/riverton/documents/planning_homepage_1580.html"
+    },
+    {
+      "type": "Document",
+      "name": "Planning & Zoning",
+      "format": "HTML",
+      "source_url": "https://www.rivertonutah.gov/recreation/planning/index.php",
+      "last_updated": "2026-03-11T20:27:21.485805",
+      "path": "zoning_data_priority_v5/riverton/documents/planning_homepage_1598.html"
+    },
+    {
+      "type": "Document",
+      "name": "Planning & Zoning",
+      "format": "HTML",
+      "source_url": "https://www.rivertonutah.gov/enforcement/planning/index.php",
+      "last_updated": "2026-03-11T20:27:25.564954",
+      "path": "zoning_data_priority_v5/riverton/documents/planning_homepage_1602.html"
+    },
+    {
+      "type": "Document",
+      "name": "Purchasing",
+      "format": "HTML",
+      "source_url": "https://www.rivertonutah.gov/planning/purchasing/index.php",
+      "last_updated": "2026-03-11T20:27:28.521721",
+      "path": "zoning_data_priority_v5/riverton/documents/planning_homepage_1606.html"
+    }
+  ],
+  "counts": {
+    "districts": 0,
+    "overlays": 0,
+    "development_standards": 0,
+    "gis_layers": 0,
+    "documents": 29
+  }
+}

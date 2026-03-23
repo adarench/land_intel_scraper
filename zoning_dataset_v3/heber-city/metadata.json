@@ -1,0 +1,279 @@
+{
+  "city": "Heber City",
+  "city_slug": "heber-city",
+  "county_name": "Wasatch",
+  "zoning_layers_found": 13,
+  "overlay_layers_found": 4,
+  "parcel_layers_found": 2,
+  "feature_count": 1169,
+  "layer_sources": [
+    {
+      "name": "Web Map Parcels",
+      "category": "overlay",
+      "source_layer": "https://maps.wasatch.utah.gov/arcgis/rest/services/MapLayers/Web_Map_Parcels/MapServer/20",
+      "feature_count": 500,
+      "crs": null
+    },
+    {
+      "name": "District",
+      "category": "zoning",
+      "source_layer": "https://services.arcgis.com/obpUicnfIYG1DOsR/arcgis/rest/services/District_Wasatch/FeatureServer/9",
+      "feature_count": 1,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "District",
+      "category": "zoning",
+      "source_layer": "https://services.arcgis.com/obpUicnfIYG1DOsR/arcgis/rest/services/District_Wasatch1/FeatureServer/11",
+      "feature_count": 1,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "OverlayedFeatures",
+      "category": "overlay",
+      "source_layer": "https://services5.arcgis.com/sQye8uoPpk3WDpJW/arcgis/rest/services/Heber_City___Wasatch_County/FeatureServer/0",
+      "feature_count": 1,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Zoning",
+      "category": "zoning",
+      "source_layer": "https://services8.arcgis.com/OaQlLqKJW3ki0q5w/ArcGIS/rest/services/Heber_City_Zoning_Areas_WFL1/FeatureServer/1",
+      "feature_count": 24,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Food Trucks Permitted",
+      "category": "zoning",
+      "source_layer": "https://services8.arcgis.com/OaQlLqKJW3ki0q5w/arcgis/rest/services/Food_Trucks_Permitted/FeatureServer/2",
+      "feature_count": 1,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Zoning",
+      "category": "zoning",
+      "source_layer": "https://services8.arcgis.com/OaQlLqKJW3ki0q5w/arcgis/rest/services/Heber_City_Zoning_Areas_WFL1/FeatureServer/1",
+      "feature_count": 24,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Airport_Overlay",
+      "category": "overlay",
+      "source_layer": "https://services8.arcgis.com/OaQlLqKJW3ki0q5w/arcgis/rest/services/Heber_City_Zoning_Areas_WFL1/FeatureServer/10",
+      "feature_count": 12,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Neighborhood_Infill",
+      "category": "zoning",
+      "source_layer": "https://services8.arcgis.com/OaQlLqKJW3ki0q5w/arcgis/rest/services/Heber_City_Zoning_Areas_WFL1/FeatureServer/12",
+      "feature_count": 1,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Residential_Commercial",
+      "category": "zoning",
+      "source_layer": "https://services8.arcgis.com/OaQlLqKJW3ki0q5w/arcgis/rest/services/Heber_City_Zoning_Areas_WFL1/FeatureServer/13",
+      "feature_count": 1,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Clustered_Open_Space",
+      "category": "zoning",
+      "source_layer": "https://services8.arcgis.com/OaQlLqKJW3ki0q5w/arcgis/rest/services/Heber_City_Zoning_Areas_WFL1/FeatureServer/14",
+      "feature_count": 6,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Zoning",
+      "category": "zoning",
+      "source_layer": "https://services8.arcgis.com/OaQlLqKJW3ki0q5w/arcgis/rest/services/Heber_City_Zoning_Areas_WFL1_view/FeatureServer/1",
+      "feature_count": 24,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Airport_Overlay",
+      "category": "overlay",
+      "source_layer": "https://services8.arcgis.com/OaQlLqKJW3ki0q5w/arcgis/rest/services/Heber_City_Zoning_Areas_WFL1_view/FeatureServer/10",
+      "feature_count": 12,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Neighborhood_Infill",
+      "category": "zoning",
+      "source_layer": "https://services8.arcgis.com/OaQlLqKJW3ki0q5w/arcgis/rest/services/Heber_City_Zoning_Areas_WFL1_view/FeatureServer/12",
+      "feature_count": 1,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Residential_Commercial",
+      "category": "zoning",
+      "source_layer": "https://services8.arcgis.com/OaQlLqKJW3ki0q5w/arcgis/rest/services/Heber_City_Zoning_Areas_WFL1_view/FeatureServer/13",
+      "feature_count": 1,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Clustered_Open_Space",
+      "category": "zoning",
+      "source_layer": "https://services8.arcgis.com/OaQlLqKJW3ki0q5w/arcgis/rest/services/Heber_City_Zoning_Areas_WFL1_view/FeatureServer/14",
+      "feature_count": 6,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "FUTURE LAND USE",
+      "category": "parcel",
+      "source_layer": "https://services8.arcgis.com/OaQlLqKJW3ki0q5w/arcgis/rest/services/Map_WFL1/FeatureServer/2",
+      "feature_count": 53,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "HeberParcels6June2023",
+      "category": "parcel",
+      "source_layer": "https://services8.arcgis.com/OaQlLqKJW3ki0q5w/arcgis/rest/services/Map_WFL1/FeatureServer/3",
+      "feature_count": 500,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Water Pressure Zones",
+      "category": "zoning",
+      "source_layer": "https://services8.arcgis.com/OaQlLqKJW3ki0q5w/arcgis/rest/services/Water_System_VIEWER/FeatureServer/18",
+      "feature_count": 0,
+      "crs": null
+    }
+  ],
+  "documents": [
+    {
+      "name": "Heber City municipal_code_html",
+      "source_url": "https://codelibrary.amlegal.com/codes/hebercityut/latest/overview",
+      "format": "HTML",
+      "last_updated": "2026-03-11T20:27:57.151250",
+      "filename": "municipal_code_html_fc2ee9ad00.html",
+      "text_extracted": true
+    },
+    {
+      "name": "Heber City planning_homepage",
+      "source_url": "https://www.heberut.gov/149/Planning",
+      "format": "HTML",
+      "last_updated": "2026-03-11T20:27:56.988778",
+      "filename": "planning_homepage_419e7f94c7.html",
+      "text_extracted": true
+    },
+    {
+      "name": "Planning Commission",
+      "source_url": "https://www.heberut.gov/207/Planning-Commission",
+      "format": "HTML",
+      "last_updated": "2026-03-11T20:27:58.953425",
+      "filename": "planning_homepage_5c4769d196.html",
+      "text_extracted": true
+    },
+    {
+      "name": "2024 Deadline for Planning Application Submittal",
+      "source_url": "https://www.heberut.gov/DocumentCenter/View/1614/2024-Deadline-for-Planning-Application-Submittal",
+      "format": "PDF",
+      "last_updated": "2026-03-11T20:27:59.819881",
+      "filename": "planning_homepage_a845bcf554.pdf",
+      "text_extracted": true
+    },
+    {
+      "name": "2023 Planning Commission Meeting Dates",
+      "source_url": "https://www.heberut.gov/DocumentCenter/View/1615/2023-Planning-Commission-Meeting-Dates",
+      "format": "PDF",
+      "last_updated": "2026-03-11T20:28:00.843036",
+      "filename": "planning_homepage_8ff2b66b34.pdf",
+      "text_extracted": true
+    },
+    {
+      "name": "Bylaws - Planning Commission - Adopted March 8, 2012 (PDF)",
+      "source_url": "https://www.heberut.gov/DocumentCenter/View/418/Bylaws---Planning-Commission---Adopted-March-8-2012-PDF",
+      "format": "PDF",
+      "last_updated": "2026-03-11T20:28:01.831286",
+      "filename": "planning_homepage_4d35f6c9e5.pdf",
+      "text_extracted": true
+    }
+  ]
+}

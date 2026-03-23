@@ -1,0 +1,29 @@
+{
+  "city": "South Jordan",
+  "jurisdiction": "South Jordan",
+  "datasets": [
+    {
+      "type": "Document",
+      "name": "South Jordan municipal_code_html",
+      "format": "HTML",
+      "source_url": "https://codelibrary.amlegal.com/codes/southjordanut/latest/overview",
+      "last_updated": "2026-03-11T20:26:35.352201",
+      "path": "zoning_data_priority/south-jordan/documents/municipal_code_html_1549.html"
+    },
+    {
+      "type": "Document",
+      "name": "South Jordan planning_homepage",
+      "format": "HTML",
+      "source_url": "https://www.sjc.utah.gov/142/Planning-Zoning",
+      "last_updated": "2026-03-11T20:26:35.004579",
+      "path": "zoning_data_priority/south-jordan/documents/planning_homepage_1548.html"
+    }
+  ],
+  "counts": {
+    "districts": 0,
+    "overlays": 0,
+    "development_standards": 0,
+    "gis_layers": 0,
+    "documents": 2
+  }
+}

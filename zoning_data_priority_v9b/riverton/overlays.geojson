@@ -1,0 +1,3070 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.983356264683,
+          40.507440964925
+        ]
+      },
+      "properties": {
+        "OBJECTID": 17995,
+        "GlobalID": "30ce07e6-acf2-4f7d-becc-bc83a0ef59bc",
+        "Y": null,
+        "X": null,
+        "Z": null,
+        "COMMENT": "Sketch/Site Visit/Aerial Imagery",
+        "OWNER": "PRIVATE",
+        "SD_ID": "F05OP0005",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.005440951136,
+          40.5043282660388
+        ]
+      },
+      "properties": {
+        "OBJECTID": 18006,
+        "GlobalID": "d7a6a986-3568-4e86-ad1a-be946ba9b03a",
+        "Y": null,
+        "X": null,
+        "Z": null,
+        "COMMENT": null,
+        "OWNER": "CITY",
+        "SD_ID": "F02OP0002",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.014436882394,
+          40.5063765552262
+        ]
+      },
+      "properties": {
+        "OBJECTID": 19199,
+        "GlobalID": "853e0e29-614c-4829-b147-7176f246458e",
+        "Y": 0,
+        "X": 0,
+        "Z": 0,
+        "COMMENT": "MS4 Outfall, 090209",
+        "OWNER": "CITY",
+        "SD_ID": "F02OP0007",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.959632832524,
+          40.5018787323531
+        ]
+      },
+      "properties": {
+        "OBJECTID": 19206,
+        "GlobalID": "188d7ef6-44fb-4060-a87e-a14bedd292db",
+        "Y": 0,
+        "X": 0,
+        "Z": 0,
+        "COMMENT": "MS4 Outfall, 090209",
+        "OWNER": "CITY",
+        "SD_ID": "F07OP0009",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.915134826012,
+          40.5124882610871
+        ]
+      },
+      "properties": {
+        "OBJECTID": 19207,
+        "GlobalID": "d9683828-f58a-4177-9c08-66d302b4e1a5",
+        "Y": 0,
+        "X": 0,
+        "Z": 0,
+        "COMMENT": "SKETCH",
+        "OWNER": "CITY",
+        "SD_ID": "E12OP0004",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.934919095924,
+          40.5199821143566
+        ]
+      },
+      "properties": {
+        "OBJECTID": 19211,
+        "GlobalID": "e4b73eeb-45a9-4f49-a4e1-01b80fba6ec0",
+        "Y": 0,
+        "X": 0,
+        "Z": 0,
+        "COMMENT": "MS4 Outfall, 090209",
+        "OWNER": "CITY",
+        "SD_ID": "D10OP0002",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.935056564428,
+          40.5235432053077
+        ]
+      },
+      "properties": {
+        "OBJECTID": 19213,
+        "GlobalID": "75fce274-3a5b-4cfd-994e-4551d52436a7",
+        "Y": 0,
+        "X": 0,
+        "Z": 0,
+        "COMMENT": "MS4 Outfall, 090209",
+        "OWNER": "CITY",
+        "SD_ID": "C10OP0001",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.934288605142,
+          40.5266706026902
+        ]
+      },
+      "properties": {
+        "OBJECTID": 19215,
+        "GlobalID": "824483b6-bf91-4891-acf4-03500b39b11f",
+        "Y": 7360868.715,
+        "X": 1519692.126,
+        "Z": 4423.604,
+        "COMMENT": "MS4 Outfall, 090209,Riverton Survey",
+        "OWNER": "CITY",
+        "SD_ID": "C10OP0003",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.922633903343,
+          40.5282141883366
+        ]
+      },
+      "properties": {
+        "OBJECTID": 19219,
+        "GlobalID": "7b8ca02f-7c46-4ddb-ac00-ad60e7785685",
+        "Y": 0,
+        "X": 0,
+        "Z": 0,
+        "COMMENT": "MS4 Outfall, 090209",
+        "OWNER": "CITY",
+        "SD_ID": "C11MH0042",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.923010791897,
+          40.5311081365463
+        ]
+      },
+      "properties": {
+        "OBJECTID": 19220,
+        "GlobalID": "78980e1b-c713-4e3f-92b3-ffa081b72710",
+        "Y": 0,
+        "X": 0,
+        "Z": 0,
+        "COMMENT": "MS4 Outfall, 090209",
+        "OWNER": "CITY",
+        "SD_ID": "B11CB0009",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.920067779861,
+          40.5358003148785
+        ]
+      },
+      "properties": {
+        "OBJECTID": 19221,
+        "GlobalID": "0349877e-ec03-4499-a861-9003939d4956",
+        "Y": 0,
+        "X": 0,
+        "Z": 0,
+        "COMMENT": "MS4 Outfall, 090209",
+        "OWNER": "CITY",
+        "SD_ID": "B11CB0016",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.948279591688,
+          40.5386434932762
+        ]
+      },
+      "properties": {
+        "OBJECTID": 19222,
+        "GlobalID": "33c36117-a302-410d-90ac-07ae5fe64ad4",
+        "Y": 0,
+        "X": 0,
+        "Z": 0,
+        "COMMENT": "MS4 Outfall, 090209",
+        "OWNER": "CITY",
+        "SD_ID": "A08OP0009",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.952400271111,
+          40.5331979751718
+        ]
+      },
+      "properties": {
+        "OBJECTID": 19224,
+        "GlobalID": "449c8224-02ba-422d-9cc0-a3134ebcfebf",
+        "Y": 0,
+        "X": 0,
+        "Z": 0,
+        "COMMENT": "MS4 Outfall, 090209",
+        "OWNER": "CITY",
+        "SD_ID": "B08OP0003",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.95164400642,
+          40.529881386906
+        ]
+      },
+      "properties": {
+        "OBJECTID": 19226,
+        "GlobalID": "14b43d13-6e1d-453e-84cd-d10a9f0a3689",
+        "Y": 0,
+        "X": 0,
+        "Z": 0,
+        "COMMENT": "MS4 Outfall, 090209",
+        "OWNER": "CITY",
+        "SD_ID": "B08OP0005",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.950504653849,
+          40.5280444000488
+        ]
+      },
+      "properties": {
+        "OBJECTID": 19227,
+        "GlobalID": "311d5a09-e223-473d-9c86-58eb3a8ea28d",
+        "Y": 0,
+        "X": 0,
+        "Z": 0,
+        "COMMENT": "MS4 Outfall, 090209",
+        "OWNER": "CITY",
+        "SD_ID": "C08OP0004",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.950054116873,
+          40.5274492129362
+        ]
+      },
+      "properties": {
+        "OBJECTID": 19228,
+        "GlobalID": "5a597db8-3c40-4b5c-b204-e05783e2904e",
+        "Y": 0,
+        "X": 0,
+        "Z": 0,
+        "COMMENT": "MS4 Outfall, 090209",
+        "OWNER": "CITY",
+        "SD_ID": "C08OP0002",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.949753800962,
+          40.5104974327739
+        ]
+      },
+      "properties": {
+        "OBJECTID": 19235,
+        "GlobalID": "f49e409c-25a2-4a59-bf15-ea87d091e448",
+        "Y": 0,
+        "X": 0,
+        "Z": 0,
+        "COMMENT": "MS4 Outfall, 090209",
+        "OWNER": "CITY",
+        "SD_ID": "E08OP0004",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.950384485086,
+          40.5079045945486
+        ]
+      },
+      "properties": {
+        "OBJECTID": 19236,
+        "GlobalID": "232181bb-2162-4be3-9b4b-65a3bd7f92e5",
+        "Y": 0,
+        "X": 0,
+        "Z": 0,
+        "COMMENT": "MS4 Outfall, 090209",
+        "OWNER": "CITY",
+        "SD_ID": "E08OP0002",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.953856378355,
+          40.5015402656554
+        ]
+      },
+      "properties": {
+        "OBJECTID": 19238,
+        "GlobalID": "476f91cc-922f-4b5e-9e23-6ba5d445015b",
+        "Y": 0,
+        "X": 0,
+        "Z": 0,
+        "COMMENT": "MS4 Outfall, 090209",
+        "OWNER": "CITY",
+        "SD_ID": "F08OP0003",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.953862762749,
+          40.5011981794677
+        ]
+      },
+      "properties": {
+        "OBJECTID": 19239,
+        "GlobalID": "7ac1939a-fb6d-4685-9e72-b5cf85cc404f",
+        "Y": 0,
+        "X": 0,
+        "Z": 0,
+        "COMMENT": "MS4 Outfall, 090209",
+        "OWNER": "CITY",
+        "SD_ID": "F08OP0005",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.938898961814,
+          40.5383667544149
+        ]
+      },
+      "properties": {
+        "OBJECTID": 19249,
+        "GlobalID": "15d1ebe7-f3d2-4fb3-8f67-2be11ee63d93",
+        "Y": 0,
+        "X": 0,
+        "Z": 0,
+        "COMMENT": "MS4 Outfall, 090209",
+        "OWNER": "PRIVATE",
+        "SD_ID": "A09OP0005",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.970736327208,
+          40.5366101205087
+        ]
+      },
+      "properties": {
+        "OBJECTID": 19251,
+        "GlobalID": "a33f9ce6-87ed-48e0-ae0f-0dca320cfe94",
+        "Y": 7364358.17,
+        "X": 1509617.622,
+        "Z": null,
+        "COMMENT": "MS4 Outfall, 090209",
+        "OWNER": "CITY",
+        "SD_ID": "B06OP0002",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.921635683276,
+          40.5319586274363
+        ]
+      },
+      "properties": {
+        "OBJECTID": 19263,
+        "GlobalID": "2e58c1f8-68d7-46af-a3ef-d78b5624af8b",
+        "Y": 7362793.058,
+        "X": 1523221.587,
+        "Z": 0,
+        "COMMENT": "BOX   MS4 Outfall-090209",
+        "OWNER": "CITY",
+        "SD_ID": "B11OP0010",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.976558154947,
+          40.5028613722785
+        ]
+      },
+      "properties": {
+        "OBJECTID": 19268,
+        "GlobalID": "f562d31c-31c8-48ea-8ed5-d1a958817a56",
+        "Y": 0,
+        "X": 0,
+        "Z": 0,
+        "COMMENT": "MS4 Outfall",
+        "OWNER": "CITY",
+        "SD_ID": "F06OP0011",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.957933729796,
+          40.5011447180064
+        ]
+      },
+      "properties": {
+        "OBJECTID": 19270,
+        "GlobalID": "2b430973-c0b2-4e9f-943a-06fdb0b9bec2",
+        "Y": 7351617.073,
+        "X": 1513074.494,
+        "Z": 0,
+        "COMMENT": "GI   MS4 Outfall-090209",
+        "OWNER": "CITY",
+        "SD_ID": "F07OP0012",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.986169805369,
+          40.5338299623482
+        ]
+      },
+      "properties": {
+        "OBJECTID": 19273,
+        "GlobalID": "ab7505d8-3b96-4141-86a2-6e38792b24c6",
+        "Y": 0,
+        "X": 0,
+        "Z": 4645.65,
+        "COMMENT": "WILSHIRE MS4 Outfall-090209",
+        "OWNER": "CITY",
+        "SD_ID": "B05OP0006",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.98637503405,
+          40.5338291488712
+        ]
+      },
+      "properties": {
+        "OBJECTID": 19274,
+        "GlobalID": "b91e4a0a-9e68-4d79-bc0a-8ae6b1e82269",
+        "Y": 0,
+        "X": 0,
+        "Z": 4645.32,
+        "COMMENT": "WILSHIRE MS4 Outfall-090209",
+        "OWNER": "CITY",
+        "SD_ID": "B04OP0006",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.983008037143,
+          40.506879418338
+        ]
+      },
+      "properties": {
+        "OBJECTID": 19999,
+        "GlobalID": "15d239ac-094f-4a52-be1d-2efa859fe8f8",
+        "Y": null,
+        "X": null,
+        "Z": null,
+        "COMMENT": "Sketch/Site Visit/Aerial Imagery",
+        "OWNER": "PRIVATE",
+        "SD_ID": "F05OP0008",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.007613537186,
+          40.5046417910808
+        ]
+      },
+      "properties": {
+        "OBJECTID": 21201,
+        "GlobalID": "f22ce305-059a-45a9-bcfc-a85f44f40fb0",
+        "Y": 7352950.909,
+        "X": 1499263.206,
+        "Z": 4788.526,
+        "COMMENT": "Riverton Survey 080911",
+        "OWNER": "PRIVATE",
+        "SD_ID": "F02OP0009",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.934787482723,
+          40.518605076346
+        ]
+      },
+      "properties": {
+        "OBJECTID": 21213,
+        "GlobalID": "42fb1a38-2946-4ee2-b2a8-e95121669fbb",
+        "Y": 7357931.084,
+        "X": 1519539.161,
+        "Z": 4424.678,
+        "COMMENT": "MS4 Outfall-090209,Riverton Survey",
+        "OWNER": "CITY",
+        "SD_ID": "D10OP0001",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.967592682663,
+          40.5026083511714
+        ]
+      },
+      "properties": {
+        "OBJECTID": 22819,
+        "GlobalID": "c0dda85c-dcf9-4e35-a35d-e7f56ad72187",
+        "Y": 7352149.456,
+        "X": 1510388.189,
+        "Z": 4550.753,
+        "COMMENT": "Riverton Survey 110811",
+        "OWNER": "CITY",
+        "SD_ID": "F06OP0013",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.968619889929,
+          40.5231842391371
+        ]
+      },
+      "properties": {
+        "OBJECTID": 23623,
+        "GlobalID": "55cbadcb-17e5-463e-ab2e-9568dea61012",
+        "Y": 7359646.79,
+        "X": 1510141.811,
+        "Z": 4565.868,
+        "COMMENT": "Riverton Survey 2012-ABET",
+        "OWNER": "CITY",
+        "SD_ID": "C06OP0003",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.970748608284,
+          40.5277683350806
+        ]
+      },
+      "properties": {
+        "OBJECTID": 23627,
+        "GlobalID": "c04e2407-aeff-47f4-bc3c-43d342d38b9c",
+        "Y": 7361319.901,
+        "X": 1509558.814,
+        "Z": 4565.435,
+        "COMMENT": "Riverton Survey 2012-ABET",
+        "OWNER": "CITY",
+        "SD_ID": "C06OP0005",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.968502738613,
+          40.5217413669145
+        ]
+      },
+      "properties": {
+        "OBJECTID": 23628,
+        "GlobalID": "d378d87a-6e7f-488a-86c2-32138277ef46",
+        "Y": 7359120.976,
+        "X": 1510171.626,
+        "Z": 4565.483,
+        "COMMENT": "Riverton Survey 2012-ABET, replace existing, MS4 Outfall, 090209",
+        "OWNER": "CITY",
+        "SD_ID": "D06OP0001",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.968800522986,
+          40.507948870699
+        ]
+      },
+      "properties": {
+        "OBJECTID": 23631,
+        "GlobalID": "ffd1d621-9f7b-4928-a368-dc90b11c80fb",
+        "Y": 7354096.771,
+        "X": 1510062.504,
+        "Z": 4567.099,
+        "COMMENT": "Riverton Survey 2012-ABET, replace existing, MS4 Outfall, 090209",
+        "OWNER": "CITY",
+        "SD_ID": "E06OP0002",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.988481692588,
+          40.5340813453376
+        ]
+      },
+      "properties": {
+        "OBJECTID": 23632,
+        "GlobalID": "49c6c3a5-1933-4f1e-b57e-9aeeda208751",
+        "Y": 7363646.19,
+        "X": 1504641.89,
+        "Z": 4654.983,
+        "COMMENT": "Riverton Survey 2012-ABET, replace existing, MS4 Outfall, 090209",
+        "OWNER": "CITY",
+        "SD_ID": "B04OP0004",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.99806505832,
+          40.5338152205465
+        ]
+      },
+      "properties": {
+        "OBJECTID": 23636,
+        "GlobalID": "9ff66e28-6eff-4dca-b379-ae23a418f17b",
+        "Y": 7363563.93,
+        "X": 1501977.592,
+        "Z": 4704.07,
+        "COMMENT": "Riverton Survey 2012-ABET",
+        "OWNER": "CITY",
+        "SD_ID": "B03OP0003",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.998880872408,
+          40.5338808779142
+        ]
+      },
+      "properties": {
+        "OBJECTID": 23637,
+        "GlobalID": "86b6dbbb-ad38-4b95-bb28-6b9b74db7d89",
+        "Y": 7363589.113,
+        "X": 1501750.964,
+        "Z": 4708.141,
+        "COMMENT": "Riverton Survey 2012-ABET, replace existing, MS4 Outfall, 090209",
+        "OWNER": "CITY",
+        "SD_ID": "B03OP0001",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.005753006092,
+          40.5043964375628
+        ]
+      },
+      "properties": {
+        "OBJECTID": 23642,
+        "GlobalID": "69718265-572c-4483-9bc6-2d416c548fd4",
+        "Y": 7352858.596,
+        "X": 1499780.07,
+        "Z": 4779.166,
+        "COMMENT": "Riverton Survey 2012-ABET, replace existing",
+        "OWNER": "CITY",
+        "SD_ID": "F02OP0001",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.005835541772,
+          40.5041801281231
+        ]
+      },
+      "properties": {
+        "OBJECTID": 23643,
+        "GlobalID": "902f4f2a-d2de-496e-a994-b43e519e31cb",
+        "Y": 7352779.924,
+        "X": 1499756.673,
+        "Z": 4775.926,
+        "COMMENT": "Riverton Survey 2012-ABET, replace existing, MS4 Outfall",
+        "OWNER": "PRIVATE",
+        "SD_ID": "F02OP0005",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.014959788688,
+          40.5063049412882
+        ]
+      },
+      "properties": {
+        "OBJECTID": 23644,
+        "GlobalID": "55853ef5-97cb-4660-bab0-1f99eb21e428",
+        "Y": 7353568.472,
+        "X": 1497223.878,
+        "Z": 4837.402,
+        "COMMENT": "Riverton Survey 2012-ABET, replace existing, MS4 Outfall, 090209",
+        "OWNER": "CITY",
+        "SD_ID": "F01OP0001",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.964614010721,
+          40.5021199517695
+        ]
+      },
+      "properties": {
+        "OBJECTID": 23651,
+        "GlobalID": "b69c9774-7a17-4081-881c-86da986a3144",
+        "Y": 7351967.215,
+        "X": 1511215.589,
+        "Z": 4532.376,
+        "COMMENT": "Riverton Survey 2012-ABET, replace existing, MS4 Outfall, 090209",
+        "OWNER": "CITY",
+        "SD_ID": "F07OP0005",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.96152217769,
+          40.501917290505
+        ]
+      },
+      "properties": {
+        "OBJECTID": 23653,
+        "GlobalID": "6b36c5dd-151e-41fc-bd18-a5a45401deeb",
+        "Y": 7351888.934,
+        "X": 1512075.007,
+        "Z": 4516.774,
+        "COMMENT": "Riverton Survey 2012-ABET, replace existing, MS4 Outfall, 090209",
+        "OWNER": "CITY",
+        "SD_ID": "F07OP0007",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.957887943923,
+          40.5017684962585
+        ]
+      },
+      "properties": {
+        "OBJECTID": 23655,
+        "GlobalID": "afb7a4fc-8c9a-424e-b473-f291640e36a9",
+        "Y": 7351829.534,
+        "X": 1513085.366,
+        "Z": 4501.433,
+        "COMMENT": "Riverton Survey 2012-ABET, replace existing, MS4 Outfall, 090209",
+        "OWNER": "CITY",
+        "SD_ID": "F07OP0010",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.931041978835,
+          40.5011283640955
+        ]
+      },
+      "properties": {
+        "OBJECTID": 23656,
+        "GlobalID": "6b8110a2-7d82-41af-8dd7-9fa7ba1b8869",
+        "Y": 7351559.235,
+        "X": 1520549.805,
+        "Z": 4428.294,
+        "COMMENT": "Riverton Survey 2012-ABET, replace existing, MS4 Outfall, 090209",
+        "OWNER": "CITY",
+        "SD_ID": "F10OP0008",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.971859823566,
+          40.503831992121
+        ]
+      },
+      "properties": {
+        "OBJECTID": 23663,
+        "GlobalID": "80d2b860-621b-4836-b967-9c8d93cd76ba",
+        "Y": 7352601.461,
+        "X": 1509203.913,
+        "Z": 4567.7,
+        "COMMENT": "Riverton Survey 2012-ABET, replace existing,MS4 Outfall, 090209",
+        "OWNER": "CITY",
+        "SD_ID": "F06OP0010",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": "PRIORITY",
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.991258732181,
+          40.506110506013
+        ]
+      },
+      "properties": {
+        "OBJECTID": 23679,
+        "GlobalID": "679ba21c-651c-4210-a699-ad1ff207bb4d",
+        "Y": 7353460.568,
+        "X": 1503814.027,
+        "Z": 4685.993,
+        "COMMENT": "Riv Surv 081213, SDOP TOP",
+        "OWNER": "UDOT",
+        "SD_ID": "F04OP0005",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.985487861483,
+          40.5076714461313
+        ]
+      },
+      "properties": {
+        "OBJECTID": 23696,
+        "GlobalID": "e70cdc0e-9026-4aaf-9b5e-f7bd2fb90450",
+        "Y": null,
+        "X": null,
+        "Z": null,
+        "COMMENT": "SKETCH",
+        "OWNER": "UDOT",
+        "SD_ID": "F05OP0011",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.952497356169,
+          40.539422720728
+        ]
+      },
+      "properties": {
+        "OBJECTID": 25295,
+        "GlobalID": "fd26deff-326d-4593-bd51-194998be8311",
+        "Y": null,
+        "X": null,
+        "Z": null,
+        "COMMENT": "SKETCH",
+        "OWNER": "CITY",
+        "SD_ID": "A08OP0021",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.969405683923,
+          40.5113476601647
+        ]
+      },
+      "properties": {
+        "OBJECTID": 25695,
+        "GlobalID": "d70f1f07-3b26-495b-bf76-13305ee76145",
+        "Y": 7355335.838,
+        "X": 1509900.729,
+        "Z": 4565.961,
+        "COMMENT": "Riv Surv 102615, SDOP FL, MS4 Outfall",
+        "OWNER": "CITY",
+        "SD_ID": "E06OP0005",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.974963410639,
+          40.5346930549425
+        ]
+      },
+      "properties": {
+        "OBJECTID": 26099,
+        "GlobalID": "fab9bfa0-6ecd-4220-82f2-a29890ea1307",
+        "Y": null,
+        "X": null,
+        "Z": null,
+        "COMMENT": "SKETCH",
+        "OWNER": "CITY",
+        "SD_ID": "B06OP0007",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.988914658494,
+          40.5069847511854
+        ]
+      },
+      "properties": {
+        "OBJECTID": 30100,
+        "GlobalID": "320ef9ad-3d01-4031-b64b-71c2023f0eea",
+        "Y": null,
+        "X": null,
+        "Z": null,
+        "COMMENT": "SKETCH",
+        "OWNER": "PRIVATE",
+        "SD_ID": "F04OP0009",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.976654294602,
+          40.5006288173328
+        ]
+      },
+      "properties": {
+        "OBJECTID": 34901,
+        "GlobalID": "6859b6d1-d315-494b-b893-7664a4c39c65",
+        "Y": null,
+        "X": null,
+        "Z": null,
+        "COMMENT": null,
+        "OWNER": "CITY",
+        "SD_ID": "F06OP0015",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.966935945847,
+          40.5024394061663
+        ]
+      },
+      "properties": {
+        "OBJECTID": 34922,
+        "GlobalID": "80b5dff7-4c31-4b78-907f-cd3f1f798b08",
+        "Y": null,
+        "X": null,
+        "Z": null,
+        "COMMENT": null,
+        "OWNER": "CITY",
+        "SD_ID": "F07OP0002",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.982856955904,
+          40.5071616704546
+        ]
+      },
+      "properties": {
+        "OBJECTID": 34924,
+        "GlobalID": "06bed7dd-4f05-42b1-a929-ee933094f286",
+        "Y": null,
+        "X": null,
+        "Z": null,
+        "COMMENT": "Sketch/Site Visit/Aerial Imagery",
+        "OWNER": "PRIVATE",
+        "SD_ID": "F05OP0006",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.986205099699,
+          40.5074600234356
+        ]
+      },
+      "properties": {
+        "OBJECTID": 34925,
+        "GlobalID": "da6b521b-f202-4e12-b014-3970b1a87086",
+        "Y": null,
+        "X": null,
+        "Z": null,
+        "COMMENT": null,
+        "OWNER": "CITY",
+        "SD_ID": "F05OP0003",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.005440951136,
+          40.5043282660388
+        ]
+      },
+      "properties": {
+        "OBJECTID": 34927,
+        "GlobalID": "ceb15b82-ef6d-4c56-a296-d8398bd38b5f",
+        "Y": null,
+        "X": null,
+        "Z": null,
+        "COMMENT": null,
+        "OWNER": "CITY",
+        "SD_ID": "F02OP0004",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.949455351373,
+          40.5223860391006
+        ]
+      },
+      "properties": {
+        "OBJECTID": 34928,
+        "GlobalID": "aa647762-7614-408e-8e82-62b3fa6843ad",
+        "Y": null,
+        "X": null,
+        "Z": null,
+        "COMMENT": null,
+        "OWNER": "UDOT",
+        "SD_ID": "C08OP0001",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93111434192,
+          40.5143509047822
+        ]
+      },
+      "properties": {
+        "OBJECTID": 34932,
+        "GlobalID": "fab4fcb6-9deb-4b68-89eb-8b31814e57bf",
+        "Y": 0,
+        "X": 0,
+        "Z": 0,
+        "COMMENT": "MS4 Outfall, 090209",
+        "OWNER": "CITY",
+        "SD_ID": "E10OP0004",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.935289878941,
+          40.5208498352851
+        ]
+      },
+      "properties": {
+        "OBJECTID": 34934,
+        "GlobalID": "cae5a4b8-623c-45fd-b55e-1f5b9f7f7761",
+        "Y": 0,
+        "X": 0,
+        "Z": 0,
+        "COMMENT": "MS4 Outfall, 090209",
+        "OWNER": "CITY",
+        "SD_ID": "D10OP0003",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.934657173626,
+          40.5255241997584
+        ]
+      },
+      "properties": {
+        "OBJECTID": 34936,
+        "GlobalID": "475787ec-bd8c-471b-b194-ed81ff6d5f87",
+        "Y": 0,
+        "X": 0,
+        "Z": 0,
+        "COMMENT": "MS4 Outfall, 090209",
+        "OWNER": "CITY",
+        "SD_ID": "C10OP0002",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.933830653712,
+          40.5299746883264
+        ]
+      },
+      "properties": {
+        "OBJECTID": 34938,
+        "GlobalID": "db5f4140-beea-4142-94f7-f9befe6f42a3",
+        "Y": 0,
+        "X": 0,
+        "Z": 0,
+        "COMMENT": "MS4 Outfall, 090209",
+        "OWNER": "CITY",
+        "SD_ID": "B10OP0005",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.922082329417,
+          40.5236743507539
+        ]
+      },
+      "properties": {
+        "OBJECTID": 34939,
+        "GlobalID": "73f41b7a-2a05-4af5-aec7-2b64d409f9a8",
+        "Y": 0,
+        "X": 0,
+        "Z": 0,
+        "COMMENT": "MS4 Outfall, 090209",
+        "OWNER": "UDOT",
+        "SD_ID": "C11OP0005",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.919446622025,
+          40.5268510967935
+        ]
+      },
+      "properties": {
+        "OBJECTID": 34940,
+        "GlobalID": "e3eaf839-9516-4f92-880f-0d84829a746f",
+        "Y": 0,
+        "X": 0,
+        "Z": 0,
+        "COMMENT": "MS4 Outfall, 090209",
+        "OWNER": "CITY",
+        "SD_ID": "C12OP0001",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.952195605721,
+          40.53507142013
+        ]
+      },
+      "properties": {
+        "OBJECTID": 34945,
+        "GlobalID": "90d2406d-d1bf-4f43-a77e-1b59aa2ead64",
+        "Y": 0,
+        "X": 0,
+        "Z": 0,
+        "COMMENT": "MS4 Outfall, 090209",
+        "OWNER": "CITY",
+        "SD_ID": "B08OP0002",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.952383799235,
+          40.5329874398345
+        ]
+      },
+      "properties": {
+        "OBJECTID": 34947,
+        "GlobalID": "eb8b4e52-d8d9-4dcf-a009-5c1bce340d89",
+        "Y": 0,
+        "X": 0,
+        "Z": 0,
+        "COMMENT": "MS4 Outfall, 090209",
+        "OWNER": "CITY",
+        "SD_ID": "B08OP0004",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.949305392984,
+          40.5255238079315
+        ]
+      },
+      "properties": {
+        "OBJECTID": 34951,
+        "GlobalID": "58651e40-e43e-47c9-a697-513d89e3a35e",
+        "Y": 0,
+        "X": 0,
+        "Z": 0,
+        "COMMENT": "MS4 Outfall, 090209",
+        "OWNER": "CITY",
+        "SD_ID": "C08OP0003",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.949188810469,
+          40.5240155353153
+        ]
+      },
+      "properties": {
+        "OBJECTID": 34952,
+        "GlobalID": "4cb60ec2-f1ac-430c-9091-244f94ede954",
+        "Y": 0,
+        "X": 0,
+        "Z": 0,
+        "COMMENT": "MS4 Outfall, 090209",
+        "OWNER": "CITY",
+        "SD_ID": "C08OP0005",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.949504114295,
+          40.5196211313284
+        ]
+      },
+      "properties": {
+        "OBJECTID": 34953,
+        "GlobalID": "994179a0-1b9f-4eae-95aa-7a8fb89d0e14",
+        "Y": 0,
+        "X": 0,
+        "Z": 0,
+        "COMMENT": "MS4 Outfall, 090209",
+        "OWNER": "CITY",
+        "SD_ID": "D08OP0002",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.949750602299,
+          40.5146875336933
+        ]
+      },
+      "properties": {
+        "OBJECTID": 34954,
+        "GlobalID": "92d04121-4507-42b9-be2f-9f23a8b187e6",
+        "Y": 0,
+        "X": 0,
+        "Z": 0,
+        "COMMENT": "MS4 Outfall, 090209",
+        "OWNER": "CITY",
+        "SD_ID": "E08OP0001",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.949766398634,
+          40.5116398152746
+        ]
+      },
+      "properties": {
+        "OBJECTID": 34955,
+        "GlobalID": "49380437-3fa3-45cc-86ab-747055c04766",
+        "Y": 0,
+        "X": 0,
+        "Z": 0,
+        "COMMENT": "MS4 Outfall, 090209",
+        "OWNER": "CITY",
+        "SD_ID": "E08OP0003",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.950590846837,
+          40.5070752591994
+        ]
+      },
+      "properties": {
+        "OBJECTID": 34958,
+        "GlobalID": "b3e5778e-1ab6-486b-857a-f92cfec36d1f",
+        "Y": 0,
+        "X": 0,
+        "Z": 0,
+        "COMMENT": "MS4 Outfall, 090209",
+        "OWNER": "PRIVATE",
+        "SD_ID": "F08OP0004",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.952186179501,
+          40.5369689319777
+        ]
+      },
+      "properties": {
+        "OBJECTID": 34961,
+        "GlobalID": "096f699a-5915-43df-af67-db043c71c1fa",
+        "Y": 0,
+        "X": 0,
+        "Z": 0,
+        "COMMENT": "MS4 Outfall, 090209",
+        "OWNER": "CITY",
+        "SD_ID": "A08OP0018",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.920910988551,
+          40.5318496797754
+        ]
+      },
+      "properties": {
+        "OBJECTID": 34963,
+        "GlobalID": "760e0d2d-7794-4d84-a1f7-6f3a79ed3629",
+        "Y": 0,
+        "X": 0,
+        "Z": 0,
+        "COMMENT": "MS4 Outfall, 090209",
+        "OWNER": "CITY",
+        "SD_ID": "B11OP0009",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.998571668168,
+          40.5340140888409
+        ]
+      },
+      "properties": {
+        "OBJECTID": 34965,
+        "GlobalID": "5bf2d54d-2222-4936-be7c-71e46954b480",
+        "Y": 0,
+        "X": 0,
+        "Z": 0,
+        "COMMENT": "MS4 Outfall, 090209",
+        "OWNER": "CITY",
+        "SD_ID": "B03OP0002",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.938892983977,
+          40.5370519054056
+        ]
+      },
+      "properties": {
+        "OBJECTID": 34966,
+        "GlobalID": "acd09b61-2132-4b6d-84f7-bf898fa11b2b",
+        "Y": 7364656.927,
+        "X": 1518430.724,
+        "Z": 0,
+        "COMMENT": "MS4 Outfall-090209-RIVERTON CITY SURVEY APR 2009",
+        "OWNER": "UDOT",
+        "SD_ID": "A09OP0004",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.922670483807,
+          40.5297110097906
+        ]
+      },
+      "properties": {
+        "OBJECTID": 34969,
+        "GlobalID": "827e55b5-0392-4bc2-9353-5949ff326e94",
+        "Y": 7361986.251,
+        "X": 1522942.537,
+        "Z": 0,
+        "COMMENT": "BOX   MS4 Outfall-090209",
+        "OWNER": "CITY",
+        "SD_ID": "B11CB0018",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.976475380495,
+          40.5028822116012
+        ]
+      },
+      "properties": {
+        "OBJECTID": 34971,
+        "GlobalID": "41dd904e-3346-4626-91b9-4a46b18e5164",
+        "Y": 0,
+        "X": 0,
+        "Z": 0,
+        "COMMENT": "MS4 Outfall",
+        "OWNER": "CITY",
+        "SD_ID": "F06OP0012",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.957930259451,
+          40.5012496360792
+        ]
+      },
+      "properties": {
+        "OBJECTID": 34973,
+        "GlobalID": "f60e08e3-a211-4815-a241-60afa015d0c0",
+        "Y": 7351655.29,
+        "X": 1513075.655,
+        "Z": 0,
+        "COMMENT": "GI   MS4 Outfall-090209",
+        "OWNER": "CITY",
+        "SD_ID": "F07OP0013",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.970078851809,
+          40.5368334429979
+        ]
+      },
+      "properties": {
+        "OBJECTID": 34974,
+        "GlobalID": "1e1e5892-a1d3-48a0-9339-0aa11143b9ef",
+        "Y": 7364636.101,
+        "X": 1509765.375,
+        "Z": 0,
+        "COMMENT": "GI   MS4 Outfall-090209",
+        "OWNER": "CITY",
+        "SD_ID": "B06OP0006",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.990867300834,
+          40.5064914425826
+        ]
+      },
+      "properties": {
+        "OBJECTID": 34981,
+        "GlobalID": "751ec54c-693a-48dc-b63d-91b742503d30",
+        "Y": null,
+        "X": null,
+        "Z": null,
+        "COMMENT": null,
+        "OWNER": "CITY",
+        "SD_ID": "F04OP0004",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.969054025237,
+          40.5244966484145
+        ]
+      },
+      "properties": {
+        "OBJECTID": 34984,
+        "GlobalID": "c28c16d7-cbe0-4908-90f0-1ec290f09177",
+        "Y": 7360125.538,
+        "X": 1510023.628,
+        "Z": 4565.297,
+        "COMMENT": "Riverton Survey 2012-ABET, replace existing,MS4 Outfall, 090209",
+        "OWNER": "CITY",
+        "SD_ID": "C06OP0001",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.969507113998,
+          40.5252803684117
+        ]
+      },
+      "properties": {
+        "OBJECTID": 34985,
+        "GlobalID": "74ad1af1-7580-4303-854c-90790c2fadf0",
+        "Y": 7360411.711,
+        "X": 1509899.17,
+        "Z": 4566.41,
+        "COMMENT": "Riverton Survey 2012-ABET",
+        "OWNER": "PRIVATE",
+        "SD_ID": "C06OP0004",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.969630545993,
+          40.5128009098915
+        ]
+      },
+      "properties": {
+        "OBJECTID": 34988,
+        "GlobalID": "bc7e1230-a39f-41bf-8ce2-a0b992cb735b",
+        "Y": 7355865.588,
+        "X": 1509840.986,
+        "Z": 4567.588,
+        "COMMENT": "Riverton Survey 2012-ABET, replace existing, MS4 Outfall, 090209",
+        "OWNER": "CITY",
+        "SD_ID": "E06OP0004",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.991441406472,
+          40.53384992756
+        ]
+      },
+      "properties": {
+        "OBJECTID": 34991,
+        "GlobalID": "c5499096-6ccd-4af6-a15f-4ca376483bc3",
+        "Y": 7363566.39,
+        "X": 1503818.755,
+        "Z": 4668.83,
+        "COMMENT": "Riverton Survey 2012-ABET, replace existing, MS4 Outfall, 090209",
+        "OWNER": "CITY",
+        "SD_ID": "B04OP0003",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.992913084296,
+          40.5343718258416
+        ]
+      },
+      "properties": {
+        "OBJECTID": 34992,
+        "GlobalID": "79206774-d977-4426-af37-11fe8507ba2a",
+        "Y": 7363758.771,
+        "X": 1503410.739,
+        "Z": 4675.035,
+        "COMMENT": "Riverton Survey 2012-ABET, replace existing, MS4 Outfall, 090209",
+        "OWNER": "CITY",
+        "SD_ID": "B04OP0005",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.985156037206,
+          40.5335198240537
+        ]
+      },
+      "properties": {
+        "OBJECTID": 34995,
+        "GlobalID": "4bf5e21e-a36b-4680-bcac-cff4213cbf8d",
+        "Y": 7363436.594,
+        "X": 1505565.168,
+        "Z": 4635.121,
+        "COMMENT": "Riverton Survey 2012-ABET, replace existing, MS4 Outfall, 090209",
+        "OWNER": "CITY",
+        "SD_ID": "B05OP0005",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.007467552658,
+          40.5043539766932
+        ]
+      },
+      "properties": {
+        "OBJECTID": 34996,
+        "GlobalID": "d8594420-1a60-49e4-946b-e6871835a075",
+        "Y": 7352845.828,
+        "X": 1499303.206,
+        "Z": 4782.895,
+        "COMMENT": "Riverton Survey 2012-ABET, replace existing, MS4 Outfall, 090209",
+        "OWNER": "CITY",
+        "SD_ID": "F02OP0006",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.017243315512,
+          40.5052616744745
+        ]
+      },
+      "properties": {
+        "OBJECTID": 35000,
+        "GlobalID": "705ba5a2-f963-457f-9710-c151d1e8a216",
+        "Y": 7353192.074,
+        "X": 1496586.702,
+        "Z": 4849.836,
+        "COMMENT": "Riverton Survey 2012-ABET, replace existing, MS4 Outfall, 090209",
+        "OWNER": "CITY",
+        "SD_ID": "F01OP0002",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.951985456367,
+          40.5394608244299
+        ]
+      },
+      "properties": {
+        "OBJECTID": 35001,
+        "GlobalID": "b52d3e7c-8847-43bd-8ff9-24481ee38d79",
+        "Y": 7365552.633,
+        "X": 1514796.17,
+        "Z": 4472.166,
+        "COMMENT": "Riverton Survey 2012-ABET, replace existing, MS4 Outfall, 090209",
+        "OWNER": "CITY",
+        "SD_ID": "A08OP0010",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.948873763928,
+          40.539569636706
+        ]
+      },
+      "properties": {
+        "OBJECTID": 35003,
+        "GlobalID": "47147714-4b34-45b5-9380-2085fe2e1a63",
+        "Y": 7365587.919,
+        "X": 1515661.218,
+        "Z": 4468.165,
+        "COMMENT": "Riverton Survey 2012-ABET, replace existing",
+        "OWNER": "CITY",
+        "SD_ID": "A08OP0005",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.960599914158,
+          40.5018600571521
+        ]
+      },
+      "properties": {
+        "OBJECTID": 35005,
+        "GlobalID": "92321a97-e03e-4886-80e3-893a0784f697",
+        "Y": 7351866.762,
+        "X": 1512331.37,
+        "Z": 4509,
+        "COMMENT": "Riverton Survey 2012-ABET, replace existing, MS4 Outfall, 090209",
+        "OWNER": "CITY",
+        "SD_ID": "F07OP0008",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.963063731515,
+          40.5021121440298
+        ]
+      },
+      "properties": {
+        "OBJECTID": 35007,
+        "GlobalID": "6399dbcc-e6f2-4645-ad68-ff41720eba73",
+        "Y": 7351962.135,
+        "X": 1511646.687,
+        "Z": 4524.054,
+        "COMMENT": "Riverton Survey 2012-ABET, replace existing, MS4 Outfall, 090209",
+        "OWNER": "CITY",
+        "SD_ID": "F07OP0006",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.930525752276,
+          40.5011756009389
+        ]
+      },
+      "properties": {
+        "OBJECTID": 35010,
+        "GlobalID": "9493982e-84c6-4616-9ab6-09b381388456",
+        "Y": 7351575.752,
+        "X": 1520693.446,
+        "Z": 4430.383,
+        "COMMENT": "Riverton Survey 2012-ABET",
+        "OWNER": "CITY",
+        "SD_ID": "F10OP0009",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.965889038561,
+          40.5023865052072
+        ]
+      },
+      "properties": {
+        "OBJECTID": 35011,
+        "GlobalID": "6d002ac1-2180-4b58-809d-371f7847faf9",
+        "Y": 7352066.165,
+        "X": 1510861.526,
+        "Z": 4539.596,
+        "COMMENT": "Riverton Survey 2012-ABET, replace existing",
+        "OWNER": "CITY",
+        "SD_ID": "F07OP0001",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.957896648472,
+          40.501577823085
+        ]
+      },
+      "properties": {
+        "OBJECTID": 35012,
+        "GlobalID": "d5d050e9-684b-407c-92b0-e2152c518e79",
+        "Y": 7351760.084,
+        "X": 1513082.59,
+        "Z": 4499.662,
+        "COMMENT": "Riverton Survey 2012-ABET, replace existing, MS4 Outfall, 090209",
+        "OWNER": "CITY",
+        "SD_ID": "F07OP0011",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.98486045977,
+          40.5076435770495
+        ]
+      },
+      "properties": {
+        "OBJECTID": 35013,
+        "GlobalID": "b35cccf7-b163-4db5-8cce-df120bf00777",
+        "Y": 7354009.359,
+        "X": 1505596.225,
+        "Z": 4646.66,
+        "COMMENT": "Riverton Survey 2012-ABET, replace existing",
+        "OWNER": "CITY",
+        "SD_ID": "F05OP0002",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.982652688964,
+          40.5071748634718
+        ]
+      },
+      "properties": {
+        "OBJECTID": 35016,
+        "GlobalID": "9d33ae87-ebc2-42bc-82f0-f934d82d3a3b",
+        "Y": null,
+        "X": null,
+        "Z": null,
+        "COMMENT": "SKETCH",
+        "OWNER": "CITY",
+        "SD_ID": "F05OP0009",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.987015372795,
+          40.5070665151968
+        ]
+      },
+      "properties": {
+        "OBJECTID": 35017,
+        "GlobalID": "f8cc183c-5ff9-435a-9167-4535b5ede9c2",
+        "Y": null,
+        "X": null,
+        "Z": null,
+        "COMMENT": "SKETCH",
+        "OWNER": "CITY",
+        "SD_ID": "F04OP0008",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.968924348033,
+          40.502627419094
+        ]
+      },
+      "properties": {
+        "OBJECTID": 35020,
+        "GlobalID": "3fdfa62c-f406-4fcc-a01e-e091381b862e",
+        "Y": null,
+        "X": null,
+        "Z": null,
+        "COMMENT": "SKETCH-TOM",
+        "OWNER": "CITY",
+        "SD_ID": "F06OP0014",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.972698298614,
+          40.5354106252624
+        ]
+      },
+      "properties": {
+        "OBJECTID": 35021,
+        "GlobalID": "8816d896-d3ac-4c0e-be44-664549b82369",
+        "Y": null,
+        "X": null,
+        "Z": null,
+        "COMMENT": "SKETCH",
+        "OWNER": "CITY",
+        "SD_ID": "B06OP0008",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.934323131649,
+          40.5374097012162
+        ]
+      },
+      "properties": {
+        "OBJECTID": 35023,
+        "GlobalID": "716544bc-f408-4702-a1db-97dc5cfe2ff8",
+        "Y": null,
+        "X": null,
+        "Z": null,
+        "COMMENT": "SKETCH",
+        "OWNER": "PRIVATE",
+        "SD_ID": "A10OP0003",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.969605849756,
+          40.5254467694932
+        ]
+      },
+      "properties": {
+        "OBJECTID": 35024,
+        "GlobalID": "ebe09ed0-ebbf-4f12-89f1-89a58f205310",
+        "Y": null,
+        "X": null,
+        "Z": null,
+        "COMMENT": "SKETCH",
+        "OWNER": "PRIVATE",
+        "SD_ID": "C06OP0006",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.927641930363,
+          40.5379120924433
+        ]
+      },
+      "properties": {
+        "OBJECTID": 35031,
+        "GlobalID": "8010c6e2-dc11-470d-97a9-e5bc52b1c70c",
+        "Y": null,
+        "X": null,
+        "Z": null,
+        "COMMENT": "Digitized - 2020 3\" Aerial",
+        "OWNER": "CITY",
+        "SD_ID": "A11OP0005",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.998567223792,
+          40.5065940899504
+        ]
+      },
+      "properties": {
+        "OBJECTID": 35720,
+        "GlobalID": "ae737eb5-e8f2-412c-97ee-7dad0406a370",
+        "Y": 7353646.046,
+        "X": 1501781.435,
+        "Z": 4731.357,
+        "COMMENT": "SD21 NL, Riv Surv 8/22/19, box corners shot",
+        "OWNER": "CITY",
+        "SD_ID": "F03MH0008",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.998559819834,
+          40.506825252775
+        ]
+      },
+      "properties": {
+        "OBJECTID": 35721,
+        "GlobalID": "29c4248d-86e3-47ca-a3b7-68897a4fdcc6",
+        "Y": null,
+        "X": null,
+        "Z": null,
+        "COMMENT": "SKETCH from 2020 rough aerials",
+        "OWNER": "CITY",
+        "SD_ID": "F03MH0007",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.972102584592,
+          40.5360495352518
+        ]
+      },
+      "properties": {
+        "OBJECTID": 35722,
+        "GlobalID": "195caa90-da4b-4a1a-8938-bab2fd7fd3be",
+        "Y": 7364338.765,
+        "X": 1509198.356,
+        "Z": 4573.879,
+        "COMMENT": "Riv Surv 20220405, SWCB OP, GI -7.9 24ADS N NE",
+        "OWNER": "CITY",
+        "SD_ID": "B06MH0042",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.923026864221,
+          40.5243492356981
+        ]
+      },
+      "properties": {
+        "OBJECTID": 35723,
+        "GlobalID": "7b6febf4-fa38-4242-adea-8d30ff287750",
+        "Y": null,
+        "X": null,
+        "Z": null,
+        "COMMENT": "SKETCH",
+        "OWNER": "PRIVATE",
+        "SD_ID": "C11MH0018",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.922844159746,
+          40.5248179971545
+        ]
+      },
+      "properties": {
+        "OBJECTID": 35724,
+        "GlobalID": "015859a2-bec6-48b9-a29f-f6dd8fa8de18",
+        "Y": null,
+        "X": null,
+        "Z": null,
+        "COMMENT": "SKETCH",
+        "OWNER": "PRIVATE",
+        "SD_ID": "C11CB0087",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.921750426625,
+          40.5261000670489
+        ]
+      },
+      "properties": {
+        "OBJECTID": 35725,
+        "GlobalID": "87f083ca-2711-4faf-8955-7b257861c9f0",
+        "Y": null,
+        "X": null,
+        "Z": null,
+        "COMMENT": "SKETCH",
+        "OWNER": "PRIVATE",
+        "SD_ID": "C11CB0090",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.921765302935,
+          40.526472472694
+        ]
+      },
+      "properties": {
+        "OBJECTID": 35726,
+        "GlobalID": "c802019d-9205-4e23-819f-7eb010f358be",
+        "Y": null,
+        "X": null,
+        "Z": null,
+        "COMMENT": "SKETCH",
+        "OWNER": "PRIVATE",
+        "SD_ID": "C11MH0024",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.920253026226,
+          40.5373754283833
+        ]
+      },
+      "properties": {
+        "OBJECTID": 35727,
+        "GlobalID": "2058f96c-cb95-4c38-b5ea-df95ce5449b7",
+        "Y": null,
+        "X": null,
+        "Z": null,
+        "COMMENT": null,
+        "OWNER": "CITY",
+        "SD_ID": "A11OP0006",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.930548129881,
+          40.5401308467073
+        ]
+      },
+      "properties": {
+        "OBJECTID": 35728,
+        "GlobalID": "93510a37-fdf9-4550-bd93-41626ba6e0ae",
+        "Y": null,
+        "X": null,
+        "Z": null,
+        "COMMENT": null,
+        "OWNER": "PRIVATE",
+        "SD_ID": "A10OP0004",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.932019870711,
+          40.5396036888313
+        ]
+      },
+      "properties": {
+        "OBJECTID": 35729,
+        "GlobalID": "97cf0be1-8342-4513-9759-067a47aa138c",
+        "Y": null,
+        "X": null,
+        "Z": null,
+        "COMMENT": null,
+        "OWNER": "CITY",
+        "SD_ID": "A10OP0001",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.92931325757,
+          40.5004845370588
+        ]
+      },
+      "properties": {
+        "OBJECTID": 36120,
+        "GlobalID": "71ba1942-475b-41d0-ab2b-35c9469f1655",
+        "Y": 7351322.376,
+        "X": 1521029.422,
+        "Z": 4380.713,
+        "COMMENT": "Riv Surv 20180803, SDCB",
+        "OWNER": "CITY",
+        "SD_ID": "G10CB0003",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93073073532,
+          40.5115101138934
+        ]
+      },
+      "properties": {
+        "OBJECTID": 36121,
+        "GlobalID": "f2fdc9ef-7285-4648-959d-2b3579a42e59",
+        "Y": null,
+        "X": null,
+        "Z": null,
+        "COMMENT": "SKETCH",
+        "OWNER": "CITY",
+        "SD_ID": "E10OP0001",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.005953005243,
+          40.5203986844541
+        ]
+      },
+      "properties": {
+        "OBJECTID": 36520,
+        "GlobalID": "e1a82ba7-24bb-44c7-8420-ea3044b5dd63",
+        "Y": 7358703.265,
+        "X": 1499760.455,
+        "Z": 4774.423,
+        "COMMENT": "Gilson Survey, SDMH",
+        "OWNER": "CITY",
+        "SD_ID": "D02OP0001",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.00550589354,
+          40.5117564178307
+        ]
+      },
+      "properties": {
+        "OBJECTID": 36521,
+        "GlobalID": "061d6191-ccb7-4cdd-bee7-a2d6004d77a0",
+        "Y": null,
+        "X": null,
+        "Z": null,
+        "COMMENT": "Digitized - RTK Drone Aerial",
+        "OWNER": "CITY",
+        "SD_ID": "E02OP0001",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.01597219666,
+          40.4964290431843
+        ]
+      },
+      "properties": {
+        "OBJECTID": 36522,
+        "GlobalID": "9f0a8980-a83c-4172-912d-aa7efe798d52",
+        "Y": 7349987.027,
+        "X": 1496924.628,
+        "Z": 4903.514,
+        "COMMENT": "MS4 Outfall - GI GILSON SURVEY",
+        "OWNER": "CITY",
+        "SD_ID": "G01OP0001",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.970759284061,
+          40.5366258018508
+        ]
+      },
+      "properties": {
+        "OBJECTID": 36920,
+        "GlobalID": "7e598e4d-3e9c-423b-9082-dc6a41b39c1b",
+        "Y": 7364358.17,
+        "X": 1509617.622,
+        "Z": null,
+        "COMMENT": "MS4 Outfall, 090209",
+        "OWNER": "CITY",
+        "SD_ID": "B06OP0010",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.919550861692,
+          40.5359931678525
+        ]
+      },
+      "properties": {
+        "OBJECTID": 37320,
+        "GlobalID": "f0031bf3-9a6e-4b7a-b56d-3acf16bdc654",
+        "Y": 0,
+        "X": 0,
+        "Z": null,
+        "COMMENT": "MS4 Outfall, 090209",
+        "OWNER": "CITY",
+        "SD_ID": "B12OP0001",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.93683119138,
+          40.5217180188739
+        ]
+      },
+      "properties": {
+        "OBJECTID": 37321,
+        "GlobalID": "27e23ae8-1665-4847-b7dc-7235a3360369",
+        "Y": null,
+        "X": null,
+        "Z": null,
+        "COMMENT": "SKETCH",
+        "OWNER": "CITY",
+        "SD_ID": "D10OP0015",
+        "MS4_OUTFALL": "Y",
+        "MS4_TYPE1": null,
+        "MS4_TYPE2": null,
+        "_layer_name": "MS4 Overlay",
+        "_layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+      }
+    }
+  ],
+  "metadata": [
+    {
+      "layer_name": "MS4 Overlay",
+      "feature_count": 122,
+      "geometry_type": "esriGeometryPoint",
+      "spatial_reference": {
+        "wkid": 102743,
+        "latestWkid": 3566,
+        "vcsWkid": 115702,
+        "latestVcsWkid": 115702
+      },
+      "service_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer",
+      "layer_url": "https://services2.arcgis.com/yvbiF5oSclyHzhNm/arcgis/rest/services/MS4_Overlay_EH/FeatureServer/0"
+    }
+  ]
+}

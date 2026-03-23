@@ -1,0 +1,1821 @@
+{
+  "districts": [
+    {
+      "code": "Y",
+      "name": "Y"
+    },
+    {
+      "code": "Y",
+      "name": "Y"
+    }
+  ],
+  "overlays": [
+    {
+      "code": null,
+      "name": "The Draper City General Plan and related overlay"
+    }
+  ],
+  "development_standards": [],
+  "facts": [
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/",
+      "last_updated": "2026-03-11T20:59:51.568129"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/",
+      "last_updated": "2026-03-11T20:59:51.572192"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/",
+      "last_updated": "2026-03-11T20:59:51.574981"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/",
+      "last_updated": "2026-03-11T20:59:51.577299"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/#site-content",
+      "last_updated": "2026-03-11T20:59:51.597294"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/#site-content",
+      "last_updated": "2026-03-11T20:59:51.601060"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/#site-content",
+      "last_updated": "2026-03-11T20:59:51.603388"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/#site-content",
+      "last_updated": "2026-03-11T20:59:51.605678"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/#site-footer",
+      "last_updated": "2026-03-11T20:59:51.613468"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/#site-footer",
+      "last_updated": "2026-03-11T20:59:51.617550"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/#site-footer",
+      "last_updated": "2026-03-11T20:59:51.619899"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/#site-footer",
+      "last_updated": "2026-03-11T20:59:51.622406"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/planning-services-portal/",
+      "last_updated": "2026-03-11T20:59:51.630329"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/planning-services-portal/",
+      "last_updated": "2026-03-11T20:59:51.632944"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/planning-services-portal/",
+      "last_updated": "2026-03-11T20:59:51.635586"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/planning-services-portal/",
+      "last_updated": "2026-03-11T20:59:51.638225"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/planning-services-portal/",
+      "last_updated": "2026-03-11T20:59:51.641856"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:51.649490"
+    },
+    {
+      "field": "adu",
+      "value_text": "prohibited",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:51.675690"
+    },
+    {
+      "field": "adu",
+      "value_text": "prohibited",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:51.700047"
+    },
+    {
+      "field": "adu",
+      "value_text": "prohibited",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:51.724726"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:51.731179"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:51.734070"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:51.738702"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:51.743862"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:51.747058"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:51.749461"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:51.754343"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:51.757166"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:51.761646"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:51.766394"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:51.771068"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:51.775987"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:51.780948"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:51.785893"
+    },
+    {
+      "field": "apartment",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:51.786874"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:51.791790"
+    },
+    {
+      "field": "duplex",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:51.792914"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:51.797783"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:51.802411"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:51.807035"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:51.812323"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:51.816925"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:51.822252"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:51.826900"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:51.831472"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:51.836409"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:51.841512"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:51.846647"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:51.851421"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:51.856361"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:51.861770"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:51.866704"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:51.871514"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:51.876492"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:51.881083"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:51.886061"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:51.891086"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:51.896313"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:51.901226"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:51.906347"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:51.912258"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:51.917334"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:51.922689"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:51.927764"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:51.932811"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:51.937795"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:51.942930"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:51.948158"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:51.953133"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:51.958715"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:51.963539"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:51.968317"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:51.973328"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:51.978576"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:51.983237"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:51.988458"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:51.993597"
+    },
+    {
+      "field": "apartment",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:51.994913"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:51.999350"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:52.001939"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:52.006843"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:52.012111"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:52.017169"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:52.024969"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:52.030199"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:52.035492"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:52.041049"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:52.046315"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:52.049146"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:52.051537"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:52.053909"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:52.056411"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/administrative-decisions/",
+      "last_updated": "2026-03-11T20:59:52.067524"
+    },
+    {
+      "field": "duplex",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/administrative-decisions/",
+      "last_updated": "2026-03-11T20:59:52.068604"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/administrative-decisions/",
+      "last_updated": "2026-03-11T20:59:52.071002"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/administrative-decisions/",
+      "last_updated": "2026-03-11T20:59:52.073376"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/administrative-decisions/",
+      "last_updated": "2026-03-11T20:59:52.076133"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/building-and-renovating/",
+      "last_updated": "2026-03-11T20:59:52.090143"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/building-and-renovating/",
+      "last_updated": "2026-03-11T20:59:52.093175"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/building-and-renovating/",
+      "last_updated": "2026-03-11T20:59:52.095551"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/master-plans/",
+      "last_updated": "2026-03-11T20:59:52.103012"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/master-plans/",
+      "last_updated": "2026-03-11T20:59:52.105911"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/master-plans/",
+      "last_updated": "2026-03-11T20:59:52.108562"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/planning-services-portal/",
+      "last_updated": "2026-03-11T20:59:52.116821"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/planning-services-portal/",
+      "last_updated": "2026-03-11T20:59:52.119813"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/planning-services-portal/",
+      "last_updated": "2026-03-11T20:59:52.122214"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/planning-services-portal/",
+      "last_updated": "2026-03-11T20:59:52.125367"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/planning-services-portal/",
+      "last_updated": "2026-03-11T20:59:52.128045"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/tree-guide/",
+      "last_updated": "2026-03-11T20:59:52.139306"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/tree-guide/",
+      "last_updated": "2026-03-11T20:59:52.142381"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/tree-guide/",
+      "last_updated": "2026-03-11T20:59:52.144771"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/building-and-renovating/planning-and-development/",
+      "last_updated": "2026-03-11T20:59:52.152288"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/building-and-renovating/planning-and-development/",
+      "last_updated": "2026-03-11T20:59:52.155206"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/business-development/building-and-renovating/planning-and-development/",
+      "last_updated": "2026-03-11T20:59:52.157929"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/",
+      "last_updated": "2026-03-11T20:59:52.178434"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/",
+      "last_updated": "2026-03-11T20:59:52.182629"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/",
+      "last_updated": "2026-03-11T20:59:52.185644"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/",
+      "last_updated": "2026-03-11T20:59:52.188428"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:52.195716"
+    },
+    {
+      "field": "adu",
+      "value_text": "prohibited",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:52.222446"
+    },
+    {
+      "field": "adu",
+      "value_text": "prohibited",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:52.305883"
+    },
+    {
+      "field": "adu",
+      "value_text": "prohibited",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:52.333994"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:52.341015"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:52.343855"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:52.348832"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:52.354253"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:52.357204"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:52.360230"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:52.365702"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:52.368740"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:52.373783"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:52.379447"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:52.384690"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:52.390428"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:52.419517"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:52.425606"
+    },
+    {
+      "field": "apartment",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:52.426735"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:52.432217"
+    },
+    {
+      "field": "duplex",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:52.433283"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:52.438687"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:52.444201"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:52.450154"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:52.455645"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:52.461075"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:52.466436"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:52.471707"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:52.477403"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:52.483066"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:52.488895"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:52.494613"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:52.499665"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:52.529086"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:52.534701"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:52.540844"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:52.546750"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:52.552227"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:52.557991"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:52.563238"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:52.568611"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:52.573690"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:52.578893"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:52.584374"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:52.589580"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:52.595012"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:52.600342"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:52.628793"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:52.634200"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:52.639608"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:52.645005"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:52.650826"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:52.655958"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:52.661604"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:52.667489"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:52.673413"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:52.679177"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:52.684375"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:52.689999"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:52.695695"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:52.701750"
+    },
+    {
+      "field": "apartment",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:52.702875"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:52.708280"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:52.711370"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:52.716715"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:52.745718"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:52.751631"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:52.757418"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:52.763468"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:52.769246"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:52.774938"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:52.780570"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:52.783447"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:52.786033"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:52.788680"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:59:52.791673"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/administrative-decisions/",
+      "last_updated": "2026-03-11T20:59:52.803037"
+    },
+    {
+      "field": "duplex",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/administrative-decisions/",
+      "last_updated": "2026-03-11T20:59:52.804450"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/administrative-decisions/",
+      "last_updated": "2026-03-11T20:59:52.806960"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/administrative-decisions/",
+      "last_updated": "2026-03-11T20:59:52.810028"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/administrative-decisions/",
+      "last_updated": "2026-03-11T20:59:52.813048"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/building-and-renovating/",
+      "last_updated": "2026-03-11T20:59:52.820728"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/building-and-renovating/",
+      "last_updated": "2026-03-11T20:59:52.823689"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/building-and-renovating/",
+      "last_updated": "2026-03-11T20:59:52.826823"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/master-plans/",
+      "last_updated": "2026-03-11T20:59:52.834797"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/master-plans/",
+      "last_updated": "2026-03-11T20:59:52.838394"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/master-plans/",
+      "last_updated": "2026-03-11T20:59:52.864082"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/tree-guide/",
+      "last_updated": "2026-03-11T20:59:52.876453"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/tree-guide/",
+      "last_updated": "2026-03-11T20:59:52.879577"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/tree-guide/",
+      "last_updated": "2026-03-11T20:59:52.882310"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/building-and-renovating/planning-and-development/",
+      "last_updated": "2026-03-11T20:59:52.890160"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/building-and-renovating/planning-and-development/",
+      "last_updated": "2026-03-11T20:59:52.893733"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.draperutah.gov/business-development/building-and-renovating/planning-and-development/",
+      "last_updated": "2026-03-11T20:59:52.896703"
+    },
+    {
+      "field": "district_name",
+      "value_text": "Y",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/media/w0yp3tfa/planning-commission.jpg",
+      "last_updated": "2026-03-11T20:59:54.191627"
+    },
+    {
+      "field": "district_name",
+      "value_text": "Y",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/media/w0yp3tfa/planning-commission.jpg",
+      "last_updated": "2026-03-11T20:59:54.194084"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/media/w0yp3tfa/planning-commission.jpg",
+      "last_updated": "2026-03-11T20:59:54.199756"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/media/w0yp3tfa/planning-commission.jpg",
+      "last_updated": "2026-03-11T20:59:54.205920"
+    },
+    {
+      "field": "pud",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/media/w0yp3tfa/planning-commission.jpg",
+      "last_updated": "2026-03-11T20:59:54.207401"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/media/w0yp3tfa/planning-commission.jpg",
+      "last_updated": "2026-03-11T20:59:54.212864"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/media/w0yp3tfa/planning-commission.jpg",
+      "last_updated": "2026-03-11T20:59:54.218973"
+    },
+    {
+      "field": "pud",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/media/w0yp3tfa/planning-commission.jpg",
+      "last_updated": "2026-03-11T20:59:54.220469"
+    },
+    {
+      "field": "pud",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/media/w0yp3tfa/planning-commission.jpg",
+      "last_updated": "2026-03-11T20:59:54.221794"
+    },
+    {
+      "field": "pud",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/media/w0yp3tfa/planning-commission.jpg",
+      "last_updated": "2026-03-11T20:59:54.223032"
+    },
+    {
+      "field": "pud",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/media/w0yp3tfa/planning-commission.jpg",
+      "last_updated": "2026-03-11T20:59:54.224642"
+    },
+    {
+      "field": "pud",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/media/w0yp3tfa/planning-commission.jpg",
+      "last_updated": "2026-03-11T20:59:54.225783"
+    },
+    {
+      "field": "overlay_name",
+      "value_text": "The Draper City General Plan and related overlay",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "http://www.draperutah.gov/media/hyspm2dc/draper-city-planning-commission-bylaws.pdf",
+      "last_updated": "2026-03-11T20:59:54.231263"
+    }
+  ]
+}

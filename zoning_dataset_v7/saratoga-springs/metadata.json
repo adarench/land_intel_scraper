@@ -1,0 +1,574 @@
+{
+  "city": "Saratoga Springs",
+  "city_slug": "saratoga-springs",
+  "county_name": "Utah",
+  "zoning_layers_found": 48,
+  "overlay_layers_found": 1,
+  "parcel_layers_found": 0,
+  "feature_count": 4352,
+  "layer_sources": [
+    {
+      "name": "Saratoga Springs Land Use",
+      "category": "zoning",
+      "source_layer": "https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/NLS_LandUseService/FeatureServer/0",
+      "feature_count": 120,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Lehi General Plan Overlays",
+      "category": "overlay",
+      "source_layer": "https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/NLS_LandUseService/FeatureServer/1",
+      "feature_count": 42,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "SE File 2019",
+      "category": "zoning",
+      "source_layer": "https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/NLS_LandUseService/FeatureServer/10",
+      "feature_count": 120,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "SE File 2050",
+      "category": "zoning",
+      "source_layer": "https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/NLS_LandUseService/FeatureServer/11",
+      "feature_count": 120,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Urbanization_2019",
+      "category": "zoning",
+      "source_layer": "https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/NLS_LandUseService/FeatureServer/12",
+      "feature_count": 120,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Urbanization_2050",
+      "category": "zoning",
+      "source_layer": "https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/NLS_LandUseService/FeatureServer/13",
+      "feature_count": 120,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Lehi General Plan",
+      "category": "zoning",
+      "source_layer": "https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/NLS_LandUseService/FeatureServer/2",
+      "feature_count": 120,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Eagle Mnt. Land Use (Res. Overlay)",
+      "category": "zoning",
+      "source_layer": "https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/NLS_LandUseService/FeatureServer/3",
+      "feature_count": 120,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Eagle Mnt. Land Use",
+      "category": "zoning",
+      "source_layer": "https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/NLS_LandUseService/FeatureServer/4",
+      "feature_count": 120,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "NLS_LandUse_WGS84",
+      "category": "zoning",
+      "source_layer": "https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/NLS_LandUseService/FeatureServer/9",
+      "feature_count": 120,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "MAG_TIP_2021",
+      "category": "zoning",
+      "source_layer": "https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/NLS_LocalTransportationPlans/FeatureServer/0",
+      "feature_count": 49,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Saratoga Springs Linear Transit Projects",
+      "category": "zoning",
+      "source_layer": "https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/NLS_LocalTransportationPlans/FeatureServer/11",
+      "feature_count": 13,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Saratoga Springs Site Transit Projects",
+      "category": "zoning",
+      "source_layer": "https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/NLS_LocalTransportationPlans/FeatureServer/12",
+      "feature_count": 37,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Potential Alignments",
+      "category": "zoning",
+      "source_layer": "https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/NLS_LocalTransportationPlans/FeatureServer/13",
+      "feature_count": 21,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Transit",
+      "category": "zoning",
+      "source_layer": "https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/NLS_LocalTransportationPlans/FeatureServer/14",
+      "feature_count": 35,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Saratoga Springs Transportation Plan",
+      "category": "zoning",
+      "source_layer": "https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/NLS_LocalTransportationPlans/FeatureServer/15",
+      "feature_count": 120,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Eagle Mountain Transportation_Master_Plan_2019",
+      "category": "zoning",
+      "source_layer": "https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/NLS_LocalTransportationPlans/FeatureServer/17",
+      "feature_count": 47,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Potentail Solutions Land Use",
+      "category": "zoning",
+      "source_layer": "https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/NLS_LocalTransportationPlans/FeatureServer/19",
+      "feature_count": 3,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Eagle Mountain Transportation  Plan",
+      "category": "zoning",
+      "source_layer": "https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/NLS_LocalTransportationPlans/FeatureServer/2",
+      "feature_count": 47,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Potential Solutions Highway",
+      "category": "zoning",
+      "source_layer": "https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/NLS_LocalTransportationPlans/FeatureServer/20",
+      "feature_count": 9,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Potential Soultions AT",
+      "category": "zoning",
+      "source_layer": "https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/NLS_LocalTransportationPlans/FeatureServer/21",
+      "feature_count": 14,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Potential Solutions Transit",
+      "category": "zoning",
+      "source_layer": "https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/NLS_LocalTransportationPlans/FeatureServer/22",
+      "feature_count": 7,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Lehi Transportation Plan",
+      "category": "zoning",
+      "source_layer": "https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/NLS_LocalTransportationPlans/FeatureServer/3",
+      "feature_count": 120,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Regional Grid",
+      "category": "zoning",
+      "source_layer": "https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/NLS_LocalTransportationPlans/FeatureServer/5",
+      "feature_count": 120,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "AddressSystemQuadrants",
+      "category": "zoning",
+      "source_layer": "https://services.arcgis.com/xGNWaeXY0POVazgT/arcgis/rest/services/Addressing_WFL1/FeatureServer/8",
+      "feature_count": 30,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "ELECTION_Voting_Centers___Dropboxes",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/9DapJHuwsEakbYuW/arcgis/rest/services/2022_General_Voter_Location_Analysis_WFL1/FeatureServer/0",
+      "feature_count": 6,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "processed_voters2.csv",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/9DapJHuwsEakbYuW/arcgis/rest/services/2022_General_Voter_Location_Analysis_WFL1/FeatureServer/16",
+      "feature_count": 120,
+      "crs": null
+    },
+    {
+      "name": "Precincts-VotingLocations-NoEarly.csv",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/9DapJHuwsEakbYuW/arcgis/rest/services/2022_General_Voter_Location_Analysis_WFL1/FeatureServer/17",
+      "feature_count": 120,
+      "crs": null
+    },
+    {
+      "name": "Precincts-VotingLocations-All.csv",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/9DapJHuwsEakbYuW/arcgis/rest/services/2022_General_Voter_Location_Analysis_WFL1/FeatureServer/18",
+      "feature_count": 120,
+      "crs": null
+    },
+    {
+      "name": "VotingPrecincts_Early",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/9DapJHuwsEakbYuW/arcgis/rest/services/2022_General_Voter_Location_Analysis_WFL1/FeatureServer/2",
+      "feature_count": 120,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Building Outlines",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/9DapJHuwsEakbYuW/arcgis/rest/services/2022_General_Voter_Location_Analysis_WFL1/FeatureServer/3",
+      "feature_count": 120,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "EarlyVoters1_XYTableToPoint",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/9DapJHuwsEakbYuW/arcgis/rest/services/2022_General_Voter_Location_Analysis_WFL1/FeatureServer/6",
+      "feature_count": 120,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "EarlyVoters1_XYTableToPoint",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/9DapJHuwsEakbYuW/arcgis/rest/services/2022_General_Voter_Location_Analysis_WFL1/FeatureServer/7",
+      "feature_count": 120,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "VotingPrecincts_ElectionDay",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/9DapJHuwsEakbYuW/arcgis/rest/services/2022_General_Voter_Location_Analysis_WFL1/FeatureServer/9",
+      "feature_count": 120,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "ELECTION_Voting_Centers___Dropboxes",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/9DapJHuwsEakbYuW/arcgis/rest/services/December2022GeneralAnalysis2/FeatureServer/0",
+      "feature_count": 6,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "processed_voters2.csv",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/9DapJHuwsEakbYuW/arcgis/rest/services/December2022GeneralAnalysis2/FeatureServer/16",
+      "feature_count": 120,
+      "crs": null
+    },
+    {
+      "name": "Precincts-VotingLocations-NoEarly.csv",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/9DapJHuwsEakbYuW/arcgis/rest/services/December2022GeneralAnalysis2/FeatureServer/17",
+      "feature_count": 120,
+      "crs": null
+    },
+    {
+      "name": "Precincts-VotingLocations-All.csv",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/9DapJHuwsEakbYuW/arcgis/rest/services/December2022GeneralAnalysis2/FeatureServer/18",
+      "feature_count": 120,
+      "crs": null
+    },
+    {
+      "name": "VotingPrecincts_Early",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/9DapJHuwsEakbYuW/arcgis/rest/services/December2022GeneralAnalysis2/FeatureServer/2",
+      "feature_count": 120,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "ProcessedVoters",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/9DapJHuwsEakbYuW/arcgis/rest/services/December2022GeneralAnalysis2/FeatureServer/22",
+      "feature_count": 120,
+      "crs": null
+    },
+    {
+      "name": "VoterAddressXY_Dec2022_LE",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/9DapJHuwsEakbYuW/arcgis/rest/services/December2022GeneralAnalysis2/FeatureServer/24",
+      "feature_count": 120,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "VoterAddressXY_Dec2022_OR",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/9DapJHuwsEakbYuW/arcgis/rest/services/December2022GeneralAnalysis2/FeatureServer/25",
+      "feature_count": 120,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "VoterAddressXY_Dec2022_SR",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/9DapJHuwsEakbYuW/arcgis/rest/services/December2022GeneralAnalysis2/FeatureServer/26",
+      "feature_count": 120,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "VoterAddressXY_Dec2022_SF_points",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/9DapJHuwsEakbYuW/arcgis/rest/services/December2022GeneralAnalysis2/FeatureServer/27",
+      "feature_count": 120,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "VoterAddressXY_Dec2022_PR",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/9DapJHuwsEakbYuW/arcgis/rest/services/December2022GeneralAnalysis2/FeatureServer/28",
+      "feature_count": 120,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "VoterAddressXY_Dec2022_PR_points",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/9DapJHuwsEakbYuW/arcgis/rest/services/December2022GeneralAnalysis2/FeatureServer/29",
+      "feature_count": 120,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "ELECTION_MunicipalBoundary",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/9DapJHuwsEakbYuW/arcgis/rest/services/December2022GeneralAnalysis2/FeatureServer/3",
+      "feature_count": 26,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "VoterAddressXY_Dec2022_SF",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/9DapJHuwsEakbYuW/arcgis/rest/services/December2022GeneralAnalysis2/FeatureServer/32",
+      "feature_count": 120,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "VoterAddressXY_Dec2022_SR_points",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/9DapJHuwsEakbYuW/arcgis/rest/services/December2022GeneralAnalysis2/FeatureServer/34",
+      "feature_count": 120,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    }
+  ],
+  "documents": [
+    {
+      "name": "Saratoga Springs municipal_code_html",
+      "source_url": "https://codelibrary.amlegal.com/codes/saratogaspringsut/latest/overview",
+      "format": "HTML",
+      "last_updated": "2026-03-11T20:34:19.453232",
+      "filename": "municipal_code_html_a7381cf060.html",
+      "text_extracted": true
+    }
+  ]
+}

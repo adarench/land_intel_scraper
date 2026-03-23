@@ -1,0 +1,3069 @@
+{
+  "districts": [
+    {
+      "code": "RMF-30",
+      "name": "Low Density Multi-Family Residential Zoning Standards Briefing"
+    },
+    {
+      "code": "RMF-30",
+      "name": "Low Density Multi-Family Residential Zoning Standards Briefing"
+    }
+  ],
+  "overlays": [
+    {
+      "code": null,
+      "name": "Overlay Districts The Overlay District"
+    },
+    {
+      "code": null,
+      "name": "expanding and modifying the existing arena sign overlay"
+    },
+    {
+      "code": null,
+      "name": "centers on a former landfill site that is located within the Northwest Quadrant Overlay"
+    },
+    {
+      "code": null,
+      "name": "Amendments The Planning Division is proposing that the City Council adopt an overlay"
+    },
+    {
+      "code": null,
+      "name": "The overlay"
+    },
+    {
+      "code": null,
+      "name": "Residential/Mixed Use District Overlay District"
+    },
+    {
+      "code": "AG-2",
+      "name": "AG-2 Agricultural District Overlay District"
+    },
+    {
+      "code": null,
+      "name": "Airport Flight Path Protection Overlay"
+    },
+    {
+      "code": "R-1",
+      "name": "R-1-7000 Single Family Residential Overlay District"
+    },
+    {
+      "code": null,
+      "name": "Single-Family Residential Overlay District"
+    },
+    {
+      "code": null,
+      "name": "Airport Flight Path Protection Overlay"
+    },
+    {
+      "code": null,
+      "name": "Foothills Residential District Overlay District"
+    },
+    {
+      "code": "MAP",
+      "name": "MAP TO ELIMINATE THE SPLIT- ZONING OF CERTAIN LOTS IN OR ADJACENT TO HISTORIC OVERLAY"
+    },
+    {
+      "code": "TO",
+      "name": "TO SUSPEND FEES REQUIRED FOR ZONING TEXT OR MAP AMENDMENTS PERTAINING TO HISTORIC OVERLAY"
+    },
+    {
+      "code": "FOR",
+      "name": "DESIGN GUIDELINES FOR RESIDENTIAL PROPERTIES WITHIN THE H-HISTORIC PRESERVATION OVERLAY DISTRICT"
+    },
+    {
+      "code": "FOR",
+      "name": "DESIGN GUIDELINES FOR COMMERCIAL PROPERTIES WITHIN THE H-HISTORIC PRESERVATION OVERLAY DISTRICT"
+    },
+    {
+      "code": "FOR",
+      "name": "ADOPTING DESIGN GUIDELINES FOR EXTERIOR SIGNS WITHIN THE H-HISTORIC PRESERVATION OVERLAY DISTRICT"
+    },
+    {
+      "code": "AND",
+      "name": "HISTORIC APARTMENT AND MULTIFAMILY BUILDINGS WITHIN THE H HISTORIC PRESERVATION OVERLAY DISTRICT"
+    },
+    {
+      "code": null,
+      "name": "LOWLAND CONSERVANCY OVERLAY DISTRICT"
+    },
+    {
+      "code": "THE",
+      "name": "THE BOUNDARIES OF THE NORTHWEST QUADRANT OVERLAY DISTRICT"
+    },
+    {
+      "code": "THAT",
+      "name": "INCLUDING THAT OVERLAY DISTRICT"
+    },
+    {
+      "code": "THE",
+      "name": "THE BOUNDARIES OF THE LC LOWLAND CONSERVANCY OVERLAY DISTRICT"
+    },
+    {
+      "code": "TO",
+      "name": "TO M-1 LIGHT MANUFACTUR ING DISTRICT AND TO REMOVE THE LCO LOWLAND CONSERVANC Y OVERLAY DISTRICT"
+    },
+    {
+      "code": "W",
+      "name": "W NORTH TEMPLE STREET TO REMOVE THE AFPP AIRPORT FLIGHT PATH PROTECTION OVERLAY DISTRICT"
+    },
+    {
+      "code": "AT",
+      "name": "AT APPROXIMATELY 130 N 2100 W TO REMOVE THE AFPP AIRPORT FLIGHT PATH PROTECTION OVERLAY DISTRICT"
+    },
+    {
+      "code": "THE",
+      "name": "AMENDING THE TRANSITIONAL OVERLAY"
+    },
+    {
+      "code": null,
+      "name": "West Motion Sheet Zoning Text Amendment for Salt Palace Convention Center Sign Overlay"
+    },
+    {
+      "code": null,
+      "name": "Sheet Motion Sheet Zoning Text Amendment for Salt Palace Convention Center Sign Overlay"
+    },
+    {
+      "code": "H",
+      "name": "POSTPONED Text Amendment for the H Historic Preservation Overlay District"
+    },
+    {
+      "code": null,
+      "name": "Map Amendment at Approximately 1330 South 700 West Motion Sheet Airport Influence Overlay Zone"
+    },
+    {
+      "code": null,
+      "name": "at Approximately 1330 South 700 West Motion Sheet Motion Sheet Airport Influence Overlay Zone"
+    },
+    {
+      "code": "I",
+      "name": "Zone Motion Sheet Medicinal Cannabis Text Amendment Motion Sheet Business Park-I Overlay"
+    },
+    {
+      "code": "I",
+      "name": "Sheet Medicinal Cannabis Text Amendment Motion Sheet Motion Sheet Business Park-I Overlay"
+    },
+    {
+      "code": null,
+      "name": "Vivint Arena Sign Overlay"
+    },
+    {
+      "code": null,
+      "name": "Use Provisions Text Amendment Motion Sheet August 9 August 9 Vivint Arena Sign Overlay"
+    }
+  ],
+  "development_standards": [],
+  "facts": [
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/zoning/",
+      "last_updated": "2026-03-11T20:55:34.089858"
+    },
+    {
+      "field": "duplex",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/frequently-asked-questions/",
+      "last_updated": "2026-03-11T20:55:34.124426"
+    },
+    {
+      "field": "duplex",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/frequently-asked-questions/",
+      "last_updated": "2026-03-11T20:55:34.125478"
+    },
+    {
+      "field": "duplex",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/frequently-asked-questions/",
+      "last_updated": "2026-03-11T20:55:34.126227"
+    },
+    {
+      "field": "duplex",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/frequently-asked-questions/",
+      "last_updated": "2026-03-11T20:55:34.126954"
+    },
+    {
+      "field": "duplex",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/frequently-asked-questions/",
+      "last_updated": "2026-03-11T20:55:34.127740"
+    },
+    {
+      "field": "duplex",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/frequently-asked-questions/",
+      "last_updated": "2026-03-11T20:55:34.128571"
+    },
+    {
+      "field": "duplex",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/frequently-asked-questions/",
+      "last_updated": "2026-03-11T20:55:34.129336"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/frequently-asked-questions/",
+      "last_updated": "2026-03-11T20:55:34.130396"
+    },
+    {
+      "field": "apartment",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/frequently-asked-questions/",
+      "last_updated": "2026-03-11T20:55:34.131656"
+    },
+    {
+      "field": "apartment",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/frequently-asked-questions/",
+      "last_updated": "2026-03-11T20:55:34.132988"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/frequently-asked-questions/",
+      "last_updated": "2026-03-11T20:55:34.138456"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/frequently-asked-questions/",
+      "last_updated": "2026-03-11T20:55:34.143673"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/frequently-asked-questions/",
+      "last_updated": "2026-03-11T20:55:34.149612"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/frequently-asked-questions/",
+      "last_updated": "2026-03-11T20:55:34.155127"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/frequently-asked-questions/",
+      "last_updated": "2026-03-11T20:55:34.160518"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/reports/",
+      "last_updated": "2026-03-11T20:55:34.176460"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/reports/",
+      "last_updated": "2026-03-11T20:55:34.181550"
+    },
+    {
+      "field": "overlay_name",
+      "value_text": "Overlay Districts The Overlay District",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/starting-a-project/",
+      "last_updated": "2026-03-11T20:55:34.196166"
+    },
+    {
+      "field": "public_hearing",
+      "value_text": "public_hearing",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/starting-a-project/",
+      "last_updated": "2026-03-11T20:55:34.198375"
+    },
+    {
+      "field": "public_hearing",
+      "value_text": "public_hearing",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/starting-a-project/",
+      "last_updated": "2026-03-11T20:55:34.199020"
+    },
+    {
+      "field": "public_hearing",
+      "value_text": "public_hearing",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/starting-a-project/",
+      "last_updated": "2026-03-11T20:55:34.199618"
+    },
+    {
+      "field": "public_hearing",
+      "value_text": "public_hearing",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/starting-a-project/",
+      "last_updated": "2026-03-11T20:55:34.200222"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/schedule-a-presubmittal-meeting/",
+      "last_updated": "2026-03-11T20:55:34.205985"
+    },
+    {
+      "field": "overlay_name",
+      "value_text": "expanding and modifying the existing arena sign overlay",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/adopted-zoning-amendments/",
+      "last_updated": "2026-03-11T20:55:34.239963"
+    },
+    {
+      "field": "overlay_name",
+      "value_text": "centers on a former landfill site that is located within the Northwest Quadrant Overlay",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/adopted-zoning-amendments/",
+      "last_updated": "2026-03-11T20:55:34.245905"
+    },
+    {
+      "field": "overlay_name",
+      "value_text": "Amendments The Planning Division is proposing that the City Council adopt an overlay",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/adopted-zoning-amendments/",
+      "last_updated": "2026-03-11T20:55:34.251449"
+    },
+    {
+      "field": "overlay_name",
+      "value_text": "The overlay",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/adopted-zoning-amendments/",
+      "last_updated": "2026-03-11T20:55:34.256972"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "permitted",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/adopted-zoning-amendments/",
+      "last_updated": "2026-03-11T20:55:34.260243"
+    },
+    {
+      "field": "townhome",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/adopted-zoning-amendments/",
+      "last_updated": "2026-03-11T20:55:34.261234"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/adopted-zoning-amendments/",
+      "last_updated": "2026-03-11T20:55:34.263489"
+    },
+    {
+      "field": "multifamily",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/adopted-zoning-amendments/",
+      "last_updated": "2026-03-11T20:55:34.264391"
+    },
+    {
+      "field": "apartment",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/adopted-zoning-amendments/",
+      "last_updated": "2026-03-11T20:55:34.265624"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/adopted-zoning-amendments/",
+      "last_updated": "2026-03-11T20:55:34.270521"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/adopted-zoning-amendments/",
+      "last_updated": "2026-03-11T20:55:34.273139"
+    },
+    {
+      "field": "planning_commission",
+      "value_text": "planning_commission",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/adopted-zoning-amendments/",
+      "last_updated": "2026-03-11T20:55:34.273718"
+    },
+    {
+      "field": "design_review",
+      "value_text": "design_review",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/adopted-zoning-amendments/",
+      "last_updated": "2026-03-11T20:55:34.274243"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/adus-annual-report/",
+      "last_updated": "2026-03-11T20:55:34.365073"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/adus-annual-report/",
+      "last_updated": "2026-03-11T20:55:34.370288"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2025/03/18/openhouse2025-00180/",
+      "last_updated": "2026-03-11T20:55:34.392656"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2025/03/18/openhouse2025-00180/",
+      "last_updated": "2026-03-11T20:55:34.395024"
+    },
+    {
+      "field": "overlay_name",
+      "value_text": "Residential/Mixed Use District Overlay District",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2023/06/15/openhouse-00403/",
+      "last_updated": "2026-03-11T20:55:34.405016"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2023/06/15/openhouse-00403/",
+      "last_updated": "2026-03-11T20:55:34.408162"
+    },
+    {
+      "field": "overlay_name",
+      "value_text": "AG-2 Agricultural District Overlay District",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2026/01/27/openhouse2026-01029/",
+      "last_updated": "2026-03-11T20:55:34.432509"
+    },
+    {
+      "field": "overlay_name",
+      "value_text": "Airport Flight Path Protection Overlay",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2026/01/27/openhouse2026-01029/",
+      "last_updated": "2026-03-11T20:55:34.438696"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2025/12/23/openhouse2025-01089/",
+      "last_updated": "2026-03-11T20:55:34.446076"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2025/12/23/openhouse2025-01089/",
+      "last_updated": "2026-03-11T20:55:34.448428"
+    },
+    {
+      "field": "multifamily",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2025/12/09/openhouse2025-01015/",
+      "last_updated": "2026-03-11T20:55:34.453649"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2025/10/17/openhouse2025-00704/",
+      "last_updated": "2026-03-11T20:55:34.460164"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2025/08/06/openhouse2025-00690/",
+      "last_updated": "2026-03-11T20:55:34.466853"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2025/08/06/openhouse2025-00690/",
+      "last_updated": "2026-03-11T20:55:34.469699"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2025/07/15/openhouse2025-00622/",
+      "last_updated": "2026-03-11T20:55:34.476416"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2025/07/15/openhouse2025-00622/",
+      "last_updated": "2026-03-11T20:55:34.478908"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2025/07/08/openhouse2025-00558/",
+      "last_updated": "2026-03-11T20:55:34.485252"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2025/07/08/openhouse2025-00558/",
+      "last_updated": "2026-03-11T20:55:34.487782"
+    },
+    {
+      "field": "overlay_name",
+      "value_text": "R-1-7000 Single Family Residential Overlay District",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2025/07/08/openhouse2025-00558/",
+      "last_updated": "2026-03-11T20:55:34.493191"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2025/03/11/openhouse2025-01377/",
+      "last_updated": "2026-03-11T20:55:34.509823"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2025/03/11/openhouse2025-01377/",
+      "last_updated": "2026-03-11T20:55:34.512257"
+    },
+    {
+      "field": "overlay_name",
+      "value_text": "Single-Family Residential Overlay District",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2023/09/18/openhouse-00608/",
+      "last_updated": "2026-03-11T20:55:34.522067"
+    },
+    {
+      "field": "overlay_name",
+      "value_text": "Airport Flight Path Protection Overlay",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2023/09/18/openhouse-00608/",
+      "last_updated": "2026-03-11T20:55:34.528037"
+    },
+    {
+      "field": "overlay_name",
+      "value_text": "Foothills Residential District Overlay District",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2022/12/15/openhouse-01106/",
+      "last_updated": "2026-03-11T20:55:34.538584"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2025/11/18/openhouse2025-00865/",
+      "last_updated": "2026-03-11T20:55:34.549504"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2023/07/20/adu-guide/",
+      "last_updated": "2026-03-11T20:55:34.565008"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2023/07/20/adu-guide/",
+      "last_updated": "2026-03-11T20:55:34.566872"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2023/07/20/adu-guide/",
+      "last_updated": "2026-03-11T20:55:34.571730"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2023/07/20/adu-guide/",
+      "last_updated": "2026-03-11T20:55:34.577070"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2023/07/20/adu-guide/",
+      "last_updated": "2026-03-11T20:55:34.582268"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2023/07/20/adu-guide/",
+      "last_updated": "2026-03-11T20:55:34.587286"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2023/07/20/adu-guide/",
+      "last_updated": "2026-03-11T20:55:34.607593"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2023/07/20/adu-guide/",
+      "last_updated": "2026-03-11T20:55:34.612978"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2019/12/10/fleet-block-rezone/",
+      "last_updated": "2026-03-11T20:55:34.620062"
+    },
+    {
+      "field": "city_council",
+      "value_text": "city_council",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2024/04/12/slclandscaping/",
+      "last_updated": "2026-03-11T20:55:34.628030"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2023/05/18/300wplan/",
+      "last_updated": "2026-03-11T20:55:34.635630"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2023/04/14/ballparkplan-rezones/",
+      "last_updated": "2026-03-11T20:55:34.645719"
+    },
+    {
+      "field": "multifamily",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2023/04/14/ballparkplan-rezones/",
+      "last_updated": "2026-03-11T20:55:34.646830"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2023/04/14/ballparkplan-rezones/",
+      "last_updated": "2026-03-11T20:55:34.649163"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2023/04/14/ballparkplan-rezones/",
+      "last_updated": "2026-03-11T20:55:34.651343"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2023/04/14/ballparkplan-rezones/",
+      "last_updated": "2026-03-11T20:55:34.653616"
+    },
+    {
+      "field": "multifamily",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2023/04/14/ballparkplan-rezones/",
+      "last_updated": "2026-03-11T20:55:34.654594"
+    },
+    {
+      "field": "overlay_name",
+      "value_text": "MAP TO ELIMINATE THE SPLIT- ZONING OF CERTAIN LOTS IN OR ADJACENT TO HISTORIC OVERLAY",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-72932",
+      "last_updated": "2026-03-11T20:55:34.821933"
+    },
+    {
+      "field": "overlay_name",
+      "value_text": "TO SUSPEND FEES REQUIRED FOR ZONING TEXT OR MAP AMENDMENTS PERTAINING TO HISTORIC OVERLAY",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-72932",
+      "last_updated": "2026-03-11T20:55:34.828608"
+    },
+    {
+      "field": "overlay_name",
+      "value_text": "DESIGN GUIDELINES FOR RESIDENTIAL PROPERTIES WITHIN THE H-HISTORIC PRESERVATION OVERLAY DISTRICT",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-72932",
+      "last_updated": "2026-03-11T20:55:34.834732"
+    },
+    {
+      "field": "overlay_name",
+      "value_text": "DESIGN GUIDELINES FOR COMMERCIAL PROPERTIES WITHIN THE H-HISTORIC PRESERVATION OVERLAY DISTRICT",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-72932",
+      "last_updated": "2026-03-11T20:55:34.841133"
+    },
+    {
+      "field": "overlay_name",
+      "value_text": "ADOPTING DESIGN GUIDELINES FOR EXTERIOR SIGNS WITHIN THE H-HISTORIC PRESERVATION OVERLAY DISTRICT",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-72932",
+      "last_updated": "2026-03-11T20:55:34.847344"
+    },
+    {
+      "field": "overlay_name",
+      "value_text": "HISTORIC APARTMENT AND MULTIFAMILY BUILDINGS WITHIN THE H HISTORIC PRESERVATION OVERLAY DISTRICT",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-72932",
+      "last_updated": "2026-03-11T20:55:34.853520"
+    },
+    {
+      "field": "overlay_name",
+      "value_text": "LOWLAND CONSERVANCY OVERLAY DISTRICT",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-72932",
+      "last_updated": "2026-03-11T20:55:34.859613"
+    },
+    {
+      "field": "overlay_name",
+      "value_text": "THE BOUNDARIES OF THE NORTHWEST QUADRANT OVERLAY DISTRICT",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-72932",
+      "last_updated": "2026-03-11T20:55:34.865634"
+    },
+    {
+      "field": "overlay_name",
+      "value_text": "INCLUDING THAT OVERLAY DISTRICT",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-72932",
+      "last_updated": "2026-03-11T20:55:34.871929"
+    },
+    {
+      "field": "overlay_name",
+      "value_text": "THE BOUNDARIES OF THE LC LOWLAND CONSERVANCY OVERLAY DISTRICT",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-72932",
+      "last_updated": "2026-03-11T20:55:34.878293"
+    },
+    {
+      "field": "overlay_name",
+      "value_text": "TO M-1 LIGHT MANUFACTUR ING DISTRICT AND TO REMOVE THE LCO LOWLAND CONSERVANC Y OVERLAY DISTRICT",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-72932",
+      "last_updated": "2026-03-11T20:55:34.884738"
+    },
+    {
+      "field": "overlay_name",
+      "value_text": "W NORTH TEMPLE STREET TO REMOVE THE AFPP AIRPORT FLIGHT PATH PROTECTION OVERLAY DISTRICT",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-72932",
+      "last_updated": "2026-03-11T20:55:34.890942"
+    },
+    {
+      "field": "overlay_name",
+      "value_text": "AT APPROXIMATELY 130 N 2100 W TO REMOVE THE AFPP AIRPORT FLIGHT PATH PROTECTION OVERLAY DISTRICT",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-72932",
+      "last_updated": "2026-03-11T20:55:34.897312"
+    },
+    {
+      "field": "overlay_name",
+      "value_text": "AMENDING THE TRANSITIONAL OVERLAY",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-72932",
+      "last_updated": "2026-03-11T20:55:34.903639"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-72932",
+      "last_updated": "2026-03-11T20:55:34.906847"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-72932",
+      "last_updated": "2026-03-11T20:55:34.909400"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-72932",
+      "last_updated": "2026-03-11T20:55:34.926369"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-72932",
+      "last_updated": "2026-03-11T20:55:34.928965"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-72932",
+      "last_updated": "2026-03-11T20:55:34.931297"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-72932",
+      "last_updated": "2026-03-11T20:55:34.933674"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-72932",
+      "last_updated": "2026-03-11T20:55:34.935968"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-72932",
+      "last_updated": "2026-03-11T20:55:34.938317"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-72932",
+      "last_updated": "2026-03-11T20:55:34.940844"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-72932",
+      "last_updated": "2026-03-11T20:55:34.943201"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-72932",
+      "last_updated": "2026-03-11T20:55:34.945405"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-72932",
+      "last_updated": "2026-03-11T20:55:34.947771"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-72932",
+      "last_updated": "2026-03-11T20:55:34.950108"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-72932",
+      "last_updated": "2026-03-11T20:55:34.952447"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-72932",
+      "last_updated": "2026-03-11T20:55:34.954688"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-72932",
+      "last_updated": "2026-03-11T20:55:34.957042"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-72932",
+      "last_updated": "2026-03-11T20:55:34.959292"
+    },
+    {
+      "field": "apartment",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-72932",
+      "last_updated": "2026-03-11T20:55:34.960527"
+    },
+    {
+      "field": "multifamily",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-72932",
+      "last_updated": "2026-03-11T20:55:34.961611"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-72932",
+      "last_updated": "2026-03-11T20:55:34.964044"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-72932",
+      "last_updated": "2026-03-11T20:55:34.966320"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-72932",
+      "last_updated": "2026-03-11T20:55:34.968695"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-72932",
+      "last_updated": "2026-03-11T20:55:34.970945"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-72932",
+      "last_updated": "2026-03-11T20:55:34.973277"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-72932",
+      "last_updated": "2026-03-11T20:55:34.975938"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-72932",
+      "last_updated": "2026-03-11T20:55:34.992325"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-72932",
+      "last_updated": "2026-03-11T20:55:34.994806"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-72932",
+      "last_updated": "2026-03-11T20:55:34.997237"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-72932",
+      "last_updated": "2026-03-11T20:55:34.999568"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-72932",
+      "last_updated": "2026-03-11T20:55:35.001994"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-72932",
+      "last_updated": "2026-03-11T20:55:35.004321"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-72932",
+      "last_updated": "2026-03-11T20:55:35.006719"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-72932",
+      "last_updated": "2026-03-11T20:55:35.009242"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-72932",
+      "last_updated": "2026-03-11T20:55:35.011689"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-72932",
+      "last_updated": "2026-03-11T20:55:35.014198"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-72932",
+      "last_updated": "2026-03-11T20:55:35.016665"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-72932",
+      "last_updated": "2026-03-11T20:55:35.019038"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-72932",
+      "last_updated": "2026-03-11T20:55:35.021526"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-72932",
+      "last_updated": "2026-03-11T20:55:35.023914"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-72932",
+      "last_updated": "2026-03-11T20:55:35.026330"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-72932",
+      "last_updated": "2026-03-11T20:55:35.028741"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-72932",
+      "last_updated": "2026-03-11T20:55:35.031215"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-72932",
+      "last_updated": "2026-03-11T20:55:35.033535"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-72932",
+      "last_updated": "2026-03-11T20:55:35.035944"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-72932",
+      "last_updated": "2026-03-11T20:55:35.038264"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-72932",
+      "last_updated": "2026-03-11T20:55:35.040665"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-72932",
+      "last_updated": "2026-03-11T20:55:35.043230"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-72932",
+      "last_updated": "2026-03-11T20:55:35.060111"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-72932",
+      "last_updated": "2026-03-11T20:55:35.062652"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-72932",
+      "last_updated": "2026-03-11T20:55:35.065218"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-72932",
+      "last_updated": "2026-03-11T20:55:35.067749"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-72932",
+      "last_updated": "2026-03-11T20:55:35.070303"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-72932",
+      "last_updated": "2026-03-11T20:55:35.072702"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-72932",
+      "last_updated": "2026-03-11T20:55:35.075180"
+    },
+    {
+      "field": "multifamily",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-72932",
+      "last_updated": "2026-03-11T20:55:35.076114"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-72932",
+      "last_updated": "2026-03-11T20:55:35.078854"
+    },
+    {
+      "field": "overlay_name",
+      "value_text": "West Motion Sheet Zoning Text Amendment for Salt Palace Convention Center Sign Overlay",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/past-pc-records/2024-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.114154"
+    },
+    {
+      "field": "overlay_name",
+      "value_text": "Sheet Motion Sheet Zoning Text Amendment for Salt Palace Convention Center Sign Overlay",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/past-pc-records/2024-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.120926"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/past-pc-records/2024-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.124412"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/past-pc-records/2024-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.126828"
+    },
+    {
+      "field": "overlay_name",
+      "value_text": "POSTPONED Text Amendment for the H Historic Preservation Overlay District",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2023-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.149099"
+    },
+    {
+      "field": "adu",
+      "value_text": "conditional",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2023-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.163736"
+    },
+    {
+      "field": "adu",
+      "value_text": "conditional",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2023-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.179230"
+    },
+    {
+      "field": "multifamily",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2023-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.182292"
+    },
+    {
+      "field": "multifamily",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2023-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.183217"
+    },
+    {
+      "field": "multifamily",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2023-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.184117"
+    },
+    {
+      "field": "multifamily",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2023-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.185021"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2023-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.187485"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2023-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.189913"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2023-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.194650"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2023-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.196036"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2023-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.200707"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2023-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.202292"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2023-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.222491"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2023-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.228118"
+    },
+    {
+      "field": "apartment",
+      "value_text": "conditional",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2022-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.245393"
+    },
+    {
+      "field": "apartment",
+      "value_text": "conditional",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2022-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.247550"
+    },
+    {
+      "field": "adu",
+      "value_text": "conditional",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2022-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.261381"
+    },
+    {
+      "field": "adu",
+      "value_text": "conditional",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2022-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.277176"
+    },
+    {
+      "field": "adu",
+      "value_text": "conditional",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2022-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.293201"
+    },
+    {
+      "field": "apartment",
+      "value_text": "conditional",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2022-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.297202"
+    },
+    {
+      "field": "adu",
+      "value_text": "conditional",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2022-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.310664"
+    },
+    {
+      "field": "apartment",
+      "value_text": "conditional",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2022-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.314660"
+    },
+    {
+      "field": "adu",
+      "value_text": "conditional",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2022-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.328312"
+    },
+    {
+      "field": "adu",
+      "value_text": "conditional",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2022-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.343720"
+    },
+    {
+      "field": "multifamily",
+      "value_text": "conditional",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2022-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.348494"
+    },
+    {
+      "field": "adu",
+      "value_text": "conditional",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2022-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.377597"
+    },
+    {
+      "field": "adu",
+      "value_text": "conditional",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2022-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.393738"
+    },
+    {
+      "field": "adu",
+      "value_text": "conditional",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2022-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.409233"
+    },
+    {
+      "field": "adu",
+      "value_text": "conditional",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2022-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.425230"
+    },
+    {
+      "field": "adu",
+      "value_text": "conditional",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2022-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.441085"
+    },
+    {
+      "field": "adu",
+      "value_text": "conditional",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2022-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.456971"
+    },
+    {
+      "field": "adu",
+      "value_text": "conditional",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2022-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.472518"
+    },
+    {
+      "field": "adu",
+      "value_text": "conditional",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2022-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.488100"
+    },
+    {
+      "field": "adu",
+      "value_text": "conditional",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2022-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.503705"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2022-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.526220"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2022-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.532153"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2022-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.535186"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2022-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.537664"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2022-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.540087"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2022-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.542546"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2022-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.547887"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2022-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.554020"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2022-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.559842"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2022-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.565761"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2022-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.571385"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2022-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.577108"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2022-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.582862"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2022-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.588935"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2022-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.594638"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2022-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.600458"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2022-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.606222"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2022-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.626478"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2022-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.632666"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2022-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.638369"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2022-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.644184"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2022-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.649958"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2022-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.655911"
+    },
+    {
+      "field": "apartment",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2022-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.657830"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2022-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.660445"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2022-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.665603"
+    },
+    {
+      "field": "apartment",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2022-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.667393"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2022-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.670086"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2022-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.675343"
+    },
+    {
+      "field": "multifamily",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2022-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.676754"
+    },
+    {
+      "field": "overlay_name",
+      "value_text": "Map Amendment at Approximately 1330 South 700 West Motion Sheet Airport Influence Overlay Zone",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2021-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.695830"
+    },
+    {
+      "field": "overlay_name",
+      "value_text": "at Approximately 1330 South 700 West Motion Sheet Motion Sheet Airport Influence Overlay Zone",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2021-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.702456"
+    },
+    {
+      "field": "apartment",
+      "value_text": "conditional",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2021-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.704913"
+    },
+    {
+      "field": "apartment",
+      "value_text": "conditional",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2021-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.706668"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2021-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.712074"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2021-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.715097"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2021-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.720516"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2021-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.723916"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2021-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.729374"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2021-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.735283"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2021-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.755804"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2021-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.761982"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2021-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.767869"
+    },
+    {
+      "field": "duplex",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2021-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.769134"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2021-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.774300"
+    },
+    {
+      "field": "duplex",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2021-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.775637"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2021-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.776653"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2021-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.777703"
+    },
+    {
+      "field": "duplex",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2021-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.778477"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2021-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.783658"
+    },
+    {
+      "field": "duplex",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2021-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.784947"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2021-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.790886"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2021-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.796864"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2021-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.802965"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2021-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.809083"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2021-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.815006"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2021-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.816528"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2021-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.817573"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2021-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.822966"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2021-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.829077"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2021-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.834819"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2021-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.840574"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2021-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.846381"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2021-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.852156"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2021-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.872819"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2021-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.878787"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2021-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.884924"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2021-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.890930"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2021-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.897249"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2021-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.903274"
+    },
+    {
+      "field": "multifamily",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2021-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.904738"
+    },
+    {
+      "field": "multifamily",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/2021-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.905705"
+    },
+    {
+      "field": "adu",
+      "value_text": "conditional",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/2006-2018-planning-commission-records/2020-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.934200"
+    },
+    {
+      "field": "adu",
+      "value_text": "conditional",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/2006-2018-planning-commission-records/2020-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.951555"
+    },
+    {
+      "field": "adu",
+      "value_text": "conditional",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/2006-2018-planning-commission-records/2020-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.968904"
+    },
+    {
+      "field": "adu",
+      "value_text": "conditional",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/2006-2018-planning-commission-records/2020-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:35.986059"
+    },
+    {
+      "field": "adu",
+      "value_text": "conditional",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/2006-2018-planning-commission-records/2020-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:36.019181"
+    },
+    {
+      "field": "adu",
+      "value_text": "conditional",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/2006-2018-planning-commission-records/2020-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:36.036839"
+    },
+    {
+      "field": "adu",
+      "value_text": "conditional",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/2006-2018-planning-commission-records/2020-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:36.053984"
+    },
+    {
+      "field": "adu",
+      "value_text": "conditional",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/2006-2018-planning-commission-records/2020-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:36.071293"
+    },
+    {
+      "field": "adu",
+      "value_text": "conditional",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/2006-2018-planning-commission-records/2020-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:36.088145"
+    },
+    {
+      "field": "adu",
+      "value_text": "conditional",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/2006-2018-planning-commission-records/2020-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:36.105560"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/2006-2018-planning-commission-records/2020-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:36.113682"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/2006-2018-planning-commission-records/2020-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:36.119850"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/2006-2018-planning-commission-records/2020-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:36.126163"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/2006-2018-planning-commission-records/2020-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:36.147375"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/2006-2018-planning-commission-records/2020-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:36.154199"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/2006-2018-planning-commission-records/2020-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:36.160516"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/2006-2018-planning-commission-records/2020-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:36.167149"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/2006-2018-planning-commission-records/2020-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:36.173560"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/2006-2018-planning-commission-records/2020-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:36.180021"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/2006-2018-planning-commission-records/2020-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:36.186232"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/2006-2018-planning-commission-records/2020-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:36.192411"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/2006-2018-planning-commission-records/2020-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:36.198963"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/2006-2018-planning-commission-records/2020-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:36.205485"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/2006-2018-planning-commission-records/2020-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:36.211859"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/2006-2018-planning-commission-records/2020-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:36.218281"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/2006-2018-planning-commission-records/2020-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:36.224551"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/2006-2018-planning-commission-records/2020-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:36.231014"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/2006-2018-planning-commission-records/2020-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:36.251727"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/2006-2018-planning-commission-records/2020-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:36.258486"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/2006-2018-planning-commission-records/2020-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:36.265040"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/2006-2018-planning-commission-records/2020-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:36.271663"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/2006-2018-planning-commission-records/2020-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:36.278094"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/2006-2018-planning-commission-records/2020-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:36.284536"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/2006-2018-planning-commission-records/2020-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:36.290815"
+    },
+    {
+      "field": "duplex",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/2006-2018-planning-commission-records/2020-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:36.292200"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/2006-2018-planning-commission-records/2020-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:36.298252"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/2006-2018-planning-commission-records/2020-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:36.304697"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/2006-2018-planning-commission-records/2020-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:36.311234"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/2006-2018-planning-commission-records/2020-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:36.317672"
+    },
+    {
+      "field": "duplex",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/2006-2018-planning-commission-records/2020-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:36.319050"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/2006-2018-planning-commission-records/2020-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:36.324828"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/2006-2018-planning-commission-records/2020-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:36.331330"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/2006-2018-planning-commission-records/2020-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:36.352320"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/2006-2018-planning-commission-records/2020-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:36.358778"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/2006-2018-planning-commission-records/2020-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:36.365439"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/2006-2018-planning-commission-records/2020-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:36.371922"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/2006-2018-planning-commission-records/2020-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:36.378536"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/2006-2018-planning-commission-records/2020-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:36.384876"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/2006-2018-planning-commission-records/2020-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:36.391477"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/2006-2018-planning-commission-records/2020-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:36.398144"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/2006-2018-planning-commission-records/2020-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:36.401274"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/2006-2018-planning-commission-records/2020-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:36.403840"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/2006-2018-planning-commission-records/2020-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:36.409736"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/2006-2018-planning-commission-records/2020-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:36.416276"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/2006-2018-planning-commission-records/2020-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:36.422787"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/2006-2018-planning-commission-records/2020-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:36.429184"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/2006-2018-planning-commission-records/2020-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:36.450598"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/2006-2018-planning-commission-records/2020-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:36.457277"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/2006-2018-planning-commission-records/2020-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:36.463770"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/2006-2018-planning-commission-records/2020-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:36.470739"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/2006-2018-planning-commission-records/2020-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:36.477365"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/2006-2018-planning-commission-records/2020-planning-commission-records/",
+      "last_updated": "2026-03-11T20:55:36.483913"
+    },
+    {
+      "field": "overlay_name",
+      "value_text": "Zone Motion Sheet Medicinal Cannabis Text Amendment Motion Sheet Business Park-I Overlay",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/planning-commission-agendas-minutes/2019-planning-commission-meeting-records/",
+      "last_updated": "2026-03-11T20:55:36.499211"
+    },
+    {
+      "field": "overlay_name",
+      "value_text": "Sheet Medicinal Cannabis Text Amendment Motion Sheet Motion Sheet Business Park-I Overlay",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/planning-commission-agendas-minutes/2019-planning-commission-meeting-records/",
+      "last_updated": "2026-03-11T20:55:36.506234"
+    },
+    {
+      "field": "adu",
+      "value_text": "conditional",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/planning-commission-agendas-minutes/2019-planning-commission-meeting-records/",
+      "last_updated": "2026-03-11T20:55:36.523118"
+    },
+    {
+      "field": "adu",
+      "value_text": "conditional",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/planning-commission-agendas-minutes/2019-planning-commission-meeting-records/",
+      "last_updated": "2026-03-11T20:55:36.541883"
+    },
+    {
+      "field": "adu",
+      "value_text": "conditional",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/planning-commission-agendas-minutes/2019-planning-commission-meeting-records/",
+      "last_updated": "2026-03-11T20:55:36.560719"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/planning-commission-agendas-minutes/2019-planning-commission-meeting-records/",
+      "last_updated": "2026-03-11T20:55:36.585131"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/planning-commission-agendas-minutes/2019-planning-commission-meeting-records/",
+      "last_updated": "2026-03-11T20:55:36.591801"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/planning-commission-agendas-minutes/2019-planning-commission-meeting-records/",
+      "last_updated": "2026-03-11T20:55:36.598449"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/planning-commission-agendas-minutes/2019-planning-commission-meeting-records/",
+      "last_updated": "2026-03-11T20:55:36.605257"
+    },
+    {
+      "field": "townhome",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/planning-commission-agendas-minutes/2019-planning-commission-meeting-records/",
+      "last_updated": "2026-03-11T20:55:36.606414"
+    },
+    {
+      "field": "townhome",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/planning-commission-agendas-minutes/2019-planning-commission-meeting-records/",
+      "last_updated": "2026-03-11T20:55:36.606993"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/planning-commission-agendas-minutes/2019-planning-commission-meeting-records/",
+      "last_updated": "2026-03-11T20:55:36.612999"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/planning-commission-agendas-minutes/2019-planning-commission-meeting-records/",
+      "last_updated": "2026-03-11T20:55:36.619867"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/planning-commission-agendas-minutes/2019-planning-commission-meeting-records/",
+      "last_updated": "2026-03-11T20:55:36.626466"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/planning-commission-agendas-minutes/2019-planning-commission-meeting-records/",
+      "last_updated": "2026-03-11T20:55:36.633116"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/planning-commission-agendas-minutes/2019-planning-commission-meeting-records/",
+      "last_updated": "2026-03-11T20:55:36.639885"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/planning-commission-agendas-minutes/2019-planning-commission-meeting-records/",
+      "last_updated": "2026-03-11T20:55:36.646604"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/planning-commission-agendas-minutes/2019-planning-commission-meeting-records/",
+      "last_updated": "2026-03-11T20:55:36.653100"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/planning-commission-agendas-minutes/2019-planning-commission-meeting-records/",
+      "last_updated": "2026-03-11T20:55:36.659786"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/planning-commission-agendas-minutes/2019-planning-commission-meeting-records/",
+      "last_updated": "2026-03-11T20:55:36.666220"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/planning-commission-agendas-minutes/2019-planning-commission-meeting-records/",
+      "last_updated": "2026-03-11T20:55:36.688108"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/planning-commission-agendas-minutes/2019-planning-commission-meeting-records/",
+      "last_updated": "2026-03-11T20:55:36.694731"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/planning-commission-agendas-minutes/2019-planning-commission-meeting-records/",
+      "last_updated": "2026-03-11T20:55:36.701176"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/planning-commission-agendas-minutes/2019-planning-commission-meeting-records/",
+      "last_updated": "2026-03-11T20:55:36.708120"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/planning-commission-agendas-minutes/2019-planning-commission-meeting-records/",
+      "last_updated": "2026-03-11T20:55:36.711457"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/planning-commission-agendas-minutes/2019-planning-commission-meeting-records/",
+      "last_updated": "2026-03-11T20:55:36.713955"
+    },
+    {
+      "field": "district_name",
+      "value_text": "Low Density Multi-Family Residential Zoning Standards Briefing",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/2018-planning-commission-meeting-records//",
+      "last_updated": "2026-03-11T20:55:36.724049"
+    },
+    {
+      "field": "district_name",
+      "value_text": "Low Density Multi-Family Residential Zoning Standards Briefing",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/2018-planning-commission-meeting-records//",
+      "last_updated": "2026-03-11T20:55:36.725149"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/2018-planning-commission-meeting-records//",
+      "last_updated": "2026-03-11T20:55:36.727759"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/2018-planning-commission-meeting-records//",
+      "last_updated": "2026-03-11T20:55:36.730191"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/2018-planning-commission-meeting-records//",
+      "last_updated": "2026-03-11T20:55:36.732646"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/2018-planning-commission-meeting-records//",
+      "last_updated": "2026-03-11T20:55:36.735221"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/2018-planning-commission-meeting-records//",
+      "last_updated": "2026-03-11T20:55:36.737641"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/2018-planning-commission-meeting-records//",
+      "last_updated": "2026-03-11T20:55:36.740362"
+    },
+    {
+      "field": "overlay_name",
+      "value_text": "Vivint Arena Sign Overlay",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/2017-planning-commission-meeting-records/",
+      "last_updated": "2026-03-11T20:55:36.754948"
+    },
+    {
+      "field": "overlay_name",
+      "value_text": "Use Provisions Text Amendment Motion Sheet August 9 August 9 Vivint Arena Sign Overlay",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/2017-planning-commission-meeting-records/",
+      "last_updated": "2026-03-11T20:55:36.762038"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/2017-planning-commission-meeting-records/",
+      "last_updated": "2026-03-11T20:55:36.765561"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/public-meetings/2017-planning-commission-meeting-records/",
+      "last_updated": "2026-03-11T20:55:36.768091"
+    },
+    {
+      "field": "multifamily",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/appeals-hearing-officer-meeting-records/2023-appeals-hearing-officer-records/",
+      "last_updated": "2026-03-11T20:55:36.803284"
+    },
+    {
+      "field": "multifamily",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/appeals-hearing-officer-meeting-records/2023-appeals-hearing-officer-records/",
+      "last_updated": "2026-03-11T20:55:36.804507"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/appeals-hearing-officer-meeting-records/2020-appeals-hearing-officer-records/",
+      "last_updated": "2026-03-11T20:55:36.842301"
+    },
+    {
+      "field": "adu",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.slc.gov/planning/appeals-hearing-officer-meeting-records/2020-appeals-hearing-officer-records/",
+      "last_updated": "2026-03-11T20:55:36.849377"
+    }
+  ]
+}

@@ -1,0 +1,306 @@
+{
+  "districts": {
+    "A5": {
+      "aliases": [
+        "A-5",
+        "Agricultural"
+      ],
+      "allowed_use_types": [
+        "single_family_residential",
+        "agricultural"
+      ],
+      "district": "A5",
+      "height_limit_ft": 35.0,
+      "lot_coverage_max": 0.2,
+      "max_building_height_ft": 35.0,
+      "max_lot_coverage": 0.2,
+      "max_units_per_acre": 0.2,
+      "min_lot_depth_ft": null,
+      "min_lot_size_sqft": 217800.0,
+      "min_lot_width_ft": null,
+      "setbacks": {
+        "front": 30.0,
+        "rear": 30.0,
+        "side": 15.0
+      },
+      "source_documents": [
+        "zoning_data_priority_v4/draper/documents/municipal_code_html_1806.html",
+        "zoning_data_priority_v4/draper/documents/municipal_code_pdf_1823.pdf"
+      ]
+    },
+    "C-2": {
+      "aliases": [
+        "C2",
+        "Commercial"
+      ],
+      "allowed_use_types": [
+        "commercial",
+        "mixed_use"
+      ],
+      "district": "C-2",
+      "height_limit_ft": 50.0,
+      "lot_coverage_max": 0.75,
+      "max_building_height_ft": 50.0,
+      "max_lot_coverage": 0.75,
+      "max_units_per_acre": 10.0,
+      "min_lot_depth_ft": null,
+      "min_lot_size_sqft": 2500.0,
+      "min_lot_width_ft": null,
+      "setbacks": {
+        "front": 10.0,
+        "rear": 10.0,
+        "side": 0.0
+      },
+      "source_documents": [
+        "zoning_data_priority_v4/draper/documents/municipal_code_html_1806.html",
+        "zoning_data_priority_v4/draper/documents/municipal_code_pdf_1823.pdf"
+      ]
+    },
+    "R3": {
+      "aliases": [
+        "R-3",
+        "Residential"
+      ],
+      "allowed_use_types": [
+        "single_family_residential"
+      ],
+      "district": "R3",
+      "height_limit_ft": 35.0,
+      "lot_coverage_max": 0.45,
+      "max_building_height_ft": 35.0,
+      "max_lot_coverage": 0.45,
+      "max_units_per_acre": 4.0,
+      "min_lot_depth_ft": null,
+      "min_lot_size_sqft": 13000.0,
+      "min_lot_width_ft": null,
+      "setbacks": {
+        "front": 25.0,
+        "rear": 20.0,
+        "side": 10.0
+      },
+      "source_documents": [
+        "zoning_data_priority_v4/draper/documents/municipal_code_html_1806.html",
+        "zoning_data_priority_v4/draper/documents/municipal_code_pdf_1823.pdf"
+      ]
+    },
+    "R4": {
+      "aliases": [
+        "R-4",
+        "Residential 4"
+      ],
+      "allowed_use_types": [
+        "single_family_residential"
+      ],
+      "district": "R4",
+      "height_limit_ft": 35.0,
+      "lot_coverage_max": 0.48,
+      "max_building_height_ft": 35.0,
+      "max_lot_coverage": 0.48,
+      "max_units_per_acre": 4.36,
+      "min_lot_depth_ft": null,
+      "min_lot_size_sqft": 10000.0,
+      "min_lot_width_ft": null,
+      "setbacks": {
+        "front": 25.0,
+        "rear": 20.0,
+        "side": 8.0
+      },
+      "source_documents": [
+        "zoning_data_priority_v4/draper/documents/municipal_code_html_1806.html",
+        "zoning_data_priority_v4/draper/documents/municipal_code_pdf_1823.pdf"
+      ]
+    },
+    "R5": {
+      "aliases": [
+        "R-5",
+        "Residential 5"
+      ],
+      "allowed_use_types": [
+        "single_family_residential"
+      ],
+      "district": "R5",
+      "height_limit_ft": 35.0,
+      "lot_coverage_max": 0.5,
+      "max_building_height_ft": 35.0,
+      "max_lot_coverage": 0.5,
+      "max_units_per_acre": 5.45,
+      "min_lot_depth_ft": null,
+      "min_lot_size_sqft": 8000.0,
+      "min_lot_width_ft": null,
+      "setbacks": {
+        "front": 25.0,
+        "rear": 20.0,
+        "side": 8.0
+      },
+      "source_documents": [
+        "zoning_data_priority_v4/draper/documents/municipal_code_html_1806.html",
+        "zoning_data_priority_v4/draper/documents/municipal_code_pdf_1823.pdf"
+      ]
+    },
+    "RA1": {
+      "aliases": [
+        "RA-1",
+        "Residential Agricultural"
+      ],
+      "allowed_use_types": [
+        "single_family_residential"
+      ],
+      "district": "RA1",
+      "height_limit_ft": 35.0,
+      "lot_coverage_max": 0.35,
+      "max_building_height_ft": 35.0,
+      "max_lot_coverage": 0.35,
+      "max_units_per_acre": 1.0,
+      "min_lot_depth_ft": null,
+      "min_lot_size_sqft": 43560.0,
+      "min_lot_width_ft": null,
+      "setbacks": {
+        "front": 30.0,
+        "rear": 25.0,
+        "side": 12.0
+      },
+      "source_documents": [
+        "zoning_data_priority_v4/draper/documents/municipal_code_html_1806.html",
+        "zoning_data_priority_v4/draper/documents/municipal_code_pdf_1823.pdf"
+      ]
+    },
+    "RA2": {
+      "aliases": [
+        "RA-2",
+        "Residential Agricultural 2"
+      ],
+      "allowed_use_types": [
+        "single_family_residential",
+        "agricultural"
+      ],
+      "district": "RA2",
+      "height_limit_ft": 35.0,
+      "lot_coverage_max": 0.35,
+      "max_building_height_ft": 35.0,
+      "max_lot_coverage": 0.35,
+      "max_units_per_acre": 2.0,
+      "min_lot_depth_ft": null,
+      "min_lot_size_sqft": 21780.0,
+      "min_lot_width_ft": null,
+      "setbacks": {
+        "front": 30.0,
+        "rear": 25.0,
+        "side": 12.0
+      },
+      "source_documents": [
+        "zoning_data_priority_v4/draper/documents/municipal_code_html_1806.html",
+        "zoning_data_priority_v4/draper/documents/municipal_code_pdf_1823.pdf"
+      ]
+    },
+    "RM": {
+      "aliases": [
+        "R-M",
+        "Residential Multi-Family"
+      ],
+      "allowed_use_types": [
+        "multifamily_residential"
+      ],
+      "district": "RM",
+      "height_limit_ft": 35.0,
+      "lot_coverage_max": 0.55,
+      "max_building_height_ft": 35.0,
+      "max_lot_coverage": 0.55,
+      "max_units_per_acre": 12.0,
+      "min_lot_depth_ft": null,
+      "min_lot_size_sqft": 3600.0,
+      "min_lot_width_ft": null,
+      "setbacks": {
+        "front": 20.0,
+        "rear": 20.0,
+        "side": 8.0
+      },
+      "source_documents": [
+        "zoning_data_priority_v4/draper/documents/municipal_code_html_1806.html",
+        "zoning_data_priority_v4/draper/documents/municipal_code_pdf_1823.pdf"
+      ]
+    },
+    "RM1": {
+      "aliases": [
+        "R-M1",
+        "Residential Multi-Family 1"
+      ],
+      "allowed_use_types": [
+        "multifamily_residential"
+      ],
+      "district": "RM1",
+      "height_limit_ft": 35.0,
+      "lot_coverage_max": 0.5,
+      "max_building_height_ft": 35.0,
+      "max_lot_coverage": 0.5,
+      "max_units_per_acre": 8.0,
+      "min_lot_depth_ft": null,
+      "min_lot_size_sqft": 5000.0,
+      "min_lot_width_ft": null,
+      "setbacks": {
+        "front": 20.0,
+        "rear": 20.0,
+        "side": 8.0
+      },
+      "source_documents": [
+        "zoning_data_priority_v4/draper/documents/municipal_code_html_1806.html",
+        "zoning_data_priority_v4/draper/documents/municipal_code_pdf_1823.pdf"
+      ]
+    },
+    "RR-22": {
+      "aliases": [
+        "RR22",
+        "Rural Residential 22000"
+      ],
+      "allowed_use_types": [
+        "single_family_residential"
+      ],
+      "district": "RR-22",
+      "height_limit_ft": 35.0,
+      "lot_coverage_max": 0.32,
+      "max_building_height_ft": 35.0,
+      "max_lot_coverage": 0.32,
+      "max_units_per_acre": 1.98,
+      "min_lot_depth_ft": null,
+      "min_lot_size_sqft": 22000.0,
+      "min_lot_width_ft": null,
+      "setbacks": {
+        "front": 30.0,
+        "rear": 25.0,
+        "side": 12.0
+      },
+      "source_documents": [
+        "zoning_data_priority_v4/draper/documents/municipal_code_html_1806.html",
+        "zoning_data_priority_v4/draper/documents/municipal_code_pdf_1823.pdf"
+      ]
+    },
+    "RR-43": {
+      "aliases": [
+        "RR43",
+        "Rural Residential 43000"
+      ],
+      "allowed_use_types": [
+        "single_family_residential"
+      ],
+      "district": "RR-43",
+      "height_limit_ft": 35.0,
+      "lot_coverage_max": 0.28,
+      "max_building_height_ft": 35.0,
+      "max_lot_coverage": 0.28,
+      "max_units_per_acre": 1.01,
+      "min_lot_depth_ft": null,
+      "min_lot_size_sqft": 43000.0,
+      "min_lot_width_ft": null,
+      "setbacks": {
+        "front": 30.0,
+        "rear": 25.0,
+        "side": 15.0
+      },
+      "source_documents": [
+        "zoning_data_priority_v4/draper/documents/municipal_code_html_1806.html",
+        "zoning_data_priority_v4/draper/documents/municipal_code_pdf_1823.pdf"
+      ]
+    }
+  },
+  "jurisdiction": "Draper",
+  "jurisdiction_slug": "draper"
+}

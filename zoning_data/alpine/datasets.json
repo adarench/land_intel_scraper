@@ -1,0 +1,85 @@
+{
+  "city": "Alpine",
+  "jurisdiction": "Alpine",
+  "datasets": [
+    {
+      "type": "Document",
+      "name": "Land Use Map (PDF)",
+      "format": "PDF",
+      "source_url": "https://www.alpinecity.org/DocumentCenter/View/792/Land-Use-Map-PDF",
+      "last_updated": "2026-03-11T20:18:50.046297",
+      "path": "zoning_data/alpine/documents/future_land_use_pdf_1184.pdf"
+    },
+    {
+      "type": "Document",
+      "name": "City Maps",
+      "format": "HTML",
+      "source_url": "https://www.alpinecity.org/168/Planning-Zoning",
+      "last_updated": "2026-03-11T20:18:43.585718",
+      "path": "zoning_data/alpine/documents/planning_homepage_1178.html"
+    },
+    {
+      "type": "Document",
+      "name": "Cancelled--Planning Commission Meeting",
+      "format": "HTML",
+      "source_url": "http://www.alpinecity.org/Calendar.aspx?EID=1269",
+      "last_updated": "2026-03-11T20:18:44.643917",
+      "path": "zoning_data/alpine/documents/planning_homepage_1179.html"
+    },
+    {
+      "type": "Document",
+      "name": "Applications",
+      "format": "HTML",
+      "source_url": "https://www.alpinecity.org/168/Planning-Zoning#tab0c69be75-4c63-4555-9b71-f95ac8a88c69_0",
+      "last_updated": "2026-03-11T20:18:45.475908",
+      "path": "zoning_data/alpine/documents/planning_homepage_1180.html"
+    },
+    {
+      "type": "Document",
+      "name": "City Maps",
+      "format": "HTML",
+      "source_url": "https://www.alpinecity.org/168/Planning-Zoning#tab0c69be75-4c63-4555-9b71-f95ac8a88c69_1",
+      "last_updated": "2026-03-11T20:18:46.382659",
+      "path": "zoning_data/alpine/documents/planning_homepage_1181.html"
+    },
+    {
+      "type": "Document",
+      "name": "Skip to Main Content",
+      "format": "HTML",
+      "source_url": "https://www.alpinecity.org/168/Planning-Zoning#ccb4123a47-87b8-417e-b44f-506aed8244d2",
+      "last_updated": "2026-03-11T20:18:47.418753",
+      "path": "zoning_data/alpine/documents/planning_homepage_1182.html"
+    },
+    {
+      "type": "Document",
+      "name": "Planning Commission Agenda Application Form",
+      "format": "PDF",
+      "source_url": "https://www.alpinecity.org/DocumentCenter/View/1016/Planning-Commission-Agenda-Application-Form",
+      "last_updated": "2026-03-11T20:18:47.984082",
+      "path": "zoning_data/alpine/documents/planning_homepage_1183.pdf"
+    },
+    {
+      "type": "Document",
+      "name": "Related Documents-Master Plans",
+      "format": "HTML",
+      "source_url": "https://www.alpinecity.org/168/Planning-Zoning#tab0c69be75-4c63-4555-9b71-f95ac8a88c69_2",
+      "last_updated": "2026-03-11T20:18:54.680096",
+      "path": "zoning_data/alpine/documents/planning_homepage_1186.html"
+    },
+    {
+      "type": "Document",
+      "name": "Zoning Map 2025",
+      "format": "PDF",
+      "source_url": "https://www.alpinecity.org/DocumentCenter/View/571/Zoning-Map-2025",
+      "last_updated": "2026-03-11T20:18:53.997823",
+      "path": "zoning_data/alpine/documents/zoning_map_pdf_1185.pdf"
+    }
+  ],
+  "counts": {
+    "districts": 0,
+    "overlays": 1,
+    "development_standards": 0,
+    "gis_layers": 0,
+    "documents": 9
+  }
+}

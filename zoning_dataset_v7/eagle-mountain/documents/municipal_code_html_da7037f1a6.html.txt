@@ -1,0 +1,715 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xml:lang="en" lang="en" xmlns="http://www.w3.org/1999/xhtml">
+  <head>
+    <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+    <meta http-equiv="Content-Style-Type" content="text/css" />
+    <meta name="format-detection" content="telephone=no" />
+	<title>Chapter 13.75 EAGLE MOUNTAIN CITY STORM WATER ORDINANCE</title>
+	<link href="../../css/body.css" rel="stylesheet" type="text/css" />
+    
+    
+  </head>
+  <body>
+    <!--BeginNoIndex-->
+    <div id="navTop">
+      <a href="/UT/EagleMountain">
+        <img src="../images/toc.gif" alt="Home" border="0" />
+      </a>
+      <a href="../EagleMountain13/EagleMountain1335.html">
+        <img src="../images/prev.gif" alt="Previous" border="0" />
+      </a>
+      <a href="../EagleMountain14/EagleMountain14.html">
+        <img src="../images/next.gif" alt="Next" border="0" />
+      </a>
+    </div>
+    <!--EndNoIndex-->
+    <div id="mainContent">
+      <h2 class="CH"><a name="13.75"></a>Chapter 13.75<br />EAGLE MOUNTAIN CITY STORM WATER ORDINANCE</h2>
+            <p class="digCH">Sections:</p>
+
+            <p class="CiteTOC"><a href="#13.75.010">13.75.010&nbsp;&nbsp;&nbsp;&nbsp;Findings on storm water runoff.</a></p>
+
+            <p class="CiteTOC"><a href="#13.75.020">13.75.020&nbsp;&nbsp;&nbsp;&nbsp;Purpose and objectives.</a></p>
+
+            <p class="CiteTOC"><a href="#13.75.030">13.75.030&nbsp;&nbsp;&nbsp;&nbsp;Definitions.</a></p>
+
+            <p class="CiteTOC"><a href="#13.75.040">13.75.040&nbsp;&nbsp;&nbsp;&nbsp;Administration.</a></p>
+
+            <p class="CiteTOC"><a href="#13.75.050">13.75.050&nbsp;&nbsp;&nbsp;&nbsp;Storm water utility and fund.</a></p>
+
+            <p class="CiteTOC"><a href="#13.75.060">13.75.060&nbsp;&nbsp;&nbsp;&nbsp;Ownership of city storm water facilities and assets.</a></p>
+
+            <p class="CiteTOC"><a href="#13.75.070">13.75.070&nbsp;&nbsp;&nbsp;&nbsp;Storm water utility fee.</a></p>
+
+            <p class="CiteTOC"><a href="#13.75.080">13.75.080&nbsp;&nbsp;&nbsp;&nbsp;Billing and collection.</a></p>
+
+            <p class="CiteTOC"><a href="#13.75.090">13.75.090&nbsp;&nbsp;&nbsp;&nbsp;Appeal of charges for exemptions or credits.</a></p>
+
+            <p class="CiteTOC"><a href="#13.75.100">13.75.100&nbsp;&nbsp;&nbsp;&nbsp;Storm water permits.</a></p>
+
+            <p class="CiteTOC"><a href="#13.75.110">13.75.110&nbsp;&nbsp;&nbsp;&nbsp;Storm water system design and management standards.</a></p>
+
+            <p class="CiteTOC"><a href="#13.75.120">13.75.120&nbsp;&nbsp;&nbsp;&nbsp;Final construction.</a></p>
+
+            <p class="CiteTOC"><a href="#13.75.130">13.75.130&nbsp;&nbsp;&nbsp;&nbsp;Postconstruction.</a></p>
+
+            <p class="CiteTOC"><a href="#13.75.140">13.75.140&nbsp;&nbsp;&nbsp;&nbsp;Existing locations and developments.</a></p>
+
+            <p class="CiteTOC"><a href="#13.75.150">13.75.150&nbsp;&nbsp;&nbsp;&nbsp;Illicit discharges.</a></p>
+
+            <p class="CiteTOC"><a href="#13.75.160">13.75.160&nbsp;&nbsp;&nbsp;&nbsp;Enforcement.</a></p>
+
+            <p class="CiteTOC"><a href="#13.75.170">13.75.170&nbsp;&nbsp;&nbsp;&nbsp;Penalties.</a></p>
+
+            <p class="CiteTOC"><a href="#13.75.180">13.75.180&nbsp;&nbsp;&nbsp;&nbsp;Appeals.</a></p>
+
+      <h3 class="Cite" id="13.75.010"><a name="13.75.010">13.75.010</a> Findings on storm water runoff.</h3>
+            <p class="P1">The city council has determined that the city&rsquo;s physical growth and urban development have and will continue to increase the amount of storm water runoff collected and disposed of using the city&rsquo;s storm water drainage system and facilities. The city council finds that storm water runoff causes property damage and erosion; carries concentration of nutrients, chemicals, heavy metals, oil, and toxic materials into receiving waters and ground waters; degrades the integrity of city streets, curbs, gutters and other infrastructure conveying storm water; reduces the citizens&rsquo; access to emergency services and imposes hazards to both life and property. In addition, federal and state governments have established environmental protection regulations for water quality and requirements for the city&rsquo;s discharge of its storm water into receiving waters. [Ord. <a href="../../ords/O-20-2022.pdf">O-20-2022</a> &sect;&nbsp;2 (Exh. A); Ord. <a href="../../ords/O-02-2014.pdf">O-02-2014</a> (Exh. A); Ord. <a href="../../ords/O-14-2010.pdf">O-14-2010</a> &sect;&nbsp;1 (Exh. 1)].</p>
+
+      <h3 class="Cite" id="13.75.020"><a name="13.75.020">13.75.020</a> Purpose and objectives.</h3>
+            <p class="P1">It is the purpose of this chapter to:</p>
+
+            <p class="P1">A.&nbsp;Protect, maintain, and enhance the environment of Eagle Mountain City.</p>
+
+            <p class="P1">B.&nbsp;Establish responsibilities for controlling and managing storm water runoff.</p>
+
+            <p class="P1">C.&nbsp;Protect the public health, safety and the general welfare of the citizens of the city, by controlling discharges of pollutants to the city&rsquo;s storm water system and to maintain and improve the quality of the receiving waters into which the storm water outfalls flow, including, without limitation, lakes, rivers, streams, ponds, wetlands, and ground water of the city.</p>
+
+            <p class="P1">D.&nbsp;Enable the city to comply with the National Pollution Discharge Elimination System permit (NPDES/UPDES) and applicable regulations, <a href="https://www.ecfr.gov/current/title-40/" target="_blank" rel="noopener noreferrer">40</a> CFR <a href="https://www.ecfr.gov/cfr-reference?cfr[reference]=40+CFR+122.26" target="_blank" rel="noopener noreferrer">122.26</a> for storm water discharges.</p>
+
+            <p class="P1">E.&nbsp;Allow the city to exercise the powers granted by Utah Code, which provides that, among other powers municipalities have with respect to storm water facilities, is the power by ordinance or resolution to:</p>
+
+            <p class="P2">1.&nbsp;Exercise general regulation over the planning, location, construction, and operation and maintenance of storm water facilities in the municipality, whether or not owned and operated by the municipality;</p>
+
+            <p class="P2">2.&nbsp;Adopt any rules and regulations deemed necessary to accomplish the purposes of this statute, including the adoption of a system of fees for services and permits;</p>
+
+            <p class="P2">3.&nbsp;Establish standards to regulate the quantity of storm water discharged and to regulate storm water contaminants as may be necessary to protect water quality;</p>
+
+            <p class="P2">4.&nbsp;Review and approve plans and plats for storm water management in proposed subdivisions or commercial developments;</p>
+
+            <p class="P2">5.&nbsp;Issue permits for storm water discharges, or for the construction, alteration, extension, or repair of storm water facilities;</p>
+
+            <p class="P2">6.&nbsp;Suspend or revoke permits when it is determined that the permittee has violated any applicable ordinance, resolution, or condition of the permit;</p>
+
+            <p class="P2">7.&nbsp;Regulate and prohibit discharges into storm water facilities of sanitary, industrial, or commercial sewage or waters that have otherwise been contaminated; and</p>
+
+            <p class="P2">8.&nbsp;Expend funds to remediate or mitigate the detrimental effects of contaminated land or other sources of storm water contamination, whether public or private. [Ord. <a href="../../ords/O-20-2022.pdf">O-20-2022</a> &sect;&nbsp;2 (Exh. A); Ord. <a href="../../ords/O-02-2014.pdf">O-02-2014</a> (Exh. A)].</p>
+
+      <h3 class="Cite" id="13.75.030"><a name="13.75.030">13.75.030</a> Definitions.</h3>
+            <p class="P1">For the purpose of this chapter, the following definitions shall apply:</p>
+
+            <p class="P1">A.&nbsp;&ldquo;As-built plans&rdquo; means drawings depicting conditions as they were actually constructed.</p>
+
+            <p class="P1">B.&nbsp;&ldquo;Best management practices&rdquo; or &ldquo;BMPs&rdquo; are physical, structural, and/or managerial practices that, when used singly or in combination, prevent or reduce pollution of water, that have been approved by Eagle Mountain City and that have been incorporated by reference into this chapter as if fully set out therein. For purposes of this title, the relevant BMPs are more particularly defined in the Eagle Mountain City storm water management program.</p>
+
+            <p class="P1">C.&nbsp;&ldquo;Channel&rdquo; means a natural or artificial watercourse with a definite bed and banks that conducts flowing water continuously or periodically.</p>
+
+            <p class="P1">D.&nbsp;&ldquo;City&rdquo; means Eagle Mountain City, a municipal corporation of the state of Utah.</p>
+
+            <p class="P1">E.&nbsp;&ldquo;City engineer&rdquo; means the city engineer of Eagle Mountain City, or authorized designee.</p>
+
+            <p class="P1">F.&nbsp;&ldquo;City storm water system&rdquo; means storm systems that receive runoff from public right-of-way, natural waterways and systems identified in a city easement.</p>
+
+            <p class="P1">G.&nbsp;&ldquo;Community water&rdquo; means any and all rivers, streams, creeks, branches, lakes, reservoirs, ponds, drainage systems, springs, wetlands, wells and other bodies of surface or subsurface water, natural or artificial, lying within or forming a part of the boundaries of Eagle Mountain City.</p>
+
+            <p class="P1">H.&nbsp;&ldquo;Contaminant&rdquo; means any physical, chemical, biological, or radiological substance or matter in water.</p>
+
+            <p class="P1">I.&nbsp;&ldquo;Council&rdquo; means the city council.</p>
+
+            <p class="P1">J.&nbsp;&ldquo;Design storm event&rdquo; means a hypothetical storm event, of a given frequency interval and duration, used in the analysis and design of a storm water facility.</p>
+
+            <p class="P1">K.&nbsp;&ldquo;Discharge&rdquo; means dispose, deposit, spill, pour, inject, seep, dump, leak or place by any means, or that which is disposed, deposited, spilled, poured, injected, seeped, dumped, leaked, or placed by any means including any direct or indirect entry of any solid or liquid matter into the municipal separate storm sewer system.</p>
+
+            <p class="P1">L.&nbsp;&ldquo;Easement&rdquo; means an acquired privilege or right of use or enjoyment that a person, party, firm, corporation, municipality or other legal entity has in the land of another.</p>
+
+            <p class="P1">M.&nbsp;&ldquo;Erosion&rdquo; means the removal of soil particles by the action of water, wind, ice or other geological agents, whether naturally occurring or acting in conjunction with or promoted by anthropogenic activities or effects.</p>
+
+            <p class="P1">N.&nbsp;&ldquo;Erosion and sediment control plan&rdquo; means a written plan (including drawings or other graphic representations) that is designed to minimize the accelerated erosion and sediment runoff at a site during construction activities.</p>
+
+            <p class="P1">O.&nbsp;&ldquo;Equivalent residential unit (ERU)&rdquo; means a configuration of development, or impervious surfaces on a parcel, contributing runoff to the city&rsquo;s storm water system or which represents the estimated use of the system that is approximately equal to that contributed by a single-family residential parcel. A single-family residential parcel has been determined to contain an average of 4,000 square feet of impervious surface. One ERU is equal to 4,000 square feet of impervious surface area.</p>
+
+            <p class="P1">P.&nbsp;&ldquo;General construction storm water permit&rdquo; means a permit required by the Utah Department of Environmental Quality, Division of Water Quality.</p>
+
+            <p class="P1">Q.&nbsp;&ldquo;Hot spot&rdquo; or &ldquo;priority area&rdquo; means an area where land use or activities generate highly contaminated runoff, with concentrations of pollutants in excess of those typically found in storm water.</p>
+
+            <p class="P1">R.&nbsp;&ldquo;Illicit connections&rdquo; means illegal and/or unauthorized connections to the municipal separate storm water system whether or not such connections result in discharges into that system.</p>
+
+            <p class="P1">S.&nbsp;&ldquo;Illicit discharge&rdquo; means any discharge to the municipal separate storm sewer system that is not composed entirely of storm water and not specifically exempted.</p>
+
+            <p class="P1">T.&nbsp;&ldquo;Impervious surface&rdquo; means any hard surface, other than an undisturbed natural surface, that prevents or retards the absorption of water into the soil, or that causes water to run off the surface at a rate or quantity greater than that of the natural surface. Common impervious surfaces include, but are not limited to, rooftops, sidewalks, walkways, patio areas, driveways, parking lots, and storage areas.</p>
+
+            <p class="P1">U.&nbsp;&ldquo;Irrigation ditches&rdquo; means gravity irrigation ditches used by irrigation shareowners having a right of water passageway by ROW, easement or prescription.</p>
+
+            <p class="P1">V.&nbsp;&ldquo;Land disturbing activity&rdquo; means any activity on property that results in a change in the existing soil cover (both vegetative and nonvegetative), change in the existing soil topography, or creation of on-site storm water management facility. Land disturbing activities include, but are not limited to, development, redevelopment, demolition, construction, reconstruction, clearing, grading, filling, and excavation.</p>
+
+            <p class="P1">W.&nbsp;&ldquo;Maintenance&rdquo; means any activity that is necessary to keep a storm water facility in good working order so as to function as designed. Maintenance shall include complete reconstruction of a storm water facility if reconstruction is needed in order to restore the facility to its original operational design parameters. Maintenance shall also include the correction of any problem on the site property that may directly impair the functions of the storm water facility.</p>
+
+            <p class="P1">X.&nbsp;&ldquo;Maintenance agreement&rdquo; means a long-term storm water management agreement (LTSWMA) recorded in the land records that acts as a property deed restriction, and which provides for long-term maintenance of storm water facility and implementation of storm water management practices.</p>
+
+            <p class="P1">Y.&nbsp;&ldquo;Municipal separate storm sewer system (MS4)&rdquo; or &ldquo;municipal separate storm water system&rdquo; means the conveyances owned or operated by the municipality for the collection and transportation of storm water, including the roads and streets and their drainage systems, catch basins, curbs, gutters, ditches, manmade channels, and storm drains.</p>
+
+            <p class="P1">Z.&nbsp;&ldquo;National Pollutant Discharge Elimination System permit&rdquo; or &ldquo;NPDES permit&rdquo; means a permit issued pursuant to <a href="http://www.law.cornell.edu/uscode/text/33" target="_blank" rel="noopener noreferrer">33</a> U.S.C. <a href="http://www.law.cornell.edu/uscode/text/33/1342" target="_blank" rel="noopener noreferrer">1342</a>.</p>
+
+            <p class="P1">AA.&nbsp;&ldquo;Notice of violation (N.O.V.)&rdquo; means whenever the city engineer finds that a person is in noncompliance with this chapter, the engineer will order compliance by written notice of violation to the responsible person. Requirements in this notice are at the discretion of the engineer, and may include monitoring, payment to cover costs relating to the noncompliance, and the implementation of best management practices.</p>
+
+            <p class="P1">BB.&nbsp;&ldquo;Off-site storm water management facility&rdquo; means a structural BMP located outside the subject property boundary described in the permit application for land development activity.</p>
+
+            <p class="P1">CC.&nbsp;&ldquo;On-site storm water management facility&rdquo; means a structural BMP located within the subject property boundary described in the permit application for land development activity.</p>
+
+            <p class="P1">DD.&nbsp;&ldquo;Peak flow&rdquo; means the maximum instantaneous rate of flow of water at a particular point resulting from a storm event.</p>
+
+            <p class="P1">EE.&nbsp;&ldquo;Person&rdquo; means any and all persons, natural or artificial, including any individual, firm or association and any municipal or private corporation organized or existing under the laws of this or any other state or country.</p>
+
+            <p class="P1">FF.&nbsp;&ldquo;Preexisting conditions&rdquo; means conditions of property in its native state or changed under approval by the city or changed property that is grandfathered.</p>
+
+            <p class="P1">GG.&nbsp;&ldquo;Property owner&rdquo; means land owner of property within the boundary of Eagle Mountain City.</p>
+
+            <p class="P1">HH.&nbsp;&ldquo;Runoff&rdquo; means that portion of the precipitation on a drainage area that is discharged from the area into the municipal separate storm water system, including runoff water produced by storms, surface drainage, snow and ice melt, and other water handled by the storm sewer drainage system.</p>
+
+            <p class="P1">II.&nbsp;&ldquo;Sediment&rdquo; means solid material, both mineral and organic, that is in suspension, is being transported, or has been moved from its site of origin by air, water, gravity, or ice and has come to rest on the earth&rsquo;s surface either above or below sea level.</p>
+
+            <p class="P1">JJ.&nbsp;&ldquo;Sedimentation&rdquo; means soil particles suspended in storm water that can settle in stream beds and disrupt the natural flow of the stream.</p>
+
+            <p class="P1">KK.&nbsp;&ldquo;Soils report&rdquo; means a study of soils on a subject property with the primary purpose of characterizing and describing the soils. The soils report shall be prepared by a qualified soils engineer, who shall be directly involved in the soil characterization either by performing the investigation or by directly supervising employees.</p>
+
+            <p class="P1">LL.&nbsp;&ldquo;Stabilization&rdquo; means providing adequate measures, vegetative and/or structural, that will prevent erosion from occurring.</p>
+
+            <p class="P1">MM.&nbsp;&ldquo;Stormwater&rdquo; or &ldquo;storm water&rdquo; means storm water runoff, snow melt runoff, surface runoff, street wash waters related to street cleaning or maintenance, infiltration and drainage.</p>
+
+            <p class="P1">NN.&nbsp;&ldquo;Storm water design standards and regulations&rdquo; means current Eagle Mountain City storm water standards and regulations as adopted by the city.</p>
+
+            <p class="P1">OO.&nbsp;&ldquo;Storm water master plan&rdquo; means the current Eagle Mountain City storm water master plan as adopted by the city.</p>
+
+            <p class="P1">PP.&nbsp;&ldquo;Storm water management&rdquo; means the programs to maintain quality and quantity of storm water runoff to predevelopment levels.</p>
+
+            <p class="P1">QQ.&nbsp;&ldquo;Storm water management facilities system&rdquo; means the drainage structures, conduits, ditches, combined sewers, sewers, and all device appurtenances by means of which storm water is collected, transported, pumped, treated or disposed of.</p>
+
+            <p class="P1">RR.&nbsp;&ldquo;Storm water management plan&rdquo; means the set of drawings and other documents that comprise all the information and specifications for the programs, drainage systems, structures, BMPs, concepts and techniques intended to maintain or restore quality and quantity of storm water runoff to predevelopment levels.</p>
+
+            <p class="P1">SS.&nbsp;&ldquo;Storm water runoff&rdquo; means flow on the surface of the ground, resulting from precipitation.</p>
+
+            <p class="P1">TT.&nbsp;&ldquo;Storm water permit&rdquo; means Eagle Mountain City storm water permit as adopted by the city.</p>
+
+            <p class="P1">UU.&nbsp;&ldquo;Storm water utility&rdquo; means the storm water utility created by ordinance of the city to administer the storm water management ordinance, and other storm water rules and regulations adopted by the municipality.</p>
+
+            <p class="P1">VV.&nbsp;&ldquo;Structural BMPs&rdquo; means devices that are constructed to provide control of storm water runoff.</p>
+
+            <p class="P1">WW.&nbsp;&ldquo;Surface water&rdquo; includes waters upon the surface of the earth in bounds created naturally or artificially including, but not limited to, streams, other water courses, lakes and reservoirs.</p>
+
+            <p class="P1">XX.&nbsp;&ldquo;Watercourse&rdquo; means a permanent or intermittent stream or other body of water, either natural or manmade, which gathers or carries surface water.</p>
+
+            <p class="P1">YY.&nbsp;&ldquo;Watershed&rdquo; means all the land area that contributes runoff to a particular point along a waterway.</p>
+
+            <p class="P1">ZZ.&nbsp;&ldquo;UPDES&rdquo; means Utah Pollution Discharge Elimination System. [Ord. <a href="../../ords/O-61-2024.pdf">O-61-2024</a> &sect;&nbsp;1 (Exh. A); Ord. <a href="../../ords/O-20-2022.pdf">O-20-2022</a> &sect;&nbsp;2 (Exh. A); Ord. <a href="../../ords/O-02-2014.pdf">O-02-2014</a> (Exh. A); Ord. <a href="../../ords/O-14-2010.pdf">O-14-2010</a> &sect;&nbsp;1 (Exh. 1). Formerly 13.75.030].</p>
+
+      <h3 class="Cite" id="13.75.040"><a name="13.75.040">13.75.040</a> Administration.</h3>
+            <p class="P1">City engineer shall administer the provisions of this chapter. Nothing in this chapter shall relieve any person from responsibility for damage to other persons or property, nor impose upon Eagle Mountain City, its officers, agents or employees any liability for damage to other persons or property. [Ord. <a href="../../ords/O-20-2022.pdf">O-20-2022</a> &sect;&nbsp;2 (Exh. A); Ord. <a href="../../ords/O-02-2014.pdf">O-02-2014</a> (Exh. A)].</p>
+
+      <h3 class="Cite" id="13.75.050"><a name="13.75.050">13.75.050</a> Storm water utility and fund.</h3>
+            <p class="P1">There is created and established a storm water utility to be known as the utility or the storm water utility and a storm water fund in the city budget and accounting system. [Ord. <a href="../../ords/O-20-2022.pdf">O-20-2022</a> &sect;&nbsp;2 (Exh. A); Ord. <a href="../../ords/O-02-2014.pdf">O-02-2014</a> (Exh. A); Ord. <a href="../../ords/O-14-2010.pdf">O-14-2010</a> &sect;&nbsp;1 (Exh. 1). Formerly 13.75.040].</p>
+
+      <h3 class="Cite" id="13.75.060"><a name="13.75.060">13.75.060</a> Ownership of city storm water facilities and assets.</h3>
+            <p class="P1">The city shall operate, maintain and improve all city-owned storm water facilities used for the conveyance of storm waters through, under or over lands, watercourses, beginning at a point where storm waters first enter the storm system of the city and ending in each instance at a point where the storm waters exit from the system. Governmentally owned streets and storm water facilities operated and maintained by, or for, the county or state shall not be deemed storm water facilities. [Ord. <a href="../../ords/O-20-2022.pdf">O-20-2022</a> &sect;&nbsp;2 (Exh. A); Ord. <a href="../../ords/O-02-2014.pdf">O-02-2014</a> (Exh. A); Ord. <a href="../../ords/O-14-2010.pdf">O-14-2010</a> &sect;&nbsp;1 (Exh. 1). Formerly 13.75.050].</p>
+
+      <h3 class="Cite" id="13.75.070"><a name="13.75.070">13.75.070</a> Storm water utility fee.</h3>
+            <p class="P1">A.&nbsp;Imposed. A storm water utility fee is imposed on each developed parcel of real property within the city with impervious surfaces that contribute runoff or benefit from the storm water system. This excludes governmentally owned streets and storm water facilities operated and maintained by the city, county, or state. The charges shall fund the administration, planning, design, construction, water quality program, operation, maintenance, and repair of existing and future storm water facilities.</p>
+
+            <p class="P1">B.&nbsp;ERU. The fee shall be based on the number of equivalent residential units (ERU) contained in the parcel. One ERU equals 4,000 square feet of impervious surface area. The fee shall be established and periodically adjusted by ordinance or resolution and will be listed on the Eagle Mountain City Consolidated Fee Schedule.</p>
+
+            <p class="P1">C.&nbsp;Calculation. Each residential unit shall be assigned one ERU and shall pay a base rate of one ERU. All nonresidential parcels shall pay a multiple of this base rate, expressed in the number of ERUs, according to the measured impervious area on the parcel. [Ord. <a href="../../ords/O-61-2024.pdf">O-61-2024</a> &sect;&nbsp;1 (Exh. A); Ord. <a href="../../ords/O-20-2022.pdf">O-20-2022</a> &sect;&nbsp;2 (Exh. A); Ord. <a href="../../ords/O-02-2014.pdf">O-02-2014</a> (Exh. A); Ord. <a href="../../ords/O-14-2010.pdf">O-14-2010</a> &sect;&nbsp;1 (Exh. 1)].</p>
+
+      <h3 class="Cite" id="13.75.080"><a name="13.75.080">13.75.080</a> Billing and collection.</h3>
+            <p class="P1">A.&nbsp;Billing. The city utilities department shall cause billings for storm water utility services to be rendered periodically to the person who is the owner of the parcel, or the owner&rsquo;s agent, who has signed for water and/or sewer service to the parcel. The amounts to be billed shall be included on the existing utilities bill as a separate line item. A storm-water-only billing will be sent to those persons who are owners of parcels within the city but are not currently city utility customers.</p>
+
+            <p class="P1">B.&nbsp;Collection.</p>
+
+            <p class="P2">1.&nbsp;In the event partial payment is made on a combined bill, the payment shall be applied to each service on a pro rata basis.</p>
+
+            <p class="P2">2.&nbsp;In the event of delinquency, fees and charges levied in accordance herewith shall be a debt due the city. Delinquent payments shall be deemed delinquent and subject to recovery as provided in the city consolidated fee schedule and/or the city shall have the right to terminate water and services to the premises. Any uncollected amount due from the person or persons who own the parcel on any inactive, terminated or discontinued account may be transferred to any active account under the same person&rsquo;s or persons&rsquo; name(s) and, upon failure to pay such bill after at least five days&rsquo; prior written notice, water and other city services to that account and parcel may be discontinued.</p>
+
+            <p class="P2">3.&nbsp;Restoration of Service. Water and sewer service shall not be restored until all charges have been paid in full.</p>
+
+            <p class="P2">4.&nbsp;Utility Enterprise Fund. All funds received from such storm water service charges shall be placed in the enterprise fund and left separate and apart from all other city funds. The collection, accounting and expenditure of all storm water utility funds shall be in accordance with existing fiscal policy of the city. [Ord. <a href="../../ords/O-20-2022.pdf">O-20-2022</a> &sect;&nbsp;2 (Exh. A); Ord. <a href="../../ords/O-02-2014.pdf">O-02-2014</a> (Exh. A); Ord. <a href="../../ords/O-14-2010.pdf">O-14-2010</a> &sect;&nbsp;1 (Exh. 1)].</p>
+
+      <h3 class="Cite" id="13.75.090"><a name="13.75.090">13.75.090</a> Appeal of charges for exemptions or credits.</h3>
+            <p class="P1">A.&nbsp;Appeals to Be in Writing. Any person or entity believing that calculations for assigning ERUs were performed erroneously may express such belief to the city engineer. Such expressions shall be submitted in writing and shall include a survey prepared by a registered land surveyor or professional engineer showing the total property area of the parcel, the impervious surface area of the parcel, and other features or conditions that may influence the hydrologic response of the property. The city engineer or designee shall work with the person or entity to resolve the issue.</p>
+
+            <p class="P1">B.&nbsp;Appeal to Public Works Director. If the resolve cannot be reached by the city engineer or designee, an appeal may be made to the public works director. The appeal shall be in writing and shall be made within 10 days of the city engineer&rsquo;s adverse decision. The public works director may decide to hold a hearing for the appeal or may resolve the appeal based upon written submissions. The public works director shall decide the appeal within 10 days of the receipt of the appeal.</p>
+
+            <p class="P1">C.&nbsp;Appeal to City Council. If the person or entity is not satisfied with the decision of the public works director, a further appeal may be taken to the city council. The decision of the city council shall be final and binding on all parties.</p>
+
+            <p class="P1">D.&nbsp;Right to Judicial Review. Nothing in this chapter shall be construed to grant a right to judicial review which does not otherwise exist at law. [Ord. <a href="../../ords/O-61-2024.pdf">O-61-2024</a> &sect;&nbsp;1 (Exh. A); Ord. <a href="../../ords/O-20-2022.pdf">O-20-2022</a> &sect;&nbsp;2 (Exh. A); Ord. <a href="../../ords/O-02-2014.pdf">O-02-2014</a> (Exh. A); Ord. <a href="../../ords/O-14-2010.pdf">O-14-2010</a> &sect;&nbsp;1 (Exh. 1)].</p>
+
+      <h3 class="Cite" id="13.75.100"><a name="13.75.100">13.75.100</a> Storm water permits.</h3>
+            <p class="P1">A.&nbsp;Unless waived by the city engineer and public works director in writing because the city engineer determines there will be no impact to the city&rsquo;s storm water system, every developer, property owner or business will be required to obtain a storm water permit from the city engineer in the following cases:</p>
+
+            <p class="P2">1.&nbsp;Land disturbing activity generally disturbs one or more acres of land;</p>
+
+            <p class="P2">2.&nbsp;Land disturbing activity of less than one acre of land if such activity is part of a larger common plan of development that affects one or more acres of land;</p>
+
+            <p class="P2">3.&nbsp;Land disturbing activity of less than one acre of land, if in the discretion of the city engineer such activity poses a unique threat to water, or public health or safety;</p>
+
+            <p class="P2">4.&nbsp;Land disturbing activity that requires or involves the creation and use of borrow pits;</p>
+
+            <p class="P2">5.&nbsp;Development of a single-family home;</p>
+
+            <p class="P2">6.&nbsp;Processing of earthen materials such as top soil and gravel screening;</p>
+
+            <p class="P2">7.&nbsp;Land disturbing activity that requires the creation of an on-site storm water management facility or off-site storm water management facility to control stormwater;</p>
+
+            <p class="P2">8.&nbsp;Construction of parking lots or other similar impervious surfaces that are greater than one-tenth acre.</p>
+
+            <p class="P1">B.&nbsp;The following regulations shall apply to drainage channels and waterways:</p>
+
+            <p class="P2">1.&nbsp;Property owners shall not alter or restrict natural channels and waterways without proper federal, state and city permits.</p>
+
+            <p class="P2">2.&nbsp;Property owners proposing to redirect runoff, surface and/or pipe flow to properties or facilities outside Eagle Mountain City boundaries must provide written approval from the state, county or municipality or their agents.</p>
+
+            <p class="P2">3.&nbsp;Property owners are responsible for the protection of canals per the relevant sections of this chapter.</p>
+
+            <p class="P2">4.&nbsp;Discharges or modifications to the canals require written approval from the canal owners and applicable governing agencies.</p>
+
+            <p class="P2">5.&nbsp;Building Permit. No building permit shall be issued until the applicant has obtained a storm water permit where the same is required by this chapter.</p>
+
+            <p class="P1">C.&nbsp;Exemptions. The following activities are exempt from the permit requirement:</p>
+
+            <p class="P2">1.&nbsp;Any emergency activity that is immediately necessary for the protection of life, property, or natural resources.</p>
+
+            <p class="P2">2.&nbsp;Existing nursery and agricultural operations conducted as a permitted main or accessory use.</p>
+
+            <p class="P2">3.&nbsp;Any agricultural activity that is consistent with an approved farm conservation plan or a management plan prepared or approved by the appropriate city, federal, or state agency.</p>
+
+            <p class="P2">4.&nbsp;Additions or modifications to existing single-family structures.</p>
+
+            <p class="P1">D.&nbsp;Application for a Storm Water Permit.</p>
+
+            <p class="P2">1.&nbsp;Each application shall include the following:</p>
+
+            <p class="P3">a.&nbsp;Name of applicant;</p>
+
+            <p class="P3">b.&nbsp;Business or residence address of applicant;</p>
+
+            <p class="P3">c.&nbsp;Name, address and telephone number of the owner of the property of record in the office of the assessor of property;</p>
+
+            <p class="P3">d.&nbsp;Address and legal description of subject property including the tax reference number and parcel number of the subject property;</p>
+
+            <p class="P3">e.&nbsp;Name, address and telephone number of the contractor and any subcontractor(s) who shall perform the land disturbing activity and who shall implement the erosion and sediment control plan; and</p>
+
+            <p class="P3">f.&nbsp;A statement indicating the nature, extent and purpose of the land disturbing activity including the size of the area for which the permit shall be applicable and a schedule for the starting and completion dates of the land disturbing activity.</p>
+
+            <p class="P2">2.&nbsp;The applicant shall obtain from any other state or federal agency any other appropriate environmental permits that pertain to the property. However, the inclusion of those permits in the application shall not foreclose the city engineer from imposing additional development requirements and conditions, commensurate with this chapter, on the development of property covered by those permits.</p>
+
+            <p class="P2">3.&nbsp;Each application shall be accompanied by:</p>
+
+            <p class="P3">a.&nbsp;A sediment and erosion control plan.</p>
+
+            <p class="P3">b.&nbsp;A storm water management plan providing for storm water management during the land disturbing activity and after the activity has been completed.</p>
+
+            <p class="P2">4.&nbsp;Each application for a storm water permit shall be accompanied by payment of storm water permit and other storm water management fees, as adopted by resolution and found in the city fee schedule.</p>
+
+            <p class="P1">E.&nbsp;Review and Approval of Application.</p>
+
+            <p class="P2">1.&nbsp;The city engineer will review each application for a storm water permit to determine its conformance with the provisions of this chapter. Within 15 days after receiving an application, the city engineer shall provide one of the following responses in writing:</p>
+
+            <p class="P3">a.&nbsp;Approval of the permit application;</p>
+
+            <p class="P3">b.&nbsp;Approval of the permit application, subject to such reasonable conditions as may be necessary to secure substantially the objectives of this chapter, and issue the permit subject to these conditions; or</p>
+
+            <p class="P3">c.&nbsp;Denial of the permit application, indicating the reason(s) for the denial.</p>
+
+            <p class="P2">2.&nbsp;If the city engineer has granted conditional approval of the permit, the applicant shall submit a revised plan that conforms to the conditions established by the city engineer. However, the applicant shall be allowed to proceed with his land disturbing activity so long as it conforms to conditions established by the city engineer. No development plans will be released until the storm water permit has been approved.</p>
+
+            <p class="P1">F.&nbsp;Permit Duration. Every storm water permit shall expire and become null and void if substantial work authorized by such permit has not commenced within 180 calendar days of issuance, or is not complete within 18 months from the date of the commencement of construction.</p>
+
+            <p class="P1">G.&nbsp;Notice of Construction. The applicant must notify the city engineer 10 working days in advance of the commencement of construction. Regular inspections of the storm water management system construction shall be conducted by the city engineer. All inspections shall be documented and written reports prepared that contain the following information:</p>
+
+            <p class="P2">1.&nbsp;The date and location of the inspection;</p>
+
+            <p class="P2">2.&nbsp;Whether construction is in compliance with the approved storm water management plan;</p>
+
+            <p class="P2">3.&nbsp;Variations from the approved construction specifications; and</p>
+
+            <p class="P2">4.&nbsp;Any violations that exist.</p>
+
+            <p class="P1">H.&nbsp;Performance Bonds.</p>
+
+            <p class="P2">1.&nbsp;The city engineer may, at his discretion, require the submittal of a performance security or performance bond prior to issuance of a permit in order to ensure that the storm water practices are installed by the permit holder as required by the approved storm water management plan.</p>
+
+            <p class="P2">2.&nbsp;The amount of the installation performance security or performance bond shall be the total estimated construction cost of the structural BMPs approved under the permit plus any reasonably foreseeable additional related costs, e.g., for damages or enforcement.</p>
+
+            <p class="P2">3.&nbsp;The performance security shall contain forfeiture provisions for failure to complete work specified in the storm water management plan.</p>
+
+            <p class="P2">4.&nbsp;The applicant shall provide an itemized construction cost estimate complete with unit prices which shall be subject to acceptance, amendment or rejection by the city engineer.</p>
+
+            <p class="P2">5.&nbsp;Alternatively, the city engineer shall have the right to calculate the cost of construction cost estimates.</p>
+
+            <p class="P2">6.&nbsp;The performance security or performance bond shall be released in full only upon submission of as-built plans and written certification by a registered professional engineer licensed to practice in the state of Utah that the structural BMP has been installed in accordance with the approved plan and other applicable provisions of this chapter.</p>
+
+            <p class="P2">7.&nbsp;The city engineer will make a final inspection of the structural BMP to ensure that it is in compliance with the approved plan and the provisions of this chapter. Provisions for a partial pro rata release of the performance security or performance bond based on the completion of various development stages can be made at the discretion of the city engineer. [Ord. <a href="../../ords/O-61-2024.pdf">O-61-2024</a> &sect;&nbsp;1 (Exh. A); Ord. <a href="../../ords/O-20-2022.pdf">O-20-2022</a> &sect;&nbsp;2 (Exh. A); Ord. <a href="../../ords/O-02-2014.pdf">O-02-2014</a> (Exh. A)].</p>
+
+      <h3 class="Cite" id="13.75.110"><a name="13.75.110">13.75.110</a> Storm water system design and management standards.</h3>
+            <p class="P1">A.&nbsp;Irrigation Ditches.</p>
+
+            <p class="P2">1.&nbsp;All existing irrigation ditches located on the site or straddling a site property boundary shall be piped with a sufficient size pipe and shall be coordinated with water user.</p>
+
+            <p class="P2">2.&nbsp;Property owners are responsible for the protection of irrigation ditches per the relevant sections of this chapter.</p>
+
+            <p class="P2">3.&nbsp;Discharges to private ditches require written approval from the ditch owners and design shall comply with the terms of approvals and the storm water design standards and regulations and the storm water permit.</p>
+
+            <p class="P2">4.&nbsp;Piping of ditches and modification to the diversion boxes require documented coordination with ditch owners or representative but are not required to receive written approval of ditch owners. Design and coordination requirements shall comply with the storm water design standards and regulations and the storm water permit documents.</p>
+
+            <p class="P1">B.&nbsp;Storm Water Design and BMP Manuals.</p>
+
+            <p class="P2">1.&nbsp;Adoption. The municipality adopts as its storm water design and best management practices (BMP) manuals the following publications, which are incorporated by reference in this chapter as if fully set out herein:</p>
+
+            <p class="P3">a.&nbsp;Eagle Mountain City storm water design standards and regulations.</p>
+
+            <p class="P3">b.&nbsp;Eagle Mountain City storm water master plan.</p>
+
+            <p class="P3">c.&nbsp;Guidance document for storm water management (Salt Lake County Public Works Department).</p>
+
+            <p class="P4">i.&nbsp;These manuals include a list of acceptable BMPs and include specific design performance criteria and operation and maintenance requirements for each storm water practice. The manuals may be updated and expanded from time to time, at the discretion of the governing body of the city, upon the recommendation of the city engineer, based on improvements in engineering, science, monitory and local maintenance experience. Storm water facilities that are designed, constructed and maintained in accordance with these BMP criteria will be presumed to meet the minimum water quality performance standards.</p>
+
+            <p class="P2">2.&nbsp;General Performance Criteria for Storm Water Management. Unless granted a waiver or judged by the city engineer to be exempt, the following postconstruction performance criteria shall be addressed for storm water management at all sites:</p>
+
+            <p class="P3">a.&nbsp;Design of storm drain systems in Eagle Mountain City boundaries and discharges into an Eagle Mountain City storm drain system require direct supervision of a Utah registered professional engineer, and shall carry the seal of the same supervising professional engineer.</p>
+
+            <p class="P3">b.&nbsp;All site designs shall control the peak flow rates of storm water discharge associated with design storms specified in this chapter or in the BMP manual and reduce the generation of postconstruction storm water runoff to preconstruction levels. These practices should seek to utilize pervious areas for storm water treatment and to infiltrate storm water runoff from driveways, sidewalks, rooftops, parking lots, and landscaped areas to the maximum extent practical to provide treatment for both water quality and quantity.</p>
+
+            <p class="P3">c.&nbsp;To protect stream channels from degradation, specific channel protection criteria shall be provided as prescribed in the BMP manual.</p>
+
+            <p class="P3">d.&nbsp;Storm water discharges to critical areas with sensitive resources (i.e., cold water fisheries, swimming beaches, recharge areas, water supply reservoirs) may be subject to additional performance criteria, or may need to utilize or restrict certain storm water management practices.</p>
+
+            <p class="P3">e.&nbsp;Storm water discharges from &ldquo;hotspots&rdquo; may require the application of specific structural BMPs and pollution prevention practices.</p>
+
+            <p class="P4">i.&nbsp;Prior to or during the site design process, applicants for storm water permits shall consult with the city engineer to determine if they are subject to additional storm water design requirements.</p>
+
+            <p class="P3">f.&nbsp;The calculations for determining peak flows as found in the BMP manual shall be used for sizing all storm water facilities.</p>
+
+            <p class="P3">g.&nbsp;BMPs should be selected based on their ability to adequately protect water quality and the BMP manual shall outline the removal performance expected from the selected BMP as well as the technical basis for supporting the pollutant removal performance.</p>
+
+            <p class="P1">C.&nbsp;Minimum Control Requirements.</p>
+
+            <p class="P2">1.&nbsp;Storm water discharge during all construction activities shall comply with the terms of the storm water permit, the storm water design standards and regulations, and/or requirements set forth by the building code, and the state of Utah UPDES requirements.</p>
+
+            <p class="P2">2.&nbsp;Storm water designs shall meet the multi-stage storm frequency storage requirements as identified in the BMP manual unless the city engineer has granted the applicant a full or partial waiver for a particular BMP.</p>
+
+            <p class="P2">3.&nbsp;Runoff rates from one lot to another may not exceed pre-existing conditions or in such a manner that may unreasonably and unnecessarily cause more harm than formerly.</p>
+
+            <p class="P2">4.&nbsp;If hydrologic or topographic conditions warrant greater control than that provided by the minimum control requirements, the city engineer may impose any and all additional requirements deemed necessary to control the volume, timing, and rate of runoff.</p>
+
+            <p class="P1">D.&nbsp;Storm Water Management Plan Requirements. Property owners are responsible to manage storm water runoff and sediment, whether in conduit systems or on the surface, that traverses or originates on their property. In order to manage storm water, the property owner must develop and implement a storm water management plan. The storm water management plan shall include sufficient information to allow the city engineer to evaluate the environmental characteristics of the project site, the potential impacts of all proposed development of the site, both present and future, on the water resources, and the effectiveness and acceptability of the measures proposed for managing storm water generated at the project site. To accomplish this goal, the storm water management plan shall include the following:</p>
+
+            <p class="P2">1.&nbsp;Topographic Base Map. A one inch equals 500 feet topographic base map of the site which extends a minimum of 1,000 feet beyond the limits of the proposed development and indicates:</p>
+
+            <p class="P3">a.&nbsp;Existing surface water drainage including streams, ponds, culverts, ditches, sink holes, wetlands, and the type, size, elevation, etc., of nearest upstream and downstream drainage structures;</p>
+
+            <p class="P3">b.&nbsp;Current land use including all existing structures, locations of utilities, roads, and easements;</p>
+
+            <p class="P3">c.&nbsp;All other existing significant natural and artificial features.</p>
+
+            <p class="P2">2.&nbsp;Proposed land use with tabulation of the percentage of surface area to be adapted to various uses; drainage patterns; locations of utilities, roads and easements; the limits of clearing and grading.</p>
+
+            <p class="P2">3.&nbsp;Proposed structural BMPs.</p>
+
+            <p class="P2">4.&nbsp;A written description of the site plan and justification of proposed changes in natural conditions may also be required.</p>
+
+            <p class="P2">5.&nbsp;Calculations. Hydrologic and hydraulic design calculations for the predevelopment and postdevelopment conditions for the design storms specified in the BMP manual. These calculations must show that the proposed storm water management measures are capable of controlling runoff from the site in compliance with this chapter and the guidelines of the BMP manual. Such calculations shall include:</p>
+
+            <p class="P3">a.&nbsp;A description of the design storm frequency, duration, and intensity where applicable;</p>
+
+            <p class="P3">b.&nbsp;Time of concentration;</p>
+
+            <p class="P3">c.&nbsp;Soil curve numbers or runoff coefficients including assumed soil moisture conditions;</p>
+
+            <p class="P3">d.&nbsp;Peak runoff rates and total runoff volumes for each watershed area;</p>
+
+            <p class="P3">e.&nbsp;Infiltration rates, where applicable;</p>
+
+            <p class="P3">f.&nbsp;Culvert, storm water sewer, ditch and/or other storm water conveyance capacities;</p>
+
+            <p class="P3">g.&nbsp;Flow velocities;</p>
+
+            <p class="P3">h.&nbsp;Data on the increase in rate and volume of runoff for the design storms referenced in the BMP manual; and</p>
+
+            <p class="P3">i.&nbsp;Documentation of sources for all computation methods and field test results.</p>
+
+            <p class="P2">6.&nbsp;Soils Information. If a storm water management control measure depends on the hydrologic properties of soils (e.g., infiltration basins), then a soils report shall be submitted. The soils report shall be based on on-site boring logs or soil pit profiles and soil survey reports. The number and location of required soil borings or soil pits shall be determined based on what is needed to determine the suitability and distribution of soil types present at the location of the control measure.</p>
+
+            <p class="P2">7.&nbsp;Maintenance and Repair Plan. The design and planning of all storm water management facilities shall include detailed maintenance and repair procedures to ensure their continued performance. These plans will identify the parts or components of a storm water management facility that need to be maintained and the equipment and skills or training necessary. Provisions for the periodic review and evaluation of the effectiveness of the maintenance program and the need for revisions or additional maintenance procedures shall be included in the plan. A permanent elevation benchmark shall be identified in the plans to assist in the periodic inspection of the facility.</p>
+
+            <p class="P2">8.&nbsp;Landscaping Plan. The applicant must present a detailed plan for management of vegetation at the site after construction is finished, including who will be responsible for the maintenance of vegetation at the site and what practices will be employed to ensure that adequate vegetative cover is preserved. Where it is required by the BMP, this plan must be prepared by a registered landscape architect licensed in Utah.</p>
+
+            <p class="P2">9.&nbsp;Low Impact Design Considerations. The plan will be evaluated for the utilization of Low Impact Development (LID) approaches such as infiltration, evapotranspiration, or rainwater harvesting or reuse.</p>
+
+            <p class="P2">10.&nbsp;Any retention requirement infeasibilities that may occur are to be documented and a rationale shall be provided for alternative design criteria that uses LID practices to the maximum extent possible.</p>
+
+            <p class="P1">E.&nbsp;Maintenance Easements. The applicant must ensure access to the site for the purpose of inspection and repair by securing all the maintenance easements needed. These easements must be binding on the current property owner and all subsequent owners of the property and must be properly recorded in the land record.</p>
+
+            <p class="P1">F.&nbsp;Maintenance Agreement. The owner of property served by an on-site storm water management facility must execute a maintenance agreement that shall operate as a deed restriction binding on the current property owner and all subsequent property owners. The maintenance agreement shall:</p>
+
+            <p class="P2">1.&nbsp;Assign responsibility for the maintenance and repair of the storm water facility to the owner of the property upon which the facility is located and be recorded as such on the plat for the property by appropriate notation.</p>
+
+            <p class="P2">2.&nbsp;Provide for an inspection to document maintenance and repair needs and ensure compliance with the purpose and requirements of this chapter. The property owner shall arrange for this inspection to be conducted by the city&rsquo;s public works department to perform the inspection every two years or by a qualified inspector, as defined by the Utah Division of Water Quality, who will submit a sealed report of the inspection to the city engineer.</p>
+
+            <p class="P2">3.&nbsp;Grant permission to the city or the city&rsquo;s consultants to enter the property at reasonable times and to inspect the storm water facility to ensure that it is being properly maintained.</p>
+
+            <p class="P2">4.&nbsp;Provide that the minimum maintenance and repair needs include, but are not limited to, the removal of silt, litter and other debris, the cutting of grass, grass cuttings and vegetation removal, and the replacement of landscape vegetation, in detention and retention basins, and inlets and drainage pipes and any other storm water facilities. It shall also provide that the property owner shall be responsible for additional maintenance and repair needs consistent with the needs and standards outlined in the BMP manual.</p>
+
+            <p class="P2">5.&nbsp;Provide that maintenance needs must be addressed in a timely manner, on a schedule to be determined by the city engineer.</p>
+
+            <p class="P2">6.&nbsp;Provide that if the property is not maintained or repaired within the prescribed schedule, the city engineer shall perform the maintenance and repair at its expense, and bill the same to the property owner. The maintenance agreement shall also provide that the city engineer&rsquo;s cost of performing the maintenance shall be a lien against the property.</p>
+
+            <p class="P1">G.&nbsp;Dedication. The municipality shall have the discretion to accept the dedication of any existing or future storm water management facility, provided such facility meets the requirements of this chapter, and includes adequate and perpetual access and sufficient areas, by easement or otherwise, for inspection and regular maintenance. Any storm water facility accepted by the municipality must also meet the municipality&rsquo;s construction standards and any other standards and specifications that apply to the particular storm water facility in question.</p>
+
+            <p class="P1">H.&nbsp;Sediment and Erosion Control Plans. The applicant must prepare a sediment and erosion control plan for all construction activities. The sediment and erosion control plan shall accurately describe the potential for soil erosion and sedimentation problems resulting from land disturbing activity and shall explain and illustrate the measures that are to be taken to control these problems. The length and complexity of the plan is to be commensurate with the size of the project, severity of the site condition, and potential for off-site damage. The plan shall be sealed by a registered professional engineer licensed in the state of Utah. The plan shall also conform to the requirements found in the BMP manual, and shall include at least the following:</p>
+
+            <p class="P2">1.&nbsp;Project Description. Briefly describe the intended project and proposed land disturbing activity including number of units and structures to be constructed and infrastructure required.</p>
+
+            <p class="P2">2.&nbsp;A topographic map with contour intervals of five feet or less showing present conditions and proposed contours resulting from land disturbing activity.</p>
+
+            <p class="P2">3.&nbsp;All existing drainage ways, including intermittent and wet weather. Include any designated floodways or flood plains.</p>
+
+            <p class="P2">4.&nbsp;A general description of existing land cover. Individual trees and shrubs do not need to be identified.</p>
+
+            <p class="P2">5.&nbsp;Stands of existing trees as they are to be preserved upon project completion, specifying their general location on the property. Differentiation shall be made between existing trees to be preserved, trees to be removed and proposed planted trees. Tree protection measures must be identified, and the diameter of the area involved must also be identified on the plan and shown to scale. Information shall be supplied concerning the proposed destruction of exceptional and historic trees in setbacks and buffer strips, where they exist. Complete landscape plans may be submitted separately. The plan must include the sequence of implementation for tree protection measures.</p>
+
+            <p class="P2">6.&nbsp;Approximate limits of proposed clearing, grading and filling.</p>
+
+            <p class="P2">7.&nbsp;Approximate flows of existing storm water leaving any portion of the site.</p>
+
+            <p class="P2">8.&nbsp;A general description of existing soil types and characteristics and any anticipated soil erosion and sedimentation problems resulting from existing characteristics.</p>
+
+            <p class="P2">9.&nbsp;Location, size and layout of proposed storm water and sedimentation control improvements.</p>
+
+            <p class="P2">10.&nbsp;Proposed drainage network.</p>
+
+            <p class="P2">11.&nbsp;Proposed drain tile or waterway sizes.</p>
+
+            <p class="P2">12.&nbsp;Approximate flows leaving site after construction and incorporating water runoff mitigation measures. The evaluation must include projected effects on property adjoining the site and on existing drainage facilities and systems. The plan must address the adequacy of outfalls from the development: when water is concentrated, what is the capacity of waterways, if any, accepting storm water off site; and what measures, including infiltration, sheeting into buffers, etc., are going to be used to prevent the scouring of waterways and drainage areas off site, etc.</p>
+
+            <p class="P2">13.&nbsp;The projected sequence of work represented by the grading, drainage and sedimentation and erosion control plans as related to other major items of construction, beginning with the initiation of excavation and including the construction of any sediment basins or retention facilities or any other structural BMPs.</p>
+
+            <p class="P2">14.&nbsp;Specific remediation measures to prevent erosion and sedimentation runoff. Plans shall include detailed drawings of all control measures used; stabilization measures including vegetation and nonvegetation measures, both temporary and permanent, will be detailed. Detailed construction notes and a maintenance schedule shall be included for all control measures in the plan.</p>
+
+            <p class="P2">15.&nbsp;Specific details for: the construction of rock pads, wash down pads, and settling basins for controlling erosion; road access points; eliminating or keeping soil, sediment, and debris on streets and public ways at a level acceptable to the city engineer. Soil, sediment, and debris brought onto streets and public ways must be removed by the end of the work day by machine, broom or shovel to the satisfaction of the city engineer. Failure to remove the sediment, soil or debris shall be deemed a violation of this chapter.</p>
+
+            <p class="P2">16.&nbsp;Proposed structures; location (to the extent possible) and identification of any proposed additional buildings, structures or development on the site.</p>
+
+            <p class="P2">17.&nbsp;A description of on-site measures to be taken to recharge surface water into the ground water system through infiltration. [Ord. <a href="../../ords/O-61-2024.pdf">O-61-2024</a> &sect;&nbsp;1 (Exh. A); Ord. <a href="../../ords/O-44-2023.pdf">O-44-2023</a> &sect;&nbsp;2 (Exh. A); Ord. <a href="../../ords/O-20-2022.pdf">O-20-2022</a> &sect;&nbsp;2 (Exh. A); Ord. <a href="../../ords/O-02-2014.pdf">O-02-2014</a> (Exh. A)].</p>
+
+      <h3 class="Cite" id="13.75.120"><a name="13.75.120">13.75.120</a> Final construction.</h3>
+            <p class="P1">A.&nbsp;As-Built Plans. All applicants are required to submit actual as-built plans for any structures located on site after final construction is completed. The plan must show the final design specifications for all storm water management facilities and must be sealed by a registered professional engineer licensed to practice in Utah. A final inspection by the city engineer is required before any performance security or performance bond will be released. The city engineer shall have the discretion to adopt provisions for a partial pro rata release of the performance security or performance bond on the completion of various stages of development. In addition, occupation permits shall not be granted until corrections to all BMPs have been made and accepted by the city engineer.</p>
+
+            <p class="P1">B.&nbsp;Landscaping and Stabilization Requirements. Any area of land from which the natural vegetative cover has been either partially or wholly cleared by development activities shall be revegetated according to a schedule approved by the city engineer. The following criteria shall apply to revegetation efforts:</p>
+
+            <p class="P2">1.&nbsp;Reseeding must be done with an annual or perennial cover crop accompanied by placement of straw mulch or its equivalent of sufficient coverage to control erosion until such time as the cover crop is established over 90 percent of the seeded area.</p>
+
+            <p class="P2">2.&nbsp;Replanting with native woody and herbaceous vegetation must be accompanied by placement of straw mulch or its equivalent of sufficient coverage to control erosion until the plantings are established and are capable of controlling erosion.</p>
+
+            <p class="P2">3.&nbsp;Any area of revegetation must exhibit survival of a minimum of 75 percent of the cover crop throughout the year immediately following revegetation. Revegetation must be repeated in successive years until the minimum 75 percent survival for one year is achieved.</p>
+
+            <p class="P2">4.&nbsp;In addition to the above requirements, a landscaping plan must be submitted with the final design describing the vegetative stabilization and management techniques to be used at a site after construction is completed. This plan will explain not only how the site will be stabilized after construction, but who will be responsible for the maintenance of vegetation at the site and what practices will be employed to ensure that adequate vegetative cover is preserved.</p>
+
+            <p class="P1">C.&nbsp;Inspection of Storm Water Management Facilities. Periodic inspections of facilities may be performed.</p>
+
+            <p class="P1">D.&nbsp;Records of Installation and Maintenance Activities. Parties responsible for the operation and maintenance of a storm water management facility shall make records of the installation of the storm water facility, and of all maintenance and repairs to the facility, and shall retain the records for at least three years. These records shall be made available to the city engineer during inspection of the facility and at other reasonable times upon request.</p>
+
+            <p class="P1">E.&nbsp;Failure to Meet or Maintain Design or Maintenance Standards. If a responsible party fails or refuses to meet the design or maintenance standards required for storm water facilities under this chapter, the city engineer, after reasonable notice, may correct a violation of the design standards or maintenance needs by performing all necessary work to place the facility in proper working condition. In the event that the storm water management facility becomes a danger to public safety or public health, the city engineer shall notify in writing the party responsible for maintenance of the storm water management facility. Upon receipt of that notice, the responsible person shall have 15 days to effect maintenance and repair of the facility in an approved manner. In the event that corrective action is not undertaken within that time, the city engineer may take necessary corrective action. The cost of any action by the city engineer under this section shall be charged to the responsible party. [Ord. <a href="../../ords/O-20-2022.pdf">O-20-2022</a> &sect;&nbsp;2 (Exh. A); Ord. <a href="../../ords/O-02-2014.pdf">O-02-2014</a> (Exh. A)].</p>
+
+      <h3 class="Cite" id="13.75.130"><a name="13.75.130">13.75.130</a> Postconstruction.</h3>
+            <p class="P1">A.&nbsp;General. Every applicant shall provide for postconstruction storm water management as required by this chapter, unless a written request is filed to waive this requirement. Requests to waive the storm water management plan requirements shall be submitted to the city engineer for approval.</p>
+
+            <p class="P1">B.&nbsp;Conditions for Waiver. The minimum requirements for storm water management may be waived in whole or in part upon written request of the applicant; provided, that at least one of the following conditions applies:</p>
+
+            <p class="P2">1.&nbsp;It can be demonstrated that the proposed development is not likely to impair attainment of the objectives of this chapter.</p>
+
+            <p class="P2">2.&nbsp;Alternative minimum requirements for on-site management of storm water discharges have been established in a storm water management plan that has been approved by the city engineer.</p>
+
+            <p class="P2">3.&nbsp;Provisions are made to manage storm water by an off-site facility. The off-site facility must be in place and designed to provide the level of storm water control that is equal to or greater than that which would be afforded by on-site practices. Further, the facility must be operated and maintained by an entity that is legally obligated to continue the operation and maintenance of the facility.</p>
+
+            <p class="P1">C.&nbsp;Downstream Damage, etc., Prohibited. In order to receive a waiver, the applicant must demonstrate to the satisfaction of the city engineer that the waiver will not lead to any of the following conditions downstream:</p>
+
+            <p class="P2">1.&nbsp;Deterioration of existing culverts, bridges, dams, and other structures;</p>
+
+            <p class="P2">2.&nbsp;Degradation of biological functions or habitat;</p>
+
+            <p class="P2">3.&nbsp;Accelerated streambank or streambed erosion or siltation;</p>
+
+            <p class="P2">4.&nbsp;Increased threat of flood damage to public health, life or property.</p>
+
+            <p class="P1">D.&nbsp;Storm Water Permit Not to Be Issued Where Waiver Requested. No storm water permit shall be issued where a waiver has been requested until the waiver is granted. If no waiver is granted, the plans must be resubmitted with a storm water management plan. [Ord. <a href="../../ords/O-20-2022.pdf">O-20-2022</a> &sect;&nbsp;2 (Exh. A); Ord. <a href="../../ords/O-02-2014.pdf">O-02-2014</a> (Exh. A)].</p>
+
+      <h3 class="Cite" id="13.75.140"><a name="13.75.140">13.75.140</a> Existing locations and developments.</h3>
+            <p class="P1">A.&nbsp;Requirements for All Existing Locations and Developments. The following requirements shall apply to all locations and development at which land disturbing activities have occurred previous to the enactment of the ordinance codified in this chapter:</p>
+
+            <p class="P2">1.&nbsp;Denuded areas must be vegetated or covered under the standards and guidelines specified in the BMP manual and on a schedule acceptable to the city engineer.</p>
+
+            <p class="P2">2.&nbsp;Cuts and slopes must be properly covered with appropriate vegetation and/or retaining walls constructed.</p>
+
+            <p class="P2">3.&nbsp;Drainage ways shall be properly covered in vegetation or secured with rip-rap, channel lining, etc., to prevent erosion.</p>
+
+            <p class="P2">4.&nbsp;Trash, junk, rubbish, etc., shall be cleared from drainage ways.</p>
+
+            <p class="P2">5.&nbsp;Storm water runoff shall be controlled to the extent reasonable to prevent pollution of local waters. Such control measures may include, but are not limited to, the following:</p>
+
+            <p class="P3">a.&nbsp;Detention ponds;</p>
+
+            <p class="P3">b.&nbsp;Extended detention ponds;</p>
+
+            <p class="P3">c.&nbsp;Wet ponds;</p>
+
+            <p class="P3">d.&nbsp;Alternative storage measures;</p>
+
+            <p class="P3">e.&nbsp;Constructed wetlands;</p>
+
+            <p class="P3">f.&nbsp;Infiltration systems;</p>
+
+            <p class="P3">g.&nbsp;Filtering systems; and</p>
+
+            <p class="P3">h.&nbsp;Open channels.</p>
+
+            <p class="P1">B.&nbsp;Requirements for Existing Problem Locations. The city engineer shall in writing notify the owners of existing locations and developments of specific drainage, erosion or sediment problems affecting such locations and developments, and the specific actions required to correct those problems. The notice shall also specify a reasonable time for compliance.</p>
+
+            <p class="P1">C.&nbsp;Inspection of Existing Facilities. The city engineer may, to the extent authorized by state and federal law, establish inspection programs to verify that all storm water management facilities, including those built before as well as after the adoption of the ordinance codified in this chapter, are functioning within design limits. These inspection programs may be established on any reasonable basis, including but not limited to: routine inspections; random inspections; inspections based upon complaints or other notice of possible violations; inspection of drainage basins or areas identified as higher than typical sources of sediment or other contaminants or pollutants; inspections of businesses or industries of a type associated with higher than usual discharges of contaminants or pollutants or with discharges of a type which are more likely than the typical discharge to cause violations of the municipality&rsquo;s NPDES/UPDES storm water permit; and joint inspections with other agencies inspecting under environmental or safety laws. Inspections may include, but are not limited to: reviewing maintenance and repair records; sampling discharges, surface water, ground water, and material or water in drainage control facilities; and evaluating the condition of drainage control facilities and other BMPs.</p>
+
+            <p class="P1">D.&nbsp;Business License. Upon application for a business license, and upon annual business license renewal, the owners of property served by an on- site storm water management facility shall ensure the property is covered by a storm water management plan and a management agreement. The on-site storm water management facility shall be inspected by the city&rsquo;s public works department or by a registered storm water inspector in the state of Utah for compliance with the LTSWP and LTSWMA who will submit a sealed report of the inspection to the city public works department every two years and will be valid within two consecutive years for business license renewal. Any maintenance needs identified in the inspection report must be addressed in a timely manner, on a schedule to be determined by the public works department. If the property is not maintained or repaired within the prescribed schedule, the public works department shall perform the maintenance and repair at its expense, and bill the same to the property owner. If not paid within 30 days, the cost of performing the maintenance may be filed as a lien against the property.</p>
+
+            <p class="P1">E.&nbsp;Corrections of Problems Subject to Appeal. Corrective measures imposed by the city engineer under this section are subject to appeal as set forth in this chapter. [Ord. <a href="../../ords/O-61-2024.pdf">O-61-2024</a> &sect;&nbsp;1 (Exh. A); Ord. <a href="../../ords/O-20-2022.pdf">O-20-2022</a> &sect;&nbsp;2 (Exh. A); Ord. <a href="../../ords/O-02-2014.pdf">O-02-2014</a> (Exh. A)].</p>
+
+      <h3 class="Cite" id="13.75.150"><a name="13.75.150">13.75.150</a> Illicit discharges.</h3>
+            <p class="P1">A.&nbsp;Scope. This section shall apply to all water generated on developed or undeveloped land entering the municipality&rsquo;s separate storm sewer system.</p>
+
+            <p class="P1">B.&nbsp;Prohibition of Illicit Discharges. No person shall introduce or cause to be introduced into the municipal separate storm sewer system any discharge that is not composed entirely of storm water. The commencement, conduct or continuance of any non-storm-water discharge to the municipal separate storm sewer system is prohibited except uncontaminated discharges from the following sources:</p>
+
+            <p class="P2">1.&nbsp;Water line flushing or other potable water sources;</p>
+
+            <p class="P2">2.&nbsp;Landscape irrigation or lawn watering with potable water;</p>
+
+            <p class="P2">3.&nbsp;Diverted stream flows;</p>
+
+            <p class="P2">4.&nbsp;Rising ground water;</p>
+
+            <p class="P2">5.&nbsp;Ground water infiltration to storm drains;</p>
+
+            <p class="P2">6.&nbsp;Uncontaminated pumped ground water;</p>
+
+            <p class="P2">7.&nbsp;Foundation or footing drains;</p>
+
+            <p class="P2">8.&nbsp;Crawl space pumps;</p>
+
+            <p class="P2">9.&nbsp;Air conditioning condensation;</p>
+
+            <p class="P2">10.&nbsp;Springs;</p>
+
+            <p class="P2">11.&nbsp;Natural riparian habitat or wetland flows;</p>
+
+            <p class="P2">12.&nbsp;Swimming pools (if dechlorinated, typically less than one PPM chlorine);</p>
+
+            <p class="P2">13.&nbsp;Firefighting activities;</p>
+
+            <p class="P2">14.&nbsp;Any other uncontaminated water source;</p>
+
+            <p class="P2">15.&nbsp;Discharges specified in writing by the city engineer as being necessary to protect public health and safety;</p>
+
+            <p class="P2">16.&nbsp;Individual residential car washing; </p>
+
+            <p class="P2">17.&nbsp;Dechlorinated water reservoir discharges;</p>
+
+            <p class="P2">18.&nbsp;Uncontaminated ground water infiltration;</p>
+
+            <p class="P2">19.&nbsp;Residual street wash water;</p>
+
+            <p class="P2">20.&nbsp;Irrigation water; and</p>
+
+            <p class="P2">21.&nbsp;Lawn watering runoff. </p>
+
+            <p class="P1">The prohibition shall not apply to any non-storm-water discharge permitted under a UPDES permit, waiver, or waste discharge order issued to the discharger and administered under the authority of the state of Utah Division of Water Quality; provided, that the discharger is in full compliance with all requirements of the permit, waiver, or order and other applicable laws and regulations; and provided, that written approval has been granted for any discharge to the storm drain system.</p>
+
+            <p class="P1">C.&nbsp;Prohibition of Illicit Connections.</p>
+
+            <p class="P2">1.&nbsp;The construction, use, maintenance or continued existence of illicit connections to the separate municipal storm sewer system is prohibited.</p>
+
+            <p class="P2">2.&nbsp;This prohibition expressly includes, without limitation, illicit connections made in the past, regardless of whether the connection was permissible under law or practice applicable or prevailing at the time of connection.</p>
+
+            <p class="P1">D.&nbsp;Reduction of Storm Water Pollutants by the Use of Best Management Practices. Any person responsible for a property or premises, which is, or may be, the source of an illicit discharge, may be required to implement, at the person&rsquo;s expense, the BMPs necessary to prevent the further discharge of pollutants to the municipal separate storm sewer system. Compliance with all terms and conditions of a valid NPDES permit authorizing the discharge of storm water associated with industrial activity, to the extent practicable, shall be deemed compliance with the provisions of this section.</p>
+
+            <p class="P1">E.&nbsp;Notification of Spills. Notwithstanding other requirements of law, as soon as any person responsible for a facility or operation, or responsible for emergency response for a facility or operation, has information of any known or suspected release of materials which are resulting in, or may result in, illicit discharges or pollutants discharging into storm water, or the municipal separate storm sewer system, the person shall take all necessary steps to ensure the discovery, containment, and cleanup of such release. In the event of such a release of hazardous materials, the person shall immediately notify emergency response agencies of the occurrence via emergency dispatch services. In the event of a release of nonhazardous materials, the person shall notify the city engineer in person or by telephone or facsimile no later than the next business day. Notifications in person or by telephone shall be confirmed by written notice addressed and mailed to the city engineer within three business days of the telephone notice. If the discharge of prohibited materials emanates from a commercial or industrial establishment, the owner or operator of such establishment shall also retain an on-site written record of the discharge and the actions taken to prevent its recurrence. Such records shall be retained for at least two years. [Ord. <a href="../../ords/O-54-2023.pdf">O-54-2023</a> &sect;&nbsp;2 (Exh. A); Ord. <a href="../../ords/O-44-2023.pdf">O-44-2023</a> &sect;&nbsp;2 (Exh. A); Ord. <a href="../../ords/O-20-2022.pdf">O-20-2022</a> &sect;&nbsp;2 (Exh. A); Ord. <a href="../../ords/O-02-2014.pdf">O-02-2014</a> (Exh. A)].</p>
+
+      <h3 class="Cite" id="13.75.160"><a name="13.75.160">13.75.160</a> Enforcement.</h3>
+            <p class="P1">A.&nbsp;Enforcement Authority. The city engineer or his designees shall have the authority to issue notices of violation, stop work orders, and citations, and to impose the civil penalties provided in this section.</p>
+
+            <p class="P2">1.&nbsp;With the issuance of a city storm water permit, the city engineer shall be permitted to enter and inspect facilities subject to this chapter at all reasonable times and as often as necessary to determine compliance. Failure to comply with the terms of this chapter may result in punitive actions by Eagle Mountain City ordinance enforcement, by Utah County Health Department or by other means identified in permits or terms set forth in development applications.</p>
+
+            <p class="P2">2.&nbsp;Notification of Violation.</p>
+
+            <p class="P3">a.&nbsp;Written Notice. Whenever the city engineer finds that any permittee or any other person discharging storm water has violated or is violating this chapter or a permit or order issued hereunder, the director may serve upon such person written notice of the violation. Within 10 days of this notice, an explanation of the violation and a plan for the satisfactory correction and prevention thereof, to include specific required actions, shall be submitted to the director. Submission of this plan in no way relieves the discharger of liability for any violations occurring before or after receipt of the notice of violation.</p>
+
+            <p class="P3">b.&nbsp;Consent Orders. The director is empowered to enter into consent orders, assurances of voluntary compliance, or other similar documents establishing an agreement with the person responsible for the noncompliance. Such orders will include specific action to be taken by the person to correct the noncompliance within a time period also specified by the order. Consent orders shall have the same force and effect as administrative orders.</p>
+
+            <p class="P3">c.&nbsp;Show Cause Hearing. The director may order any person who violates this chapter, or permit or order issued hereunder, to show cause why a proposed enforcement action should not be taken. Notice shall be served on the person specifying the time and place for the meeting, the proposed enforcement action and the reasons for such action, and a request that the violator show cause why this proposed enforcement action should not be taken. The notice of the meeting shall be served personally or by registered or certified mail (return receipt requested) at least 10 days prior to the hearing.</p>
+
+            <p class="P3">d.&nbsp;Compliance Order. When the director finds that any person has violated or continues to violate this chapter or a permit or order issued thereunder, he may issue an order to the violator directing that, following a specific time period, adequate structures, or devices, be installed or procedures implemented and properly operated. Orders may also contain such other requirements as might be reasonably necessary and appropriate to address the noncompliance, including the construction of appropriate structures, installation of devices, self-monitoring, and management practices.</p>
+
+            <p class="P3">e.&nbsp;Cease and Desist Orders. When the director finds that any person has violated or continues to violate this chapter or any permit or order issued hereunder, the director may issue an order to cease and desist all such violations and direct those persons in noncompliance to:</p>
+
+            <p class="P4">i.&nbsp;Comply forthwith; or</p>
+
+            <p class="P4">ii.&nbsp;Take such appropriate remedial or preventive action as may be needed to properly address a continuing or threatened violation, including halting operations and terminating the discharge.</p>
+
+            <p class="P3">f.&nbsp;Conflicting Standards. Whenever there is a conflict between any standard contained in this chapter and in the BMP manual adopted by the municipality under this chapter, the strictest standard shall prevail.</p>
+
+            <p class="P3">g.&nbsp;Violations. Any person who shall commit any act declared unlawful under this chapter, who violates any provision of this chapter, who violates the provisions of any permit issued pursuant to this chapter, or who fails or refuses to comply with any lawful communication or notice to abate or take corrective action by the city engineer, shall be guilty of a Class C misdemeanor. [Ord. <a href="../../ords/O-20-2022.pdf">O-20-2022</a> &sect;&nbsp;2 (Exh. A); Ord. <a href="../../ords/O-02-2014.pdf">O-02-2014</a> (Exh. A)].</p>
+
+      <h3 class="Cite" id="13.75.170"><a name="13.75.170">13.75.170</a> Penalties.</h3>
+            <p class="P1">A.&nbsp;Under the authority provided in Section <a href="//www.codepublishing.com/cgi-bin/uca.pl?cite=4-2-15" target="_blank" rel="noopener noreferrer">4-2-15</a>, Utah Code Annotated 1953, the city declares that any person violating the provisions of this chapter may be assessed a fine by the city engineer of not less than $50.00 and not more than $5,000 per day for each day of violation. Each day of violation shall constitute a separate violation.</p>
+
+            <p class="P1">B.&nbsp;Measuring Civil Penalties. In assessing a civil penalty, the city engineer may consider:</p>
+
+            <p class="P2">1.&nbsp;The harm done to the public health or the environment;</p>
+
+            <p class="P2">2.&nbsp;Whether the civil penalty imposed will be a substantial economic deterrent to the illegal activity;</p>
+
+            <p class="P2">3.&nbsp;The economic benefit gained by the violator;</p>
+
+            <p class="P2">4.&nbsp;The amount of effort put forth by the violator to remedy this violation;</p>
+
+            <p class="P2">5.&nbsp;Any unusual or extraordinary enforcement costs incurred by the municipality;</p>
+
+            <p class="P2">6.&nbsp;The amount of penalty established by ordinance or resolution for specific categories of violations; and</p>
+
+            <p class="P2">7.&nbsp;Any equities of the situation which outweigh the benefit of imposing any penalty or damage assessment.</p>
+
+            <p class="P1">C.&nbsp;Recovery of Damages and Costs. In addition to the civil penalty above, the municipality may recover: (1) all damages proximately caused by the violator to the municipality, which may include any reasonable expenses incurred in investigating violations of, and enforcing compliance with, this chapter, or any other actual damages caused by the violation, or (2) the costs of the municipality&rsquo;s maintenance of storm water facilities when the user of such facilities fails to maintain them as required by this chapter.</p>
+
+            <p class="P1">D.&nbsp;Other Remedies. The municipality may bring legal action to enjoin the continuing violation of this chapter, and the existence of any other remedy, at law or equity, shall be no defense to any such actions.</p>
+
+            <p class="P1">E.&nbsp;Remedies Cumulative. The remedies set forth in this section shall be cumulative, not exclusive, and it shall not be a defense to any action, civil or criminal, that one or more of the remedies set forth herein has been sought or granted. [Ord. <a href="../../ords/O-20-2022.pdf">O-20-2022</a> &sect;&nbsp;2 (Exh. A); Ord. <a href="../../ords/O-02-2014.pdf">O-02-2014</a> (Exh. A)].</p>
+
+      <h3 class="Cite" id="13.75.180"><a name="13.75.180">13.75.180</a> Appeals.</h3>
+            <p class="P1">A.&nbsp;Appeals. Pursuant to Section <a href="//www.codepublishing.com/cgi-bin/uca.pl?cite=10-9a-707" target="_blank" rel="noopener noreferrer">10-9a-707</a>, Utah Code Annotated 1953, any person aggrieved by the imposition of a civil penalty or damage assessment as provided by this chapter may appeal said penalty or damage assessment to the city council.</p>
+
+            <p class="P1">B.&nbsp;Appeals to Be in Writing. The appeal shall be in writing and filed with the city recorder or clerk within 15 days after the civil penalty and/or damage assessment is served in any manner authorized by law.</p>
+
+            <p class="P1">C.&nbsp;Public Hearing. Upon receipt of an appeal, the city council shall hold a public hearing within 30 days. Notice of the hearing shall be provided to the aggrieved party. The decision of the governing body of the municipality shall be final.</p>
+
+            <p class="P1">D.&nbsp;Appealing Decisions of the Municipality&rsquo;s Governing Body. Any alleged violator may appeal a decision of the city council pursuant to the provisions of Section <a href="//www.codepublishing.com/cgi-bin/uca.pl?cite=10-9a-707" target="_blank" rel="noopener noreferrer">10-9a-707</a>, Utah Code Annotated 1953. [Ord. <a href="../../ords/O-20-2022.pdf">O-20-2022</a> &sect;&nbsp;2 (Exh. A); Ord. <a href="../../ords/O-02-2014.pdf">O-02-2014</a> (Exh. A)].</p>
+
+    </div>
+    <!--BeginNoIndex-->
+    <div id="navBottom">
+      <a href="/UT/EagleMountain">
+        <img src="../images/toc.gif" alt="Home" border="0" />
+      </a>
+      <a href="../EagleMountain13/EagleMountain1335.html">
+        <img src="../images/prev.gif" alt="Previous" border="0" />
+      </a>
+      <a href="../EagleMountain14/EagleMountain14.html">
+        <img src="../images/next.gif" alt="Next" border="0" />
+      </a>
+    </div>
+    <iframe src="../disclaimer.html" id="pgFooter" frameborder="0"></iframe>
+    <!--EndNoIndex-->
+  </body>
+</html>

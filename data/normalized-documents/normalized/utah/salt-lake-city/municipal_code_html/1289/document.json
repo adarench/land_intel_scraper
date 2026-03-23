@@ -1,0 +1,36 @@
+{
+  "title": "American Legal Publishing Sitemap",
+  "document_type": "municipal_code_html",
+  "metadata": {
+    "format": "html"
+  },
+  "sections": [
+    {
+      "heading": "Resources",
+      "heading_level": 3,
+      "body_text": "Home\nSitemap",
+      "section_path": "html/0",
+      "section_number": null,
+      "page_start": null,
+      "page_end": null
+    },
+    {
+      "heading": "General",
+      "heading_level": 3,
+      "body_text": "American Legal Publishing Home\nHelp Center\nCode Search\nBrowse States\nAccessibility Statement",
+      "section_path": "html/1",
+      "section_number": null,
+      "page_start": null,
+      "page_end": null
+    },
+    {
+      "heading": "Login / Sign-up",
+      "heading_level": null,
+      "body_text": "Login\nSign Up\nForgot Password",
+      "section_path": "html/2",
+      "section_number": null,
+      "page_start": null,
+      "page_end": null
+    }
+  ]
+}

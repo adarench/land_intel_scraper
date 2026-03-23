@@ -23,6 +23,7 @@ from zoning.models import (
     MapLayer,
     Source,
     ZoningDistrict,
+    ZoningOverlay,
 )
 from zoning.sources.crawlers.factory import get_crawler_for
 from zoning.sources.discover.registry import seed_jurisdictions, seed_sources_for_jurisdiction, seed_statewide_jurisdictions
@@ -198,7 +199,7 @@ def extract_jurisdiction(session, slug: str) -> dict[str, int]:
     jurisdiction = session.scalar(select(Jurisdiction).where(Jurisdiction.slug == slug))
     if not jurisdiction:
         raise ValueError(f"unknown jurisdiction slug: {slug}")
-    counts = {"districts": 0, "permissions": 0, "standards": 0, "approval_paths": 0, "citations": 0, "fact_rows": 0}
+    counts = {"districts": 0, "overlays": 0, "permissions": 0, "standards": 0, "approval_paths": 0, "citations": 0, "fact_rows": 0}
     _mark_existing_facts_stale(session, jurisdiction.id)
     _delete_existing_structured_outputs(session, jurisdiction.id)
     extraction_run = ExtractionRun(jurisdiction_id=jurisdiction.id, extractor_name="rules_v1", status="running")
@@ -251,6 +252,19 @@ def extract_jurisdiction(session, slug: str) -> dict[str, int]:
                     session.add(row)
                     session.flush()
                     counts["permissions"] += 1
+                    target_id = row.id
+                elif fact.entity_type == "zoning_overlay":
+                    row = ZoningOverlay(
+                        jurisdiction_id=jurisdiction.id,
+                        code=fact.payload.get("code"),
+                        name=fact.payload["name"],
+                        description=None,
+                        source_document_id=document.id,
+                        source_section_id=section.id,
+                    )
+                    session.add(row)
+                    session.flush()
+                    counts["overlays"] += 1
                     target_id = row.id
                 elif fact.entity_type == "development_standard":
                     row = DevelopmentStandard(
@@ -359,6 +373,8 @@ def ingest_map_layers_from_document(session, document_id: int) -> int:
 def _normalized_field_for_fact(entity_type: str, payload: dict) -> str:
     if entity_type == "zoning_district":
         return "district_name"
+    if entity_type == "zoning_overlay":
+        return "overlay_name"
     if entity_type == "land_use_permission":
         return payload.get("land_use_normalized", "land_use")
     if entity_type == "development_standard":
@@ -370,6 +386,8 @@ def _normalized_field_for_fact(entity_type: str, payload: dict) -> str:
 
 def _value_text_for_fact(entity_type: str, payload: dict) -> Optional[str]:
     if entity_type == "zoning_district":
+        return payload.get("name")
+    if entity_type == "zoning_overlay":
         return payload.get("name")
     if entity_type == "land_use_permission":
         return payload.get("permission_type")
@@ -411,6 +429,7 @@ def _delete_existing_structured_outputs(session, jurisdiction_id: int) -> None:
     session.query(LandUsePermission).filter(LandUsePermission.jurisdiction_id == jurisdiction_id).delete(synchronize_session=False)
     session.query(ApprovalPath).filter(ApprovalPath.jurisdiction_id == jurisdiction_id).delete(synchronize_session=False)
     session.query(ZoningDistrict).filter(ZoningDistrict.jurisdiction_id == jurisdiction_id).delete(synchronize_session=False)
+    session.query(ZoningOverlay).filter(ZoningOverlay.jurisdiction_id == jurisdiction_id).delete(synchronize_session=False)
     session.commit()
 
 
@@ -525,12 +544,12 @@ def parse_statewide(session) -> dict:
 
 def extract_statewide(session) -> dict:
     jurisdictions = list(session.scalars(select(Jurisdiction).where(Jurisdiction.active.is_(True)).order_by(Jurisdiction.name)))
-    totals = {"jurisdictions": len(jurisdictions), "districts": 0, "permissions": 0, "standards": 0, "approval_paths": 0, "citations": 0, "fact_rows": 0}
+    totals = {"jurisdictions": len(jurisdictions), "districts": 0, "overlays": 0, "permissions": 0, "standards": 0, "approval_paths": 0, "citations": 0, "fact_rows": 0}
     for jurisdiction in jurisdictions:
         if not _latest_documents_for_jurisdiction(session, jurisdiction.id):
             continue
         result = extract_jurisdiction(session, jurisdiction.slug)
-        for key in ("districts", "permissions", "standards", "approval_paths", "citations", "fact_rows"):
+        for key in ("districts", "overlays", "permissions", "standards", "approval_paths", "citations", "fact_rows"):
             totals[key] += result.get(key, 0)
     return totals
 

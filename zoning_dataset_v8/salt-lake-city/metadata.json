@@ -1,0 +1,31 @@
+{
+  "city": "Salt Lake City",
+  "city_slug": "salt-lake-city",
+  "county_name": "Salt Lake",
+  "feature_count": 45,
+  "geometry_validation": {
+    "input_feature_count": 4860,
+    "input_invalid_geometry_count": 3,
+    "input_polygon_feature_count": 4847,
+    "output_feature_count": 45,
+    "output_invalid_geometry_count": 0,
+    "total_union_area": 0.02293669813731952
+  },
+  "layer_sources": [
+    {
+      "category": "zoning",
+      "crs": {
+        "properties": {
+          "name": "EPSG:4326"
+        },
+        "type": "name"
+      },
+      "feature_count": 45,
+      "name": "Salt Lake City Zoning Districts",
+      "source_layer": "https://maps.slc.gov/server/rest/services/Viewers/Zoning/MapServer/0"
+    }
+  ],
+  "overlay_layers_found": 0,
+  "parcel_layers_found": 0,
+  "zoning_layers_found": 1
+}

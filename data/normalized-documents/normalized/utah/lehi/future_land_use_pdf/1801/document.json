@@ -1,0 +1,19 @@
+{
+  "title": "future_land_use_pdf",
+  "document_type": "future_land_use_pdf",
+  "metadata": {
+    "format": "pdf",
+    "page_count": 1
+  },
+  "sections": [
+    {
+      "heading": "Page 1",
+      "heading_level": 1,
+      "body_text": "2100 North\n1700 West\n1100 West\n500 West\nCenter St\n2300 West\nMain St Main St\nTimpanogos Hwy\n3200 North\n1200 East\n2600 North\n900 North\n2600 North\n3600 West\n1200 West\n300 West\nState St\nDigital Dr\n1500 North\n*1 *1 *1\nLehi City General Plan Land Use Map\nProduced by Lehi City GIS\nJason DeWitt, GIS Coordinator\nFebruary 3, 2022\nScale:  1 : 40,000 \u00b5\nDate Adopted:  October 25, 2011\nLast Amended:  January 25, 2022\nNOTES\ni. Very Low Density Residential Agriculture (VLDRA): applicable  current Zoning Districts, \ndepending on the area, include R-1-22 and A-1. RA-1 Zone may be applied to existing properties \nin VLDRA of 2 acres or smaller.\nii. Very Low Density Residential (VLDR): applicable current  Zoning Districts, \ndepending on the area, include R-1-15, RA-1, and R-1-22.\niii. Low Density Residential (LDR): applicable  current Zoning Districts, depending \non the area, include R-1-8, R-1-10, and R-1-12.\niv. Medium Density Residential (MDR): applicable  current Zoning District \nis R-2.\nv. High Density Residential (HDR): applicable  current Zoning \nDistrict is R-3.\nvi. Environmentally Sensitive Area (ESA): \napplicable  current Zoning District is  A-5.\n*1 - The Traverse Mountain Area Plan designates this\narea as Highway Commercial, but also serves as a\nreceiving zone to transfer residential units from other\ndistricts as specified in the plan.\nLegend\nRailroads\nRoads\nHighway Commercial\nMixed Use Village Overlay\nWater Bodies\nLehi City Boundary\nVLDRA - Very Low Density Residential Agriculture\nVLDR - Very Low Density Residential\nLDR - Low Density Residential\nMDR - Medium Density Residential\nHDR - High Density Residential\nC - Commercial\nC-H - Commercial Heavy\nNC - Neighborhood Commercial\nLI - Light Industrial\nT/M - Technical / Manufacturing\nTOD - Transit-Oriented Development\nMU - Commerical / Residential\nOS - Open Space\nESA - Environmentally Sensitive Area\nPF - Public Facilities\n1,750 0 1,750 3,500 5,250 7,000875\nFeet\n*1",
+      "section_path": "pdf/1",
+      "section_number": null,
+      "page_start": 1,
+      "page_end": 1
+    }
+  ]
+}

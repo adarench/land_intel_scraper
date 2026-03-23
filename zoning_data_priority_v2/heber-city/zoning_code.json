@@ -1,0 +1,15 @@
+{
+  "districts": [],
+  "overlays": [],
+  "development_standards": [],
+  "facts": [
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.heberut.gov/149/Planning",
+      "last_updated": "2026-03-11T20:41:06.914191"
+    }
+  ]
+}

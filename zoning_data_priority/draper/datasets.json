@@ -1,0 +1,229 @@
+{
+  "city": "Draper",
+  "jurisdiction": "Draper",
+  "datasets": [
+    {
+      "type": "Document",
+      "name": "Draper municipal_code_html",
+      "format": "HTML",
+      "source_url": "https://codelibrary.amlegal.com/codes/draperut/latest/overview",
+      "last_updated": "2026-03-11T20:22:05.079659",
+      "path": "zoning_data_priority/draper/documents/municipal_code_html_1338.html"
+    },
+    {
+      "type": "Document",
+      "name": "City Code and Enforcement",
+      "format": "HTML",
+      "source_url": "http://www.draperutah.gov/city-government/city-code-and-enforcement/",
+      "last_updated": "2026-03-11T20:22:08.582823",
+      "path": "zoning_data_priority/draper/documents/municipal_code_html_1342.html"
+    },
+    {
+      "type": "Document",
+      "name": "City Code",
+      "format": "PDF",
+      "source_url": "http://www.draperutah.gov/city-government/accountability-and-transparency/city-code/",
+      "last_updated": "2026-03-11T20:22:21.688197",
+      "path": "zoning_data_priority/draper/documents/municipal_code_pdf_1355.pdf"
+    },
+    {
+      "type": "Document",
+      "name": "Draper planning_homepage",
+      "format": "HTML",
+      "source_url": "https://www.draperutah.gov/department/community-development/",
+      "last_updated": "2026-03-11T20:22:04.921101",
+      "path": "zoning_data_priority/draper/documents/planning_homepage_1337.html"
+    },
+    {
+      "type": "Document",
+      "name": "Planning and Development",
+      "format": "HTML",
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/",
+      "last_updated": "2026-03-11T20:22:06.661189",
+      "path": "zoning_data_priority/draper/documents/planning_homepage_1340.html"
+    },
+    {
+      "type": "Document",
+      "name": "Skip to main content",
+      "format": "HTML",
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/#site-content",
+      "last_updated": "2026-03-11T20:22:09.621931",
+      "path": "zoning_data_priority/draper/documents/planning_homepage_1343.html"
+    },
+    {
+      "type": "Document",
+      "name": "Skip to footer",
+      "format": "HTML",
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/#site-footer",
+      "last_updated": "2026-03-11T20:22:10.673975",
+      "path": "zoning_data_priority/draper/documents/planning_homepage_1344.html"
+    },
+    {
+      "type": "Document",
+      "name": "Planning Services Portal",
+      "format": "HTML",
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/planning-services-portal/",
+      "last_updated": "2026-03-11T20:22:11.554769",
+      "path": "zoning_data_priority/draper/documents/planning_homepage_1345.html"
+    },
+    {
+      "type": "Document",
+      "name": "Accessory Dwelling Units Permits",
+      "format": "HTML",
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:22:12.746137",
+      "path": "zoning_data_priority/draper/documents/planning_homepage_1346.html"
+    },
+    {
+      "type": "Document",
+      "name": "Administrative Decisions",
+      "format": "HTML",
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/administrative-decisions/",
+      "last_updated": "2026-03-11T20:22:13.625389",
+      "path": "zoning_data_priority/draper/documents/planning_homepage_1347.html"
+    },
+    {
+      "type": "Document",
+      "name": "Planning Commission",
+      "format": "HTML",
+      "source_url": "http://www.draperutah.gov/city-government/commissions-and-committees/planning-commission/",
+      "last_updated": "2026-03-11T20:22:14.636668",
+      "path": "zoning_data_priority/draper/documents/planning_homepage_1348.html"
+    },
+    {
+      "type": "Document",
+      "name": "Building and Renovating",
+      "format": "HTML",
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/building-and-renovating/",
+      "last_updated": "2026-03-11T20:22:15.682341",
+      "path": "zoning_data_priority/draper/documents/planning_homepage_1349.html"
+    },
+    {
+      "type": "Document",
+      "name": "Master Plans",
+      "format": "HTML",
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/master-plans/",
+      "last_updated": "2026-03-11T20:22:16.625894",
+      "path": "zoning_data_priority/draper/documents/planning_homepage_1350.html"
+    },
+    {
+      "type": "Document",
+      "name": "Planning Services Portal",
+      "format": "HTML",
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/planning-services-portal/",
+      "last_updated": "2026-03-11T20:22:17.618709",
+      "path": "zoning_data_priority/draper/documents/planning_homepage_1351.html"
+    },
+    {
+      "type": "Document",
+      "name": "Tree Guide",
+      "format": "HTML",
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/tree-guide/",
+      "last_updated": "2026-03-11T20:22:18.631677",
+      "path": "zoning_data_priority/draper/documents/planning_homepage_1352.html"
+    },
+    {
+      "type": "Document",
+      "name": "Planning and Development",
+      "format": "HTML",
+      "source_url": "http://www.draperutah.gov/business-development/building-and-renovating/planning-and-development/",
+      "last_updated": "2026-03-11T20:22:19.624652",
+      "path": "zoning_data_priority/draper/documents/planning_homepage_1353.html"
+    },
+    {
+      "type": "Document",
+      "name": "Appeal- Planning Commission Decision",
+      "format": "PDF",
+      "source_url": "https://www.draperutah.gov/media/dyhbqnyj/appeals-application-checklist-both-applications-1-2025.pdf",
+      "last_updated": "2026-03-11T20:22:22.766944",
+      "path": "zoning_data_priority/draper/documents/planning_homepage_1356.pdf"
+    },
+    {
+      "type": "Document",
+      "name": "Planning and Development",
+      "format": "HTML",
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/",
+      "last_updated": "2026-03-11T20:22:23.555677",
+      "path": "zoning_data_priority/draper/documents/planning_homepage_1357.html"
+    },
+    {
+      "type": "Document",
+      "name": "Accessory Dwelling Units Permits",
+      "format": "HTML",
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "last_updated": "2026-03-11T20:22:24.604422",
+      "path": "zoning_data_priority/draper/documents/planning_homepage_1358.html"
+    },
+    {
+      "type": "Document",
+      "name": "Administrative Decisions",
+      "format": "HTML",
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/administrative-decisions/",
+      "last_updated": "2026-03-11T20:22:25.655619",
+      "path": "zoning_data_priority/draper/documents/planning_homepage_1359.html"
+    },
+    {
+      "type": "Document",
+      "name": "Building and Renovating",
+      "format": "HTML",
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/building-and-renovating/",
+      "last_updated": "2026-03-11T20:22:26.700040",
+      "path": "zoning_data_priority/draper/documents/planning_homepage_1360.html"
+    },
+    {
+      "type": "Document",
+      "name": "Master Plans",
+      "format": "HTML",
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/master-plans/",
+      "last_updated": "2026-03-11T20:22:27.758951",
+      "path": "zoning_data_priority/draper/documents/planning_homepage_1361.html"
+    },
+    {
+      "type": "Document",
+      "name": "Tree Guide",
+      "format": "HTML",
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/tree-guide/",
+      "last_updated": "2026-03-11T20:22:28.624566",
+      "path": "zoning_data_priority/draper/documents/planning_homepage_1362.html"
+    },
+    {
+      "type": "Document",
+      "name": "Planning and Development",
+      "format": "HTML",
+      "source_url": "https://www.draperutah.gov/business-development/building-and-renovating/planning-and-development/",
+      "last_updated": "2026-03-11T20:22:29.614510",
+      "path": "zoning_data_priority/draper/documents/planning_homepage_1363.html"
+    },
+    {
+      "type": "Document",
+      "name": "http://www.draperutah.gov/media/w0yp3tfa/planning-commission.jpg",
+      "format": "HTML",
+      "source_url": "http://www.draperutah.gov/media/w0yp3tfa/planning-commission.jpg",
+      "last_updated": "2026-03-11T20:22:31.465777",
+      "path": "zoning_data_priority/draper/documents/planning_homepage_1364.html"
+    },
+    {
+      "type": "Document",
+      "name": "http://www.draperutah.gov/media/hyspm2dc/draper-city-planning-commission-bylaws.pdf",
+      "format": "PDF",
+      "source_url": "http://www.draperutah.gov/media/hyspm2dc/draper-city-planning-commission-bylaws.pdf",
+      "last_updated": "2026-03-11T20:22:31.823386",
+      "path": "zoning_data_priority/draper/documents/planning_homepage_1365.pdf"
+    },
+    {
+      "type": "Document",
+      "name": "Appeal- Planning Commission Decision",
+      "format": "PDF",
+      "source_url": "http://www.draperutah.gov/media/dyhbqnyj/appeals-application-checklist-both-applications-1-2025.pdf",
+      "last_updated": "2026-03-11T20:22:32.869964",
+      "path": "zoning_data_priority/draper/documents/planning_homepage_1366.pdf"
+    }
+  ],
+  "counts": {
+    "districts": 2,
+    "overlays": 1,
+    "development_standards": 0,
+    "gis_layers": 0,
+    "documents": 27
+  }
+}

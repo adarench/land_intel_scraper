@@ -1,0 +1,23 @@
+{
+  "jurisdiction": "BenchmarkCounty_UT",
+  "jurisdiction_slug": "benchmarkcounty-ut",
+  "districts": {
+    "R-1": {
+      "district": "R-1",
+      "min_lot_size_sqft": 5500.0,
+      "max_units_per_acre": 6.0,
+      "setbacks": {
+        "front": 20.0,
+        "side": 8.0,
+        "rear": 15.0
+      },
+      "height_limit_ft": 35.0,
+      "lot_coverage_max": 0.5,
+      "min_frontage_ft": 45.0,
+      "road_right_of_way_ft": 40.0,
+      "allowed_uses": [
+        "single_family"
+      ]
+    }
+  }
+}

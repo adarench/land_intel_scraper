@@ -1,0 +1,80 @@
+{
+  "cities_processed": 10,
+  "cities_with_zoning_layers": 6,
+  "total_zoning_layers": 8,
+  "total_overlay_layers": 3,
+  "total_features": 625,
+  "coverage_percent_zoning_layers": 60.0,
+  "rows": [
+    {
+      "city_slug": "draper",
+      "city": "Draper",
+      "zoning_layers_found": 1,
+      "overlay_layers_found": 3,
+      "feature_count": 296
+    },
+    {
+      "city_slug": "eagle-mountain",
+      "city": "Eagle Mountain",
+      "zoning_layers_found": 1,
+      "overlay_layers_found": 0,
+      "feature_count": 3
+    },
+    {
+      "city_slug": "heber-city",
+      "city": "Heber City",
+      "zoning_layers_found": 0,
+      "overlay_layers_found": 0,
+      "feature_count": 0
+    },
+    {
+      "city_slug": "herriman",
+      "city": "Herriman",
+      "zoning_layers_found": 0,
+      "overlay_layers_found": 0,
+      "feature_count": 0
+    },
+    {
+      "city_slug": "lehi",
+      "city": "Lehi",
+      "zoning_layers_found": 2,
+      "overlay_layers_found": 0,
+      "feature_count": 83
+    },
+    {
+      "city_slug": "riverton",
+      "city": "Riverton",
+      "zoning_layers_found": 0,
+      "overlay_layers_found": 0,
+      "feature_count": 0
+    },
+    {
+      "city_slug": "salt-lake-city",
+      "city": "Salt Lake City",
+      "zoning_layers_found": 1,
+      "overlay_layers_found": 0,
+      "feature_count": 80
+    },
+    {
+      "city_slug": "saratoga-springs",
+      "city": "Saratoga Springs",
+      "zoning_layers_found": 2,
+      "overlay_layers_found": 0,
+      "feature_count": 83
+    },
+    {
+      "city_slug": "south-jordan",
+      "city": "South Jordan",
+      "zoning_layers_found": 0,
+      "overlay_layers_found": 0,
+      "feature_count": 0
+    },
+    {
+      "city_slug": "st-george",
+      "city": "St. George",
+      "zoning_layers_found": 1,
+      "overlay_layers_found": 0,
+      "feature_count": 80
+    }
+  ]
+}

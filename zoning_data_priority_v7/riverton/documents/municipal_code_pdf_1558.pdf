@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="format-detection" content="telephone=no" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>General Code</title>
+		<link rel="stylesheet" href="/errors/error.css" />
+	</head>
+	<body>
+		<main class="jumbo">
+			<p>
+				Your municipal code is now hosted on General Code&rsquo;s eCode360
+				platform and can be viewed here:
+			</p>
+			<p class="url">
+				<a id="main-link" href="https://ecode360.com/RI4763">https://ecode360.com/RI4763</a>
+			</p>
+			<p id="deep-para" style="display: none">
+				<a id="deep-link" data-custid="RI4763" data-immediate="true">Click here to go directly to the chapter or section you requested.</a>
+			</p>
+			<p>
+				We recommend that you update your bookmarks and links to your
+				code at this time.
+			</p>
+		</main>
+		<script src="/cgi-bin/ecode360.js"></script>
+	</body>
+</html>

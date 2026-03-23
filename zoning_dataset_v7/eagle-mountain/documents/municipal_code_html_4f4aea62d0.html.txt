@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xml:lang="en" lang="en" xmlns="http://www.w3.org/1999/xhtml">
+  <head>
+    <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+    <meta http-equiv="Content-Style-Type" content="text/css" />
+    <meta name="format-detection" content="telephone=no" />
+	<title>Chapter 17.50 WATER SOURCE PROTECTION OVERLAY ZONE</title>
+	<link href="../../css/body.css" rel="stylesheet" type="text/css" />
+    
+    
+  </head>
+  <body>
+    <!--BeginNoIndex-->
+    <div id="navTop">
+      <a href="/UT/EagleMountain">
+        <img src="../images/toc.gif" alt="Home" border="0" />
+      </a>
+      <a href="../EagleMountain17/EagleMountain1749.html">
+        <img src="../images/prev.gif" alt="Previous" border="0" />
+      </a>
+      <a href="../EagleMountain17/EagleMountain1751.html">
+        <img src="../images/next.gif" alt="Next" border="0" />
+      </a>
+    </div>
+    <!--EndNoIndex-->
+    <div id="mainContent">
+      <h2 class="CH"><a name="17.50"></a>Chapter 17.50<br />WATER SOURCE PROTECTION OVERLAY ZONE</h2>
+            <p class="digCH">Sections:</p>
+
+            <p class="CiteTOC"><a href="#17.50.010">17.50.010&nbsp;&nbsp;&nbsp;&nbsp;What this chapter does.</a></p>
+
+            <p class="CiteTOC"><a href="#17.50.020">17.50.020&nbsp;&nbsp;&nbsp;&nbsp;Purpose and objective.</a></p>
+
+            <p class="CiteTOC"><a href="#17.50.030">17.50.030&nbsp;&nbsp;&nbsp;&nbsp;Prohibited uses.</a></p>
+
+            <p class="CiteTOC"><a href="#17.50.040">17.50.040&nbsp;&nbsp;&nbsp;&nbsp;Incorporation by reference of state law.</a></p>
+
+      <h3 class="Cite" id="17.50.010"><a name="17.50.010">17.50.010</a> What this chapter does.</h3>
+            <p class="P1">This chapter establishes the land use regulations for the water source protection overlay zone in Eagle Mountain City. [Ord. <a href="../../ords/O-23-2005.pdf">O-23-2005</a> &sect;&nbsp;3 (Exh. 1(1) &sect;&nbsp;10.1)].</p>
+
+      <h3 class="Cite" id="17.50.020"><a name="17.50.020">17.50.020</a> Purpose and objective.</h3>
+            <p class="P1">The purpose and objective of this chapter is to restrict land uses in areas of the city required to be restricted for protection of ground water resources in compliance with the laws of the state of Utah, protect water sources and to comply with the Drinking Water Source Protection Rules and Regulations of the state of Utah. [Ord. <a href="../../ords/O-23-2005.pdf">O-23-2005</a> &sect;&nbsp;3 (Exh. 1(1) &sect;&nbsp;10.2); Ord. <a href="../../ords/O-23-2004.pdf">O-23-2004</a> &sect;&nbsp;1].</p>
+
+      <h3 class="Cite" id="17.50.030"><a name="17.50.030">17.50.030</a> Prohibited uses.</h3>
+            <p class="P1">The following are prohibited uses and such uses that constitute pollution sources as defined under the rules of the Drinking Water Division of the state of Utah or uses that the planning director and planning commission determine to be similar or consistent with the prohibited use include but are not limited to:</p>
+
+            <p class="P1">A.&nbsp;Storage facilities that store liquid forms of hazardous substances;</p>
+
+            <p class="P1">B.&nbsp;Septic tank, and septic tank drain fields;</p>
+
+            <p class="P1">C.&nbsp;Class V underground injection wells;</p>
+
+            <p class="P1">D.&nbsp;Landfills, open dumps, land filling of sludge and septage, manure piles, salt piles, pit privies, drain lines; and</p>
+
+            <p class="P1">E.&nbsp;Animal feeding operations with more than 10 animal units. [Ord. <a href="../../ords/O-23-2005.pdf">O-23-2005</a> &sect;&nbsp;3 (Exh. 1(1) &sect;&nbsp;10.3); Ord. <a href="../../ords/O-23-2004.pdf">O-23-2004</a> &sect;&nbsp;2].</p>
+
+      <h3 class="Cite" id="17.50.040"><a name="17.50.040">17.50.040</a> Incorporation by reference of state law.</h3>
+            <p class="P1">Additional and specific prohibited land uses are contained in the Drinking Water Source Protection Rules of the Drinking Water Division of the state of Utah and are incorporated herein by reference as though fully set forth herein. [Ord. <a href="../../ords/O-23-2005.pdf">O-23-2005</a> &sect;&nbsp;3 (Exh. 1(1) &sect;&nbsp;10.4); Ord. <a href="../../ords/O-23-2004.pdf">O-23-2004</a> &sect;&nbsp;3].</p>
+
+    </div>
+    <!--BeginNoIndex-->
+    <div id="navBottom">
+      <a href="/UT/EagleMountain">
+        <img src="../images/toc.gif" alt="Home" border="0" />
+      </a>
+      <a href="../EagleMountain17/EagleMountain1749.html">
+        <img src="../images/prev.gif" alt="Previous" border="0" />
+      </a>
+      <a href="../EagleMountain17/EagleMountain1751.html">
+        <img src="../images/next.gif" alt="Next" border="0" />
+      </a>
+    </div>
+    <iframe src="../disclaimer.html" id="pgFooter" frameborder="0"></iframe>
+    <!--EndNoIndex-->
+  </body>
+</html>

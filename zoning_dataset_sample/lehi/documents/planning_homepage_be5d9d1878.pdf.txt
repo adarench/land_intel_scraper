@@ -1,0 +1,645 @@
+2100 N
+2100 N
+400 S
+M
+ain 
+St
+Saratoga 
+Rd
+3500 N
+3500 N
+8020 N
+Redwood Rd
+Thanksgiving Way
+9550 
+W
+East Frontage Rd
+East Frontage Rd
+East Frontage Rd
+8800 
+W
+9550 
+W
+Trium
+ph 
+Blvd
+7350 N7350 N
+Redwood 
+Rd
+Redwood 
+Rd
+7350 N
+11000 N
+8570 N8570 N
+2300 W
+Main St
+Main St
+Main St
+2300 
+W
+2300 
+W
+M
+ain 
+StMain StMain St
+M
+ain 
+St
+M
+ain 
+St
+Main StMain StMain StMain StMain St
+Main St
+2300 
+W
+700 S700 S700 S700 S
+500 
+W
+500 
+W
+SR 92 Hwy
+SR 92 Hwy
+11000 N
+Utah Highlands 
+Dr
+2600 N2600 N
+1900 S
+1200 
+W
+State St
+State St
+State St
+State St
+State St
+State St
+Deer Meadow 
+Dr
+600 N600 N
+East Frontage Rd
+Suncrest Dr
+9150 
+W
+1700 
+W
+1200 E
+500 
+E
+Nuttall Dr
+1100 
+W
+1100 
+W
+3600 
+W
+9600 N9600 N
+Grand Terrace Pkwy
+Suncrest Dr
+East Frontage Rd
+10400 W10400 W
+1700 
+W
+Ashton Blvd
+8000 
+W
+Pilgrams Loop Rd
+Dry Creek Way
+10400 N10400 N
+8730 
+W
+9150 
+W
+Frontage Rd
+Cabelas Blvd
+7800 W
+850 E
+900 E
+9150 
+W
+West Frontage Rd
+700 
+E
+8730 
+W
+8800 N
+400 
+E
+8350 
+W
+7800 W
+300 N
+300 N
+Highland Blvd
+300 N
+300 N300 N
+100 
+E
+Club House Dr
+8730 
+W
+9200 N
+Suncrest Dr
+600 E
+900 N900 N 9200 N
+500 
+W
+Main St
+10800 N
+200 S
+200 S
+Center St
+Center St
+Center St
+Center St
+Center St
+Chapel Ridge Rd
+Trinnaman Ln
+1100 
+W
+1100 N
+1200 
+E
+1200 
+E
+1200 
+E1200 E
+Traverse Mountain Blvd
+Traverse Mountain Blvd
+300 
+W
+300 
+W
+300 
+W
+300 
+W
+300 
+W
+300 E
+1100 
+W
+900 N900 N
+2100 N2100 N
+300 E
+1100 
+W
+1700 
+W
+1700 
+W
+1500 N1500 N1500 N1500 N
+Cedar Hollow Rd
+1500 N
+600 
+E
+600 E
+400 
+E
+Airport Dr
+1200 E1200 E
+3200 N
+600 
+W
+600 
+W
+3200 N3200 N3200 N
+900 N
+Pony Express Rd
+Cedar Hollow Rd
+Center St
+3600 W
+Suncrest Dr
+Ashton 
+Blvd
+850 E
+Suncrest Dr
+Center St
+1200 E
+300 W
+200 S
+7200 W
+1870 N
+3200 N
+300 
+W
+8570 N
+10400 W
+§¨¦I-15
+§¨¦I-15
+§¨¦I-15
+3200 N
+1200 W
+850 E
+100 E
+3200 N
+West Frontage Rd
+Thanksgiving Way
+Executive Pkwy
+Pioneer Crossing Blvd Pioneer Crossing Blvd
+Pioneer Crossing Blvd
+Pioneer Crossing Blvd Pioneer Crossing Blvd
+Pioneer Crossing Blvd
+Pioneer Crossing Blvd
+BP
+TH-5
+PC
+LI
+C BP
+T-M
+R-1-10
+A-1
+RA-1
+C
+R-2
+RC
+TH-5
+CR-2
+A-1
+R-1-15
+PC
+A-1
+RA-1
+RA-1
+R-1-8
+RA-1
+R-1-12 TH-5
+TH-5
+TH-5
+RA-1
+R-1-12
+R-1-12
+RA-1
+RA-1
+RA-1
+A-1
+RA-1
+A-1RA-1
+A-1
+TH-5
+R-1-8
+RA-1R-1-8
+TH-5
+R-1-10
+RA-1
+RA-1TH-5
+R-2
+R-2A-1
+R-1-8
+R-2
+LI
+A-1
+C
+R-3
+MUMUR-2 RA-1R-2
+R-2
+TH-5
+RA-1
+RA-1
+R-2
+TH-5
+TH-5
+R-2
+R-1-15
+RA-1A-5
+RA-1RA-1
+TH-5
+C
+C
+PC
+RA-1
+R-1-15
+LI
+C
+A-1
+A-5
+C
+C C
+RA-1
+R-1-8
+R-2
+R-1-8
+RA-1
+TH-5
+RA-1
+RA-1
+PC
+RA-1
+TH-5
+RA-1
+TH-5
+R-1-22 R-1-15
+R-1-12
+RA-1
+RA-1
+R-1-15
+C
+R-1-22
+A-1
+RA-1
+RA-1 A-1
+R-1-22
+TH-5
+R-1-22
+TH-5
+R-1-22
+TH-5
+C
+BP
+TH-5
+R-1-22
+R-1-10
+RA-1
+BP
+MU
+R-2
+C
+CC
+TH-5
+TH-5
+R-1-15
+R-1-8
+C
+PC
+R-1-15
+LI
+RA-1
+A-1
+A-1
+H/I
+RA-1LI
+TH-5
+RA-1
+I
+R-3
+BP
+A-1
+RA-1
+A-1
+A-1
+R-2
+R-1-8
+R-3
+RA-1
+TH-5
+RA-1 R-2
+C
+RA-1
+RA-1
+R-1-15
+A-1
+R-3 R-2
+R-3R-1-10
+R-1-8
+R-3
+A-1
+C
+TH-5
+R-1-15
+R-1-12
+TH-5
+R-1-12
+R-1-15
+R-1-12
+RA-1
+TH-5
+TH-5
+TH-5MU
+R-1-8
+R-1-15
+TH-5
+RA-1R-1-8 R-1-8
+R-1-8
+R-1-10
+R-1-15
+R-1-12
+TH-5
+TH-5
+R-1-12
+R-1-22
+R-1-15RA-1
+A-5
+R-1-22
+R-1-12
+R-1-10
+RA-1
+RA-1
+A-1
+R-1-10
+C-I
+R-1-22
+A-1
+R-1-10
+R-1-15
+RA-1
+RA-1
+A-5
+R-1-15
+RA-1
+R-1-15
+RA-1
+R-1-22
+A-1
+RA-1
+R-2
+R-3
+RA-1
+R-1-15
+R-1-15
+R-1-12
+A-1R-1-12
+R-1-10R-1-12
+R-1-15
+R-1-12
+A-1
+A-1
+R-1-12
+R-1-8
+BP
+R-1-12
+R-1-15
+R-1-12
+RA-1 R-1-8
+R-1-8
+MU
+R-1-8
+LI
+A-5
+A-5TH-5
+R-1-12
+R-1-8
+R-1-22
+R-1-22
+R-1-22
+RA-1
+RA-1
+R-1-10
+RA-1
+TH-5
+R-1-8
+A-1
+A-1
+R-1-8
+R-1-12
+TH-5
+PC
+R-1-12
+A-5
+PC
+R-1-12
+A-5
+A-5
+A-5
+TH-5
+R-1-22
+RA-1
+R-1-22
+R-1-22R-1-22
+TH-5
+A-1
+R-1-15
+R-1-15
+R-1-22
+R-1-22
+TH-5
+TH-5
+RA-1
+A-1 A-1
+R-1-12
+R-1-12
+R-1-12
+R-1-12
+TH-5
+R-1-22
+R-1-12
+TH-5
+R-1-12
+C
+TH-5
+TH-5
+RA-1
+R-1-22
+C
+RA-1R-1-8
+TH-5
+R-2
+R-1-15
+BP
+TH-5
+C C
+TH-5
+C NC
+TH-5
+R-3
+R-1-8
+TH-5
+R-3
+TH-5
+R-1-8
+R-2
+R-2
+R-3
+R-3 BP
+TH-5
+TH-5
+LIR-3
+R-1-15
+TH-5
+R-1-22
+TH-5
+TH-5TH-5
+C
+NC
+R-1-8
+R-1-8
+R-1-8
+TH-5R-1-22
+TH-5 A-1
+R1-10
+TH-5
+A-1
+A-1
+R-1-22
+TH-5
+PF
+C
+21 41E
+29 41E 28 41E
+19 41E
+30 41E
+5 51E
+17 51E
+11 51W
+15 51E
+20 51E
+12 51W
+2 51W
+26 51W
+19 51E
+20 41E
+13 41W
+23 41W
+25 41W
+6 51E1 51W
+8 51E
+33 41E
+22 41E
+27 41E
+34 41E32 41E
+23 51W
+7 51E
+35 41W 31 41E36 41W
+24 51W
+18 51E
+21 51E
+14 51W
+15 41E
+13 51W
+22 51E
+3 51E
+10 51E
+16 51E
+4 51E
+9 51E
+24 41W
+26 41W
+16 41E
+17 41E18 41E
+30 51E 29 51E 28 51E
+27 51E25 51W
+Zoning
+A-5  Agricultural
+A-1  Agricultural
+RA-1  Residential / Agriculture
+R-1-22  Residential / Agriculture
+R-1-15  Residential
+R-1-12  Residential
+R-1-10  Residential
+R-1-8  Residential
+R-2  Medium Density Residential
+R-3  Hight Density Residential
+MU  Mixed Use Commerical/Residential
+PC  Planned Community
+PF Public Facilities
+NC Neighborhood Commercial
+C  Commercial
+BP  Business Park
+T-M  Technical Manufacturing
+H/I  Historical / Industrial
+LI  Light Industrial
+I  Industrial
+TH-5  Transitional Holding
+RC  Resort Community
+C-I  Commercial / Industrial
+Lehi City Planning Zone Map
+Produced by Lehi City GIS
+Jason DeWitt, GIS Coordinator
+June 20, 2011
+Scale:  1:15,000 µ
+Legend
+AF/Highland Border Agreement
+Township & Range
+American Fork
+Draper
+Highland
+Saratoga Springs
+2,500 0 2,500 5,0001,250
+Feet

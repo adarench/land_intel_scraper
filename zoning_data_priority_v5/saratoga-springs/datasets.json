@@ -1,0 +1,21 @@
+{
+  "city": "Saratoga Springs",
+  "jurisdiction": "Saratoga Springs",
+  "datasets": [
+    {
+      "type": "Document",
+      "name": "Saratoga Springs municipal_code_html",
+      "format": "HTML",
+      "source_url": "https://codelibrary.amlegal.com/codes/saratogaspringsut/latest/overview",
+      "last_updated": "2026-03-11T20:34:19.453232",
+      "path": "zoning_data_priority_v5/saratoga-springs/documents/municipal_code_html_1848.html"
+    }
+  ],
+  "counts": {
+    "districts": 0,
+    "overlays": 0,
+    "development_standards": 0,
+    "gis_layers": 0,
+    "documents": 1
+  }
+}

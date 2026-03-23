@@ -1,0 +1,69 @@
+{
+  "city": "Herriman",
+  "jurisdiction": "Herriman",
+  "datasets": [
+    {
+      "type": "Document",
+      "name": "Herriman municipal_code_html",
+      "format": "HTML",
+      "source_url": "https://codelibrary.amlegal.com/codes/herrimanut/latest/overview",
+      "last_updated": "2026-03-11T20:34:03.867829",
+      "path": "zoning_data_priority_v4/herriman/documents/municipal_code_html_1838.html"
+    },
+    {
+      "type": "Document",
+      "name": "Ordinances and Code",
+      "format": "HTML",
+      "source_url": "https://www.herriman.gov/ordinances-and-code",
+      "last_updated": "2026-03-11T20:34:08.736646",
+      "path": "zoning_data_priority_v4/herriman/documents/municipal_code_html_1843.html"
+    },
+    {
+      "type": "Document",
+      "name": "Code Enforcement",
+      "format": "HTML",
+      "source_url": "https://www.herriman.gov/code-enforcement",
+      "last_updated": "2026-03-11T20:34:09.755059",
+      "path": "zoning_data_priority_v4/herriman/documents/municipal_code_html_1844.html"
+    },
+    {
+      "type": "Document",
+      "name": "Herriman planning_homepage",
+      "format": "HTML",
+      "source_url": "https://www.herriman.gov/community-development",
+      "last_updated": "2026-03-11T20:34:03.677980",
+      "path": "zoning_data_priority_v4/herriman/documents/planning_homepage_1837.html"
+    },
+    {
+      "type": "Document",
+      "name": "Planning and Zoning",
+      "format": "HTML",
+      "source_url": "https://www.herriman.gov/planning",
+      "last_updated": "2026-03-11T20:34:05.672795",
+      "path": "zoning_data_priority_v4/herriman/documents/planning_homepage_1840.html"
+    },
+    {
+      "type": "Document",
+      "name": "Planning Commission",
+      "format": "HTML",
+      "source_url": "https://www.herriman.gov/planning-commission",
+      "last_updated": "2026-03-11T20:34:06.891325",
+      "path": "zoning_data_priority_v4/herriman/documents/planning_homepage_1841.html"
+    },
+    {
+      "type": "Document",
+      "name": "Planning Commission Agendas",
+      "format": "HTML",
+      "source_url": "https://www.herriman.gov/pc-agendas-minutes",
+      "last_updated": "2026-03-11T20:34:07.749743",
+      "path": "zoning_data_priority_v4/herriman/documents/planning_homepage_1842.html"
+    }
+  ],
+  "counts": {
+    "districts": 0,
+    "overlays": 0,
+    "development_standards": 0,
+    "gis_layers": 0,
+    "documents": 7
+  }
+}

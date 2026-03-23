@@ -1,0 +1,1053 @@
+{
+  "city": "Salt Lake City",
+  "jurisdiction": "Salt Lake City",
+  "datasets": [
+    {
+      "type": "Document",
+      "name": "Salt Lake City municipal_code_html",
+      "format": "HTML",
+      "source_url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/overview",
+      "last_updated": "2026-03-11T20:30:37.383860",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/municipal_code_html_1638.html"
+    },
+    {
+      "type": "Document",
+      "name": "Zoning Ordinance",
+      "format": "HTML",
+      "source_url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-63406",
+      "last_updated": "2026-03-11T20:31:00.199046",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/municipal_code_html_1661.html"
+    },
+    {
+      "type": "Document",
+      "name": "Subdivisions & Condominiums Ordinance",
+      "format": "HTML",
+      "source_url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-62674",
+      "last_updated": "2026-03-11T20:31:00.816589",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/municipal_code_html_1662.html"
+    },
+    {
+      "type": "Document",
+      "name": "associated land use tables",
+      "format": "HTML",
+      "source_url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-66162",
+      "last_updated": "2026-03-11T20:31:16.304268",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/municipal_code_html_1679.html"
+    },
+    {
+      "type": "Document",
+      "name": "parking lot landscaping requirements",
+      "format": "HTML",
+      "source_url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-37333",
+      "last_updated": "2026-03-11T20:31:17.393340",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/municipal_code_html_1680.html"
+    },
+    {
+      "type": "Document",
+      "name": "Zoning Ordinance",
+      "format": "HTML",
+      "source_url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-37738",
+      "last_updated": "2026-03-11T20:31:18.310073",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/municipal_code_html_1681.html"
+    },
+    {
+      "type": "Document",
+      "name": "Zoning Ordinance \u2013 Amendments",
+      "format": "HTML",
+      "source_url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-37533",
+      "last_updated": "2026-03-11T20:31:19.882423",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/municipal_code_html_1682.html"
+    },
+    {
+      "type": "Document",
+      "name": "landscaping requirements",
+      "format": "HTML",
+      "source_url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-37171",
+      "last_updated": "2026-03-11T20:31:20.758405",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/municipal_code_html_1683.html"
+    },
+    {
+      "type": "Document",
+      "name": "buffer requirements",
+      "format": "HTML",
+      "source_url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-37358",
+      "last_updated": "2026-03-11T20:31:22.210033",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/municipal_code_html_1684.html"
+    },
+    {
+      "type": "Document",
+      "name": "21A.58.030 Site Plan Review: Scope of Application",
+      "format": "HTML",
+      "source_url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-71060",
+      "last_updated": "2026-03-11T20:31:28.653471",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/municipal_code_html_1692.html"
+    },
+    {
+      "type": "Document",
+      "name": "Ordinance \u2013 21A.54.155.E",
+      "format": "HTML",
+      "source_url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-70887",
+      "last_updated": "2026-03-11T20:32:01.675175",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/municipal_code_html_1726.html"
+    },
+    {
+      "type": "Document",
+      "name": "Ordinance \u2013 21A.060.040",
+      "format": "HTML",
+      "source_url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-63557",
+      "last_updated": "2026-03-11T20:32:02.748875",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/municipal_code_html_1728.html"
+    },
+    {
+      "type": "Document",
+      "name": "Ordinance \u2013 21A.06.050",
+      "format": "HTML",
+      "source_url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-63568",
+      "last_updated": "2026-03-11T20:32:03.789362",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/municipal_code_html_1730.html"
+    },
+    {
+      "type": "Document",
+      "name": "Ordinance \u2013 21A.06.030",
+      "format": "HTML",
+      "source_url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-63536",
+      "last_updated": "2026-03-11T20:32:04.837522",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/municipal_code_html_1731.html"
+    },
+    {
+      "type": "Document",
+      "name": "Sitemap",
+      "format": "HTML",
+      "source_url": "https://codelibrary.amlegal.com/sitemap",
+      "last_updated": "2026-03-11T20:32:05.761458",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/municipal_code_html_1732.html"
+    },
+    {
+      "type": "Document",
+      "name": "Salt Lake City, UT Code of Ordinances",
+      "format": "HTML",
+      "source_url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-40605",
+      "last_updated": "2026-03-11T20:32:07.200543",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/municipal_code_html_1733.html"
+    },
+    {
+      "type": "Document",
+      "name": "ORDINANCES PENDING REVIEW FOR CODIFICATION",
+      "format": "HTML",
+      "source_url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-82802",
+      "last_updated": "2026-03-11T20:32:07.700203",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/municipal_code_html_1734.html"
+    },
+    {
+      "type": "Document",
+      "name": "TITLE 10 HUMAN RIGHTS",
+      "format": "HTML",
+      "source_url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-51179",
+      "last_updated": "2026-03-11T20:32:09.160563",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/municipal_code_html_1735.html"
+    },
+    {
+      "type": "Document",
+      "name": "TITLE 11 PUBLIC PEACE, MORALS AND WELFARE",
+      "format": "HTML",
+      "source_url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-51513",
+      "last_updated": "2026-03-11T20:32:10.207048",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/municipal_code_html_1736.html"
+    },
+    {
+      "type": "Document",
+      "name": "APPENDICES SPECIAL ORDINANCES",
+      "format": "HTML",
+      "source_url": "https://codelibrary.amlegal.com/codes/saltlakecityut/latest/saltlakecity_ut/0-0-0-72932",
+      "last_updated": "2026-03-11T20:32:12.698714",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/municipal_code_html_1737.html"
+    },
+    {
+      "type": "Document",
+      "name": "Login",
+      "format": "HTML",
+      "source_url": "https://codelibrary.amlegal.com/login?next=%2Fsitemap",
+      "last_updated": "2026-03-11T20:32:41.891117",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/municipal_code_html_1766.html"
+    },
+    {
+      "type": "Document",
+      "name": "Browse States",
+      "format": "HTML",
+      "source_url": "https://codelibrary.amlegal.com/all-regions-sitemap",
+      "last_updated": "2026-03-11T20:32:42.828187",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/municipal_code_html_1767.html"
+    },
+    {
+      "type": "Document",
+      "name": "Salt Lake City planning_homepage",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/",
+      "last_updated": "2026-03-11T20:30:37.125277",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1637.html"
+    },
+    {
+      "type": "Document",
+      "name": "Planning",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning",
+      "last_updated": "2026-03-11T20:30:39.244918",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1640.html"
+    },
+    {
+      "type": "Document",
+      "name": "Affordable Housing Incentives Fine Posted on: January 27th, 2026 Project Location: Citywide Application Type: Zoning Text Amendment Petition Number: PLNPCM2025-01180 Read More",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/2026/01/27/openhouse2025-01180/",
+      "last_updated": "2026-03-11T20:30:40.142514",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1641.html"
+    },
+    {
+      "type": "Document",
+      "name": "Zoning",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/zoning/",
+      "last_updated": "2026-03-11T20:30:41.224401",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1642.html"
+    },
+    {
+      "type": "Document",
+      "name": "Applications",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/applications/",
+      "last_updated": "2026-03-11T20:30:42.139046",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1643.html"
+    },
+    {
+      "type": "Document",
+      "name": "City-Initiated Zoning Amendments",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/pending-zoning-amendments/",
+      "last_updated": "2026-03-11T20:30:43.181857",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1644.html"
+    },
+    {
+      "type": "Document",
+      "name": "Zoning Interpretations & TSA Development Score Reviews",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/zoning-interpretations-and-tsa-development-scores/",
+      "last_updated": "2026-03-11T20:30:44.239539",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1645.html"
+    },
+    {
+      "type": "Document",
+      "name": "Alley Vacation at approximately 2553 S. Chadwick Street Posted on: February 3rd, 2026 Project Location: 2553 S. Chadwick Street Application Type: Alley Vacation Petition Number: PLNPCM2026-00073 Read More",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/2026/02/03/openhouse2026-00073/",
+      "last_updated": "2026-03-11T20:30:45.278351",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1646.html"
+    },
+    {
+      "type": "Document",
+      "name": "Public Meetings",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/public-meetings/",
+      "last_updated": "2026-03-11T20:30:46.146487",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1647.html"
+    },
+    {
+      "type": "Document",
+      "name": "Need Assistance?",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/about-planning/contact-us/",
+      "last_updated": "2026-03-11T20:30:47.149402",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1648.html"
+    },
+    {
+      "type": "Document",
+      "name": "Frequently Asked Questions",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/frequently-asked-questions/",
+      "last_updated": "2026-03-11T20:30:48.173861",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1649.html"
+    },
+    {
+      "type": "Document",
+      "name": "About Planning",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/about-planning/",
+      "last_updated": "2026-03-11T20:30:49.175896",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1650.html"
+    },
+    {
+      "type": "Document",
+      "name": "General Plans",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/general-plans/",
+      "last_updated": "2026-03-11T20:30:50.180725",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1651.html"
+    },
+    {
+      "type": "Document",
+      "name": "Reports",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/reports/",
+      "last_updated": "2026-03-11T20:30:51.200258",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1652.html"
+    },
+    {
+      "type": "Document",
+      "name": "Starting a Project",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/starting-a-project/",
+      "last_updated": "2026-03-11T20:30:52.230109",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1653.html"
+    },
+    {
+      "type": "Document",
+      "name": "Schedule a Meeting with Staff",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/schedule-a-presubmittal-meeting/",
+      "last_updated": "2026-03-11T20:30:53.248586",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1654.html"
+    },
+    {
+      "type": "Document",
+      "name": "See All Online Open Houses",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/online-open-houses/",
+      "last_updated": "2026-03-11T20:30:54.193140",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1655.html"
+    },
+    {
+      "type": "Document",
+      "name": "Monthly Report \u2013 January 2026 Posted on: February 24th, 2026 About\u00a0Monthly\u00a0Reports The monthly reports communicate the Planning Division\u2019s workload and provide analysis of the trends to better understand staff capacity. Each\u00a0report\u00a0includes: Related Stay Updated Sign up for email updates\u00a0to stay informed about project updates, public meetings, and engagement opportunities! Read More",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/2026/02/24/monthly-report-january-2026/",
+      "last_updated": "2026-03-11T20:30:55.249840",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1656.html"
+    },
+    {
+      "type": "Document",
+      "name": "Monthly Report \u2013 December 2025 Posted on: January 16th, 2026 About\u00a0Monthly\u00a0Reports The monthly reports communicate the Planning Division\u2019s workload and provide analysis of the trends to better understand staff capacity. Each\u00a0report\u00a0includes: Related Stay Updated Sign up for email updates\u00a0to stay informed about project updates, public meetings, and engagement opportunities! Read More",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/2026/01/16/monthly-report-december-2025/",
+      "last_updated": "2026-03-11T20:30:56.183023",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1657.html"
+    },
+    {
+      "type": "Document",
+      "name": "See All Updates",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/see-all-updates/",
+      "last_updated": "2026-03-11T20:30:57.223104",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1658.html"
+    },
+    {
+      "type": "Document",
+      "name": "Zoning Text Amendment",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/tag/zoning-text-amendment/",
+      "last_updated": "2026-03-11T20:30:58.185227",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1659.html"
+    },
+    {
+      "type": "Document",
+      "name": "Adopted Zoning Amendments",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/adopted-zoning-amendments/",
+      "last_updated": "2026-03-11T20:30:59.194275",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1660.html"
+    },
+    {
+      "type": "Document",
+      "name": "View Project",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/openhouse2025-01412",
+      "last_updated": "2026-03-11T20:31:01.100672",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1663.html"
+    },
+    {
+      "type": "Document",
+      "name": "View Project",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/openhouse2025-01180/",
+      "last_updated": "2026-03-11T20:31:02.260813",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1664.html"
+    },
+    {
+      "type": "Document",
+      "name": "Planning\u00a0Commission\u00a0meeting",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/planning-commission-agendas-minutes/",
+      "last_updated": "2026-03-11T20:31:02.944333",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1665.html"
+    },
+    {
+      "type": "Document",
+      "name": "View Project Page",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/openhouse2026-00461/",
+      "last_updated": "2026-03-11T20:31:03.994471",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1666.html"
+    },
+    {
+      "type": "Document",
+      "name": "View Project",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/2025/07/08/openhouse2025-00554/",
+      "last_updated": "2026-03-11T20:31:05.026717",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1667.html"
+    },
+    {
+      "type": "Document",
+      "name": "View Project",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/openhouse2025-00045/",
+      "last_updated": "2026-03-11T20:31:06.076247",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1668.html"
+    },
+    {
+      "type": "Document",
+      "name": "View Project",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/2025/05/13/openhouse2025-00423/",
+      "last_updated": "2026-03-11T20:31:07.182353",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1669.html"
+    },
+    {
+      "type": "Document",
+      "name": "View Project",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/2025/01/28/openhouse2025-01357/",
+      "last_updated": "2026-03-11T20:31:08.059076",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1670.html"
+    },
+    {
+      "type": "Document",
+      "name": "View Project",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/2024/12/31/openhouse2024-01352/",
+      "last_updated": "2026-03-11T20:31:08.966356",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1671.html"
+    },
+    {
+      "type": "Document",
+      "name": "Alley / Street Vacation",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/tag/alley-street-vacation/",
+      "last_updated": "2026-03-11T20:31:10.039552",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1672.html"
+    },
+    {
+      "type": "Document",
+      "name": "Administrative Hearings",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/about-administrative-hearings/",
+      "last_updated": "2026-03-11T20:31:10.971535",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1673.html"
+    },
+    {
+      "type": "Document",
+      "name": "Appeals Hearing Officer",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/about-appeals-hearing-officer/",
+      "last_updated": "2026-03-11T20:31:12.022054",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1674.html"
+    },
+    {
+      "type": "Document",
+      "name": "Online Open Houses",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/open-houses/",
+      "last_updated": "2026-03-11T20:31:13.064251",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1675.html"
+    },
+    {
+      "type": "Document",
+      "name": "Historic Landmark Commission",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/historic-landmark-commission/",
+      "last_updated": "2026-03-11T20:31:13.984543",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1676.html"
+    },
+    {
+      "type": "Document",
+      "name": "Planning Commission",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/planning-commission/",
+      "last_updated": "2026-03-11T20:31:14.975242",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1677.html"
+    },
+    {
+      "type": "Document",
+      "name": "Our Team",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/about-planning/our-team/",
+      "last_updated": "2026-03-11T20:31:16.123152",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1678.html"
+    },
+    {
+      "type": "Document",
+      "name": "General Plan",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/general-plans/neighborhood-plans/",
+      "last_updated": "2026-03-11T20:31:22.504253",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1685.html"
+    },
+    {
+      "type": "Document",
+      "name": "Citywide Plans",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/general-plans/citywide-plans/",
+      "last_updated": "2026-03-11T20:31:23.336582",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1686.html"
+    },
+    {
+      "type": "Document",
+      "name": "Monthly Report",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/monthly-reports/",
+      "last_updated": "2026-03-11T20:31:24.357000",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1687.html"
+    },
+    {
+      "type": "Document",
+      "name": "ADUs Annual Report",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/adus-annual-report/",
+      "last_updated": "2026-03-11T20:31:25.381101",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1688.html"
+    },
+    {
+      "type": "Document",
+      "name": "HRCs Annual Reports",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/reports/hrcs-reports/",
+      "last_updated": "2026-03-11T20:31:26.346870",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1689.html"
+    },
+    {
+      "type": "Document",
+      "name": "View HRCs Annual Reports",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/hrcs-reports",
+      "last_updated": "2026-03-11T20:31:27.461728",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1690.html"
+    },
+    {
+      "type": "Document",
+      "name": "Online Open House",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/public-meetings/open-houses/",
+      "last_updated": "2026-03-11T20:31:28.532158",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1691.html"
+    },
+    {
+      "type": "Document",
+      "name": "Planned Development & Preliminary Subdivision\u00a0at 892 S West Temple Posted on: June 10th, 2025 Project Location:\u00a0892 S West Temple\nPetition Number:\u00a0PLNPCM2024-01382 & PLNSUB2024-01031\nApplication Type:\u00a0Planned Development & Preliminary Subdivision\nZoning District:\u00a0FB-UN2",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/2025/06/10/openhouse2025-01382/",
+      "last_updated": "2026-03-11T20:31:29.435366",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1693.html"
+    },
+    {
+      "type": "Document",
+      "name": "Rio Grande District Zoning Map and General Plan Amendments Posted on: March 18th, 2025 Petition Number: PLNPCM2025-00180 and PLNCPCM2025-00181\n\nApplication Type: General Plan and Zoning Map Amendment\n\nProject Location: Rio Grande District",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/2025/03/18/openhouse2025-00180/",
+      "last_updated": "2026-03-11T20:31:30.367447",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1694.html"
+    },
+    {
+      "type": "Document",
+      "name": "500 S and 400 E \u2013 Zoning Map Amendment Posted on: June 15th, 2023 A briefing was held on this proposal by City Council on January 9, 2024.The Planning Commission forwarded a positive recommendation to the City Council on September, 13, 2023.\u00a0 Petition Number: PLNPCM2023-00403 Zoning District: RMU-45, Residential/Mixed Use District Overlay District: Groundwater Source Protection Council District: District 4, represented by Ana Valdemoros Zachary Jones of Cowboy Partners, [\u2026]",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/2023/06/15/openhouse-00403/",
+      "last_updated": "2026-03-11T20:31:31.420278",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1695.html"
+    },
+    {
+      "type": "Document",
+      "name": "Zoning Map Amendment \u2013 AG-2 to M1-A at\u00a02620 N 2200 W, 2075 W 2670 N, and 2025 W 2670 N Posted on: January 27th, 2026 Project Location: 2620 N 2200 W, 2075 W 2670 N, and 2025 W 2670 N\nApplication Type: Zoning Map Amendment\nPetition Number: PLNPCM2026-01029 and PLNPCM2026-01205",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/2026/01/27/openhouse2026-01029/",
+      "last_updated": "2026-03-11T20:31:32.364780",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1696.html"
+    },
+    {
+      "type": "Document",
+      "name": "Ballpark NEXT Amendments at approximately 55 W Paxton, 77 W 1300 S, 1355 S West Temple, 1357 S West Temple, 1356 S Main St, 1381 S West Temple, 1395 S West Temple, and 1397 S West Temple Posted on: December 23rd, 2025 Project Location: Approximately 55 W Paxton, 77 W 1300 S, 1355 S West Temple, 1357 S West Temple, 1356 S Main St, 1381 S West Temple, 1395 S West Temple, and 1397 S West Temple\nApplication Type: Zoning Map Amendment and Text Amendment\nPetition Number: PLNPCM2025-01089",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/2025/12/23/openhouse2025-01089/",
+      "last_updated": "2026-03-11T20:31:33.358982",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1697.html"
+    },
+    {
+      "type": "Document",
+      "name": "Navajo Street Rezone at 1073 S. Navajo Street Posted on: December 9th, 2025 Project Location: 1073 S. Navajo Street\nApplication Type: Zoning Map Amendment\nPetition Number: PLNPCM2025-01015",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/2025/12/09/openhouse2025-01015/",
+      "last_updated": "2026-03-11T20:31:34.362852",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1698.html"
+    },
+    {
+      "type": "Document",
+      "name": "The Citizen 2 \u2013 Zoning Map & General Plan Amendment at approximately 539 S 400 E Posted on: October 17th, 2025 Project Location: 527 S, 537 S, and 539 S; 400 E\nApplication Type: Zoning Map Amendment & General Plan Amendment \nPetition Number: PLNPCM2025-00704 & PLNPCM2025-00984",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/2025/10/17/openhouse2025-00704/",
+      "last_updated": "2026-03-11T20:31:35.384780",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1699.html"
+    },
+    {
+      "type": "Document",
+      "name": "Mansell Manor Rezone Posted on: August 6th, 2025 Project Location:\u00a01726 Jefferson St,\u00a01750 Jefferson Cir, and 1790 S W Temple\nApplication Type:\u00a0Zoning Map Amendment\u00a0\nPetition Number: PLNPCM2025-00690",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/2025/08/06/openhouse2025-00690/",
+      "last_updated": "2026-03-11T20:31:36.395563",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1700.html"
+    },
+    {
+      "type": "Document",
+      "name": "Sugar House Hotel \u2013 Master Plan Amendment & Zoning Map Amendment at 2111 S 1300 S Posted on: July 15th, 2025 Project Location:\u00a02111 South 1300 East\nApplication Type:\u00a0Master Plan Amendment & Zoning Map Amendment\nPetition Number: PLNPCM2025-00622 & PLNPCM2025-00624",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/2025/07/15/openhouse2025-00622/",
+      "last_updated": "2026-03-11T20:31:37.399228",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1701.html"
+    },
+    {
+      "type": "Document",
+      "name": "Zoning Map Amendment \u2013 2260, 2270, & 2290 E 1300 S Posted on: July 8th, 2025 Project Location:\u00a02260, 2270 & 2290 E 1300 S\nApplication Type:\u00a0Zoning Map Amendment\nPetition Number:\u00a0PLNPCM2025-00558",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/2025/07/08/openhouse2025-00558/",
+      "last_updated": "2026-03-11T20:31:38.370185",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1702.html"
+    },
+    {
+      "type": "Document",
+      "name": "Alley Closure 110 W Fremont Ave (Jefferson Park) Posted on: June 3rd, 2025 Application Type:\u00a0Alley Closure\u00a0 Project Location:\u00a0110 W Fremont Avenue (Jefferson Park) Zoning District:\u00a0Open Space Council District:\u00a0District 5 Amy Reid (Salt Lake City Department of Public Lands) is requesting to indefinitely close a portion of an alley running east/west mid-block between West Temple and 200 West and the entire alley running north/ south from West Goltz Avenue [\u2026]",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/2025/06/03/openhouse2025-jeffersonparkalley/",
+      "last_updated": "2026-03-11T20:31:39.385131",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1703.html"
+    },
+    {
+      "type": "Document",
+      "name": "Historic Preservation \u2013 Local Landmark Site Designation at 276 E 300 S Posted on: June 3rd, 2025 Petition Number:\u00a0PLNHLC2025-00357 Application Type:\u00a0Local Landmark Site Designation\u00a0 Project Location:\u00a0276 E 300 S (AKA 310 S 300 E) Zoning District:\u00a0R-MU Residential/Mixed-Use District The Sampson-Altadena Condominiums Homeowner Association submitted a petition to designate the Sampson and Altadena Apartments as a local landmark site. The site consists of two buildings on one lot, Sampson Apartments and Altadena Apartments, [\u2026]",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/2025/06/03/openhouse2025-00357/",
+      "last_updated": "2026-03-11T20:31:40.427015",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1704.html"
+    },
+    {
+      "type": "Document",
+      "name": "The 265\u00a0\u2013 Zoning Map Amendment Posted on: March 11th, 2025 Project Location: 265 E 100 S\nApplication Type: Zoning Map Amendment\nPetition Number: PLNPCM2024-01377",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/2025/03/11/openhouse2025-01377/",
+      "last_updated": "2026-03-11T20:31:41.473747",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1705.html"
+    },
+    {
+      "type": "Document",
+      "name": "929 S Navajo Street Rezone Posted on: September 18th, 2023 Project Location: 929 S Navajo Street\nApplication Type: Zoning Map Amendment\nPetition Number: PLNPCM2023-00608",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/2023/09/18/openhouse-00608/",
+      "last_updated": "2026-03-11T20:31:42.431532",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1706.html"
+    },
+    {
+      "type": "Document",
+      "name": "3052 E Emigration Canyon Road Zoning Map Amendment Posted on: December 15th, 2022 Project Location: 3052 E Emigration Canyon Road\n\nApplication Type: Zoning Map Amendment\n\nPetition Number: PLNPCM2022-01106",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/2022/12/15/openhouse-01106/",
+      "last_updated": "2026-03-11T20:31:43.475957",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1707.html"
+    },
+    {
+      "type": "Document",
+      "name": "Text Amendment to Update Landscaping and Buffers Posted on: January 13th, 2026 Project Location:\u00a0Citywide\nApplication Type: Zoning Text Amendment\nPetition Number: PLNPCM2025-00461",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/2026/01/13/openhouse2025-00461/",
+      "last_updated": "2026-03-11T20:31:44.430856",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1708.html"
+    },
+    {
+      "type": "Document",
+      "name": "Monopole Antenna at 537 W North Temple Posted on: November 18th, 2025 Project Location: 537 W North Temple\nApplication Type: Conditional Use\nPetition Number: PLNPCM2025-00865",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/2025/11/18/openhouse2025-00865/",
+      "last_updated": "2026-03-11T20:31:45.400763",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1709.html"
+    },
+    {
+      "type": "Document",
+      "name": "Thatcher Street Vacation at approximately 2040 W Fortune Road Posted on: November 5th, 2025 Project Location:\u00a02040 W Fortune Road\u00a0\nApplication Type:\u00a0Street Vacation\u00a0\nPetition Number: PLNPCM2025-00864\nCouncil District:\u00a0D2, represented by Alejandro Puy",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/2025/11/05/openhouse2025-00864/",
+      "last_updated": "2026-03-11T20:31:46.423913",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1710.html"
+    },
+    {
+      "type": "Document",
+      "name": "Monthly Report",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/tag/monthly-report/",
+      "last_updated": "2026-03-11T20:31:47.425916",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1711.html"
+    },
+    {
+      "type": "Document",
+      "name": "Potential Approaches to Simplifying and Improving R-1 Districts Posted on: April 16th, 2024 During their formal meeting on September 5, 2023, the Salt Lake City Council passed a legislative action requesting that staff study options for a zoning text amendment that would make changes to all R-1 single-family residential zoning districts.",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/2024/04/16/r1-study/",
+      "last_updated": "2026-03-11T20:31:48.414690",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1712.html"
+    },
+    {
+      "type": "Document",
+      "name": "Guide to Accessory Dwelling Units / Gu\u00eda de Unidades de Vivienda Accesorias Posted on: July 20th, 2023 The Salt Lake City Planning Division recently updated the Guide to Accessory Dwelling Units to reflect the April 2023, adopted amendments to the zoning ordinance regarding ADUs.",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/2023/07/20/adu-guide/",
+      "last_updated": "2026-03-11T20:31:49.424578",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1713.html"
+    },
+    {
+      "type": "Document",
+      "name": "Fleet Block Rezone Posted on: December 10th, 2019 For the latest information on the Fleet Block redevelopment visit the City\u2019s Future of Fleet Block webpage. December 2023 Update At its December 5, 2023 meeting, the City Council voted to create a new form-based zoning district (Form-Based Mixed Use 11 or FB-MU-11) and applied it to the Fleet Block, which is between 300 and [\u2026]",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/2019/12/10/fleet-block-rezone/",
+      "last_updated": "2026-03-11T20:31:50.438880",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1714.html"
+    },
+    {
+      "type": "Document",
+      "name": "Landscaping and Buffers Code \u2013 What You Need to Know Posted on: April 12th, 2024 On March 5th, 2024, the City Council adopted an updated Landscaping & Buffers chapter in the Zoning Code, Title 21A.48.",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/2024/04/12/slclandscaping/",
+      "last_updated": "2026-03-11T20:31:51.474611",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1715.html"
+    },
+    {
+      "type": "Document",
+      "name": "300 West Corridor & Station Area Plan Posted on: May 18th, 2023 Salt Lake City is working on a new small area plan covering the blocks adjacent to 300 West between approximately 1000 South (900 South/I-15 Ramp) and 2100 South. The planning effort will do the following: Draft Plan Public Review Based on public feedback, the project team has completed a final draft plan document and is [\u2026]",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/2023/05/18/300wplan/",
+      "last_updated": "2026-03-11T20:31:52.486954",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1716.html"
+    },
+    {
+      "type": "Document",
+      "name": "SLC Ballpark Station Area \u2013 Rezones Posted on: April 14th, 2023 The Ballpark Station Area Plan is a small area community plan within the Ballpark neighborhood encompassing the properties between 900 S to 1700 S, and State Street to I-15.\u00a0 The plan was adopted by Salt Lake City Council in October 2022 and provides guidance for future development, and land use to support the livability and [\u2026]",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/2023/04/14/ballparkplan-rezones/",
+      "last_updated": "2026-03-11T20:31:53.524602",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1717.html"
+    },
+    {
+      "type": "Document",
+      "name": "HRCs Annual Reports Posted on: April 6th, 2023 Salt Lake City's Conditional Use Permit (CUP) for Homeless Resource Centers (HRCs) requires the operators to submit an annual report.",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/2023/04/06/hrcs-annual-reports/",
+      "last_updated": "2026-03-11T20:31:54.515134",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1718.html"
+    },
+    {
+      "type": "Document",
+      "name": "Walkable SLC Posted on: March 21st, 2025 Walkability is an important factor in promoting public health, reducing environmental impact, and supporting the local economy. One key variable in walkability is the proximity to essential amenities\u2014people are more likely to walk when everyday services like grocery stores, schools, parks, and public transportation are close to where they live. Walkable SLC is a data-driven [\u2026]",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/2025/03/21/walkable-slc/",
+      "last_updated": "2026-03-11T20:31:55.531759",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1719.html"
+    },
+    {
+      "type": "Document",
+      "name": "Expanding Housing Options",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/2025/12/16/expanding-housing-options/",
+      "last_updated": "2026-03-11T20:31:56.478464",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1720.html"
+    },
+    {
+      "type": "Document",
+      "name": "Zoning Text Amendment for Outdoor",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/2025/08/05/openhouse2025-01412/",
+      "last_updated": "2026-03-11T20:31:57.459540",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1721.html"
+    },
+    {
+      "type": "Document",
+      "name": "Past Meeting Records",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/public-meetings/past-pc-records/",
+      "last_updated": "2026-03-11T20:31:58.447336",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1722.html"
+    },
+    {
+      "type": "Document",
+      "name": "Text Amendment Petitions Regarding Fence",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/2025/02/25/openhouse2025-00045/",
+      "last_updated": "2026-03-11T20:31:59.494411",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1723.html"
+    },
+    {
+      "type": "Document",
+      "name": "Text Amendment to Modify Residential",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/2025/01/28/openhouse2024-01357/",
+      "last_updated": "2026-03-11T20:32:00.475359",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1724.html"
+    },
+    {
+      "type": "Document",
+      "name": "View Meeting Agenda & Records",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/administrative-hearings/",
+      "last_updated": "2026-03-11T20:32:01.477329",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1725.html"
+    },
+    {
+      "type": "Document",
+      "name": "Past Meeting Records",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/administrative-hearings-meeting-records/",
+      "last_updated": "2026-03-11T20:32:02.625154",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1727.html"
+    },
+    {
+      "type": "Document",
+      "name": "Past Meeting Records",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/appeals-hearing-officer-meeting-records/",
+      "last_updated": "2026-03-11T20:32:03.520772",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1729.html"
+    },
+    {
+      "type": "Document",
+      "name": "December",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/2021/02/16/december-monthly-report/",
+      "last_updated": "2026-03-11T20:32:13.047682",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1738.html"
+    },
+    {
+      "type": "Document",
+      "name": "Zoning Map Amendment",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/tag/zoning-map-amendment/",
+      "last_updated": "2026-03-11T20:32:13.967643",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1739.html"
+    },
+    {
+      "type": "Document",
+      "name": "[email\u00a0protected]",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/2025/12/23/openhouse2025-01089/sara.javoronok@slc.gov",
+      "last_updated": "2026-03-11T20:32:14.930759",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1740.html"
+    },
+    {
+      "type": "Document",
+      "name": "General Plan Amendment",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/tag/general-plan-amendment/",
+      "last_updated": "2026-03-11T20:32:15.974533",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1741.html"
+    },
+    {
+      "type": "Document",
+      "name": "Conditional Use",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/tag/conditional-use/",
+      "last_updated": "2026-03-11T20:32:16.890084",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1742.html"
+    },
+    {
+      "type": "Document",
+      "name": "Planning Commission Agendas & Minutes page",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/public-meetings/planning-commission-agendas-minutes/",
+      "last_updated": "2026-03-11T20:32:18.074485",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1743.html"
+    },
+    {
+      "type": "Document",
+      "name": "2025",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/2025-planning-commission-records/",
+      "last_updated": "2026-03-11T20:32:19.722414",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1744.html"
+    },
+    {
+      "type": "Document",
+      "name": "2024",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/public-meetings/past-pc-records/2024-planning-commission-records/",
+      "last_updated": "2026-03-11T20:32:20.885996",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1745.html"
+    },
+    {
+      "type": "Document",
+      "name": "2023",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/2023-planning-commission-records/",
+      "last_updated": "2026-03-11T20:32:21.888074",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1746.html"
+    },
+    {
+      "type": "Document",
+      "name": "2022",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/2022-planning-commission-records/",
+      "last_updated": "2026-03-11T20:32:22.013431",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1747.html"
+    },
+    {
+      "type": "Document",
+      "name": "2021",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/2021-planning-commission-records/",
+      "last_updated": "2026-03-11T20:32:23.893846",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1748.html"
+    },
+    {
+      "type": "Document",
+      "name": "2020",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/public-meetings/2006-2018-planning-commission-records/2020-planning-commission-records/",
+      "last_updated": "2026-03-11T20:32:25.042487",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1749.html"
+    },
+    {
+      "type": "Document",
+      "name": "2019",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/public-meetings/planning-commission-agendas-minutes/2019-planning-commission-meeting-records/",
+      "last_updated": "2026-03-11T20:32:26.113869",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1750.html"
+    },
+    {
+      "type": "Document",
+      "name": "2018",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/public-meetings/2018-planning-commission-meeting-records//",
+      "last_updated": "2026-03-11T20:32:27.141801",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1751.html"
+    },
+    {
+      "type": "Document",
+      "name": "2017",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/public-meetings/2017-planning-commission-meeting-records/",
+      "last_updated": "2026-03-11T20:32:28.148359",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1752.html"
+    },
+    {
+      "type": "Document",
+      "name": "Administrative Hearings Meeting Records",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/administrative-hearings/administrative-hearings-meeting-records/",
+      "last_updated": "2026-03-11T20:32:28.272696",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1753.html"
+    },
+    {
+      "type": "Document",
+      "name": "2024",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/administrative-hearings/administrative-hearings-meeting-records/2024-administrative-hearings-records/",
+      "last_updated": "2026-03-11T20:32:30.184113",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1754.html"
+    },
+    {
+      "type": "Document",
+      "name": "2023",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/administrative-hearings/administrative-hearings-meeting-records/2023-administrative-hearings-records/",
+      "last_updated": "2026-03-11T20:32:31.186160",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1755.html"
+    },
+    {
+      "type": "Document",
+      "name": "2022",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/administrative-hearings/administrative-hearings-meeting-records/2022-admin-hearings/",
+      "last_updated": "2026-03-11T20:32:32.243299",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1756.html"
+    },
+    {
+      "type": "Document",
+      "name": "2021",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/administrative-hearings/administrative-hearings-meeting-records/2021-administrative-hearings-records/",
+      "last_updated": "2026-03-11T20:32:33.456727",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1757.html"
+    },
+    {
+      "type": "Document",
+      "name": "2020",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/administrative-hearings/administrative-hearings-meeting-records/2020-administrative-hearings-records/",
+      "last_updated": "2026-03-11T20:32:34.394504",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1758.html"
+    },
+    {
+      "type": "Document",
+      "name": "2019",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/administrative-hearings/2019-administrative-hearings-meeting-records/",
+      "last_updated": "2026-03-11T20:32:35.409657",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1759.html"
+    },
+    {
+      "type": "Document",
+      "name": "2018",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/public-meetings/2018-administrative-hearings-records/",
+      "last_updated": "2026-03-11T20:32:36.586106",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1760.html"
+    },
+    {
+      "type": "Document",
+      "name": "2024",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/appeals-hearing-officer-meeting-records/2024-appeals-hearing-officer-records/",
+      "last_updated": "2026-03-11T20:32:37.586316",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1761.html"
+    },
+    {
+      "type": "Document",
+      "name": "2023",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/appeals-hearing-officer-meeting-records/2023-appeals-hearing-officer-records/",
+      "last_updated": "2026-03-11T20:32:38.529374",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1762.html"
+    },
+    {
+      "type": "Document",
+      "name": "2020",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/appeals-hearing-officer-meeting-records/2020-appeals-hearing-officer-records/",
+      "last_updated": "2026-03-11T20:32:39.575266",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1763.html"
+    },
+    {
+      "type": "Document",
+      "name": "2019",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/appeals-hearing-officer-meeting-records/2019-appeals-hearing-officer-meeting-records/",
+      "last_updated": "2026-03-11T20:32:40.621421",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1764.html"
+    },
+    {
+      "type": "Document",
+      "name": "2018",
+      "format": "HTML",
+      "source_url": "https://www.slc.gov/planning/public-meetings/2018-appeals-hearing-officer-meeting-records/",
+      "last_updated": "2026-03-11T20:32:41.684233",
+      "path": "zoning_data_priority_v2/salt-lake-city/documents/planning_homepage_1765.html"
+    }
+  ],
+  "counts": {
+    "districts": 2,
+    "overlays": 35,
+    "development_standards": 0,
+    "gis_layers": 0,
+    "documents": 130
+  }
+}

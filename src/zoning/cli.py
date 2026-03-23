@@ -1,4 +1,5 @@
 from pathlib import Path
+from typing import Optional
 
 import typer
 from sqlalchemy import select
@@ -9,6 +10,8 @@ from zoning.audit.reports import missing_zoning_map, stale_sources, statewide_co
 from zoning.db.init_db import create_all
 from zoning.db.session import get_session
 from zoning.exports.reports import export_coverage_report, export_source_registry, export_statewide_extraction_summary
+from zoning.exports.gis_first_harvest import run_gis_first_harvest
+from zoning.exports.zoning_data import default_utah_municipality_slugs, run_zoning_data_package
 from zoning.models import Source
 from zoning.services import (
     crawl_jurisdiction,
@@ -196,6 +199,48 @@ def run_statewide_cmd(
 ):
     with get_session() as session:
         result = run_statewide_pipeline(session, max_depth=max_depth, output_dir=output_dir)
+        typer.echo(result)
+
+
+@run_app.command("zoning-data")
+def run_zoning_data_cmd(
+    slug: Optional[list[str]] = typer.Option(None, "--slug"),
+    limit: int = typer.Option(10, "--limit"),
+    max_depth: int = typer.Option(1, "--max-depth"),
+    output_dir: Path = typer.Option(Path("./zoning_data"), "--output-dir"),
+    skip_crawl: bool = typer.Option(False, "--skip-crawl"),
+    export_only: bool = typer.Option(False, "--export-only"),
+):
+    with get_session() as session:
+        selected = slug or default_utah_municipality_slugs(session, limit=limit)
+        result = run_zoning_data_package(
+            session,
+            slugs=selected,
+            output_root=output_dir,
+            max_depth=max_depth,
+            crawl=not skip_crawl,
+            run_parse_extract=not export_only,
+        )
+        typer.echo(result)
+
+
+@run_app.command("gis-first-harvest")
+def run_gis_first_harvest_cmd(
+    output_dir: Path = typer.Option(Path("./zoning_dataset"), "--output-dir"),
+    max_cities: Optional[int] = typer.Option(None, "--max-cities"),
+    slug: Optional[list[str]] = typer.Option(None, "--slug"),
+    max_workers: int = typer.Option(6, "--max-workers"),
+    llm_score: bool = typer.Option(True, "--llm-score/--no-llm-score"),
+):
+    with get_session() as session:
+        result = run_gis_first_harvest(
+            session=session,
+            output_root=output_dir,
+            max_cities=max_cities,
+            city_slugs=slug,
+            max_workers=max_workers,
+            llm_scoring=llm_score,
+        )
         typer.echo(result)
 
 

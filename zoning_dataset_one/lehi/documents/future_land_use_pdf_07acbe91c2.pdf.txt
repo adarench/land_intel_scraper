@@ -1,0 +1,70 @@
+2100 North
+1700 West
+1100 West
+500 West
+Center St
+2300 West
+Main St Main St
+Timpanogos Hwy
+3200 North
+1200 East
+2600 North
+900 North
+2600 North
+3600 West
+1200 West
+300 West
+State St
+Digital Dr
+1500 North
+*1 *1 *1
+Lehi City General Plan Land Use Map
+Produced by Lehi City GIS
+Jason DeWitt, GIS Coordinator
+February 3, 2022
+Scale:  1 : 40,000 µ
+Date Adopted:  October 25, 2011
+Last Amended:  January 25, 2022
+NOTES
+i. Very Low Density Residential Agriculture (VLDRA): applicable  current Zoning Districts, 
+depending on the area, include R-1-22 and A-1. RA-1 Zone may be applied to existing properties 
+in VLDRA of 2 acres or smaller.
+ii. Very Low Density Residential (VLDR): applicable current  Zoning Districts, 
+depending on the area, include R-1-15, RA-1, and R-1-22.
+iii. Low Density Residential (LDR): applicable  current Zoning Districts, depending 
+on the area, include R-1-8, R-1-10, and R-1-12.
+iv. Medium Density Residential (MDR): applicable  current Zoning District 
+is R-2.
+v. High Density Residential (HDR): applicable  current Zoning 
+District is R-3.
+vi. Environmentally Sensitive Area (ESA): 
+applicable  current Zoning District is  A-5.
+*1 - The Traverse Mountain Area Plan designates this
+area as Highway Commercial, but also serves as a
+receiving zone to transfer residential units from other
+districts as specified in the plan.
+Legend
+Railroads
+Roads
+Highway Commercial
+Mixed Use Village Overlay
+Water Bodies
+Lehi City Boundary
+VLDRA - Very Low Density Residential Agriculture
+VLDR - Very Low Density Residential
+LDR - Low Density Residential
+MDR - Medium Density Residential
+HDR - High Density Residential
+C - Commercial
+C-H - Commercial Heavy
+NC - Neighborhood Commercial
+LI - Light Industrial
+T/M - Technical / Manufacturing
+TOD - Transit-Oriented Development
+MU - Commerical / Residential
+OS - Open Space
+ESA - Environmentally Sensitive Area
+PF - Public Facilities
+1,750 0 1,750 3,500 5,250 7,000875
+Feet
+*1

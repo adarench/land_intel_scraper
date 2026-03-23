@@ -1,0 +1,17 @@
+{
+  "cities_processed": 1,
+  "cities_with_zoning_layers": 1,
+  "total_zoning_layers": 10,
+  "total_overlay_layers": 13,
+  "total_features": 5257,
+  "coverage_percent_zoning_layers": 100.0,
+  "rows": [
+    {
+      "city_slug": "lehi",
+      "city": "Lehi",
+      "zoning_layers_found": 10,
+      "overlay_layers_found": 13,
+      "feature_count": 5257
+    }
+  ]
+}

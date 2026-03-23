@@ -1,0 +1,392 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+	<meta name="format-detection" content="telephone=no" />
+	<link rel="preconnect" href="//fonts.gstatic.com/" crossorigin="anonymous">
+	<link rel="preconnect" href="//www.google-analytics.com/" crossorigin="anonymous">
+
+	<link href="css/bootstrap.min.css" media="screen" rel="stylesheet">
+	<link href="css/body.css" rel="stylesheet">
+	<link href="css/interface.css" media="screen" rel="stylesheet">
+
+	<title>Eagle Mountain Municipal Code</title>
+</head>
+
+<body class="no-js background-image">
+<a title="Skip Navigation" class="sr-only sr-only-focusable skipnav" href="#mainContent">Skip to Main Content</a>
+
+<header id="topBanner">
+	<a id="document-name" class="navbar-brand" href="/UT/EagleMountain">Eagle Mountain Municipal Code</a>
+		<a href="http://eaglemountain.gov/" target="_top" id="cityBanner">
+		<img src="images/citylogo.png"  alt="Eagle Mountain, UT" border="0"/>
+	</a>
+	<div id="versionMenu"></div>
+	<div id="cityLinks" class="d-none d-md-flex"></div>
+</header>
+
+<nav id="navBar" class="navbar navbar-dark navbar-expand-md">
+
+
+	<button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#leftSidebar" aria-controls="leftSidebar" aria-expanded="false" aria-label="Toggle navigation">
+		<span class="navbar-toggler-icon"></span>
+	</button>
+
+	<div class="collapse navbar-collapse in justify-content-between" id="">
+		<div id="crumbs"></div>
+		<ul id="codetabs" class="navbar-nav">
+			<li class="nav-item">
+				<a target="_blank" href="/help.html" class="nav-link">Help</a>
+			</li>
+			<li class="nav-item">
+				<span class="nav-link">
+					Text Size:
+					<span onclick="decreaseFont()" class="click" style="font-size:0.75em">-A</span>
+					<span class="click" onclick="increaseFont()">+A</span>
+				</span>
+			</li>
+			<li class="nav-item" id="nav-addthis">
+				<span class="addspan" id="addthis_for_page"><img src="/cgi-bin/sm-share-en.gif" alt="Share" /></span>
+			</li>
+		</ul>
+	</div>
+</nav>
+
+
+<div id="wrapper">
+	<div id="leftSidebar" class="collapse">
+		<div class="inner">
+		
+<form name="SearchForm" id="SearchForm" action="/search/" method="POST" class="SearchControl">
+        <input type="hidden" name="cmd" value="search">
+        <input type="hidden" id="SearchFormValue" name="SearchForm" value="/UT/EagleMountain/search_form.html">
+        <input type="hidden" id="OrigSearchFormValue" name="OrigSearchForm" value="/UT/EagleMountain/search_form.html">
+        <input type="hidden" name="index" value="/UT/EagleMountain">
+
+        <input type="hidden" name="autoStopLimit" value="5000">
+        <input type="hidden" name="autoTermWeight" value="yes">
+        <input type="hidden" name="pageSize" value="10">
+        <input type="hidden" name="booleanConditions" value="" id="booleanConditions">
+        <input type="hidden" name="maxFiles" value=200>
+
+        <input type="hidden" name="fileConditions" value="excl &quot;disclaimer.html&quot;">
+        <input type="hidden" name="fileConditions" value="excl &quot;*nt.html&quot;">
+        <input type="hidden" name="fileConditions" value="excl &quot;index.html&quot;">
+        <input type="hidden" name="fileConditions" value="excl &quot;search_*.html&quot;">
+		<input id="justCurrent" type="hidden" name="fileConditions" value="excl &quot;##.*/html[0-9]+/.*&quot;">
+
+    <div class="input-group">
+        <input type="search" name="request" id="request" class="form-control form-control-sm"
+                    placeholder="Search Code" aria-label="Search Code" required>
+        <div class="input-group-append">
+            <input type="submit" value="Go" alt="Go" class="btn btn-sm btn-primary" id="searchSubmit">
+        </div>
+    </div>
+    <a href="#" data-toggle="collapse" data-target="#AdvancedSearch" id="AdvancedSearchButton" class="collapsed">Advanced Search</a>
+
+    <div id="AdvancedSearch" class="collapse px-3">
+        <fieldset class="options" id="savedSearchFieldset">
+            <legend>Saved Searches</legend>
+            <div id="SavedList">
+                <div class="input-group">
+                    <select id="SavedSearches" class="form-control"></select>
+                    <input value="Go" type="button" onclick="fireSearch();" class="btn btn-sm btn-primary input-group-append">
+                </div>
+                <div class="my-1">
+                    <span onclick="eraseCurrent()" id="searchDelete1" class="click">delete search</span>
+                    |
+                    <span onclick="eraseAll()" id="searchDelete2" class="click">delete all searches</span>
+                </div>
+            </div>
+        </fieldset>
+
+        <fieldset class="options search" id="searchTypeFieldset">
+            <legend>Search Type</legend>
+            <div class="form-check">
+                <input class="form-check-input" id="search-allwords" type="radio" name="searchType" value="allwords" checked>
+                <label class="form-check-label" for="search-allwords">all of the words</label>
+            </div>
+            <div class="form-check">
+                <input class="form-check-input" id="search-anywords" type="radio" name="searchType" value="anywords">
+                <label class="form-check-label" for="search-anywords">any of the words</label>
+            </div>
+            <div class="form-check">
+                <input class="form-check-input" id="search-phrase" type="radio" name="searchType" value="phrase">
+                <label class="form-check-label" for="search-phrase">the exact phrase</label>
+            </div>
+            <div class="form-check">
+                <input class="form-check-input" id="search-bool" type="radio" name="searchType" value="bool">
+                <label class="form-check-label" for="search-bool">boolean
+                    <span data-toggle="modal" data-target="#booleanHelp" class="click">[ Help ]</span>
+                </label>
+            </div>
+        </fieldset>
+
+        <fieldset class="options search">
+            <legend>Search Features <span class="click font-weight-normal" data-toggle="modal" data-target="#searchHelp">[ Help ]</span></legend>
+            <div class="form-check">
+                <input class="form-check-input" name="stemming" id="stemcheck" type="checkbox" checked="yes">
+                <label class="form-check-label" for="stemcheck">Stemming</label>
+            </div>
+            <div class="form-check">
+                <input class="form-check-input" name="fuzzy" id="fuzzycheck" type="checkbox" />
+                <label class="form-check-label" for="fuzzycheck">Fuzzy searching</label>
+
+            </div>
+            <div class="ml-4">
+                <label for="fuzzylevel">Fuzziness</label>
+                <select name="fuzziness" size="1" title="Fuzziness Level" id="fuzzylevel" class="form-control-sm">
+                    <option value="0">0</option>
+                    <option value="1" selected="selected">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                    <option value="5">5</option>
+                    <option value="6">6</option>
+                    <option value="7">7</option>
+                    <option value="8">8</option>
+                    <option value="9">9</option>
+                </select>
+            </div>
+            <div class="form-check">
+                <input class="form-check-input" id="synonymcheck" type="checkbox" name="wordNetSynonyms" value="yes" onchange="\$('#customSynonyms').val(this.checked)">
+                <label class="form-check-label" for="synonymcheck">Synonyms</label>
+                <input id="customSynonyms" type="hidden" name="userSynonyms" value="No">
+
+            </div>
+        </fieldset>
+
+        <fieldset class="search options" id="sortresultsFieldset">
+            <legend>Sort Results by:</legend>
+            <input type="radio" name="sort" value="Hits" id="sortresultsHits" checked="checked">
+            <label for="sortresultsHits">Hits</label>
+            <input type="radio" name="sort" value="Name:0x2" id="sortresultsSection">
+            <label for="sortresultsSection">Section</label>
+        </fieldset>
+
+    </div>
+
+
+</form>
+		<div id="SearchResults">
+			<!--Search results will be thrown in here -->
+		</div>
+
+	<div id="browseCode">
+
+		<h2 id="tocHeader" class="sidebarHeader" data-toggle="collapse" data-target="#browseCodeInner" aria-expanded="false" aria-controls="browseCodeInner">
+			Contents
+		</h2>
+		<div class="collapse show" id="browseCodeInner">
+		<form name="saveForm" id="saveForm" action="cgi/menuCompile.pl" method="post" target="formtarget">
+			<div id="formControls" class="text-center">
+				<p class="instruct text-left">
+					<span class="toc-instruct">
+						Click the <b>plus (+)</b> or <b>minus (-)</b> symbols to expand or collapse the entries. Click the <b>checkboxes</b> to select sections for saving or printing.
+					</span>
+					
+				</p>
+				<input type="submit" value="Print/Save Selections" name="Print/Save Selections" alt="Print/Save Selections" id="printSubmit" class="btn btn-sm btn-primary" />
+				<br>
+				<span class="click clearSaveAsForm" onclick="clearAll('saveForm');">Clear all</span>
+			</div>
+<div id="archiveTOC" class="archiveTOChtml">
+<p class="tocItem"><span class="tocItemSpan ajx" onclick="openLevel('EagleMountain01');">+</span> <input type="checkbox" name="code" onclick="changeCheck('EagleMountain01', this.checked);" class="tocItemInput EagleMountain01" id="tocItemEagleMountain01" value="html/EagleMountain01/EagleMountain01.html"><label for="tocItemEagleMountain01" class="tocItemLink"><a href="/UT/EagleMountain/#!/EagleMountain01/EagleMountain01.html" id="EagleMountain01">Title 1 GENERAL PROVISIONS</a> </label>
+</p>
+<div class="ptoc1" style="display: none" id="divEagleMountain01"></div>
+
+<p class="tocItem"><span class="tocItemSpan ajx" onclick="openLevel('EagleMountain02');">+</span> <input type="checkbox" name="code" onclick="changeCheck('EagleMountain02', this.checked);" class="tocItemInput EagleMountain02" id="tocItemEagleMountain02" value="html/EagleMountain02/EagleMountain02.html"><label for="tocItemEagleMountain02" class="tocItemLink"><a href="/UT/EagleMountain/#!/EagleMountain02/EagleMountain02.html" id="EagleMountain02">Title 2 ADMINISTRATION AND PERSONNEL</a> </label>
+</p>
+<div class="ptoc1" style="display: none" id="divEagleMountain02"></div>
+
+<p class="tocItem"><span class="tocItemSpan ajx" onclick="openLevel('EagleMountain03');">+</span> <input type="checkbox" name="code" onclick="changeCheck('EagleMountain03', this.checked);" class="tocItemInput EagleMountain03" id="tocItemEagleMountain03" value="html/EagleMountain03/EagleMountain03.html"><label for="tocItemEagleMountain03" class="tocItemLink"><a href="/UT/EagleMountain/#!/EagleMountain03/EagleMountain03.html" id="EagleMountain03">Title 3 REVENUE AND FINANCE</a> </label>
+</p>
+<div class="ptoc1" style="display: none" id="divEagleMountain03"></div>
+
+<p class="tocItem"><span class="tocItemSpan ajx" onclick="openLevel('EagleMountain04');">+</span> <input type="checkbox" name="code" onclick="changeCheck('EagleMountain04', this.checked);" class="tocItemInput EagleMountain04" id="tocItemEagleMountain04" value="html/EagleMountain04/EagleMountain04.html"><label for="tocItemEagleMountain04" class="tocItemLink"><a href="/UT/EagleMountain/#!/EagleMountain04/EagleMountain04.html" id="EagleMountain04">Title 4 ADMINISTRATIVE CODE ENFORCEMENT HEARING PROGRAM</a> </label>
+</p>
+<div class="ptoc1" style="display: none" id="divEagleMountain04"></div>
+
+<p class="tocItem"><span class="tocItemSpan ajx" onclick="openLevel('EagleMountain05');">+</span> <input type="checkbox" name="code" onclick="changeCheck('EagleMountain05', this.checked);" class="tocItemInput EagleMountain05" id="tocItemEagleMountain05" value="html/EagleMountain05/EagleMountain05.html"><label for="tocItemEagleMountain05" class="tocItemLink"><a href="/UT/EagleMountain/#!/EagleMountain05/EagleMountain05.html" id="EagleMountain05">Title 5 BUSINESS LICENSES AND REGULATIONS</a> </label>
+</p>
+<div class="ptoc1" style="display: none" id="divEagleMountain05"></div>
+
+<p class="tocItem"><span class="tocItemSpan ajx" onclick="openLevel('EagleMountain06');">+</span> <input type="checkbox" name="code" onclick="changeCheck('EagleMountain06', this.checked);" class="tocItemInput EagleMountain06" id="tocItemEagleMountain06" value="html/EagleMountain06/EagleMountain06.html"><label for="tocItemEagleMountain06" class="tocItemLink"><a href="/UT/EagleMountain/#!/EagleMountain06/EagleMountain06.html" id="EagleMountain06">Title 6 ANIMALS</a> </label>
+</p>
+<div class="ptoc1" style="display: none" id="divEagleMountain06"></div>
+
+<p class="tocItem"><span class="tocItemSpan ajx" onclick="openLevel('EagleMountain07');">+</span> <input type="checkbox" name="code" onclick="changeCheck('EagleMountain07', this.checked);" class="tocItemInput EagleMountain07" id="tocItemEagleMountain07" value="html/EagleMountain07/EagleMountain07.html"><label for="tocItemEagleMountain07" class="tocItemLink"><a href="/UT/EagleMountain/#!/EagleMountain07/EagleMountain07.html" id="EagleMountain07">Title 7 PARKS, TRAILS AND SPECIAL EVENTS</a> </label>
+</p>
+<div class="ptoc1" style="display: none" id="divEagleMountain07"></div>
+
+<p class="tocItem"><span class="tocItemSpan ajx" onclick="openLevel('EagleMountain08');">+</span> <input type="checkbox" name="code" onclick="changeCheck('EagleMountain08', this.checked);" class="tocItemInput EagleMountain08" id="tocItemEagleMountain08" value="html/EagleMountain08/EagleMountain08.html"><label for="tocItemEagleMountain08" class="tocItemLink"><a href="/UT/EagleMountain/#!/EagleMountain08/EagleMountain08.html" id="EagleMountain08">Title 8 HEALTH AND SAFETY</a> </label>
+</p>
+<div class="ptoc1" style="display: none" id="divEagleMountain08"></div>
+
+<p class="tocItem"><span class="tocItemSpan ajx" onclick="openLevel('EagleMountain09');">+</span> <input type="checkbox" name="code" onclick="changeCheck('EagleMountain09', this.checked);" class="tocItemInput EagleMountain09" id="tocItemEagleMountain09" value="html/EagleMountain09/EagleMountain09.html"><label for="tocItemEagleMountain09" class="tocItemLink"><a href="/UT/EagleMountain/#!/EagleMountain09/EagleMountain09.html" id="EagleMountain09">Title 9 PUBLIC PEACE, MORALS AND WELFARE</a> </label>
+</p>
+<div class="ptoc1" style="display: none" id="divEagleMountain09"></div>
+
+<p class="tocItem"><span class="tocItemSpan ajx" onclick="openLevel('EagleMountain10');">+</span> <input type="checkbox" name="code" onclick="changeCheck('EagleMountain10', this.checked);" class="tocItemInput EagleMountain10" id="tocItemEagleMountain10" value="html/EagleMountain10/EagleMountain10.html"><label for="tocItemEagleMountain10" class="tocItemLink"><a href="/UT/EagleMountain/#!/EagleMountain10/EagleMountain10.html" id="EagleMountain10">Title 10 VEHICLES AND TRAFFIC</a> </label>
+</p>
+<div class="ptoc1" style="display: none" id="divEagleMountain10"></div>
+
+<p class="tocItem"><span class="tocItemSpan">&ndash;</span> <input type="checkbox" name="code" onclick="changeCheck('EagleMountain11', this.checked);" class="tocItemInput EagleMountain11" id="tocItemEagleMountain11" value="html/EagleMountain11/EagleMountain11.html"><label for="tocItemEagleMountain11" class="tocItemLink"><a href="/UT/EagleMountain/#!/EagleMountain11/EagleMountain11.html" id="EagleMountain11">Title 11 (Reserved)</a> </label>
+</p><p class="tocItem"><span class="tocItemSpan ajx" onclick="openLevel('EagleMountain12');">+</span> <input type="checkbox" name="code" onclick="changeCheck('EagleMountain12', this.checked);" class="tocItemInput EagleMountain12" id="tocItemEagleMountain12" value="html/EagleMountain12/EagleMountain12.html"><label for="tocItemEagleMountain12" class="tocItemLink"><a href="/UT/EagleMountain/#!/EagleMountain12/EagleMountain12.html" id="EagleMountain12">Title 12 STREETS, SIDEWALKS AND PUBLIC PLACES</a> </label>
+</p>
+<div class="ptoc1" style="display: none" id="divEagleMountain12"></div>
+
+<p class="tocItem"><span class="tocItemSpan ajx" onclick="openLevel('EagleMountain13');">+</span> <input type="checkbox" name="code" onclick="changeCheck('EagleMountain13', this.checked);" class="tocItemInput EagleMountain13" id="tocItemEagleMountain13" value="html/EagleMountain13/EagleMountain13.html"><label for="tocItemEagleMountain13" class="tocItemLink"><a href="/UT/EagleMountain/#!/EagleMountain13/EagleMountain13.html" id="EagleMountain13">Title 13 PUBLIC UTILITIES AND SERVICES</a> </label>
+</p>
+<div class="ptoc1" style="display: none" id="divEagleMountain13"></div>
+
+<p class="tocItem"><span class="tocItemSpan">&ndash;</span> <input type="checkbox" name="code" onclick="changeCheck('EagleMountain14', this.checked);" class="tocItemInput EagleMountain14" id="tocItemEagleMountain14" value="html/EagleMountain14/EagleMountain14.html"><label for="tocItemEagleMountain14" class="tocItemLink"><a href="/UT/EagleMountain/#!/EagleMountain14/EagleMountain14.html" id="EagleMountain14">Title 14 (Reserved)</a> </label>
+</p><p class="tocItem"><span class="tocItemSpan ajx" onclick="openLevel('EagleMountain15');">+</span> <input type="checkbox" name="code" onclick="changeCheck('EagleMountain15', this.checked);" class="tocItemInput EagleMountain15" id="tocItemEagleMountain15" value="html/EagleMountain15/EagleMountain15.html"><label for="tocItemEagleMountain15" class="tocItemLink"><a href="/UT/EagleMountain/#!/EagleMountain15/EagleMountain15.html" id="EagleMountain15">Title 15 BUILDINGS AND CONSTRUCTION</a> </label>
+</p>
+<div class="ptoc1" style="display: none" id="divEagleMountain15"></div>
+
+<p class="tocItem"><span class="tocItemSpan ajx" onclick="openLevel('EagleMountain16');">+</span> <input type="checkbox" name="code" onclick="changeCheck('EagleMountain16', this.checked);" class="tocItemInput EagleMountain16" id="tocItemEagleMountain16" value="html/EagleMountain16/EagleMountain16.html"><label for="tocItemEagleMountain16" class="tocItemLink"><a href="/UT/EagleMountain/#!/EagleMountain16/EagleMountain16.html" id="EagleMountain16">Title 16 SUBDIVISIONS</a> </label>
+</p>
+<div class="ptoc1" style="display: none" id="divEagleMountain16"></div>
+
+<p class="tocItem"><span class="tocItemSpan ajx" onclick="openLevel('EagleMountain17');">+</span> <input type="checkbox" name="code" onclick="changeCheck('EagleMountain17', this.checked);" class="tocItemInput EagleMountain17" id="tocItemEagleMountain17" value="html/EagleMountain17/EagleMountain17.html"><label for="tocItemEagleMountain17" class="tocItemLink"><a href="/UT/EagleMountain/#!/EagleMountain17/EagleMountain17.html" id="EagleMountain17">Title 17 ZONING</a> </label>
+</p>
+<div class="ptoc1" style="display: none" id="divEagleMountain17"></div>
+
+<p class="tocItem"><span class="tocItemSpan ajx" onclick="openLevel('EagleMountainSR');">+</span> <input type="checkbox" name="code" onclick="changeCheck('EagleMountainSR', this.checked);" class="tocItemInput EagleMountainSR" id="tocItemEagleMountainSR" value="html/EagleMountainSR.html"><label for="tocItemEagleMountainSR" class="tocItemLink"><a href="/UT/EagleMountain/#!/EagleMountainSR.html" id="EagleMountainSR">STATUTORY REFERENCES FOR UTAH CITIES AND TOWNS </a> </label>
+</p>
+<div class="ptoc1" style="display: none" id="divEagleMountainSR"></div>
+
+<p class="tocItem"><span class="tocItemSpan">&ndash;</span> <input type="checkbox" name="code" onclick="changeCheck('EagleMountainOT', this.checked);" class="tocItemInput EagleMountainOT" id="tocItemEagleMountainOT" value="html/EagleMountainOT.html"><label for="tocItemEagleMountainOT" class="tocItemLink"><a href="/UT/EagleMountain/#!/EagleMountainOT.html" id="EagleMountainOT">ORDINANCE TABLE</a> </label>
+</p>
+</div></form>
+		</div> <!-- end of #browseCodeInner -->
+		</div> <!-- end of #browseCode -->
+	</div>	<!-- end of .inner -->
+	</div>	<!-- end of #leftSidebar -->
+
+	<div id="mainBody">
+
+		<div id="searchtabs" class="collapse">
+			<span class="click" onClick="searchRemove();" id="swap" style="float:right;">Clear Search</span>
+			<span id="hitcount"></span>
+			<span class="click" onClick="firstHit()">First Hit</span>
+			<span class="click" onClick="prevHit()" accesskey="p"><u>P</u>rev Hit</span>
+			<span class="click" onClick="nextHit();" accesskey="n"><u>N</u>ext Hit</span>
+			<span class="click" onClick="prevDoc()">Prev Doc</span>
+			<span class="click" onClick="nextDoc()">Next Doc</span>
+		</div>
+
+		<div id="mainBodyInner">
+		<!-- #navTop, #navBottom, and #mainContent will be inserted here-->
+		</div>
+	<div id="pgFooter"> 
+
+
+<p id="current">The Eagle Mountain Municipal Code is current through Ordinance O-36-2025, passed August 19, 2025.</p>
+<p id="disclaimer">Disclaimer: The City Recorder&rsquo;s office has the official version of the Eagle Mountain Municipal Code. Users should contact the City Recorder&rsquo;s office for ordinances passed subsequent to the ordinance cited above.</p>
+
+<p>City Website: <a href="http://eaglemountain.gov/" target="_top">http://eaglemountain.gov/</a><br />
+City Telephone: (801) 789-6610</p>
+<p>Codification services provided by <a href="https://www.generalcode.com/" target="top">General Code</a></p>
+
+ </div>
+	</div>
+
+
+</div> <!-- end of #wrapper -->
+
+
+
+<!--for the saved search alerts -->
+<div class="modal fade" tabindex="-1" role="dialog" aria-hidden="true" id="savealert">
+<div class="modal-dialog">
+	<div class="modal-content">
+	<div class="modal-header">
+		<h5 id="savealert-text">Your search has been saved</h5>
+		<button type="button" class="close" data-dismiss="modal" aria-label="Close">
+			<span aria-hidden="true">&times;</span>
+		</button>
+	</div>
+	<div class="modal-body">
+		You can find it under the "Advanced Search" pane.
+	</div>
+	<div class="modal-footer">
+		<button type="button" class="btn btn-primary" data-dismiss="modal">Close</button>
+	</div>
+	</div>
+</div>
+</div>
+
+<!--Search Help -->
+<div class="modal fade" tabindex="-1" role="dialog" aria-hidden="true" id="searchHelp">
+<div class="modal-dialog">
+<div class="modal-content">
+	<div class="modal-header">
+		<h5>Advanced Search Features</h5>
+		<button type="button" class="close" data-dismiss="modal" aria-label="Close">
+			<span aria-hidden="true">&times;</span>
+		</button>
+	</div>
+	<div class="modal-body">
+		<p><b>Stemming</b> extends a search to cover grammatical variations on a word. For example, a search for <i>fish</i> would also find <i>fishing</i>. A search for <i>applied</i> would also find <i>applying</i>, <i>applies</i>, and <i>apply</i>.</p>
+		<p><b>Fuzzy searching</b> will find a word even if it is misspelled. For example, a fuzzy search for <i>apple</i> will find <i>appple</i>. <br><br> Select a fuzziness level from the drop-down menu to set how many characters off a word can be from your search term and still count as a hit.</p>
+		<p><b>Synonym searching</b> looks for words that have the same meaning as the word you entered. For example, a synonym search for <i>eleventh</i> will also find <i>11th</i>.</p>
+	</div>
+	<div class="modal-footer">
+		<button type="button" class="btn btn-primary" data-dismiss="modal">Close</button>
+	</div>
+</div>
+</div>
+</div>
+
+<!--Boolean Help -->
+<div class="modal fade" tabindex="-1" role="dialog" aria-hidden="true" id="booleanHelp">
+<div class="modal-dialog modal-dialog-scrollable">
+<div class="modal-content">
+	<div class="modal-header">
+		<h5>Boolean Searches</h5>
+		<button type="button" class="close" data-dismiss="modal" aria-label="Close">
+			<span aria-hidden="true">&times;</span>
+		</button>
+	</div>
+	<div class="modal-body">
+		<p>A <b>Boolean</b> search request consists of words or phrases linked by connectors such as <i>and</i> and <i>or</i> that indicate the relationship between them. Examples:</p>
+		<table>
+			<tr><td><p><code>apple and pear</code></p></td><td><p>Both words must be present</p></td></tr>
+			<tr><td><p><code>apple or pear</code></p></td><td><p>Either word can be present</p></td></tr>
+			<tr><td><p><code>apple w/5 pear</code></p></td><td><p><i>Apple</i> must occur within 5 words of <i>pear</i></p></td></tr>
+			<tr><td><p><code>apple not w/5 pear</code></p></td><td><p><i>Apple</i> must not occur within 5 words of <i>pear</i></p></td></tr>
+			<tr><td><p><code>apple and not pear</code></p></td><td><p>Only <i>apple</i> must be present</p></td></tr>
+		</table>
+
+		<p>If you use more than one connector, you should use parentheses to indicate precisely what you want to search for. For example, <code>apple and pear or orange juice</code> could mean <code>(apple and pear) or orange</code>, or it could mean <code>apple and (pear or orange)</code>.</p>
+		<p>Noise words, such as <i>if</i> and <i>the,</i> are ignored in searches.</p>
+
+		<p>Search terms may include the following special characters:</p>
+		<table>
+			<tr><td><p><b>?</b></p></td><td><p>Matches any single character. Example: <i>appl?</i> matches <i>apply</i> or <i>apple.</i></p></td></tr>
+			<tr><td><p><b>*</b></p></td><td><p>Matches any number of characters. Example: <i>appl*</i> matches <i>application</i></p></td></tr>
+			<tr><td><p><b>~</b></p></td><td><p>Stemming. Example: <i>apply~</i> matches <i>apply</i>, <i>applies</i>, <i>applied</i>.</p></td></tr>
+			<tr><td><p><b>%</b></p></td><td><p>Fuzzy search. Example: <i>ba%nana</i> matches <i>banana</i>, <i>bananna</i>.</p></td></tr>
+			<tr><td><p><b>#</b></p></td><td><p>Phonic search. Example: <i>#smith</i> matches <i>smith</i>, <i>smythe</i>.</p></td></tr>
+			<!--<tr><td><p><b>&amp;</b></p></td><td><p>Synonym search. Example: <i>fast&amp;</i> matches <i>quick</i>.</p></td></tr>-->
+			<tr><td><p><b>~~</b></p></td><td><p>Numeric range. Example: <i>12~~24</i> matches <i>18</i>.</p></td></tr>
+			<tr><td><p><b>:</b></p></td><td><p>Variable term weighting. Example: <i>apple:4 w/5 pear:1</i></p></td></tr>
+		</table>
+
+	</div>
+	<div class="modal-footer">
+		<button type="button" class="btn btn-primary" data-dismiss="modal">Close</button>
+	</div>
+</div>
+</div>
+</div>
+
+<script src="/cgi-bin/frameless-source-scripts-v2.js"></script>
+<script type="text/javascript" src="cgi/monster.js"></script>
+<script type="text/javascript" src="//www.codepublishing.com/cgi-bin/addthis.js?/js/300/addthis_widget.js?pub=codepublishing"></script>
+
+</body>
+</html>

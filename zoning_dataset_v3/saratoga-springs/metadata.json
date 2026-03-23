@@ -1,0 +1,153 @@
+{
+  "city": "Saratoga Springs",
+  "city_slug": "saratoga-springs",
+  "county_name": "Utah",
+  "zoning_layers_found": 8,
+  "overlay_layers_found": 3,
+  "parcel_layers_found": 0,
+  "feature_count": 3529,
+  "layer_sources": [
+    {
+      "name": "Saratoga Springs Land Use",
+      "category": "zoning",
+      "source_layer": "https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/NLS_LandUseService/FeatureServer/0",
+      "feature_count": 218,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Lehi General Plan Overlays",
+      "category": "overlay",
+      "source_layer": "https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/NLS_LandUseService/FeatureServer/1",
+      "feature_count": 42,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Eagle Mnt. Land Use (Res. Overlay)",
+      "category": "overlay",
+      "source_layer": "https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/NLS_LandUseService/FeatureServer/3",
+      "feature_count": 500,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Eagle Mnt. Land Use",
+      "category": "zoning",
+      "source_layer": "https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/NLS_LandUseService/FeatureServer/4",
+      "feature_count": 500,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "American Fork Land Use (Res. Overlay)",
+      "category": "overlay",
+      "source_layer": "https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/NLS_LandUseService/FeatureServer/5",
+      "feature_count": 133,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "American Fork Land Use",
+      "category": "zoning",
+      "source_layer": "https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/NLS_LandUseService/FeatureServer/6",
+      "feature_count": 133,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "NLS_LandUse_WGS84",
+      "category": "zoning",
+      "source_layer": "https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/NLS_LandUseService/FeatureServer/9",
+      "feature_count": 500,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Potentail Solutions Land Use",
+      "category": "zoning",
+      "source_layer": "https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/NLS_LocalTransportationPlans/FeatureServer/19",
+      "feature_count": 3,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Pleasant Grove Transportation Plan",
+      "category": "zoning",
+      "source_layer": "https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/NLS_LocalTransportationPlans/FeatureServer/23",
+      "feature_count": 500,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Addressing_Streets",
+      "category": "zoning",
+      "source_layer": "https://services.arcgis.com/xGNWaeXY0POVazgT/arcgis/rest/services/Addressing_WFL1/FeatureServer/18",
+      "feature_count": 500,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Street",
+      "category": "zoning",
+      "source_layer": "https://services.arcgis.com/xGNWaeXY0POVazgT/arcgis/rest/services/Addressing_WFL1/FeatureServer/7",
+      "feature_count": 500,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    }
+  ],
+  "documents": [
+    {
+      "name": "Saratoga Springs municipal_code_html",
+      "source_url": "https://codelibrary.amlegal.com/codes/saratogaspringsut/latest/overview",
+      "format": "HTML",
+      "last_updated": "2026-03-11T20:34:19.453232",
+      "filename": "municipal_code_html_a7381cf060.html",
+      "text_extracted": true
+    }
+  ]
+}

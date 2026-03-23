@@ -1,0 +1,38 @@
+{
+  "cities_processed": 4,
+  "cities_with_zoning_layers": 4,
+  "total_zoning_layers": 184,
+  "total_overlay_layers": 6,
+  "total_features": 15023,
+  "coverage_percent_zoning_layers": 100.0,
+  "rows": [
+    {
+      "city_slug": "heber-city",
+      "city": "Heber City",
+      "zoning_layers_found": 51,
+      "overlay_layers_found": 0,
+      "feature_count": 4571
+    },
+    {
+      "city_slug": "herriman",
+      "city": "Herriman",
+      "zoning_layers_found": 42,
+      "overlay_layers_found": 2,
+      "feature_count": 3176
+    },
+    {
+      "city_slug": "riverton",
+      "city": "Riverton",
+      "zoning_layers_found": 52,
+      "overlay_layers_found": 2,
+      "feature_count": 4338
+    },
+    {
+      "city_slug": "south-jordan",
+      "city": "South Jordan",
+      "zoning_layers_found": 39,
+      "overlay_layers_found": 2,
+      "feature_count": 2938
+    }
+  ]
+}

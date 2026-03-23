@@ -1,0 +1,663 @@
+{
+  "city": "Heber City",
+  "city_slug": "heber-city",
+  "county_name": "Wasatch",
+  "zoning_layers_found": 51,
+  "overlay_layers_found": 0,
+  "parcel_layers_found": 0,
+  "feature_count": 4571,
+  "layer_sources": [
+    {
+      "name": "District",
+      "category": "zoning",
+      "source_layer": "https://services.arcgis.com/obpUicnfIYG1DOsR/arcgis/rest/services/District_Wasatch/FeatureServer/9",
+      "feature_count": 1,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "District",
+      "category": "zoning",
+      "source_layer": "https://services.arcgis.com/obpUicnfIYG1DOsR/arcgis/rest/services/District_Wasatch1/FeatureServer/11",
+      "feature_count": 1,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "ElemAA",
+      "category": "zoning",
+      "source_layer": "https://services.arcgis.com/obpUicnfIYG1DOsR/arcgis/rest/services/ElemAA_Wasatch/FeatureServer/14",
+      "feature_count": 5,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "ElemAA",
+      "category": "zoning",
+      "source_layer": "https://services.arcgis.com/obpUicnfIYG1DOsR/arcgis/rest/services/ElemAA_wasatch1/FeatureServer/12",
+      "feature_count": 5,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Combined Proposed AT",
+      "category": "zoning",
+      "source_layer": "https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/US40EA_Proposed_AT/FeatureServer/0",
+      "feature_count": 53,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Combined Existing AT",
+      "category": "zoning",
+      "source_layer": "https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/US40_EA_Combined_Existing_AT/FeatureServer/0",
+      "feature_count": 120,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Citations",
+      "category": "zoning",
+      "source_layer": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/0",
+      "feature_count": 120,
+      "crs": null
+    },
+    {
+      "name": "Parcels_Wasatch_LIR",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/99lidPhWCzftIe9K/arcgis/rest/services/Parcels_Wasatch_LIR/FeatureServer/0",
+      "feature_count": 120,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Municipalities_and_Townships",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/taguadKoI1XFwivx/arcgis/rest/services/SLCommutePatterns2019simple_gdb/FeatureServer/0",
+      "feature_count": 97,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Counties",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/taguadKoI1XFwivx/arcgis/rest/services/SLCommutePatterns2019simple_gdb/FeatureServer/1",
+      "feature_count": 29,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "base_SL_Tract_CommutePatterns_Percent_SelectedArea",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/taguadKoI1XFwivx/arcgis/rest/services/SLCommutePatterns2019simple_gdb/FeatureServer/11",
+      "feature_count": 120,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "SL_Tract_CommutePatterns_Percent_SelectedArea",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/taguadKoI1XFwivx/arcgis/rest/services/SLCommutePatterns2019simple_gdb/FeatureServer/12",
+      "feature_count": 120,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "base_SL_SD_CommutePatterns_Number",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/taguadKoI1XFwivx/arcgis/rest/services/SLCommutePatterns2019simple_gdb/FeatureServer/14",
+      "feature_count": 120,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "SL_SD_CommutePatterns_Number",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/taguadKoI1XFwivx/arcgis/rest/services/SLCommutePatterns2019simple_gdb/FeatureServer/15",
+      "feature_count": 120,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "base_SL_SD_CommutePatterns_Percent_SelectedArea",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/taguadKoI1XFwivx/arcgis/rest/services/SLCommutePatterns2019simple_gdb/FeatureServer/17",
+      "feature_count": 120,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "SL_SD_CommutePatterns_Percent_SelectedArea",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/taguadKoI1XFwivx/arcgis/rest/services/SLCommutePatterns2019simple_gdb/FeatureServer/18",
+      "feature_count": 120,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "base_SL_BlockGroup_CommutePatterns_Number",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/taguadKoI1XFwivx/arcgis/rest/services/SLCommutePatterns2019simple_gdb/FeatureServer/2",
+      "feature_count": 120,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "base_SL_City_CommutePatterns_Number",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/taguadKoI1XFwivx/arcgis/rest/services/SLCommutePatterns2019simple_gdb/FeatureServer/20",
+      "feature_count": 97,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "SL_City_CommutePatterns_Number",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/taguadKoI1XFwivx/arcgis/rest/services/SLCommutePatterns2019simple_gdb/FeatureServer/21",
+      "feature_count": 97,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "base_SL_City_CommutePatterns_Percent_SelectedArea",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/taguadKoI1XFwivx/arcgis/rest/services/SLCommutePatterns2019simple_gdb/FeatureServer/23",
+      "feature_count": 97,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "SL_City_CommutePatterns_Percent_SelectedArea",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/taguadKoI1XFwivx/arcgis/rest/services/SLCommutePatterns2019simple_gdb/FeatureServer/24",
+      "feature_count": 97,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "base_SL_BlockGroup_CommutePatterns_Percent_MapUnit",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/taguadKoI1XFwivx/arcgis/rest/services/SLCommutePatterns2019simple_gdb/FeatureServer/26",
+      "feature_count": 120,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "base_SL_Tract_CommutePatterns_Percent_MapUnit",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/taguadKoI1XFwivx/arcgis/rest/services/SLCommutePatterns2019simple_gdb/FeatureServer/27",
+      "feature_count": 120,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "base_SL_SD_CommutePatterns_Percent_MapUnit",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/taguadKoI1XFwivx/arcgis/rest/services/SLCommutePatterns2019simple_gdb/FeatureServer/28",
+      "feature_count": 120,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "base_SL_City_CommutePatterns_Percent_MapUnit",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/taguadKoI1XFwivx/arcgis/rest/services/SLCommutePatterns2019simple_gdb/FeatureServer/29",
+      "feature_count": 97,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "SL_BlockGroup_CommutePatterns_Number",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/taguadKoI1XFwivx/arcgis/rest/services/SLCommutePatterns2019simple_gdb/FeatureServer/3",
+      "feature_count": 120,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "SL_BlockGroup_CommutePatterns_Percent_MapUnit",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/taguadKoI1XFwivx/arcgis/rest/services/SLCommutePatterns2019simple_gdb/FeatureServer/30",
+      "feature_count": 120,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "SL_Tract_CommutePatterns_Percent_MapUnit",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/taguadKoI1XFwivx/arcgis/rest/services/SLCommutePatterns2019simple_gdb/FeatureServer/32",
+      "feature_count": 120,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "SL_SD_CommutePatterns_Percent_MapUnit",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/taguadKoI1XFwivx/arcgis/rest/services/SLCommutePatterns2019simple_gdb/FeatureServer/34",
+      "feature_count": 120,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "SL_City_CommutePatterns_Percent_MapUnit",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/taguadKoI1XFwivx/arcgis/rest/services/SLCommutePatterns2019simple_gdb/FeatureServer/36",
+      "feature_count": 97,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "base_SL_BlockGroup_CommutePatterns_Percent_SelectedArea",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/taguadKoI1XFwivx/arcgis/rest/services/SLCommutePatterns2019simple_gdb/FeatureServer/5",
+      "feature_count": 120,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "SL_BlockGroup_CommutePatterns_Percent_SelectedArea",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/taguadKoI1XFwivx/arcgis/rest/services/SLCommutePatterns2019simple_gdb/FeatureServer/6",
+      "feature_count": 120,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "base_SL_Tract_CommutePatterns_Number",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/taguadKoI1XFwivx/arcgis/rest/services/SLCommutePatterns2019simple_gdb/FeatureServer/8",
+      "feature_count": 120,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "SL_Tract_CommutePatterns_Number",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/taguadKoI1XFwivx/arcgis/rest/services/SLCommutePatterns2019simple_gdb/FeatureServer/9",
+      "feature_count": 120,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Roads",
+      "category": "zoning",
+      "source_layer": "https://services8.arcgis.com/OaQlLqKJW3ki0q5w/arcgis/rest/services/Heber_City_Roads/FeatureServer/0",
+      "feature_count": 120,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Roads",
+      "category": "zoning",
+      "source_layer": "https://services8.arcgis.com/OaQlLqKJW3ki0q5w/arcgis/rest/services/Heber_City_Roads_view/FeatureServer/0",
+      "feature_count": 120,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Water Abandoned Points",
+      "category": "zoning",
+      "source_layer": "https://services8.arcgis.com/OaQlLqKJW3ki0q5w/arcgis/rest/services/Water_System_VIEWER/FeatureServer/0",
+      "feature_count": 120,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Water Abandoned Lines",
+      "category": "zoning",
+      "source_layer": "https://services8.arcgis.com/OaQlLqKJW3ki0q5w/arcgis/rest/services/Water_System_VIEWER/FeatureServer/1",
+      "feature_count": 120,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Water Misc Points",
+      "category": "zoning",
+      "source_layer": "https://services8.arcgis.com/OaQlLqKJW3ki0q5w/arcgis/rest/services/Water_System_VIEWER/FeatureServer/10",
+      "feature_count": 120,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Water Network Structures",
+      "category": "zoning",
+      "source_layer": "https://services8.arcgis.com/OaQlLqKJW3ki0q5w/arcgis/rest/services/Water_System_VIEWER/FeatureServer/11",
+      "feature_count": 64,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Water Pumps",
+      "category": "zoning",
+      "source_layer": "https://services8.arcgis.com/OaQlLqKJW3ki0q5w/arcgis/rest/services/Water_System_VIEWER/FeatureServer/12",
+      "feature_count": 14,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Water Sampling Stations",
+      "category": "zoning",
+      "source_layer": "https://services8.arcgis.com/OaQlLqKJW3ki0q5w/arcgis/rest/services/Water_System_VIEWER/FeatureServer/13",
+      "feature_count": 44,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Water Service Connections",
+      "category": "zoning",
+      "source_layer": "https://services8.arcgis.com/OaQlLqKJW3ki0q5w/arcgis/rest/services/Water_System_VIEWER/FeatureServer/14",
+      "feature_count": 120,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Water System Valves",
+      "category": "zoning",
+      "source_layer": "https://services8.arcgis.com/OaQlLqKJW3ki0q5w/arcgis/rest/services/Water_System_VIEWER/FeatureServer/15",
+      "feature_count": 120,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Water Lateral Lines",
+      "category": "zoning",
+      "source_layer": "https://services8.arcgis.com/OaQlLqKJW3ki0q5w/arcgis/rest/services/Water_System_VIEWER/FeatureServer/16",
+      "feature_count": 120,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Water Mains",
+      "category": "zoning",
+      "source_layer": "https://services8.arcgis.com/OaQlLqKJW3ki0q5w/arcgis/rest/services/Water_System_VIEWER/FeatureServer/17",
+      "feature_count": 120,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Water Pressure Zones",
+      "category": "zoning",
+      "source_layer": "https://services8.arcgis.com/OaQlLqKJW3ki0q5w/arcgis/rest/services/Water_System_VIEWER/FeatureServer/18",
+      "feature_count": 0,
+      "crs": null
+    },
+    {
+      "name": "Water Construction Points",
+      "category": "zoning",
+      "source_layer": "https://services8.arcgis.com/OaQlLqKJW3ki0q5w/arcgis/rest/services/Water_System_VIEWER/FeatureServer/2",
+      "feature_count": 11,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Water Construction Lines",
+      "category": "zoning",
+      "source_layer": "https://services8.arcgis.com/OaQlLqKJW3ki0q5w/arcgis/rest/services/Water_System_VIEWER/FeatureServer/3",
+      "feature_count": 1,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Water Blow-Offs",
+      "category": "zoning",
+      "source_layer": "https://services8.arcgis.com/OaQlLqKJW3ki0q5w/arcgis/rest/services/Water_System_VIEWER/FeatureServer/4",
+      "feature_count": 46,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Water Control Valves",
+      "category": "zoning",
+      "source_layer": "https://services8.arcgis.com/OaQlLqKJW3ki0q5w/arcgis/rest/services/Water_System_VIEWER/FeatureServer/5",
+      "feature_count": 18,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    }
+  ],
+  "documents": [
+    {
+      "name": "Heber City municipal_code_html",
+      "source_url": "https://codelibrary.amlegal.com/codes/hebercityut/latest/overview",
+      "format": "HTML",
+      "last_updated": "2026-03-11T20:27:57.151250",
+      "filename": "municipal_code_html_fc2ee9ad00.html",
+      "text_extracted": true
+    },
+    {
+      "name": "Heber City planning_homepage",
+      "source_url": "https://www.heberut.gov/149/Planning",
+      "format": "HTML",
+      "last_updated": "2026-03-11T20:27:56.988778",
+      "filename": "planning_homepage_419e7f94c7.html",
+      "text_extracted": true
+    },
+    {
+      "name": "Planning Commission",
+      "source_url": "https://www.heberut.gov/207/Planning-Commission",
+      "format": "HTML",
+      "last_updated": "2026-03-11T20:27:58.953425",
+      "filename": "planning_homepage_5c4769d196.html",
+      "text_extracted": true
+    },
+    {
+      "name": "2024 Deadline for Planning Application Submittal",
+      "source_url": "https://www.heberut.gov/DocumentCenter/View/1614/2024-Deadline-for-Planning-Application-Submittal",
+      "format": "PDF",
+      "last_updated": "2026-03-11T20:27:59.819881",
+      "filename": "planning_homepage_a845bcf554.pdf",
+      "text_extracted": true
+    },
+    {
+      "name": "2023 Planning Commission Meeting Dates",
+      "source_url": "https://www.heberut.gov/DocumentCenter/View/1615/2023-Planning-Commission-Meeting-Dates",
+      "format": "PDF",
+      "last_updated": "2026-03-11T20:28:00.843036",
+      "filename": "planning_homepage_8ff2b66b34.pdf",
+      "text_extracted": true
+    },
+    {
+      "name": "Bylaws - Planning Commission - Adopted March 8, 2012 (PDF)",
+      "source_url": "https://www.heberut.gov/DocumentCenter/View/418/Bylaws---Planning-Commission---Adopted-March-8-2012-PDF",
+      "format": "PDF",
+      "last_updated": "2026-03-11T20:28:01.831286",
+      "filename": "planning_homepage_4d35f6c9e5.pdf",
+      "text_extracted": true
+    }
+  ]
+}

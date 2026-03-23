@@ -1,0 +1,1 @@
+{"currentVersion": 11.5, "folders": [], "services": [{"name": "Maps/Basic_Map_Layer", "type": "MapServer"}, {"name": "Maps/Clerk_Map_Layers", "type": "MapServer"}, {"name": "Maps/Property_Equity_Map", "type": "MapServer"}, {"name": "Maps/Rich_County_Base_Map", "type": "MapServer"}]}

@@ -1,0 +1,1411 @@
+<!DOCTYPE html>
+<html dir="ltr" lang="en" class="no-js usn">
+<head>
+            <!-- Google Analytics -->
+        <link rel="dns-prefetch" href="//www.google-analytics.com">
+
+    <!-- Google Fonts -->
+<link rel="dns-prefetch" href="//fonts.googleapis.com">
+<link rel="preconnect" href="//fonts.googleapis.com" crossorigin>
+<link rel="dns-prefetch" href="//fonts.gstatic.com">
+<link rel="preconnect" href="//fonts.gstatic.com" crossorigin>
+
+<!-- Google -->
+<link rel="dns-prefetch" href="//www.gstatic.com">
+<link rel="preconnect" href="//www.gstatic.com" crossorigin>
+<link rel="dns-prefetch" href="//www.google.com">
+<link rel="preconnect" href="//www.google.com" crossorigin>
+
+<!-- Icons -->
+<link rel="preload" href="/css/GOV/icons/ionicons.woff2?v=4.5.4" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/css/GOV/icons/ionicons.woff?v=4.5.4" as="font" type="font/woff" crossorigin>
+    
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no, maximum-scale=2">
+        <link rel="canonical" href="https://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/" />
+    <title>Accessory Dwelling Units Permits | City of Draper</title>
+    <meta name="description" content="">
+            <link rel="alternate" hreflang="en-us" href="https://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/" />
+    <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:site" content="@drapercity" />
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Accessory Dwelling Units Permits | City of Draper" />
+    <meta property="og:image" content="https://www.draperutah.gov/media/jjif4ybo/city-of-draper-logo.png" />
+    <meta property="og:url" content="https://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/" />
+    <meta property="og:description" content="" />
+    <meta property="og:site_name" content="City of Draper" />
+    <meta name="robots" content="index,follow">
+    <meta name="pageID" content="2290" />
+
+    
+
+
+
+
+    <link href="/sb/sitebuilder-ltr-css-bundle.css.v1-9-1-0" media="screen" rel="stylesheet" />
+<link href="/sb/sitebuilder-css-bundle.css.v1-9-1-0" media="screen" rel="stylesheet" />
+<link href="/sb/sitebuilder-css-small-bundle.css.v1-9-1-0" media="screen and (min-width:0) and (max-width:1349px)" rel="stylesheet" />
+<link href="/sb/sitebuilder-css-large-bundle.css.v1-9-1-0" media="screen and (min-width:1350px)" rel="stylesheet" />
+<link rel="stylesheet" media="screen" href="/uSkinned/css/generated/3c0739e4-cea7-4fe7-b9fc-57ccd8537d48.css?version=638675265002370000" />
+<link href="/sb/sitebuilder-css-prnt-bundle.css.v1-9-1-0" media="print" rel="stylesheet" />
+
+<link href="/sb/gov-css-bundle.css.v1-9-1-0" media="screen" rel="stylesheet" />
+
+
+            <link rel="shortcut icon" type="image/svg" href="/media/1toavumu/city-of-draper-favicon-vector.svg?width=32&amp;height=32">
+        <link rel="apple-touch-icon" sizes="57x57" type="image/svg" href="/media/1toavumu/city-of-draper-favicon-vector.svg?width=57&amp;height=57">
+        <link rel="apple-touch-icon" sizes="60x60" type="image/svg" href="/media/1toavumu/city-of-draper-favicon-vector.svg?width=60&amp;height=60">
+        <link rel="apple-touch-icon" sizes="72x72" type="image/svg" href="/media/1toavumu/city-of-draper-favicon-vector.svg?width=72&amp;height=72">
+        <link rel="apple-touch-icon" sizes="76x76" type="image/svg" href="/media/1toavumu/city-of-draper-favicon-vector.svg?width=76&amp;height=76">
+        <link rel="apple-touch-icon" sizes="114x114" type="image/svg" href="/media/1toavumu/city-of-draper-favicon-vector.svg?width=114&amp;height=114">
+        <link rel="apple-touch-icon" sizes="120x120" type="image/svg" href="/media/1toavumu/city-of-draper-favicon-vector.svg?width=120&amp;height=120">
+        <link rel="apple-touch-icon" sizes="144x144" type="image/svg" href="/media/1toavumu/city-of-draper-favicon-vector.svg?width=144&amp;height=144">
+        <link rel="apple-touch-icon" sizes="152x152" type="image/svg" href="/media/1toavumu/city-of-draper-favicon-vector.svg?width=152&amp;height=152">
+        <link rel="apple-touch-icon" sizes="180x180" type="image/svg" href="/media/1toavumu/city-of-draper-favicon-vector.svg?width=180&amp;height=180">
+        <link rel="icon" sizes="16x16" type="image/svg" href="/media/1toavumu/city-of-draper-favicon-vector.svg?width=16&amp;height=16">
+        <link rel="icon" sizes="32x32" type="image/svg" href="/media/1toavumu/city-of-draper-favicon-vector.svg?width=32&amp;height=32">
+        <link rel="icon" sizes="96x96" type="image/svg" href="/media/1toavumu/city-of-draper-favicon-vector.svg?width=96&amp;height=96">
+        <link rel="icon" sizes="192x192" type="image/svg" href="/media/1toavumu/city-of-draper-favicon-vector.svg?width=192&amp;height=192">
+        <meta name="msapplication-square70x70logo" content="/media/1toavumu/city-of-draper-favicon-vector.svg?width=70&height=70" />
+        <meta name="msapplication-square150x150logo" content="/media/1toavumu/city-of-draper-favicon-vector.svg?width=150&height=150" />
+        <meta name="msapplication-wide310x150logo" content="/media/1toavumu/city-of-draper-favicon-vector.svg?width=310&height=150" />
+        <meta name="msapplication-square310x310logo" content="/media/1toavumu/city-of-draper-favicon-vector.svg?width=310&height=310" />
+
+            <script>
+var notificationExDays = 365;        </script>
+
+    
+<link href="/css/GOV/themes/gs-theme-prestige.css" media="screen" rel="stylesheet">        <!-- Global site tag (gtag.js) - Google Analytics -->
+        <script async src="https://www.googletagmanager.com/gtag/js?id=G-FLG1TR3KQJ"></script>
+        <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-FLG1TR3KQJ');
+        </script>
+
+</head>
+<body 
+    
+ class="body-bg body-bg-solid header-14-lg header-01-sm show_header-on-scroll-lg hide_header-on-scroll-sm directional-icons-chevron             secondary-navigation-underline-link-hover  content-underline-link-hover  footer-underline-link-hover    "
+
+>
+            <!-- Notification -->
+        <div id="NotificationPanel" class="usn-notification position-center base-bg closed" role="dialog" aria-label="Cookie consent notification" aria-describedby="cookieconsent:desc">
+            <div class="inner">
+
+                
+
+                    <div id="cookieconsent:desc" class="text base-text">
+                        <p>This website uses cookies to enhance usability and provide you with a more personal experience. By using this website, you agree to our use of cookies as explained in our <a href="/privacy-policy/" title="Privacy Policy">Privacy Policy</a>.</p>
+                    </div>
+                <p class="link">
+                    <button class="btn base-btn-bg base-btn-bg base-btn-bg-solid base-btn-bg-hover-solid base-btn-text base-btn-borders accept-cookies" aria-label="Agree to cookie consent message">
+                        <span></span>
+                        Accept
+                    </button>
+                </p>
+            </div>
+        </div>
+        <!--// Notification -->
+
+
+
+
+
+    <link rel="stylesheet" href="/css/GOV/modules/alert/alert.css" />
+
+
+
+
+
+
+    
+
+    <!-- Site -->
+    <div id="site">
+
+        <!-- Header -->
+            <header id="site-header" class="header-bg header-bg-solid" tabindex="-1">
+        <!-- Skip links -->
+        <a class="skip-to-content" id="skip-to-content-link" href="#site-content">Skip to main content</a>
+        <a class="skip-to-content" id="skip-to-footer-link" href="#site-footer">Skip to footer</a>
+        <!--// Skip links -->
+        <div class="container">
+
+            <div class="row">
+
+                    <div id="logo" >
+        <a href="/" title="City of Draper">
+                                <img src="/media/35fctv0w/city-of-draper-logo-vector.svg"  alt="Draper logo">
+                <span class="sr-only">City of Draper</span>
+        </a>
+    </div>
+
+
+
+                    <!-- Expand -->
+                    <button id="burgerNavStyle" class="expand-header expand-3-bars expand-even-lines expand-active-cross" type="button" aria-expanded="false" aria-label="Expand header">
+                        <span>Menu</span>
+                    </button>
+                    <!--// Expand -->
+                <!-- Main navigation -->
+        <nav aria-label="Main" class="main nav-dropdown navigation-dropdown-bg navigation-dropdown-bg-solid">
+                <ul >
+                            <li  class="has-child ">
+                                <span>
+                                    <a href="#"  >Living in Draper City</a>
+                                </span>
+
+                                    <button class="expand-subpages" type="button" aria-expanded="false" aria-label="Expand sub pages Living in Draper City">
+                                        <span aria-hidden="true">Expand sub pages Living in Draper City</span>
+                                    </button>
+                <ul  class="multi-col">
+                            <li  class="no-child ">
+                                <span>
+                                    <a href="http://www.draperutah.gov/living-in-draper-city/about-draper/"  >About Draper</a>
+                                </span>
+
+                            </li>
+                            <li  class="no-child ">
+                                <span>
+                                    <a href="http://www.draperutah.gov/living-in-draper-city/animal-services/"  >Animal Services</a>
+                                </span>
+
+                            </li>
+                            <li  class="no-child ">
+                                <span>
+                                    <a href="http://www.draperutah.gov/business-development/building-and-renovating/"  >Building and Renovating</a>
+                                </span>
+
+                            </li>
+                            <li  class="no-child ">
+                                <span>
+                                    <a href="https://experience.arcgis.com/experience/928c2ccc954a462db9e8feaff7b37d83/" target="_blank" rel="noreferrer noopener"  title="Link will open in a new window/tab" >Business Directory</a>
+                                </span>
+
+                            </li>
+                            <li  class="no-child ">
+                                <span>
+                                    <a href="http://www.draperutah.gov/living-in-draper-city/cemetery/"  >Cemetery</a>
+                                </span>
+
+                            </li>
+                            <li  class="no-child ">
+                                <span>
+                                    <a href="https://storymaps.arcgis.com/stories/bd87506ba32e4b6a94e61520e867f1a8" target="_blank" rel="noreferrer noopener"  title="Link will open in a new window/tab" >FAQ</a>
+                                </span>
+
+                            </li>
+                            <li  class="no-child ">
+                                <span>
+                                    <a href="http://www.draperutah.gov/living-in-draper-city/fire-department/"  >Fire Department</a>
+                                </span>
+
+                            </li>
+                            <li  class="no-child ">
+                                <span>
+                                    <a href="http://www.draperutah.gov/living-in-draper-city/garbage-and-recycling/"  >Garbage and Recycling</a>
+                                </span>
+
+                            </li>
+                            <li  class="no-child ">
+                                <span>
+                                    <a href="http://www.draperutah.gov/living-in-draper-city/landscaping/"  >Landscaping</a>
+                                </span>
+
+                            </li>
+                            <li  class="no-child ">
+                                <span>
+                                    <a href="http://www.draperutah.gov/living-in-draper-city/make-a-service-request/"  >Make a Service Request</a>
+                                </span>
+
+                            </li>
+                            <li  class="no-child ">
+                                <span>
+                                    <a href="https://mapportal-draper.hub.arcgis.com/" target="_blank" rel="noreferrer noopener"  title="Link will open in a new window/tab" >Maps</a>
+                                </span>
+
+                            </li>
+                            <li  class="no-child ">
+                                <span>
+                                    <a href="http://www.draperutah.gov/living-in-draper-city/parks-and-trails/"  >Parks and Trails</a>
+                                </span>
+
+                            </li>
+                            <li  class="no-child ">
+                                <span>
+                                    <a href="http://www.draperutah.gov/living-in-draper-city/pay-my-bill/"  >Pay My Bill</a>
+                                </span>
+
+                            </li>
+                            <li  class="no-child ">
+                                <span>
+                                    <a href="http://www.draperutah.gov/living-in-draper-city/police-department/"  >Police Department</a>
+                                </span>
+
+                            </li>
+                            <li  class="no-child ">
+                                <span>
+                                    <a href="http://www.draperutah.gov/living-in-draper-city/roads-and-transportation/"  >Roads and Transportation</a>
+                                </span>
+
+                            </li>
+                            <li  class="no-child ">
+                                <span>
+                                    <a href="http://www.draperutah.gov/living-in-draper-city/sign-up-for-alerts-and-notifications/"  >Sign up for Alerts and Notifications</a>
+                                </span>
+
+                            </li>
+                            <li  class="no-child ">
+                                <span>
+                                    <a href="http://www.draperutah.gov/living-in-draper-city/utilities/"  >Utilities</a>
+                                </span>
+
+                            </li>
+                </ul>
+                            </li>
+                            <li  class="has-child ">
+                                <span>
+                                    <a href="#"  >Events & Programs</a>
+                                </span>
+
+                                    <button class="expand-subpages" type="button" aria-expanded="false" aria-label="Expand sub pages Events & Programs">
+                                        <span aria-hidden="true">Expand sub pages Events & Programs</span>
+                                    </button>
+                <ul  class="multi-col">
+                            <li  class="no-child ">
+                                <span>
+                                    <a href="https://events.draperutah.gov/"  >Calendar</a>
+                                </span>
+
+                            </li>
+                            <li  class="no-child ">
+                                <span>
+                                    <a href="http://www.draperutah.gov/events-programs/community-events/"  >Community Events</a>
+                                </span>
+
+                            </li>
+                            <li  class="no-child ">
+                                <span>
+                                    <a href="http://www.draperutah.gov/events-programs/county-facilities/"  >County Facilities</a>
+                                </span>
+
+                            </li>
+                            <li  class="no-child ">
+                                <span>
+                                    <a href="http://www.draperutah.gov/events-programs/draper-amphitheater/"  >Draper Amphitheater</a>
+                                </span>
+
+                            </li>
+                            <li  class="no-child ">
+                                <span>
+                                    <a href="http://www.draperutah.gov/events-programs/draper-arts-council/"  >Draper Arts Council</a>
+                                </span>
+
+                            </li>
+                            <li  class="no-child ">
+                                <span>
+                                    <a href="http://www.draperutah.gov/events-programs/community-events/draper-days/"  >Draper Days</a>
+                                </span>
+
+                            </li>
+                            <li  class="no-child ">
+                                <span>
+                                    <a href="http://www.draperutah.gov/events-programs/draper-wellness/"  >Draper Wellness</a>
+                                </span>
+
+                            </li>
+                            <li  class="no-child ">
+                                <span>
+                                    <a href="http://www.draperutah.gov/events-programs/historic-preservation/"  >Historic Preservation</a>
+                                </span>
+
+                            </li>
+                            <li  class="no-child ">
+                                <span>
+                                    <a href="http://www.draperutah.gov/events-programs/memorials/"  >Memorials</a>
+                                </span>
+
+                            </li>
+                            <li  class="no-child ">
+                                <span>
+                                    <a href="http://www.draperutah.gov/events-programs/miss-draper-scholarship/"  >Miss Draper Scholarship</a>
+                                </span>
+
+                            </li>
+                            <li  class="no-child ">
+                                <span>
+                                    <a href="http://www.draperutah.gov/events-programs/recreation-programs/"  >Recreation Programs</a>
+                                </span>
+
+                            </li>
+                            <li  class="no-child ">
+                                <span>
+                                    <a href="http://www.draperutah.gov/events-programs/volunteer/"  >Volunteer</a>
+                                </span>
+
+                            </li>
+                </ul>
+                            </li>
+                            <li  class="has-child ">
+                                <span>
+                                    <a href="#"  >Business & Development</a>
+                                </span>
+
+                                    <button class="expand-subpages" type="button" aria-expanded="false" aria-label="Expand sub pages Business & Development">
+                                        <span aria-hidden="true">Expand sub pages Business & Development</span>
+                                    </button>
+                <ul >
+                            <li  class="no-child ">
+                                <span>
+                                    <a href="https://bids.sciquest.com/apps/Router/PublicEvent?CustomerOrg=StateOfUtah" target="_blank" rel="noreferrer noopener"  title="Link will open in a new window/tab" >Bids and RFPs</a>
+                                </span>
+
+                            </li>
+                            <li  class="no-child ">
+                                <span>
+                                    <a href="http://www.draperutah.gov/business-development/building-and-renovating/"  >Building and Renovating</a>
+                                </span>
+
+                            </li>
+                            <li  class="no-child ">
+                                <span>
+                                    <a href="http://www.draperutah.gov/business-development/business-licensing/"  >Business Licensing</a>
+                                </span>
+
+                            </li>
+                            <li  class="no-child ">
+                                <span>
+                                    <a href="http://www.draperutah.gov/business-development/chamber-of-commerce/"  >Chamber of Commerce</a>
+                                </span>
+
+                            </li>
+                            <li  class="no-child ">
+                                <span>
+                                    <a href="http://www.draperutah.gov/business-development/economic-development/"  >Economic Development</a>
+                                </span>
+
+                            </li>
+                            <li  class="no-child ">
+                                <span>
+                                    <a href="http://www.draperutah.gov/business-development/engineering/"  >Engineering</a>
+                                </span>
+
+                            </li>
+                            <li  class="no-child ">
+                                <span>
+                                    <a href="https://mapportal-draper.hub.arcgis.com/" target="_blank" rel="noreferrer noopener"  title="Link will open in a new window/tab" >Maps</a>
+                                </span>
+
+                            </li>
+                            <li  class="no-child ">
+                                <span>
+                                    <a href="http://www.draperutah.gov/business-development/planning-and-development/"  >Planning and Development</a>
+                                </span>
+
+                            </li>
+                </ul>
+                            </li>
+                            <li  class="has-child ">
+                                <span>
+                                    <a href="#"  >City Government</a>
+                                </span>
+
+                                    <button class="expand-subpages" type="button" aria-expanded="false" aria-label="Expand sub pages City Government">
+                                        <span aria-hidden="true">Expand sub pages City Government</span>
+                                    </button>
+                <ul  class="multi-col">
+                            <li  class="no-child ">
+                                <span>
+                                    <a href="http://www.draperutah.gov/city-government/agendas-and-minutes/"  >Agendas and Minutes</a>
+                                </span>
+
+                            </li>
+                            <li  class="no-child ">
+                                <span>
+                                    <a href="http://www.draperutah.gov/city-government/accountability-and-transparency/"  >Accountability and Transparency</a>
+                                </span>
+
+                            </li>
+                            <li  class="no-child ">
+                                <span>
+                                    <a href="http://www.draperutah.gov/city-government/applications-licenses-and-permits/"  >Applications, Licenses and Permits</a>
+                                </span>
+
+                            </li>
+                            <li  class="no-child ">
+                                <span>
+                                    <a href="http://www.draperutah.gov/city-government/budgets-and-finances/"  >Budgets and Finances</a>
+                                </span>
+
+                            </li>
+                            <li  class="no-child ">
+                                <span>
+                                    <a href="http://www.draperutah.gov/city-government/city-code-and-enforcement/"  >City Code and Enforcement</a>
+                                </span>
+
+                            </li>
+                            <li  class="no-child ">
+                                <span>
+                                    <a href="http://www.draperutah.gov/city-government/city-court/"  >City Court</a>
+                                </span>
+
+                            </li>
+                            <li  class="no-child ">
+                                <span>
+                                    <a href="http://www.draperutah.gov/city-government/city-management/"  >City Management</a>
+                                </span>
+
+                            </li>
+                            <li  class="no-child ">
+                                <span>
+                                    <a href="http://www.draperutah.gov/city-government/commissions-and-committees/"  >Commissions and Committees</a>
+                                </span>
+
+                            </li>
+                            <li  class="no-child ">
+                                <span>
+                                    <a href="http://www.draperutah.gov/contacts-directory/"  >Contact Us</a>
+                                </span>
+
+                            </li>
+                            <li  class="no-child ">
+                                <span>
+                                    <a href="http://www.draperutah.gov/city-government/draper-city-talk-podcast/"  >Draper City Talk Podcast</a>
+                                </span>
+
+                            </li>
+                            <li  class="no-child ">
+                                <span>
+                                    <a href="http://www.draperutah.gov/city-government/elections/"  >Elections</a>
+                                </span>
+
+                            </li>
+                            <li  class="no-child ">
+                                <span>
+                                    <a href="http://www.draperutah.gov/city-government/jobs/"  >Jobs</a>
+                                </span>
+
+                            </li>
+                            <li  class="no-child ">
+                                <span>
+                                    <a href="http://www.draperutah.gov/city-government/make-a-service-request/"  >Make a Service Request</a>
+                                </span>
+
+                            </li>
+                            <li  class="no-child ">
+                                <span>
+                                    <a href="http://www.draperutah.gov/city-government/mayor-and-council/"  >Mayor and Council</a>
+                                </span>
+
+                            </li>
+                            <li  class="no-child ">
+                                <span>
+                                    <a href="http://www.draperutah.gov/news/"  >News and Public Notices</a>
+                                </span>
+
+                            </li>
+                            <li  class="no-child ">
+                                <span>
+                                    <a href="http://www.draperutah.gov/city-government/passport-office/"  >Passport Office</a>
+                                </span>
+
+                            </li>
+                            <li  class="no-child ">
+                                <span>
+                                    <a href="http://www.draperutah.gov/living-in-draper-city/pay-my-bill/"  >Pay My Bill</a>
+                                </span>
+
+                            </li>
+                            <li  class="no-child ">
+                                <span>
+                                    <a href="http://www.draperutah.gov/city-government/public-records-and-plans/"  >Public Records and Plans</a>
+                                </span>
+
+                            </li>
+                            <li  class="no-child ">
+                                <span>
+                                    <a href="http://www.draperutah.gov/city-government/sign-up-for-alerts-and-notifications/"  >Sign up for Alerts and Notifications</a>
+                                </span>
+
+                            </li>
+                </ul>
+                            </li>
+                </ul>
+        </nav>
+
+
+                <!--// Main navigation -->
+                <!-- Secondary navigation -->
+                
+        <nav aria-label="Secondary" class="secondary nav-dropdown navigation-dropdown-bg navigation-dropdown-bg-solid">
+            <ul>
+                            <li><span><a href="#"  ><div id="google_translate_element"></div>     <script type="text/javascript">         function googleTranslateElementInit() {             new google.translate.TranslateElement(                 {pageLanguage: 'en'},                 'google_translate_element'             );         }     </script>     <script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit">     </script></a></span></li>
+
+            </ul>
+        </nav>
+
+                <!--// Secondary navigation -->
+                <!-- CTA Links -->
+                
+                <!--// CTA Links -->
+                <!-- Site search -->
+                <!--// Site search -->
+                <!-- Site search Advanced -->
+                                            <div class="form site-search-form site-search radio-topnav">
+                                <div class="gs-search-popup-wrapper">
+                                        <div class="gs-search-inputs">
+
+
+    <!-- CLUDO SEARCH -->
+        <div class="cludo-search-container search-form-container cludo_search_field-topnav" data-cludo-engine-id="10002611" data-cludo-customer-id="10001509"
+             data-cludo-filter="" data-cludo-search-url="/search?cludo" name="cludo_search_field-topnav" data-selector="GOVCludoSearch">
+            <div class="form site-search-form">
+                    <form id="cludo-search-form-topnav-555208242" role="search">
+                        <fieldset>
+                            <div class="form-group gs-multi-div-wrap">
+                                <input type="search" class="search-input form-control" aria-label="Search the site..." placeholder="Search the site..." data-catalog-name="Website">
+                                <button type="submit" name="search-button" aria-label="Search" class="btn gs-multi-btn-div btn-search base-btn-bg base-btn-bg-solid base-btn-bg-hover-solid">
+                                    <i aria-hidden="true" class="icon usn_ion-ios-search gs-multi-icon"></i>
+                                </button>
+                            </div>
+                        </fieldset>
+                    </form>
+            </div>
+        </div>
+    <!--// CLUDO SEARCH -->
+
+                                        </div>
+
+    <!-- SEARCH SELECTION -->
+    <!--// SEARCH SELECTION -->
+
+                                </div>
+
+                                <button class="expand-search" type="button" data-toggle="collapse" aria-label="Expand site search">
+                                    <em>Expand Search</em>
+                                    <i aria-hidden="true" class="icon usn_ion-ios-search search-icon"></i>
+                                    <i aria-hidden="true" class="icon usn_ion-md-close close-icon" tabindex="0"></i>
+                                </button>
+                            </div>
+
+                <!--// Site search Advanced -->
+
+            </div>
+
+        </div>
+    </header>
+
+
+        <!--// Header -->
+        <!-- Content -->
+        <main id="site-content" tabindex="-1">
+
+            
+            
+
+
+
+
+
+
+    <section class="content component base-bg base-bg-solid"><div class="container">        <!-- Row -->
+        <div class="row">
+            <div class="heading-col col">
+
+
+                <h1 class="heading main base-heading">Accessory Dwelling Units Permits</h1>
+
+                    <!-- For GS Mobile Subnav -->
+                            <button class="gs-subnav-trigger" type="button" aria-controls="gs-subnav-wrapper" aria-expanded="false" aria-label="Toggle sub navigation">
+                                <span aria-hidden="true"></span>
+                                <span class="triggerText">Section Menu</span>
+                            </button>
+
+            </div>
+        </div>
+        <!--// Row -->
+<div class="row justify-content-between">
+    <!-- Content column -->
+    <div class="content-col left-col col-lg-8 col-12 order-1">
+
+            <section class="content component usn_cmp_gridlayout base-bg base-bg-solid  " >  
+
+        <div class="component-inner">
+
+
+
+                <div class="" data-os-animation="fadeIn" data-os-animation-delay="0s" data-os-animation-duration="0s">
+
+        
+    <div class="umb-grid">
+                <div class="grid-section">
+        <div >
+            <div class="container">
+            <div class="row clearfix">
+                    <div class="col-md-6 column">
+                        <div >
+
+
+    <img src="/media/yxokvfwg/accessory-dwelling-house.jpg" alt="Detached ADU stock photo">
+
+                        </div>
+                    </div>
+                    <div class="col-md-6 column">
+                        <div >
+
+
+    <img src="/media/lqgpckgc/accessory-dwelling-unit-graphic.png" alt="Examples of ADUS - graphic">
+
+                        </div>
+                    </div>
+            </div>
+            </div>
+        </div>
+                </div>
+    </div>
+
+
+
+    </div>
+
+
+
+
+        </div>
+    </section>
+    <section class="content component usn_cmp_text c3-bg c3-bg-solid  " >  
+
+        <div class="component-inner">
+
+
+
+                <div class="info ">
+
+        
+
+        <div class="text c3-text " data-os-animation="fadeIn" data-os-animation-delay="0s">
+            <p id="isPasted">As of October 1, 2021, due to changes in both State and City Codes, owners of single-family homes with Accessory Dwelling Units in Draper City are required to obtain an ADU permit.</p>
+<p>ADUs are often referred to as mother-in-law apartments, granny flats, or guest homes. Some homes with second kitchens may also need to apply for an ADU permit if the second kitchen is being used as an additional dwelling unit.</p>
+<p>The City has approved a grace period against enforcement on existing ADUs for permit applications that come in before or on February 1, 2022.</p>
+<p>All construction work related to homes (basement finishes, remodeling, adding a second kitchen, etc.) requires the homeowner/contractor to obtain a building permit for the work.</p>
+<p><a rel="noopener" href="https://draper.onlama.com/Account/Login.aspx" target="_blank" aria-label="Accessory Dwelling Unit Permit Application Opens in new window">Accessory Dwelling Unit Permit Application</a></p>
+        </div>
+
+
+    </div>
+
+
+
+
+        </div>
+    </section>
+    <section class="content component usn_cmp_accordiontab base-bg base-bg-solid pt-0 pb-0 " >  
+
+        <div class="component-inner">
+
+        <!-- Introduction -->
+        <div class="component-introduction row justify-content-start text-left " data-os-animation="fadeIn" data-os-animation-delay="0s" data-os-animation-duration="1.2s">
+            <div class="info col">
+
+                
+
+                    <div class="text base-text">
+                        <div class="row outer wide">
+<div class="outer col col24 first last" data-widgetcontainerid="030bc255-0c48-45c6-a45f-d5953db74262">
+<div class="row nest last wide">
+<div class="inner col col24 first last id6db77148-6c49-4034-810a-d46c734d44e2" data-widgetcontainerid="6db77148-6c49-4034-810a-d46c734d44e2">
+<div id="divEditor75f2d851-65b3-4d01-8512-457e5da40096" class="widget editor pageStyles wide" data-elementqueryclasses="{&quot;wide-narrow&quot;:&quot;min-width:25em&quot;}">
+<div class="fr-view">
+<p><span style="font-size: 22px; font-weight: bold;">FAQs</span></p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+                    </div>
+            </div>
+        </div>
+        <!--// Introduction -->
+
+
+                        <div class="repeatable accordion tab-basic " data-os-animation="fadeIn" data-os-animation-delay="0s" data-os-animation-duration="1.2s">
+                        <p class="tab ">
+                            <a class="nav-link nav-button-link collapsed" data-toggle="collapse" href="#collapse_401f0bdf-369f-41e1-9821-a2615f24942a_1" aria-controls="collapse_401f0bdf-369f-41e1-9821-a2615f24942a_1" aria-expanded="false" role="button">
+                                What is an Accessory Dwelling Unit (ADU)?
+                            </a>
+                        </p>
+                        <div id="collapse_401f0bdf-369f-41e1-9821-a2615f24942a_1" class="info repeatable-content collapse  ">
+                            <div class="text"><p id="isPasted">Accessory Dwelling Units (ADUs) are known by many names: granny flats, in-law units, backyard cottages, second units and more. An ADU is a habitable living unit added to, created within, or detached from a primary single-family dwelling and contained on one lot. The purpose of an ADU is to create an independently habitable dwelling unit that provides shelter, heating, cooking facilities, and sanitation facilities for one family or household. </p>
+<p>Draper City allows for two types of ADUs. The first is a Detached ADU (D-ADU). These are separate structures within the rear yards of a lot. The second type is an Internal ADU (I-ADU). These are located within the existing footprint of the primary dwelling on the property, such as a basement apartment. An I-ADU is distinguishable from a duplex in that, it is clearly subordinate to the primary dwelling unit, and can only be created after the primary single-family dwelling has been built. </p>
+<p><img src="/media/lqgpckgc/accessory-dwelling-unit-graphic.png" alt="Examples of ADUS - graphic"></p>
+<p>Graphic courtesy Erin O'Kelley - Millcreek City</p></div>
+                        </div>
+                        <p class="tab ">
+                            <a class="nav-link nav-button-link collapsed" data-toggle="collapse" href="#collapse_401f0bdf-369f-41e1-9821-a2615f24942a_2" aria-controls="collapse_401f0bdf-369f-41e1-9821-a2615f24942a_2" aria-expanded="false" role="button">
+                                Why did the City modify the regulations concerning ADUs and why do they now require a permit?
+                            </a>
+                        </p>
+                        <div id="collapse_401f0bdf-369f-41e1-9821-a2615f24942a_2" class="info repeatable-content collapse  ">
+                            <div class="text"><p>The Utah State Legislature modified State Code in 2021 with House Bill 82 requiring cities to allow for I-ADUs within single-family homes. The new law allows cities to enact regulations to address issues like housing availability and affordability while also minimizing potential negative impacts to neighborhoods such as parking needs. The City is requiring a permit in order to verify that each ADU complies with the applicable regulations, and for property owners to be able to provide proof of that compliance to potential tenants and financial lenders.  </p></div>
+                        </div>
+                        <p class="tab ">
+                            <a class="nav-link nav-button-link collapsed" data-toggle="collapse" href="#collapse_401f0bdf-369f-41e1-9821-a2615f24942a_3" aria-controls="collapse_401f0bdf-369f-41e1-9821-a2615f24942a_3" aria-expanded="false" role="button">
+                                Did the City adopt a grace period to bring properties into compliance?
+                            </a>
+                        </p>
+                        <div id="collapse_401f0bdf-369f-41e1-9821-a2615f24942a_3" class="info repeatable-content collapse  ">
+                            <div class="text"><p>The City Council adopted Resolution 21-47 granting a grace period from enforcement against illegal ADUs for those who apply for an ADU permit prior to February 1, 2022. This means, that if a permit is applied for prior to February 1, 2022, and the City finds during the review process that the ADU does not comply with code and is prohibited, the property owner will be given up to eight months to remove the ADU without facing City enforcement measures. If the ADU is not removed in that timeframe, the City will take enforcement action against the property owner. For those properties who do not apply for an ADU permit prior to February 1, 2022, no grace period will be offered.  </p></div>
+                        </div>
+                        <p class="tab ">
+                            <a class="nav-link nav-button-link collapsed" data-toggle="collapse" href="#collapse_401f0bdf-369f-41e1-9821-a2615f24942a_4" aria-controls="collapse_401f0bdf-369f-41e1-9821-a2615f24942a_4" aria-expanded="false" role="button">
+                                Where can I build an ADU?
+                            </a>
+                        </p>
+                        <div id="collapse_401f0bdf-369f-41e1-9821-a2615f24942a_4" class="info repeatable-content collapse  ">
+                            <div class="text"><p>Only one ADU is allowed on a single-family residential property. ADU’s are not allowed on properties that contain a multi-family dwelling, such as a townhouse. D-ADU’s are allowed on residentially zoned properties with at least 12,000 square feet in size. I-ADU’s are generally allowed on residentially zoned properties that are larger than 6,000 square feet in size, and that front onto a public street that complies with the minimum street width standards. The City Council has adopted <a rel="noopener" href="https://draper.maps.arcgis.com/apps/webappviewer/index.html?id=59e475601dd84e8db7a4aa4ccb8c7f27" target="_blank" data-anchor="?id=59e475601dd84e8db7a4aa4ccb8c7f27">a map</a> showing the location of those properties where an I-ADU is prohibited.</p></div>
+                        </div>
+                        <p class="tab ">
+                            <a class="nav-link nav-button-link collapsed" data-toggle="collapse" href="#collapse_401f0bdf-369f-41e1-9821-a2615f24942a_5" aria-controls="collapse_401f0bdf-369f-41e1-9821-a2615f24942a_5" aria-expanded="false" role="button">
+                                What are some of the standards that have to be met for a D-ADU?
+                            </a>
+                        </p>
+                        <div id="collapse_401f0bdf-369f-41e1-9821-a2615f24942a_5" class="info repeatable-content collapse  ">
+                            <div class="text"><p id="isPasted">Below is a list of some of the regulations on D-ADUs. <a href="http://www.draperutah.gov/adu"></a> </p>
+<ol>
+<li>A valid ADU Permit is required before a D-ADU can be rented or leased or offered for rent or lease.</li>
+<li>The D-ADU shall be rented or leased for a time period of at least 30 consecutive days or more.</li>
+<li>Has to meet the same building setbacks as a house would in its respective zoning district. </li>
+<li>The primary dwelling on the property has to be owner occupied. </li>
+<li>No I-ADU is allowed if there is a D-ADU. </li>
+<li>The property is limited to one D-ADU.</li>
+<li>There shall be at least one extra parking space on site for the D-ADU. Parking spaces may not be tandem, or located directly behind another space.</li>
+<li>The square footage of the D-ADU is limited to 50% of the primary dwelling’s square footage.</li>
+<li>The D-ADU shall match the primary dwelling architecturally in color, materials, and design. </li>
+<li>Building height is limited to 35-feet. </li>
+<li>The D-ADU may not be serviced by separate utility meters from the primary dwelling.</li>
+</ol></div>
+                        </div>
+                        <p class="tab ">
+                            <a class="nav-link nav-button-link collapsed" data-toggle="collapse" href="#collapse_401f0bdf-369f-41e1-9821-a2615f24942a_6" aria-controls="collapse_401f0bdf-369f-41e1-9821-a2615f24942a_6" aria-expanded="false" role="button">
+                                What are some of the standards that have to be met for an I-ADU?
+                            </a>
+                        </p>
+                        <div id="collapse_401f0bdf-369f-41e1-9821-a2615f24942a_6" class="info repeatable-content collapse  ">
+                            <div class="text"><p id="isPasted">Below is a list of some of the regulations on I-ADUs. <a href="http://www.draperutah.gov/adu"></a> </p>
+<ol>
+<li>A valid ADU Permit is required before an I-ADU can be rented or leased or offered for rent or lease.</li>
+<li>The I-ADU shall be rented or leased for a time period of at least 30 consecutive days or more.</li>
+<li>The primary dwelling on the property has to be owner occupied. </li>
+<li>The property is limited to one I-ADU.</li>
+<li>There shall be at least one extra parking space on site for the ADU. Parking spaces may not be tandem, or located directly behind another space.</li>
+<li>If the garage of the home is enclosed to create the I-ADU, another garage shall be provided, either attached or detached to the home. </li>
+<li>The exterior of the dwelling may not be changed or altered in a way that would make it appear to not be a single-family home. </li>
+<li>Some properties may not qualify for an I-ADU based on lot size, roadway width or roadway ownership. Please visit the <a rel="noopener" href="https://draper.maps.arcgis.com/apps/webappviewer/index.html?id=59e475601dd84e8db7a4aa4ccb8c7f27" target="_blank" data-anchor="?id=59e475601dd84e8db7a4aa4ccb8c7f27">interactive map</a><a href="http://www.draperutah.gov/adu"></a> to verify if your property is eligible for an I-ADU.</li>
+<li>The I-ADU may not be serviced by separate utility meters from the primary dwelling.</li>
+</ol>
+<p>Graphic courtesy Erin O'Kelley - Millcreek City</p></div>
+                        </div>
+                        <p class="tab ">
+                            <a class="nav-link nav-button-link collapsed" data-toggle="collapse" href="#collapse_401f0bdf-369f-41e1-9821-a2615f24942a_7" aria-controls="collapse_401f0bdf-369f-41e1-9821-a2615f24942a_7" aria-expanded="false" role="button">
+                                Are short-term rentals allowed (e.g. Airbnb, Vrbo, etc.)?
+                            </a>
+                        </p>
+                        <div id="collapse_401f0bdf-369f-41e1-9821-a2615f24942a_7" class="info repeatable-content collapse  ">
+                            <div class="text"><p>Draper City does not currently have any regulations specific to short-term rentals. Homeowners may rent an entire house, or a room within the home.</p>
+<p>ADUs must be rented for terms of 30 days or longer. </p>
+<p>Questions? Contact our <a href="mailto:planning@draperutah.gov" title="Planning Office Email"><strong>planning office</strong></a>. </p>
+<p> </p></div>
+                        </div>
+                        <p class="tab ">
+                            <a class="nav-link nav-button-link collapsed" data-toggle="collapse" href="#collapse_401f0bdf-369f-41e1-9821-a2615f24942a_8" aria-controls="collapse_401f0bdf-369f-41e1-9821-a2615f24942a_8" aria-expanded="false" role="button">
+                                I have a second kitchen in my home, but my mother-in-law (or other family member) lives in that space and we do not charge rent. Do I still need an ADU permit?
+                            </a>
+                        </p>
+                        <div id="collapse_401f0bdf-369f-41e1-9821-a2615f24942a_8" class="info repeatable-content collapse  ">
+                            <div class="text"><p>Yes, probably. Your family can live with you whether or not you charge them rent; however, second kitchens in single-family dwellings must remain compliant with the ordinance requirements for second kitchens under which they were established, including requirements that prohibit restricting access between the second kitchen and the remainder of the single-family dwelling. If the second kitchen has been physically separated from the remainder of the home by a locking door or other means, then a second dwelling unit has been created and an ADU permit will be required, or compliance with the requirements for second kitchens in single-family dwellings must be restored.</p></div>
+                        </div>
+                        <p class="tab ">
+                            <a class="nav-link nav-button-link collapsed" data-toggle="collapse" href="#collapse_401f0bdf-369f-41e1-9821-a2615f24942a_9" aria-controls="collapse_401f0bdf-369f-41e1-9821-a2615f24942a_9" aria-expanded="false" role="button">
+                                What if I am about to rent (or I am currently renting) an ADU unit and I am concerned that the unit might not be legal? Could I get evicted even if I signed a lease?
+                            </a>
+                        </p>
+                        <div id="collapse_401f0bdf-369f-41e1-9821-a2615f24942a_9" class="info repeatable-content collapse  ">
+                            <div class="text"><p>The property owner/ landlord is responsible for complying with all local, State, and federal Laws regarding rental housing. Before renting an ADU you should ask to see a copy of the landlord’s current ADU permit. If your landlord rents an ADU to you that is not legal and the City enforces against them, the landlord may choose to begin eviction proceedings rather than face some of the penalties that may fall on them. If this happens you should consult a competent attorney or legal professional about your specific situation and legal rights.</p></div>
+                        </div>
+                        <p class="tab ">
+                            <a class="nav-link nav-button-link collapsed" data-toggle="collapse" href="#collapse_401f0bdf-369f-41e1-9821-a2615f24942a_10" aria-controls="collapse_401f0bdf-369f-41e1-9821-a2615f24942a_10" aria-expanded="false" role="button">
+                                What will happen if an ADU is not legal, and is not permitted to be legalized?
+                            </a>
+                        </p>
+                        <div id="collapse_401f0bdf-369f-41e1-9821-a2615f24942a_10" class="info repeatable-content collapse  ">
+                            <div class="text"><p>The property owner will be required to remove the illegal ADU. For owners that apply before February 1, 2022, they will receive up to an 8 month grace period to restore the primary dwelling back to a single unit. This will allow current tenants in the ADU additional time to move and for the owners to apply for any necessary demolition or building permits necessary to restore the dwelling back to a single unit. For those owners that do not submit an application for an ADU permit prior to February 1, 2022 there will be no extended grace period and they will face immediate enforcement actions which can include fines or liens and will have a much shorter timeframe to come into compliance.</p></div>
+                        </div>
+                        <p class="tab ">
+                            <a class="nav-link nav-button-link collapsed" data-toggle="collapse" href="#collapse_401f0bdf-369f-41e1-9821-a2615f24942a_11" aria-controls="collapse_401f0bdf-369f-41e1-9821-a2615f24942a_11" aria-expanded="false" role="button">
+                                When I bought my home, the real estate agent told me the mother-in-law apartment was legal. Why do I now need an ADU permit?
+                            </a>
+                        </p>
+                        <div id="collapse_401f0bdf-369f-41e1-9821-a2615f24942a_11" class="info repeatable-content collapse  ">
+                            <div class="text"><p>The State of Utah has mandated that all cities allow internal accessory dwelling units (I-ADUs) to be created within single family homes no later than October 1, 2021. Prior to October 1, 2021, Draper City ordinances did not permit the creation of an I-ADU. While some legal non-conforming dwelling units may exist, there is a high likelihood that the internal unit in your home was never legal (regardless of what the real estate agent said). One purpose behind the new ADU permit requirement is to research and determine the current legal status of each unit and bring them into compliance with ordinances.  It is important that property owners with ADUs apply for the ADU permit, even if they are concerned about the current legal status of their unit. Property owners who submit a complete ADU Permit Application to the City before February 1, 2022 may be eligible for an extended grace period for compliance.</p></div>
+                        </div>
+                        <p class="tab ">
+                            <a class="nav-link nav-button-link collapsed" data-toggle="collapse" href="#collapse_401f0bdf-369f-41e1-9821-a2615f24942a_12" aria-controls="collapse_401f0bdf-369f-41e1-9821-a2615f24942a_12" aria-expanded="false" role="button">
+                                Will I be required to evict tenants or sell the property in an investment property where the main home and D-ADU are rented to different tenants?
+                            </a>
+                        </p>
+                        <div id="collapse_401f0bdf-369f-41e1-9821-a2615f24942a_12" class="info repeatable-content collapse  ">
+                            <div class="text"><p>It depends. As long as the D-ADU was legally established and continues to comply with the ordinance requirements in effect at the time it was established, it may be a non-conforming D-ADU and you could be able to continue renting out both units just as you have in the past. This still requires that you acquire the ADU permit and are compliant with the applicable ordinance requirements of the permit. New D-ADUs created or established on or after October 1, 2021 will require the owner of the property to live in the primary dwelling unit. Owners of properties with D-ADUs that are not in compliance with applicable ordinance requirements for their use will be required to come into compliance or they may face enforcement actions.</p></div>
+                        </div>
+            </div>
+
+
+
+
+        </div>
+    </section>
+
+
+
+
+    </div>
+    <!--// Content column -->
+    <!-- Second column -->
+    <div class="right-col col-xl-3 col-lg-4 col-12 order-2">
+                <!-- Sub Navigation Advanced -->
+                <div id="gs-subnav-desktop" class="sub">
+                    <div id="gs-subnav-wrapper" class="subnav-cross subnav-title-top">
+                    <nav id="gs-subnav-container" aria-label="Sub pages">
+                            <div id="gs-subnav-title" class="gs-subnav-main-title">
+                                <a href="/business-development/">
+                                    <span>Business &amp; Development</span>
+                                </a>
+                        </div>
+                            <ul class="gs-subnav gs-subnav-top">
+                                <li class="with-children open">
+                                    <!-- disabled -->
+                                    <a href="/business-development/planning-and-development/">
+                                        <span>Planning and Development</span>
+                                    </a>
+                                    <button class="toggle" type="button" aria-expanded="false">
+                                        <span class="sr-only">Toggle Section</span>
+                                    </button>
+                                    <!-- //disabled -->
+                                    <ul id="gs-subnav-dropdown-0">
+                                        <li class="with-children open">
+                                                <a href="/business-development/planning-and-development/"   class="">
+                                                    <span>Planning and Development</span>
+                                                </a>
+                                                <button class="toggle" type="button" aria-expanded="false" aria-controls="gs-subnav-dropdown-1">
+                                                    <span class="sr-only">Toggle Section</span>
+                                                </button>
+            <ul>
+                            <li >
+                                <a target="_self" href="/business-development/planning-and-development/accessory-dwelling-units-permits/"  class="current"><span>
+Accessory Dwelling Units Permits                                </span></a>
+                            </li>
+                            <li >
+                                <a target="_self" href="/business-development/planning-and-development/administrative-decisions/"  class=""><span>
+Administrative Decisions                                </span></a>
+                            </li>
+                            <li >
+                                <a target="_self" href="/business-development/planning-and-development/building-and-renovating/"  class=""><span>
+Building and Renovating                                </span></a>
+                            </li>
+                            <li >
+                                <a target="_blank" href="https://codelibrary.amlegal.com/codes/draperut/latest/overview"  class=""><span>
+City Code                                </span></a>
+                            </li>
+                            <li >
+                                <a target="_blank" href="https://draper.maps.arcgis.com/apps/webappviewer/index.html?id=ea3bc1f9a0ba4f9f95f9c0697013b249"  class=""><span>
+Development Projects Map                                </span></a>
+                            </li>
+                            <li >
+                                <a target="_blank" href="https://experience.arcgis.com/experience/8c644cc6b4bb4859b7ec1850500c235c/"  class=""><span>
+Land Use                                </span></a>
+                            </li>
+                            <li >
+                                <a target="_self" href="/business-development/planning-and-development/master-plans/"  class=""><span>
+Master Plans                                </span></a>
+                            </li>
+                            <li >
+                                <a target="_self" href="/business-development/planning-and-development/planning-services-portal/"  class=""><span>
+Planning Services Portal                                </span></a>
+                            </li>
+                            <li >
+                                <a target="_blank" href="https://draper.maps.arcgis.com/apps/webappviewer/index.html?id=683b52d65a5845329a3b17d7171c9d1e"  class=""><span>
+Recorded and Approved Developments                                </span></a>
+                            </li>
+                            <li >
+                                <a target="_blank" href="https://forms.draperutah.gov/Records-Request-Form-GRAMA"  class=""><span>
+Request City Records (Non-Police)                                </span></a>
+                            </li>
+                            <li >
+                                <a target="_self" href="/business-development/planning-and-development/tree-guide/"  class=""><span>
+Tree Guide                                </span></a>
+                            </li>
+                            <li >
+                                <a target="_blank" href="https://experience.arcgis.com/experience/5a4dc06fd17e4d4ea7a64028dafef1d7/"  class=""><span>
+Zoning Map                                </span></a>
+                            </li>
+            </ul>
+                                        </li>
+                                    </ul>
+                                </li>
+                            </ul>
+			                <ul class="gs-subnav gs-subnav-bottom">
+                                <li class="with-children">
+					                <div class="gs-subnav-extended-wrapper">
+                                    <a href="#" class="gs-subnav-extended-link" role="button" aria-expanded="false" data-open-title="View Full Menu" data-close-title="Close Full Menu" aria-controls="gs-subnav-extended-menu"><span>View Full Menu</span></a>
+                                    <button class="gs-subnav-extended-toggle toggle" type="button" aria-controls="gs-subnav-extended-menu" aria-expanded="false"><span class="sr-only">Toggle Section</span></button>
+					                </div>
+        <ul id="gs-subnav-extended-menu">
+                        <li  class="with-children">
+                            <a target="_blank" href="https://bids.sciquest.com/apps/Router/PublicEvent?CustomerOrg=StateOfUtah"><span>
+Bids and RFPs                        </span></a>
+                    </li>
+                            <li  class="with-children">
+                                <a target="_self" href="/business-development/building-and-renovating/"  class=""><span>
+Building and Renovating                                </span></a>
+                                <button class="toggle" type="button" aria-expanded="false">
+                                    <span class="sr-only">Toggle Section</span>
+                                </button>
+            <ul>
+                            <li >
+                                <a target="_self" href="/business-development/building-and-renovating/building-permits/"  class=""><span>
+Building Permits                                </span></a>
+                            </li>
+                            <li >
+                                <a target="_self" href="/business-development/building-and-renovating/planning-and-development/"  class=""><span>
+Planning and Development                                </span></a>
+                            </li>
+                            <li >
+                                <a target="_blank" href="https://draperutah.nextrequest.com/"  class=""><span>
+Request City Records (Non-Police)                                </span></a>
+                            </li>
+                            <li >
+                                <a target="_self" href="/business-development/building-and-renovating/schedule-an-inspection/"  class=""><span>
+Schedule an Inspection                                </span></a>
+                            </li>
+            </ul>
+                            </li>
+                        <li  class="with-children">
+                            <a target="_self" href="/business-development/business-licensing/"><span>
+Business Licensing                        </span></a>
+                    </li>
+                        <li  class="with-children">
+                            <a target="_self" href="/business-development/chamber-of-commerce/"><span>
+Chamber of Commerce                        </span></a>
+                    </li>
+                        <li  class="with-children">
+                            <a target="_self" href="/business-development/economic-development/"><span>
+Economic Development                        </span></a>
+                    </li>
+                            <li  class="with-children">
+                                <a target="_self" href="/business-development/engineering/"  class=""><span>
+Engineering                                </span></a>
+                                <button class="toggle" type="button" aria-expanded="false">
+                                    <span class="sr-only">Toggle Section</span>
+                                </button>
+            <ul>
+                            <li >
+                                <a target="_self" href="/business-development/engineering/design-standards-and-details/"  class=""><span>
+Design Standards and Details                                </span></a>
+                            </li>
+            </ul>
+                            </li>
+                        <li  class="with-children">
+                            <a target="_blank" href="https://mapportal-draper.hub.arcgis.com/"><span>
+Maps                        </span></a>
+                    </li>
+        </ul>
+                                </li>
+			                </ul>
+                        </nav>
+                    </div>
+                </div>
+                <!--// Sub Navigation Advanced -->
+        <!-- Pods -->
+        <div class="swp">
+
+                <div class="listing listing-pods">
+
+
+            <div class="item   swp-item item_text-boxed item_overlay usn_pod_textimage text-left  " data-os-animation="fadeIn" data-os-animation-delay="0s" data-os-animation-duration="1.2s">
+            <div class="inner  c1-bg c1-bg-solid ">
+                    <div class="info align-self-center">
+
+                        <p class="heading sm c1-heading " >Contact Us</p>
+
+                            <div class="text c1-text">
+                                <p><a href="https://draper.onlama.com/"><strong>Planning Services Portal</strong></a></p>
+<p><strong>Planning Office<br><a href="mailto:planning@draperutah.gov">Email</a><br></strong>(801) 576-6399</p>
+<p><strong>Building Office</strong><br><strong><a href="mailto:building@draperutah.gov">Email</a></strong><br>(801) 576-6399</p>
+<p>1020 E. Pioneer Rd.<br>Draper, UT 84020<br><strong><a href="https://maps.app.goo.gl/NBBEU6KfURyfxxHh6">Map</a></strong></p>
+<p>Monday - Friday<br>8:00 AM to 5:00 PM</p>
+                            </div>
+
+                    </div>
+            </div>
+    </div>
+
+                </div>
+
+        </div>
+        <!--// Pods -->
+
+    </div>
+    <!--// Second column -->
+
+
+    </div></div></section> 
+
+
+
+
+
+
+            
+
+        </main>
+        <!--// Content -->
+        <!-- Footer -->
+                    <footer id="site-footer" class="footer-bg footer-bg-solid" tabindex="-1">
+
+                <!-- Breadcrumb -->
+                        <section class="breadcrumb-trail">
+            <div class="container">
+                <nav aria-label="Breadcrumb">
+                    <ol class="breadcrumb" itemscope itemtype="https://schema.org/BreadcrumbList">
+                                <li class="breadcrumb-item" itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+
+                                        <a href="/" itemtype="https://schema.org/Thing" itemprop="item">
+                                            <span itemprop="name"><i class="icon before"></i>Home</span>
+                                        </a>
+                                    <meta itemprop="position" content="1" />
+                                </li>
+                                <li class="breadcrumb-item" itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+
+                                        <a href="/business-development/" itemtype="https://schema.org/Thing" itemprop="item">
+                                            <span itemprop="name"><i class="icon before"></i>Business & Development</span>
+                                        </a>
+                                    <meta itemprop="position" content="2" />
+                                </li>
+                                <li class="breadcrumb-item" itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+
+                                        <a href="/business-development/planning-and-development/" itemtype="https://schema.org/Thing" itemprop="item">
+                                            <span itemprop="name"><i class="icon before"></i>Planning and Development</span>
+                                        </a>
+                                    <meta itemprop="position" content="3" />
+                                </li>
+                            <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem" class="breadcrumb-item active" aria-current="page"><span itemprop="name"><i class="icon before"></i>Accessory Dwelling Units Permits</span><meta itemprop="position" content="4" /></li>
+                    </ol>
+                </nav>
+            </div>
+        </section>
+
+                <!--// Breadcrumb -->
+
+                <div class="container">
+
+                        <!-- Row -->
+                        <div class="row listing">
+
+                                        <div class="item footer-item usn_pod_image   col-lg-1 col-md-5 col-12 col draper-footer-logo">
+                                                <div class="inner">
+                                                            <div class="image " data-os-animation="fadeIn" data-os-animation-delay="0s" data-os-animation-duration="1.2s">
+
+                        <img src="/media/x3fflnim/draper-white-vector-logo.svg" alt="">
+
+
+        </div>
+
+                                                </div>
+                                        </div>
+                                        <div class="item footer-item usn_pod_image   col-lg-1 col-md-5 col-12 col draper-footer-logo ml-lg-5">
+                                                <div class="inner">
+                                                            <div class="image " data-os-animation="fadeIn" data-os-animation-delay="0s" data-os-animation-duration="1.2s">
+
+                        <picture>
+                <source type="image/webp" data-srcset="/media/mgbhu22v/platinum-award-site-bug.png?width=1869&amp;height=1670&format=webp 1x" width="467" height="417">
+                    <img class="lazyload" src="/media/mgbhu22v/platinum-award-site-bug.png?width=467&amp;height=417&format=webp" width="467" height="417" data-srcset="/media/mgbhu22v/platinum-award-site-bug.png?width=1869&amp;height=1670&format=webp 1x" alt="">
+            </picture>
+
+
+        </div>
+
+                                                </div>
+                                        </div>
+            <div class="item  footer-item offset-lg-1  col-lg-2 col-md-5 col-12 col  item_text-below usn_pod_textimage textAlignmentLeft  " data-os-animation="fadeIn" data-os-animation-delay="0s" data-os-animation-duration="0.9s">
+            <div class="inner   ">
+                    <div class="info ">
+
+                        <p class="heading sm footer-heading " >Contact Us</p>
+
+                            <div class="text footer-text">
+                                <p>Draper City Hall<br>1020 E. Pioneer Road<br>Draper, UT 84020<br><a href="tel:801-576-6500" target="_self" class="Hyperlink">801-576-6500</a><br><a href="mailto:info@draperutah.gov" target="_self" class="Hyperlink">info@draperutah.gov</a> </p>
+                            </div>
+
+                    </div>
+            </div>
+    </div>
+            <div class="item  footer-item offset-lg-1  col-lg-2 col-md-5 col-12 col  item_text-below usn_pod_textimage textAlignmentLeft  " data-os-animation="fadeIn" data-os-animation-delay="0s" data-os-animation-duration="0.9s">
+            <div class="inner   ">
+                    <div class="info ">
+
+                        <p class="heading sm footer-heading " >Resources</p>
+
+                            <div class="text footer-text">
+                                <p><a href="/privacy-policy/" title="Privacy Policy"><strong>Privacy Policy</strong></a><br><strong><a href="/sitemap/" title="Sitemap" data-anchor="#">Sitemap</a></strong><br><strong><a rel="noopener" href="/media/0aflpn0z/social-media-user-policy-signed-272022.pdf" target="_blank" title="Social Media User Policy Signed 2.7.2022">Social Media Policy</a></strong><br><strong><a href="/terms-and-conditions/" title="Terms and Conditions">Terms and Conditions</a></strong><br><strong><a href="mailto:info@draperutah.gov">Website Feedback</a></strong></p>
+                            </div>
+
+                    </div>
+            </div>
+    </div>
+                                        <div class="item footer-item usn_pod_sociallinks offset-lg-1  col-lg-2 col-md-6 col-12 col ">
+                                                <div class="inner">
+                                                    <p class="heading sm footer-heading "  data-os-animation="fadeInDown" data-os-animation-delay="0s" data-os-animation-duration="1s" >Connect With Us</p>        <nav class="social " data-os-animation="fadeInDown" data-os-animation-delay="0s" data-os-animation-duration="1s" aria-label="Social links">
+
+            <ul>
+                        <li>
+                            <span>
+                                <a href="http://www.facebook.com/drapercityutah" target="_blank" rel="noreferrer noopener"  title="Link will open in a new window/tab" >
+                                            <img src="/media/ewobhjal/facebook-circle-white.svg" alt="">
+                                        <span class="sr-only">Facebook</span>
+                                </a>
+                            </span>
+                        </li>
+                        <li>
+                            <span>
+                                <a href="http://www.instagram.com/drapercity" target="_blank" rel="noreferrer noopener"  title="Link will open in a new window/tab" >
+                                            <img src="/media/jzipqo3e/instagram-circle-white.svg" alt="">
+                                        <span class="sr-only">Instagram</span>
+                                </a>
+                            </span>
+                        </li>
+                        <li>
+                            <span>
+                                <a href="http://www.twitter.com/drapercity" target="_blank" rel="noreferrer noopener"  title="Link will open in a new window/tab" >
+                                            <img src="/media/acwgzgfs/x-circle-white.svg" alt="">
+                                        <span class="sr-only">Twitter</span>
+                                </a>
+                            </span>
+                        </li>
+                        <li>
+                            <span>
+                                <a href="https://www.youtube.com/channel/UCXDVRMIeGN5BytGRzI2Nb_w" target="_blank" rel="noreferrer noopener"  title="Link will open in a new window/tab" >
+                                            <img src="/media/2tdlzbnu/youtube-circle-white.svg" alt="">
+                                        <span class="sr-only">Youtube</span>
+                                </a>
+                            </span>
+                        </li>
+                        <li>
+                            <span>
+                                <a href="http://www.linkedin.com/company/draper-city" target="_blank" rel="noreferrer noopener"  title="Link will open in a new window/tab" >
+                                            <img src="/media/lcrfjasy/linkedin-circle-white.svg" alt="">
+                                        <span class="sr-only">LinkedIn</span>
+                                </a>
+                            </span>
+                        </li>
+            </ul>
+        </nav>
+
+                                                </div>
+                                        </div>
+
+                        </div>
+                        <!--// Row -->
+                    <!-- Row -->
+                    <div class="row">
+
+                        <div class="col">
+                            <nav aria-label="Footer" class="footer-navigation">
+                                <ul>
+                                    <li><div>&copy; 2026 City of Draper</div></li>
+                                    
+                                    <li class="site-credit">
+                                        <div>Made with </div>
+                                        <span><a target="_blank" rel="noopener" title="Link will open in a new window/tab" href="https://www.govstack.com/">Govstack</a></span>
+                                    </li>
+                                </ul>
+                            </nav>
+                        </div>
+
+                    </div>
+                    <!--// Row -->
+
+                            <!-- Back to top -->
+        <div class="usn_back-to-top position-right">
+            <button id="back-to-top-link" aria-label="Back to top" class="btn base-btn-bg base-btn-bg base-btn-bg-solid base-btn-bg-hover-solid base-btn-text base-btn-borders btn-back-to-top">
+                <span></span>
+                <i aria-hidden="true" class="icon"></i><span aria-hidden="true" class="d-none">Back to top</span>
+            </button>
+        </div>
+        <!--// Back to top -->
+
+
+                </div>
+            </footer>
+
+        <!--// Footer -->
+
+    </div>
+    <!--// Site -->
+
+    
+    
+
+
+        <script src="/sb/sitebuilder-js-bundle.js.v1-9-1-0" type="text/javascript"></script>
+        <script src="/sb/gov-js-bundle.js.v1-9-1-0" type="text/javascript"></script>
+        <script async defer src="https://www.google.com/recaptcha/api.js"></script>
+
+<script>
+    $(function(){
+        $('body').attr('data-large-breakpoint', 1350);
+    });
+</script>
+
+<!-- CSS VARS Ponyfill -->
+
+<!-- News Custom Search -->
+<script>
+    $('#btnSearch').click(function (e) {
+        var text = $('#txtItemSearch').val() != undefined && $('#txtItemSearch').val() != ""  ? "search_field=" + $('#txtItemSearch').val() + "&" : "";
+        var cat = $('#news-categories').val() != undefined  && $('#news-categories').val() != "" ? "category=" + $('#news-categories').val() + "&" : "";
+        cat = cat == "" && $('input[name="categoryOptions"]:checked').is("*") ?  "category=" + $('input[name="categoryOptions"]:checked').val() + "&" : cat;
+        var aut = $('#news-authors').val()!= undefined  && $('#news-authors').val() != ""? "author=" + $('#news-authors').val() + "&" : "";
+        aut = aut == "" && $('input[name="authorOptions"]:checked').is("*") ?  "author=" + $('input[name="authorOptions"]:checked').val() + "&" : aut;
+        var getTags = $('select[id*="news-tags-"]') != undefined ? $('select[id*="news-tags-"]') : undefined;
+        var tags = "";
+        if (getTags != undefined) {
+            for(let i = 0; i < getTags.length; i++){
+                if ($(getTags[i]).val() != ''){
+                    tags += $(getTags[i]).val() + ',';
+                }
+            }
+        }
+        if (tags.slice(-1) === ',') {
+            tags = tags.substring(0, tags.length - 1);
+        }
+        if (tags.length > 0) {
+            tags += '&';
+            tags = tags.replace(/^/,'tags=');
+        }
+        var dat = $('#dateFrom').val()!= undefined && $('#txtItemSearch').val() != "" || $('#dateTo').val() ? "startDate=" + $('#dateFrom').val() + "&endDate=" + $('#dateTo').val() : "";
+        var queryString = text + cat + aut + tags +  dat;
+        if (queryString.slice(-1) === '&') {
+             queryString = queryString.substring(0, queryString.length - 1);
+        }
+        if (queryString.length > 0){
+            window.location.href = "?" + queryString;
+        }else {
+            var clean_uri = location.protocol + "//" + location.host + location.pathname;
+            window.location.href = clean_uri;
+        }
+    });
+    $('#txtItemSearch').keypress(function (e) {
+        if (e.which == '13') {
+            var text = $('#txtItemSearch').val() != undefined && $('#txtItemSearch').val() != ""  ? "search_field=" + $('#txtItemSearch').val() + "&" : "";
+            var cat = $('#news-categories').val() != undefined  && $('#news-categories').val() != "" ? "category=" + $('#news-categories').val() + "&" : "";
+            cat = cat == "" && $('input[name="categoryOptions"]:checked').is("*") ?  "category=" + $('input[name="categoryOptions"]:checked').val() + "&" : cat;
+            var aut = $('#news-authors').val()!= undefined  && $('#news-authors').val() != ""? "author=" + $('#news-authors').val() + "&" : "";
+            aut = aut == "" && $('input[name="authorOptions"]:checked').is("*") ?  "author=" + $('input[name="authorOptions"]:checked').val() + "&" : aut;
+            var getTags = $('select[id*="news-tags-"]') != undefined ? $('select[id*="news-tags-"]') : undefined;
+            var tags = getTags != "" ?  "tags=" : "";
+            if (getTags != undefined) {
+                for(let i = 0; i < getTags.length; i++){
+                    if ($(getTags[i]).val() != ''){
+                        tags += $(getTags[i]).val() + ',';
+                    }
+                }
+            }
+            if (tags.slice(-1) === ',') {
+                tags = tags.substring(0, tags.length - 1);
+            }
+            if (tags.length > 0) {
+                tags += '&';
+            }
+            var dat = $('#dateFrom').val()!= undefined && $('#txtItemSearch').val() != "" || $('#dateTo').val() ? "startDate=" + $('#dateFrom').val() + "&endDate=" + $('#dateTo').val() : "";
+            var queryString = text + cat + aut + tags +  dat;
+            if (queryString.slice(-1) === '&') {
+                queryString = queryString.substring(0, queryString.length - 1);
+            }
+            if (queryString.length > 0){
+                window.location.href = "?" + queryString;
+            }else {
+                var clean_uri = location.protocol + "//" + location.host + location.pathname;
+                window.location.href = clean_uri;
+            }
+        }
+    });
+    $('#btnClear').click(function (e) {
+        $('#txtItemSearch').val('');
+        if ($('.gs-news-search-box select').is("*")){
+            $('.gs-news-search-box select').get(0).selectedIndex = 0;
+        }
+        $('input[name="categoryOptions"]:checked').prop("checked",false).attr("aria-checked",false);
+        $('input[name="authorOptions"]:checked').prop("checked",false).attr("aria-checked",false);
+        var clean_uri = location.protocol + "//" + location.host + location.pathname;
+        window.location.href = clean_uri;
+    });
+    function categoryButton(target) {
+        if ($(target).hasClass("active") ) {
+            $(target).removeClass("active").attr("aria-checked",false);
+            var clean_uri = location.protocol + "//" + location.host + location.pathname;
+            window.location.href = clean_uri;
+        } else {
+            $(target).addClass("active").attr("aria-checked",true);
+            var cat =  "category=" + $(target).attr("data-label");
+            window.location.href = "?" + cat;
+        }
+    }
+    function authorButton(target) {
+        if ($(target).hasClass("active") ) {
+            $(target).removeClass("active").attr("aria-checked",false);
+            var clean_uri = location.protocol + "//" + location.host + location.pathname;
+            window.location.href = clean_uri;
+        } else {
+            $(target).addClass("active").attr("aria-checked",true);
+            var cat =  "author=" + $(target).attr("data-label");
+            window.location.href = "?" + cat;
+        }
+    }
+    $('input[name="categoryOptions"]').on("click",function(e){ 
+        if ($(this).is('[aria-checked="true"]')) {
+           $('input[name="categoryOptions"]').prop("checked",false).attr("aria-checked",false);
+        } else {
+            $('input[name="categoryOptions"]').prop("checked",false).attr("aria-checked",false);
+             $(this).prop("checked",true).attr('aria-checked',true);
+        }
+    });
+     $('input[name="authorOptions"]').on("click",function(e){
+        if ($(this).is('[aria-checked="true"]')) {
+           $('input[name="authorOptions"]').prop("checked",false).attr("aria-checked",false);
+
+        } else {
+             $('input[name="authorOptions"]').prop("checked",false).attr("aria-checked",false);
+             $(this).prop("checked",true).attr('aria-checked',true);
+        }
+    });
+</script>
+    <!--Including some scripts for Alerts-->
+    <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/flickity/2.2.2/flickity.pkgd.min.js"></script>
+    <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery-cookie/1.4.1/jquery.cookie.min.js"></script>
+    <script type="text/javascript" src="/scripts/GOV/gs-alerts.js?v=1.5"></script>
+
+
+<!--Cludo Scripts-->
+                                                                                        <script type="text/javascript" src="https://customer.cludo.com/scripts/bundles/search-script.min.js"></script>
+                                                                                        <script type="text/javascript" src="/scripts/GOV/cludo-search.js"></script>
+
+    
+    
+
+    
+
+</body>
+
+</html>

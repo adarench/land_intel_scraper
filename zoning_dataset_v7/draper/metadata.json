@@ -1,0 +1,568 @@
+{
+  "city": "Draper",
+  "city_slug": "draper",
+  "county_name": "Salt Lake",
+  "zoning_layers_found": 26,
+  "overlay_layers_found": 1,
+  "parcel_layers_found": 1,
+  "feature_count": 1491,
+  "layer_sources": [
+    {
+      "name": "Drought Intensity",
+      "category": "zoning",
+      "source_layer": "https://services.arcgis.com/9ecg2KpMLcsUv1Oh/arcgis/rest/services/2021_Fires_WFL1/FeatureServer/10",
+      "feature_count": 5,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Forest Resources Dispatch",
+      "category": "zoning",
+      "source_layer": "https://services.arcgis.com/9ecg2KpMLcsUv1Oh/arcgis/rest/services/2021_Fires_WFL1/FeatureServer/2",
+      "feature_count": 1,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Drought Intensity",
+      "category": "zoning",
+      "source_layer": "https://services.arcgis.com/9ecg2KpMLcsUv1Oh/arcgis/rest/services/2021_Fixed_WFL1/FeatureServer/10",
+      "feature_count": 5,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Forest Resources Dispatch",
+      "category": "zoning",
+      "source_layer": "https://services.arcgis.com/9ecg2KpMLcsUv1Oh/arcgis/rest/services/2021_Fixed_WFL1/FeatureServer/2",
+      "feature_count": 1,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Resource Dispatch Boundary",
+      "category": "zoning",
+      "source_layer": "https://services.arcgis.com/9ecg2KpMLcsUv1Oh/arcgis/rest/services/2023_Fires_WFL1/FeatureServer/2",
+      "feature_count": 1,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "USDM_20230704",
+      "category": "zoning",
+      "source_layer": "https://services.arcgis.com/9ecg2KpMLcsUv1Oh/arcgis/rest/services/2023_Fires_WFL1/FeatureServer/6",
+      "feature_count": 5,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Forest Resources Dispatch",
+      "category": "zoning",
+      "source_layer": "https://services.arcgis.com/9ecg2KpMLcsUv1Oh/arcgis/rest/services/Aspect_2021_2023_WFL1/FeatureServer/3",
+      "feature_count": 1,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Forest Resources Dispatch",
+      "category": "zoning",
+      "source_layer": "https://services.arcgis.com/9ecg2KpMLcsUv1Oh/arcgis/rest/services/Aspect_2021_WFL1/FeatureServer/2",
+      "feature_count": 1,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Resource Dispatch Boundary ",
+      "category": "zoning",
+      "source_layer": "https://services.arcgis.com/9ecg2KpMLcsUv1Oh/arcgis/rest/services/Aspect_2023_WFL1/FeatureServer/2",
+      "feature_count": 1,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Utah_County_Boundaries",
+      "category": "zoning",
+      "source_layer": "https://services.arcgis.com/pgpW6qJ4VMq85bSI/arcgis/rest/services/WTM_Compat_Existing_Land_Use_NE_2023_02_17_NK/FeatureServer/0",
+      "feature_count": 29,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Utah_Municipal_Boundaries",
+      "category": "zoning",
+      "source_layer": "https://services.arcgis.com/pgpW6qJ4VMq85bSI/arcgis/rest/services/WTM_Compat_Existing_Land_Use_NE_2023_02_17_NK/FeatureServer/1",
+      "feature_count": 120,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Right Of Way",
+      "category": "zoning",
+      "source_layer": "https://services.arcgis.com/pgpW6qJ4VMq85bSI/arcgis/rest/services/WTM_Compat_Existing_Land_Use_NE_2023_02_17_NK/FeatureServer/11",
+      "feature_count": 120,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "tl_2019_us_mil border",
+      "category": "zoning",
+      "source_layer": "https://services.arcgis.com/pgpW6qJ4VMq85bSI/arcgis/rest/services/WTM_Compat_Existing_Land_Use_NE_2023_02_17_NK/FeatureServer/12",
+      "feature_count": 1,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Lake",
+      "category": "zoning",
+      "source_layer": "https://services.arcgis.com/pgpW6qJ4VMq85bSI/arcgis/rest/services/WTM_Compat_Existing_Land_Use_NE_2023_02_17_NK/FeatureServer/2",
+      "feature_count": 120,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "tl_2019_us_mil LEGEND",
+      "category": "zoning",
+      "source_layer": "https://services.arcgis.com/pgpW6qJ4VMq85bSI/arcgis/rest/services/WTM_Compat_Existing_Land_Use_NE_2023_02_17_NK/FeatureServer/3",
+      "feature_count": 120,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Camp_Williams_5_mile_mask Legend",
+      "category": "zoning",
+      "source_layer": "https://services.arcgis.com/pgpW6qJ4VMq85bSI/arcgis/rest/services/WTM_Compat_Existing_Land_Use_NE_2023_02_17_NK/FeatureServer/4",
+      "feature_count": 1,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "tl_2019_us_mil fill",
+      "category": "zoning",
+      "source_layer": "https://services.arcgis.com/pgpW6qJ4VMq85bSI/arcgis/rest/services/WTM_Compat_Existing_Land_Use_NE_2023_02_17_NK/FeatureServer/8",
+      "feature_count": 120,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Boundaries_COIDC_2025",
+      "category": "zoning",
+      "source_layer": "https://services.arcgis.com/uUvqNMGPm7axC2dD/arcgis/rest/services/COD_Dispatch_Center_Boundaries_2025/FeatureServer/0",
+      "feature_count": 4,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "City-Owned Property",
+      "category": "zoning",
+      "source_layer": "https://services2.arcgis.com/nAPVXppTJAHM40Se/arcgis/rest/services/City_Owned_Property/FeatureServer/12",
+      "feature_count": 120,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Draper Quadrangle Interim Geologic Map (McKean and Solomon, 2018)",
+      "category": "zoning",
+      "source_layer": "https://services2.arcgis.com/nAPVXppTJAHM40Se/arcgis/rest/services/Draper_Quadrangle_Interim_Geologic_Map_3/FeatureServer/32",
+      "feature_count": 120,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "FEMA Floodzones",
+      "category": "overlay",
+      "source_layer": "https://services2.arcgis.com/nAPVXppTJAHM40Se/arcgis/rest/services/FEMA_Floodzones/FeatureServer/24",
+      "feature_count": 120,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "DC Open Space",
+      "category": "parcel",
+      "source_layer": "https://services2.arcgis.com/nAPVXppTJAHM40Se/arcgis/rest/services/Open_Space_Public_View/FeatureServer/9",
+      "feature_count": 120,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Parcels",
+      "category": "zoning",
+      "source_layer": "https://services2.arcgis.com/nAPVXppTJAHM40Se/arcgis/rest/services/Public_Parcels/FeatureServer/11",
+      "feature_count": 120,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Zoning",
+      "category": "zoning",
+      "source_layer": "https://services2.arcgis.com/nAPVXppTJAHM40Se/arcgis/rest/services/Zoning/FeatureServer/5",
+      "feature_count": 56,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Zoning",
+      "category": "zoning",
+      "source_layer": "https://services2.arcgis.com/nAPVXppTJAHM40Se/arcgis/rest/services/Zoning_Public/FeatureServer/5",
+      "feature_count": 56,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "survey",
+      "category": "zoning",
+      "source_layer": "https://services5.arcgis.com/74bZbbuf05Ctvbzv/arcgis/rest/services/survey123_330c1796dc0e415a8420caeaff161a6f_form/FeatureServer/0",
+      "feature_count": 0,
+      "crs": null
+    },
+    {
+      "name": "NationalDispatchLocations",
+      "category": "zoning",
+      "source_layer": "https://services5.arcgis.com/FeaGMhyvOuOWv03n/arcgis/rest/services/IDARNG_Fire_Prevention_Plan_2024_WFL1/FeatureServer/71",
+      "feature_count": 120,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "CO_dispatch_merged",
+      "category": "zoning",
+      "source_layer": "https://services7.arcgis.com/KaDI8JW2y384fmrZ/arcgis/rest/services/Colorado_Dispatch_Boundaries_Merged/FeatureServer/0",
+      "feature_count": 3,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    }
+  ],
+  "documents": [
+    {
+      "name": "Draper municipal_code_html",
+      "source_url": "https://codelibrary.amlegal.com/codes/draperut/latest/overview",
+      "format": "HTML",
+      "last_updated": "2026-03-11T20:33:28.242384",
+      "filename": "municipal_code_html_8cf5af26c6.html",
+      "text_extracted": true
+    },
+    {
+      "name": "City Code and Enforcement",
+      "source_url": "http://www.draperutah.gov/city-government/city-code-and-enforcement/",
+      "format": "HTML",
+      "last_updated": "2026-03-11T20:33:32.201819",
+      "filename": "municipal_code_html_667bd06163.html",
+      "text_extracted": true
+    },
+    {
+      "name": "City Code",
+      "source_url": "http://www.draperutah.gov/city-government/accountability-and-transparency/city-code/",
+      "format": "PDF",
+      "last_updated": "2026-03-11T20:33:45.121487",
+      "filename": "municipal_code_pdf_24712e61c3.pdf",
+      "text_extracted": false
+    },
+    {
+      "name": "Draper planning_homepage",
+      "source_url": "https://www.draperutah.gov/department/community-development/",
+      "format": "HTML",
+      "last_updated": "2026-03-11T20:33:28.131799",
+      "filename": "planning_homepage_e8856484b0.html",
+      "text_extracted": true
+    },
+    {
+      "name": "Planning and Development",
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/",
+      "format": "HTML",
+      "last_updated": "2026-03-11T20:33:30.221978",
+      "filename": "planning_homepage_4410442948.html",
+      "text_extracted": true
+    },
+    {
+      "name": "Skip to main content",
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/#site-content",
+      "format": "HTML",
+      "last_updated": "2026-03-11T20:33:33.096100",
+      "filename": "planning_homepage_0cfe0ed24f.html",
+      "text_extracted": true
+    },
+    {
+      "name": "Skip to footer",
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/#site-footer",
+      "format": "HTML",
+      "last_updated": "2026-03-11T20:33:34.100360",
+      "filename": "planning_homepage_5cf49bd23c.html",
+      "text_extracted": true
+    },
+    {
+      "name": "Planning Services Portal",
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/planning-services-portal/",
+      "format": "HTML",
+      "last_updated": "2026-03-11T20:33:35.038176",
+      "filename": "planning_homepage_cefcc40618.html",
+      "text_extracted": true
+    },
+    {
+      "name": "Accessory Dwelling Units Permits",
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "format": "HTML",
+      "last_updated": "2026-03-11T20:33:36.097991",
+      "filename": "planning_homepage_bfacb43b82.html",
+      "text_extracted": true
+    },
+    {
+      "name": "Administrative Decisions",
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/administrative-decisions/",
+      "format": "HTML",
+      "last_updated": "2026-03-11T20:33:37.113530",
+      "filename": "planning_homepage_7233592ef2.html",
+      "text_extracted": true
+    },
+    {
+      "name": "Planning Commission",
+      "source_url": "http://www.draperutah.gov/city-government/commissions-and-committees/planning-commission/",
+      "format": "HTML",
+      "last_updated": "2026-03-11T20:33:38.112806",
+      "filename": "planning_homepage_abe2bc7369.html",
+      "text_extracted": true
+    },
+    {
+      "name": "Building and Renovating",
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/building-and-renovating/",
+      "format": "HTML",
+      "last_updated": "2026-03-11T20:33:39.120207",
+      "filename": "planning_homepage_5c79808ea1.html",
+      "text_extracted": true
+    },
+    {
+      "name": "Master Plans",
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/master-plans/",
+      "format": "HTML",
+      "last_updated": "2026-03-11T20:33:40.108855",
+      "filename": "planning_homepage_d8acd27510.html",
+      "text_extracted": true
+    },
+    {
+      "name": "Planning Services Portal",
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/planning-services-portal/",
+      "format": "HTML",
+      "last_updated": "2026-03-11T20:33:41.133390",
+      "filename": "planning_homepage_41d1b067a0.html",
+      "text_extracted": true
+    },
+    {
+      "name": "Tree Guide",
+      "source_url": "http://www.draperutah.gov/business-development/planning-and-development/tree-guide/",
+      "format": "HTML",
+      "last_updated": "2026-03-11T20:33:42.194778",
+      "filename": "planning_homepage_9ce3c0d469.html",
+      "text_extracted": true
+    },
+    {
+      "name": "Planning and Development",
+      "source_url": "http://www.draperutah.gov/business-development/building-and-renovating/planning-and-development/",
+      "format": "HTML",
+      "last_updated": "2026-03-11T20:33:43.182562",
+      "filename": "planning_homepage_7d5a078995.html",
+      "text_extracted": true
+    },
+    {
+      "name": "Appeal- Planning Commission Decision",
+      "source_url": "https://www.draperutah.gov/media/dyhbqnyj/appeals-application-checklist-both-applications-1-2025.pdf",
+      "format": "PDF",
+      "last_updated": "2026-03-11T20:33:46.220656",
+      "filename": "planning_homepage_d8dfac5acf.pdf",
+      "text_extracted": true
+    },
+    {
+      "name": "Planning and Development",
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/",
+      "format": "HTML",
+      "last_updated": "2026-03-11T20:33:47.075376",
+      "filename": "planning_homepage_440776246b.html",
+      "text_extracted": true
+    },
+    {
+      "name": "Accessory Dwelling Units Permits",
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/accessory-dwelling-units-permits/",
+      "format": "HTML",
+      "last_updated": "2026-03-11T20:33:48.268756",
+      "filename": "planning_homepage_ff1c479479.html",
+      "text_extracted": true
+    },
+    {
+      "name": "Administrative Decisions",
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/administrative-decisions/",
+      "format": "HTML",
+      "last_updated": "2026-03-11T20:33:49.088074",
+      "filename": "planning_homepage_5497a11b20.html",
+      "text_extracted": true
+    },
+    {
+      "name": "Building and Renovating",
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/building-and-renovating/",
+      "format": "HTML",
+      "last_updated": "2026-03-11T20:33:50.087315",
+      "filename": "planning_homepage_b8d4b69394.html",
+      "text_extracted": true
+    },
+    {
+      "name": "Master Plans",
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/master-plans/",
+      "format": "HTML",
+      "last_updated": "2026-03-11T20:33:51.086362",
+      "filename": "planning_homepage_686698e7d5.html",
+      "text_extracted": true
+    },
+    {
+      "name": "Tree Guide",
+      "source_url": "https://www.draperutah.gov/business-development/planning-and-development/tree-guide/",
+      "format": "HTML",
+      "last_updated": "2026-03-11T20:33:52.106890",
+      "filename": "planning_homepage_7173486229.html",
+      "text_extracted": true
+    },
+    {
+      "name": "Planning and Development",
+      "source_url": "https://www.draperutah.gov/business-development/building-and-renovating/planning-and-development/",
+      "format": "HTML",
+      "last_updated": "2026-03-11T20:33:53.135546",
+      "filename": "planning_homepage_7f77988fc7.html",
+      "text_extracted": true
+    },
+    {
+      "name": "http://www.draperutah.gov/media/w0yp3tfa/planning-commission.jpg",
+      "source_url": "http://www.draperutah.gov/media/w0yp3tfa/planning-commission.jpg",
+      "format": "HTML",
+      "last_updated": "2026-03-11T20:33:55.084460",
+      "filename": "planning_homepage_b860665627.html",
+      "text_extracted": true
+    },
+    {
+      "name": "http://www.draperutah.gov/media/hyspm2dc/draper-city-planning-commission-bylaws.pdf",
+      "source_url": "http://www.draperutah.gov/media/hyspm2dc/draper-city-planning-commission-bylaws.pdf",
+      "format": "PDF",
+      "last_updated": "2026-03-11T20:33:55.418160",
+      "filename": "planning_homepage_6100774f06.pdf",
+      "text_extracted": true
+    },
+    {
+      "name": "Appeal- Planning Commission Decision",
+      "source_url": "http://www.draperutah.gov/media/dyhbqnyj/appeals-application-checklist-both-applications-1-2025.pdf",
+      "format": "PDF",
+      "last_updated": "2026-03-11T20:33:56.551442",
+      "filename": "planning_homepage_d8dfac5acf.pdf",
+      "text_extracted": true
+    },
+    {
+      "name": "Planning Commission",
+      "source_url": "https://www.draperutah.gov/city-government/commissions-and-committees/planning-commission/",
+      "format": "HTML",
+      "last_updated": "2026-03-11T20:33:57.340870",
+      "filename": "planning_homepage_dac69dde22.html",
+      "text_extracted": true
+    }
+  ]
+}

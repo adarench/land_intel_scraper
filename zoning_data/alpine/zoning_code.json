@@ -1,0 +1,20 @@
+{
+  "districts": [],
+  "overlays": [
+    {
+      "code": null,
+      "name": "Church Properties Conservation Easement Business Commercial Senior Housing Overlay Zone"
+    }
+  ],
+  "development_standards": [],
+  "facts": [
+    {
+      "field": "overlay_name",
+      "value_text": "Church Properties Conservation Easement Business Commercial Senior Housing Overlay Zone",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.alpinecity.org/DocumentCenter/View/792/Land-Use-Map-PDF",
+      "last_updated": "2026-03-11T20:18:56.443976"
+    }
+  ]
+}

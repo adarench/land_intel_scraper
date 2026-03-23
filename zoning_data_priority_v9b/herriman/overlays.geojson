@@ -1,0 +1,14 @@
+{
+  "type": "FeatureCollection",
+  "features": [],
+  "metadata": [
+    {
+      "layer_name": "Overlays",
+      "feature_count": 0,
+      "geometry_type": "esriGeometryPolygon",
+      "spatial_reference": null,
+      "service_url": "https://services8.arcgis.com/cbDaIA5xFnHBUlC1/arcgis/rest/services/urban_database_view_49c72eabb1334740a1125aa7e1e83157/FeatureServer",
+      "layer_url": "https://services8.arcgis.com/cbDaIA5xFnHBUlC1/arcgis/rest/services/urban_database_view_49c72eabb1334740a1125aa7e1e83157/FeatureServer/2"
+    }
+  ]
+}

@@ -1,0 +1,232 @@
+{
+  "city": "Herriman",
+  "city_slug": "herriman",
+  "county_name": "Salt Lake",
+  "zoning_layers_found": 12,
+  "overlay_layers_found": 1,
+  "parcel_layers_found": 1,
+  "feature_count": 4712,
+  "layer_sources": [
+    {
+      "name": "Roads",
+      "category": "zoning",
+      "source_layer": "https://services2.arcgis.com/XBmqwOHlPh25M7aJ/arcgis/rest/services/City_Vector_Base/FeatureServer/0",
+      "feature_count": 500,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Landscape",
+      "category": "zoning",
+      "source_layer": "https://services2.arcgis.com/XBmqwOHlPh25M7aJ/arcgis/rest/services/City_Vector_Base/FeatureServer/10",
+      "feature_count": 500,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "New Development",
+      "category": "zoning",
+      "source_layer": "https://services2.arcgis.com/XBmqwOHlPh25M7aJ/arcgis/rest/services/City_Vector_Base/FeatureServer/18",
+      "feature_count": 500,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "ParkStrip",
+      "category": "zoning",
+      "source_layer": "https://services2.arcgis.com/XBmqwOHlPh25M7aJ/arcgis/rest/services/City_Vector_Base/FeatureServer/7",
+      "feature_count": 500,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Grass",
+      "category": "zoning",
+      "source_layer": "https://services2.arcgis.com/XBmqwOHlPh25M7aJ/arcgis/rest/services/City_Vector_Base/FeatureServer/9",
+      "feature_count": 332,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "METER",
+      "category": "parcel",
+      "source_layer": "https://services2.arcgis.com/XBmqwOHlPh25M7aJ/arcgis/rest/services/Herriman/FeatureServer/25",
+      "feature_count": 500,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "FLOOD HAZARD AREA",
+      "category": "overlay",
+      "source_layer": "https://services2.arcgis.com/XBmqwOHlPh25M7aJ/arcgis/rest/services/Herriman/FeatureServer/37",
+      "feature_count": 110,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "PROPOSED DEVELOPMENT",
+      "category": "zoning",
+      "source_layer": "https://services2.arcgis.com/XBmqwOHlPh25M7aJ/arcgis/rest/services/Herriman/FeatureServer/41",
+      "feature_count": 500,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "ROAD CENTERLINE",
+      "category": "zoning",
+      "source_layer": "https://services2.arcgis.com/XBmqwOHlPh25M7aJ/arcgis/rest/services/Herriman/FeatureServer/43",
+      "feature_count": 500,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "ZONING",
+      "category": "zoning",
+      "source_layer": "https://services2.arcgis.com/XBmqwOHlPh25M7aJ/arcgis/rest/services/Herriman/FeatureServer/51",
+      "feature_count": 0,
+      "crs": null
+    },
+    {
+      "name": "Zoning",
+      "category": "zoning",
+      "source_layer": "https://services2.arcgis.com/XBmqwOHlPh25M7aJ/arcgis/rest/services/HerrimanCityZoning/FeatureServer/0",
+      "feature_count": 262,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Districts",
+      "category": "zoning",
+      "source_layer": "https://services2.arcgis.com/XBmqwOHlPh25M7aJ/arcgis/rest/services/Herriman_Districts/FeatureServer/0",
+      "feature_count": 4,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Districts2022",
+      "category": "zoning",
+      "source_layer": "https://services2.arcgis.com/XBmqwOHlPh25M7aJ/arcgis/rest/services/Herriman_Districts/FeatureServer/1",
+      "feature_count": 4,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Roads",
+      "category": "zoning",
+      "source_layer": "https://services2.arcgis.com/XBmqwOHlPh25M7aJ/arcgis/rest/services/Subdivisions/FeatureServer/0",
+      "feature_count": 500,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    }
+  ],
+  "documents": [
+    {
+      "name": "Herriman municipal_code_html",
+      "source_url": "https://codelibrary.amlegal.com/codes/herrimanut/latest/overview",
+      "format": "HTML",
+      "last_updated": "2026-03-11T20:34:03.867829",
+      "filename": "municipal_code_html_f0c4fbc5f4.html",
+      "text_extracted": true
+    },
+    {
+      "name": "Ordinances and Code",
+      "source_url": "https://www.herriman.gov/ordinances-and-code",
+      "format": "HTML",
+      "last_updated": "2026-03-11T20:34:08.736646",
+      "filename": "municipal_code_html_6d6a2d107b.html",
+      "text_extracted": true
+    },
+    {
+      "name": "Code Enforcement",
+      "source_url": "https://www.herriman.gov/code-enforcement",
+      "format": "HTML",
+      "last_updated": "2026-03-11T20:34:09.755059",
+      "filename": "municipal_code_html_1350564af7.html",
+      "text_extracted": true
+    },
+    {
+      "name": "Herriman planning_homepage",
+      "source_url": "https://www.herriman.gov/community-development",
+      "format": "HTML",
+      "last_updated": "2026-03-11T20:34:03.677980",
+      "filename": "planning_homepage_0a65c07cb9.html",
+      "text_extracted": true
+    },
+    {
+      "name": "Planning and Zoning",
+      "source_url": "https://www.herriman.gov/planning",
+      "format": "HTML",
+      "last_updated": "2026-03-11T20:34:05.672795",
+      "filename": "planning_homepage_254f06b772.html",
+      "text_extracted": true
+    },
+    {
+      "name": "Planning Commission",
+      "source_url": "https://www.herriman.gov/planning-commission",
+      "format": "HTML",
+      "last_updated": "2026-03-11T20:34:06.891325",
+      "filename": "planning_homepage_fa8b131ab6.html",
+      "text_extracted": true
+    },
+    {
+      "name": "Planning Commission Agendas",
+      "source_url": "https://www.herriman.gov/pc-agendas-minutes",
+      "format": "HTML",
+      "last_updated": "2026-03-11T20:34:07.749743",
+      "filename": "planning_homepage_eb4f59cc98.html",
+      "text_extracted": true
+    }
+  ]
+}

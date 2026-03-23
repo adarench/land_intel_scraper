@@ -1,0 +1,28 @@
+{
+  "city": "South Jordan",
+  "city_slug": "south-jordan",
+  "county_name": "Salt Lake",
+  "zoning_layers_found": 0,
+  "overlay_layers_found": 0,
+  "parcel_layers_found": 0,
+  "feature_count": 0,
+  "layer_sources": [],
+  "documents": [
+    {
+      "name": "South Jordan municipal_code_html",
+      "source_url": "https://codelibrary.amlegal.com/codes/southjordanut/latest/overview",
+      "format": "HTML",
+      "last_updated": "2026-03-11T20:26:35.352201",
+      "filename": "municipal_code_html_c2f6c63385.html",
+      "text_extracted": true
+    },
+    {
+      "name": "South Jordan planning_homepage",
+      "source_url": "https://www.sjc.utah.gov/142/Planning-Zoning",
+      "format": "HTML",
+      "last_updated": "2026-03-11T20:26:35.004579",
+      "filename": "planning_homepage_390542d0f7.html",
+      "text_extracted": true
+    }
+  ]
+}

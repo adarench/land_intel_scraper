@@ -1,0 +1,12 @@
+{
+  "city": "American Fork",
+  "jurisdiction": "American Fork",
+  "datasets": [],
+  "counts": {
+    "districts": 0,
+    "overlays": 0,
+    "development_standards": 0,
+    "gis_layers": 0,
+    "documents": 0
+  }
+}

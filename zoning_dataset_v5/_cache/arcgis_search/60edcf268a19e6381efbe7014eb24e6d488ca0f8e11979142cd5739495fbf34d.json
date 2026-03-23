@@ -1,0 +1,1 @@
+{"currentVersion": 11.5, "folders": [], "services": [{"name": "Locators/ParcelAddressLocator", "type": "GeocodeServer"}, {"name": "Locators/SiteAddressLocator", "type": "GeocodeServer"}]}

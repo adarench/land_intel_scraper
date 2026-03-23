@@ -1,0 +1,1 @@
+{"currentVersion": 11.4, "folders": [], "services": [{"name": "Tax/CitesWithTaxDistrics", "type": "MapServer"}, {"name": "Tax/MayTaxParcels", "type": "MapServer"}, {"name": "Tax/ParcelMapTaxDistricts", "type": "MapServer"}, {"name": "Tax/RedevelopmentAreas", "type": "MapServer"}, {"name": "Tax/TaxDistricts", "type": "MapServer"}]}

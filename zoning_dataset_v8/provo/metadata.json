@@ -1,0 +1,31 @@
+{
+  "city": "Provo",
+  "city_slug": "provo",
+  "county_name": "Utah",
+  "feature_count": 95,
+  "geometry_validation": {
+    "input_feature_count": 645,
+    "input_invalid_geometry_count": 5,
+    "input_polygon_feature_count": 645,
+    "output_feature_count": 95,
+    "output_invalid_geometry_count": 0,
+    "total_union_area": 0.012265549031112991
+  },
+  "layer_sources": [
+    {
+      "category": "zoning",
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      },
+      "feature_count": 95,
+      "name": "Provo Zoning Districts",
+      "source_layer": "https://gispublicweb.provo.org/arcgis/rest/services/ComDev/Zoning/MapServer/3"
+    }
+  ],
+  "overlay_layers_found": 0,
+  "parcel_layers_found": 0,
+  "zoning_layers_found": 1
+}

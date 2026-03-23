@@ -1,0 +1,1193 @@
+{
+  "city": "Riverton",
+  "city_slug": "riverton",
+  "county_name": "Salt Lake",
+  "zoning_layers_found": 75,
+  "overlay_layers_found": 2,
+  "parcel_layers_found": 2,
+  "feature_count": 13932,
+  "layer_sources": [
+    {
+      "name": "DFCM Facilities",
+      "category": "zoning",
+      "source_layer": "https://services.arcgis.com/ZzrwjTRez6FJiOq4/arcgis/rest/services/DFCM_Facilities/FeatureServer/0",
+      "feature_count": 151,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "DFCM_Grounds_GreenSpace",
+      "category": "zoning",
+      "source_layer": "https://services.arcgis.com/ZzrwjTRez6FJiOq4/arcgis/rest/services/DFCM_Facilities/FeatureServer/1",
+      "feature_count": 146,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "DFCM_Grounds",
+      "category": "zoning",
+      "source_layer": "https://services.arcgis.com/ZzrwjTRez6FJiOq4/arcgis/rest/services/DFCM_Facilities/FeatureServer/2",
+      "feature_count": 147,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Tracts",
+      "category": "zoning",
+      "source_layer": "https://services.arcgis.com/obpUicnfIYG1DOsR/arcgis/rest/services/Development_Dashboard_WFL1/FeatureServer/0",
+      "feature_count": 48,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "ElemAA_UT",
+      "category": "zoning",
+      "source_layer": "https://services.arcgis.com/obpUicnfIYG1DOsR/arcgis/rest/services/Development_Dashboard_WFL1/FeatureServer/1",
+      "feature_count": 28,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Development_Parcels_LIR_20242",
+      "category": "parcel",
+      "source_layer": "https://services.arcgis.com/obpUicnfIYG1DOsR/arcgis/rest/services/Development_Dashboard_WFL1/FeatureServer/2",
+      "feature_count": 300,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Study Areas",
+      "category": "zoning",
+      "source_layer": "https://services.arcgis.com/obpUicnfIYG1DOsR/arcgis/rest/services/Development_Dashboard_WFL1/FeatureServer/4",
+      "feature_count": 300,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "District",
+      "category": "zoning",
+      "source_layer": "https://services.arcgis.com/obpUicnfIYG1DOsR/arcgis/rest/services/Development_Dashboard_WFL1/FeatureServer/5",
+      "feature_count": 1,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Utah_County_Boundaries",
+      "category": "zoning",
+      "source_layer": "https://services.arcgis.com/pgpW6qJ4VMq85bSI/arcgis/rest/services/WTM_Compat_Existing_Land_Use_NE_2023_02_17_NK/FeatureServer/0",
+      "feature_count": 29,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Utah_Municipal_Boundaries",
+      "category": "zoning",
+      "source_layer": "https://services.arcgis.com/pgpW6qJ4VMq85bSI/arcgis/rest/services/WTM_Compat_Existing_Land_Use_NE_2023_02_17_NK/FeatureServer/1",
+      "feature_count": 253,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Right Of Way",
+      "category": "zoning",
+      "source_layer": "https://services.arcgis.com/pgpW6qJ4VMq85bSI/arcgis/rest/services/WTM_Compat_Existing_Land_Use_NE_2023_02_17_NK/FeatureServer/11",
+      "feature_count": 300,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "tl_2019_us_mil border",
+      "category": "zoning",
+      "source_layer": "https://services.arcgis.com/pgpW6qJ4VMq85bSI/arcgis/rest/services/WTM_Compat_Existing_Land_Use_NE_2023_02_17_NK/FeatureServer/12",
+      "feature_count": 1,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Lake",
+      "category": "zoning",
+      "source_layer": "https://services.arcgis.com/pgpW6qJ4VMq85bSI/arcgis/rest/services/WTM_Compat_Existing_Land_Use_NE_2023_02_17_NK/FeatureServer/2",
+      "feature_count": 300,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "tl_2019_us_mil LEGEND",
+      "category": "zoning",
+      "source_layer": "https://services.arcgis.com/pgpW6qJ4VMq85bSI/arcgis/rest/services/WTM_Compat_Existing_Land_Use_NE_2023_02_17_NK/FeatureServer/3",
+      "feature_count": 300,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Camp_Williams_5_mile_mask Legend",
+      "category": "zoning",
+      "source_layer": "https://services.arcgis.com/pgpW6qJ4VMq85bSI/arcgis/rest/services/WTM_Compat_Existing_Land_Use_NE_2023_02_17_NK/FeatureServer/4",
+      "feature_count": 1,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "tl_2019_us_mil fill",
+      "category": "zoning",
+      "source_layer": "https://services.arcgis.com/pgpW6qJ4VMq85bSI/arcgis/rest/services/WTM_Compat_Existing_Land_Use_NE_2023_02_17_NK/FeatureServer/8",
+      "feature_count": 300,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "tl_2019_us_mil LEGEND",
+      "category": "zoning",
+      "source_layer": "https://services.arcgis.com/pgpW6qJ4VMq85bSI/arcgis/rest/services/WTM_Compat_Existing_Land_Use_SE_2023_02_17_NK/FeatureServer/0",
+      "feature_count": 300,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Lake",
+      "category": "zoning",
+      "source_layer": "https://services.arcgis.com/pgpW6qJ4VMq85bSI/arcgis/rest/services/WTM_Compat_Existing_Land_Use_SE_2023_02_17_NK/FeatureServer/1",
+      "feature_count": 300,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Utah_County_Boundaries",
+      "category": "zoning",
+      "source_layer": "https://services.arcgis.com/pgpW6qJ4VMq85bSI/arcgis/rest/services/WTM_Compat_Existing_Land_Use_SE_2023_02_17_NK/FeatureServer/2",
+      "feature_count": 29,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Utah_Municipal_Boundaries",
+      "category": "zoning",
+      "source_layer": "https://services.arcgis.com/pgpW6qJ4VMq85bSI/arcgis/rest/services/WTM_Compat_Existing_Land_Use_SE_2023_02_17_NK/FeatureServer/3",
+      "feature_count": 253,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "tl_2019_us_mil border",
+      "category": "zoning",
+      "source_layer": "https://services.arcgis.com/pgpW6qJ4VMq85bSI/arcgis/rest/services/WTM_Compat_Existing_Land_Use_SE_2023_02_17_NK/FeatureServer/4",
+      "feature_count": 1,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "tl_2019_us_mil fill",
+      "category": "zoning",
+      "source_layer": "https://services.arcgis.com/pgpW6qJ4VMq85bSI/arcgis/rest/services/WTM_Compat_Existing_Land_Use_SE_2023_02_17_NK/FeatureServer/6",
+      "feature_count": 300,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Right Of Way",
+      "category": "zoning",
+      "source_layer": "https://services.arcgis.com/pgpW6qJ4VMq85bSI/arcgis/rest/services/WTM_Compat_Existing_Land_Use_SE_2023_02_17_NK/FeatureServer/8",
+      "feature_count": 300,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Convention_Centers",
+      "category": "parcel",
+      "source_layer": "https://services1.arcgis.com/DJP723NX3ukQ2LtF/arcgis/rest/services/Convention_Centers/FeatureServer/0",
+      "feature_count": 2,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Precipitation Gauges",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/DJP723NX3ukQ2LtF/arcgis/rest/services/FCE_External_HostedWebLayers/FeatureServer/1",
+      "feature_count": 15,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Channel Types",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/DJP723NX3ukQ2LtF/arcgis/rest/services/FCE_External_HostedWebLayers/FeatureServer/10",
+      "feature_count": 300,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Watersheds",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/DJP723NX3ukQ2LtF/arcgis/rest/services/FCE_External_HostedWebLayers/FeatureServer/12",
+      "feature_count": 17,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Subwatersheds",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/DJP723NX3ukQ2LtF/arcgis/rest/services/FCE_External_HostedWebLayers/FeatureServer/13",
+      "feature_count": 27,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Watershed Library",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/DJP723NX3ukQ2LtF/arcgis/rest/services/FCE_External_HostedWebLayers/FeatureServer/14",
+      "feature_count": 27,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "DFI Basins",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/DJP723NX3ukQ2LtF/arcgis/rest/services/FCE_External_HostedWebLayers/FeatureServer/15",
+      "feature_count": 92,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Jordan River Meander Line",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/DJP723NX3ukQ2LtF/arcgis/rest/services/FCE_External_HostedWebLayers/FeatureServer/16",
+      "feature_count": 1,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Stream Gauges",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/DJP723NX3ukQ2LtF/arcgis/rest/services/FCE_External_HostedWebLayers/FeatureServer/2",
+      "feature_count": 25,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Outfalls",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/DJP723NX3ukQ2LtF/arcgis/rest/services/FCE_External_HostedWebLayers/FeatureServer/21",
+      "feature_count": 300,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Outfall Drainage Basins",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/DJP723NX3ukQ2LtF/arcgis/rest/services/FCE_External_HostedWebLayers/FeatureServer/22",
+      "feature_count": 178,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Mapped Storm Drains (MSD)",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/DJP723NX3ukQ2LtF/arcgis/rest/services/FCE_External_HostedWebLayers/FeatureServer/23",
+      "feature_count": 300,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Land Use",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/DJP723NX3ukQ2LtF/arcgis/rest/services/FCE_External_HostedWebLayers/FeatureServer/25",
+      "feature_count": 300,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Land Use - Unincorporated Areas",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/DJP723NX3ukQ2LtF/arcgis/rest/services/FCE_External_HostedWebLayers/FeatureServer/26",
+      "feature_count": 300,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Capital Facility Improvement Plans",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/DJP723NX3ukQ2LtF/arcgis/rest/services/FCE_External_HostedWebLayers/FeatureServer/28",
+      "feature_count": 53,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Operations Paving Schedule",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/DJP723NX3ukQ2LtF/arcgis/rest/services/FCE_External_HostedWebLayers/FeatureServer/29",
+      "feature_count": 44,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Flow Rates",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/DJP723NX3ukQ2LtF/arcgis/rest/services/FCE_External_HostedWebLayers/FeatureServer/3",
+      "feature_count": 300,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Public Works Engineering",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/DJP723NX3ukQ2LtF/arcgis/rest/services/FCE_External_HostedWebLayers/FeatureServer/30",
+      "feature_count": 63,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Flood Control Engineering",
+      "category": "overlay",
+      "source_layer": "https://services1.arcgis.com/DJP723NX3ukQ2LtF/arcgis/rest/services/FCE_External_HostedWebLayers/FeatureServer/31",
+      "feature_count": 22,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Kennecott OU",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/DJP723NX3ukQ2LtF/arcgis/rest/services/FCE_External_HostedWebLayers/FeatureServer/32",
+      "feature_count": 23,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Sewer Service Districts",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/DJP723NX3ukQ2LtF/arcgis/rest/services/FCE_External_HostedWebLayers/FeatureServer/34",
+      "feature_count": 19,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Water Service Districts",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/DJP723NX3ukQ2LtF/arcgis/rest/services/FCE_External_HostedWebLayers/FeatureServer/35",
+      "feature_count": 20,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Road Ownership",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/DJP723NX3ukQ2LtF/arcgis/rest/services/FCE_External_HostedWebLayers/FeatureServer/37",
+      "feature_count": 300,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "UDOT Bridges",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/DJP723NX3ukQ2LtF/arcgis/rest/services/FCE_External_HostedWebLayers/FeatureServer/38",
+      "feature_count": 265,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Pertinent Bike Routes",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/DJP723NX3ukQ2LtF/arcgis/rest/services/FCE_External_HostedWebLayers/FeatureServer/39",
+      "feature_count": 142,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Waterway Structures",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/DJP723NX3ukQ2LtF/arcgis/rest/services/FCE_External_HostedWebLayers/FeatureServer/4",
+      "feature_count": 140,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Schools",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/DJP723NX3ukQ2LtF/arcgis/rest/services/FCE_External_HostedWebLayers/FeatureServer/42",
+      "feature_count": 48,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Salt Lake County Boundary",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/DJP723NX3ukQ2LtF/arcgis/rest/services/FCE_External_HostedWebLayers/FeatureServer/43",
+      "feature_count": 1,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Mask",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/DJP723NX3ukQ2LtF/arcgis/rest/services/FCE_External_HostedWebLayers/FeatureServer/44",
+      "feature_count": 1,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Culverts",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/DJP723NX3ukQ2LtF/arcgis/rest/services/FCE_External_HostedWebLayers/FeatureServer/5",
+      "feature_count": 300,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Crossings",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/DJP723NX3ukQ2LtF/arcgis/rest/services/FCE_External_HostedWebLayers/FeatureServer/6",
+      "feature_count": 300,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Bridges",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/DJP723NX3ukQ2LtF/arcgis/rest/services/FCE_External_HostedWebLayers/FeatureServer/7",
+      "feature_count": 300,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Flood Control Facilities",
+      "category": "overlay",
+      "source_layer": "https://services1.arcgis.com/DJP723NX3ukQ2LtF/arcgis/rest/services/FCE_External_HostedWebLayers/FeatureServer/8",
+      "feature_count": 59,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Waterways",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/DJP723NX3ukQ2LtF/arcgis/rest/services/FCE_External_HostedWebLayers/FeatureServer/9",
+      "feature_count": 300,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "SLCo_Trails_With_Foothill",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/DJP723NX3ukQ2LtF/arcgis/rest/services/Map_of_Canyon_Areas_Map_2_WFL1/FeatureServer/0",
+      "feature_count": 300,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "SLCo_Land_Ownership_W_Foothill",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/DJP723NX3ukQ2LtF/arcgis/rest/services/Map_of_Canyon_Areas_Map_2_WFL1/FeatureServer/1",
+      "feature_count": 244,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Clipped_SLCo_Land_Ownership_UT_Municipal",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/DJP723NX3ukQ2LtF/arcgis/rest/services/Map_of_Canyon_Areas_Map_WFL1/FeatureServer/0",
+      "feature_count": 300,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Clipped_SLCo_Land_Ownership_UT_FCOZ_Zone",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/DJP723NX3ukQ2LtF/arcgis/rest/services/Map_of_Canyon_Areas_Map_WFL1/FeatureServer/1",
+      "feature_count": 242,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Clipped_SLCo_Municipalities_FCOZ_Zone",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/DJP723NX3ukQ2LtF/arcgis/rest/services/Map_of_Canyon_Areas_Map_WFL1/FeatureServer/4",
+      "feature_count": 18,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Clipped_SLCo_Trails_FCOZ_Zone",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/DJP723NX3ukQ2LtF/arcgis/rest/services/Map_of_Canyon_Areas_Map_WFL1/FeatureServer/5",
+      "feature_count": 300,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Clipped_SLCo_LandOwnership_FCOZ_Zone",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/DJP723NX3ukQ2LtF/arcgis/rest/services/Map_of_Canyon_Areas_Map_WFL1/FeatureServer/6",
+      "feature_count": 215,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Trails_of_SLCo",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/DJP723NX3ukQ2LtF/arcgis/rest/services/Map_of_Canyon_Areas_Map_WFL1/FeatureServer/8",
+      "feature_count": 300,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Land_Ownership",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/DJP723NX3ukQ2LtF/arcgis/rest/services/Map_of_Canyon_Areas_Map_WFL1/FeatureServer/9",
+      "feature_count": 283,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "LRS_RTP",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/taguadKoI1XFwivx/arcgis/rest/services/ATPlans_PlansAndBuffers_ForWeb/FeatureServer/1",
+      "feature_count": 300,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Bluffdale_AT_Buffer",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/taguadKoI1XFwivx/arcgis/rest/services/ATPlans_PlansAndBuffers_ForWeb/FeatureServer/11",
+      "feature_count": 212,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Riverton_AT_Buffer",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/taguadKoI1XFwivx/arcgis/rest/services/ATPlans_PlansAndBuffers_ForWeb/FeatureServer/12",
+      "feature_count": 130,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "LRS_ATIP2",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/taguadKoI1XFwivx/arcgis/rest/services/ATPlans_PlansAndBuffers_ForWeb/FeatureServer/2",
+      "feature_count": 300,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "LRS_Bluffdale",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/taguadKoI1XFwivx/arcgis/rest/services/ATPlans_PlansAndBuffers_ForWeb/FeatureServer/4",
+      "feature_count": 157,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "LRS_Riverton",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/taguadKoI1XFwivx/arcgis/rest/services/ATPlans_PlansAndBuffers_ForWeb/FeatureServer/5",
+      "feature_count": 225,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "RTP_AT_Buffer",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/taguadKoI1XFwivx/arcgis/rest/services/ATPlans_PlansAndBuffers_ForWeb/FeatureServer/8",
+      "feature_count": 300,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "ATIP_Buffer2",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/taguadKoI1XFwivx/arcgis/rest/services/ATPlans_PlansAndBuffers_ForWeb/FeatureServer/9",
+      "feature_count": 300,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Salt Lake County Active Transportation Implementation Plan",
+      "category": "zoning",
+      "source_layer": "https://services5.arcgis.com/68f18PuBXUNoTrSW/arcgis/rest/services/Existing_Plan_upload/FeatureServer/0",
+      "feature_count": 300,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Wasatch Front Regional Council Active Transportation Projects",
+      "category": "zoning",
+      "source_layer": "https://services5.arcgis.com/68f18PuBXUNoTrSW/arcgis/rest/services/Existing_Plan_upload/FeatureServer/1",
+      "feature_count": 300,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Existing Infrastructure",
+      "category": "zoning",
+      "source_layer": "https://services5.arcgis.com/68f18PuBXUNoTrSW/arcgis/rest/services/Existing_Plan_upload/FeatureServer/2",
+      "feature_count": 228,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Planned Comfort Zones",
+      "category": "zoning",
+      "source_layer": "https://services5.arcgis.com/68f18PuBXUNoTrSW/arcgis/rest/services/Existing_Plan_upload/FeatureServer/7",
+      "feature_count": 300,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Study Area",
+      "category": "zoning",
+      "source_layer": "https://services5.arcgis.com/68f18PuBXUNoTrSW/arcgis/rest/services/Existing_Plan_upload/FeatureServer/8",
+      "feature_count": 6,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    }
+  ],
+  "documents": [
+    {
+      "name": "Riverton municipal_code_html",
+      "source_url": "https://codelibrary.amlegal.com/codes/rivertonut/latest/overview",
+      "format": "HTML",
+      "last_updated": "2026-03-11T20:26:38.486245",
+      "filename": "municipal_code_html_457148b6e1.html",
+      "text_extracted": true
+    },
+    {
+      "name": "Code Enforcement",
+      "source_url": "https://www.rivertonutah.gov/enforcement/index.php",
+      "format": "HTML",
+      "last_updated": "2026-03-11T20:26:44.373371",
+      "filename": "municipal_code_html_3dd0e43f40.html",
+      "text_extracted": true
+    },
+    {
+      "name": "Code Enforcement",
+      "source_url": "https://www.rivertonutah.gov/recreation/enforcement/index.php",
+      "format": "HTML",
+      "last_updated": "2026-03-11T20:27:24.517142",
+      "filename": "municipal_code_html_dd11d74412.html",
+      "text_extracted": false
+    },
+    {
+      "name": "City Code",
+      "source_url": "https://www.codepublishing.com/ut/riverton",
+      "format": "PDF",
+      "last_updated": "2026-03-11T20:26:41.854260",
+      "filename": "municipal_code_pdf_74445805ca.pdf",
+      "text_extracted": false
+    },
+    {
+      "name": "City Code",
+      "source_url": "http://www.codepublishing.com/ut/riverton",
+      "format": "PDF",
+      "last_updated": "2026-03-11T20:27:28.056268",
+      "filename": "municipal_code_pdf_74445805ca.pdf",
+      "text_extracted": false
+    },
+    {
+      "name": "Riverton planning_homepage",
+      "source_url": "https://www.rivertonutah.gov/departments/community_development/index.php",
+      "format": "HTML",
+      "last_updated": "2026-03-11T20:26:38.384030",
+      "filename": "planning_homepage_a999546ffb.html",
+      "text_extracted": false
+    },
+    {
+      "name": "Planning & Zoning",
+      "source_url": "https://www.rivertonutah.gov/planning/index.php",
+      "format": "HTML",
+      "last_updated": "2026-03-11T20:26:40.442134",
+      "filename": "planning_homepage_1d79194a58.html",
+      "text_extracted": true
+    },
+    {
+      "name": "Maps",
+      "source_url": "https://www.rivertonutah.gov/planning/publicworks/gis/index.php",
+      "format": "HTML",
+      "last_updated": "2026-03-11T20:26:45.372349",
+      "filename": "planning_homepage_a999546ffb.html",
+      "text_extracted": false
+    },
+    {
+      "name": "Apply for Utilities",
+      "source_url": "https://www.rivertonutah.gov/planning/utilities/applications/index.php",
+      "format": "HTML",
+      "last_updated": "2026-03-11T20:26:46.377815",
+      "filename": "planning_homepage_a999546ffb.html",
+      "text_extracted": false
+    },
+    {
+      "name": "Click here",
+      "source_url": "https://www.rivertonutah.gov/planning/finance/fees-and-taxes.php",
+      "format": "HTML",
+      "last_updated": "2026-03-11T20:26:47.383149",
+      "filename": "planning_homepage_a999546ffb.html",
+      "text_extracted": false
+    },
+    {
+      "name": "Sitemap",
+      "source_url": "https://www.rivertonutah.gov/planning/sitemap/index.php",
+      "format": "HTML",
+      "last_updated": "2026-03-11T20:26:48.382616",
+      "filename": "planning_homepage_a999546ffb.html",
+      "text_extracted": false
+    },
+    {
+      "name": "https://www.rivertonutah.gov/planning/",
+      "source_url": "https://www.rivertonutah.gov/planning/",
+      "format": "HTML",
+      "last_updated": "2026-03-11T20:26:49.406279",
+      "filename": "planning_homepage_6a440f18c3.html",
+      "text_extracted": true
+    },
+    {
+      "name": "Government",
+      "source_url": "https://www.rivertonutah.gov/planning/government/index.php",
+      "format": "HTML",
+      "last_updated": "2026-03-11T20:26:50.444506",
+      "filename": "planning_homepage_a999546ffb.html",
+      "text_extracted": false
+    },
+    {
+      "name": "About",
+      "source_url": "https://www.rivertonutah.gov/planning/government/about.php",
+      "format": "HTML",
+      "last_updated": "2026-03-11T20:26:51.449711",
+      "filename": "planning_homepage_a999546ffb.html",
+      "text_extracted": false
+    },
+    {
+      "name": "Mayor",
+      "source_url": "https://www.rivertonutah.gov/planning/government/mayor/index.php",
+      "format": "HTML",
+      "last_updated": "2026-03-11T20:26:52.398314",
+      "filename": "planning_homepage_a999546ffb.html",
+      "text_extracted": false
+    },
+    {
+      "name": "City Council",
+      "source_url": "https://www.rivertonutah.gov/planning/government/city-council/index.php",
+      "format": "HTML",
+      "last_updated": "2026-03-11T20:26:53.396571",
+      "filename": "planning_homepage_a999546ffb.html",
+      "text_extracted": false
+    },
+    {
+      "name": "City Meetings",
+      "source_url": "https://www.rivertonutah.gov/planning/meetings/index.php",
+      "format": "HTML",
+      "last_updated": "2026-03-11T20:26:54.400799",
+      "filename": "planning_homepage_a999546ffb.html",
+      "text_extracted": false
+    },
+    {
+      "name": "Committees & Commissions",
+      "source_url": "https://www.rivertonutah.gov/planning/government/boards/index.php",
+      "format": "HTML",
+      "last_updated": "2026-03-11T20:26:55.401548",
+      "filename": "planning_homepage_a999546ffb.html",
+      "text_extracted": false
+    },
+    {
+      "name": "Elections",
+      "source_url": "https://www.rivertonutah.gov/planning/government/elections/index.php",
+      "format": "HTML",
+      "last_updated": "2026-03-11T20:26:56.406988",
+      "filename": "planning_homepage_a999546ffb.html",
+      "text_extracted": false
+    },
+    {
+      "name": "Strategic Priorities",
+      "source_url": "https://www.rivertonutah.gov/planning/government/strategic-plan.php",
+      "format": "HTML",
+      "last_updated": "2026-03-11T20:26:57.406845",
+      "filename": "planning_homepage_a999546ffb.html",
+      "text_extracted": false
+    },
+    {
+      "name": "Vision, Mission & Values",
+      "source_url": "https://www.rivertonutah.gov/planning/government/vision-mission.php",
+      "format": "HTML",
+      "last_updated": "2026-03-11T20:26:58.416903",
+      "filename": "planning_homepage_a999546ffb.html",
+      "text_extracted": false
+    },
+    {
+      "name": "Administration",
+      "source_url": "https://www.rivertonutah.gov/planning/administration/index.php",
+      "format": "HTML",
+      "last_updated": "2026-03-11T20:26:59.412675",
+      "filename": "planning_homepage_a999546ffb.html",
+      "text_extracted": false
+    },
+    {
+      "name": "Communications",
+      "source_url": "https://www.rivertonutah.gov/planning/communications/index.php",
+      "format": "HTML",
+      "last_updated": "2026-03-11T20:27:00.410812",
+      "filename": "planning_homepage_a999546ffb.html",
+      "text_extracted": false
+    },
+    {
+      "name": "Finance",
+      "source_url": "https://www.rivertonutah.gov/planning/finance/index.php",
+      "format": "HTML",
+      "last_updated": "2026-03-11T20:27:01.451779",
+      "filename": "planning_homepage_a999546ffb.html",
+      "text_extracted": false
+    },
+    {
+      "name": "Human Resources",
+      "source_url": "https://www.rivertonutah.gov/planning/hr/index.php",
+      "format": "HTML",
+      "last_updated": "2026-03-11T20:27:02.501665",
+      "filename": "planning_homepage_a999546ffb.html",
+      "text_extracted": false
+    },
+    {
+      "name": "Planning & Zoning",
+      "source_url": "https://www.rivertonutah.gov/publicworks/gis/planning/index.php",
+      "format": "HTML",
+      "last_updated": "2026-03-11T20:27:03.513964",
+      "filename": "planning_homepage_a999546ffb.html",
+      "text_extracted": false
+    },
+    {
+      "name": "Planning & Zoning",
+      "source_url": "https://www.rivertonutah.gov/recreation/planning/index.php",
+      "format": "HTML",
+      "last_updated": "2026-03-11T20:27:21.485805",
+      "filename": "planning_homepage_a999546ffb.html",
+      "text_extracted": false
+    },
+    {
+      "name": "Planning & Zoning",
+      "source_url": "https://www.rivertonutah.gov/enforcement/planning/index.php",
+      "format": "HTML",
+      "last_updated": "2026-03-11T20:27:25.564954",
+      "filename": "planning_homepage_a999546ffb.html",
+      "text_extracted": false
+    },
+    {
+      "name": "Purchasing",
+      "source_url": "https://www.rivertonutah.gov/planning/purchasing/index.php",
+      "format": "HTML",
+      "last_updated": "2026-03-11T20:27:28.521721",
+      "filename": "planning_homepage_a999546ffb.html",
+      "text_extracted": false
+    }
+  ]
+}

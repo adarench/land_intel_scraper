@@ -1,0 +1,28 @@
+{
+  "title": "planning_homepage",
+  "document_type": "planning_homepage",
+  "metadata": {
+    "format": "pdf",
+    "page_count": 2
+  },
+  "sections": [
+    {
+      "heading": "Page 1",
+      "heading_level": 1,
+      "body_text": "   Planning Commission Meetings 2023 \nApplicant Planning Commission Meetings  are determined through the DRM Process \n \nJanuary 10 2023 \nJanuary 24, 2023 \nFebruary 14, 2023 \nFebruary 28, 2023 \nMarch 14, 2023 \nMarch 28, 2023 \nApril 11, 2023 \nApril 25, 2023 \nMay 09, 2023 \nMay 23, 2023 \nJune 13, 2023 \nJune 27, 2023 \nJuly 11, 2023 \nJuly 25, 2023 \nAugust 8, 2023 \nAugust 22, 2023 \nSeptember 12, 2023 \nSeptember 26, 2023 \nOctober 10, 2023 \nOctober 24, 2023 \nNovember 14, 2023 \nNovember 28, 2023 \nDecember 12, 2023 \nDecember 26, 2023 ",
+      "section_path": "pdf/1",
+      "section_number": null,
+      "page_start": 1,
+      "page_end": 1
+    },
+    {
+      "heading": "Page 2",
+      "heading_level": 1,
+      "body_text": " \n ",
+      "section_path": "pdf/2",
+      "section_number": null,
+      "page_start": 2,
+      "page_end": 2
+    }
+  ]
+}

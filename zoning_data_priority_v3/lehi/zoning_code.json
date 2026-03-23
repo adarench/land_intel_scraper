@@ -1,0 +1,233 @@
+{
+  "districts": [
+    {
+      "code": "R-1",
+      "name": "Flex"
+    }
+  ],
+  "overlays": [
+    {
+      "code": null,
+      "name": "American Planning Association and he also led the creation of the Jordan River Overlay zone"
+    },
+    {
+      "code": "B",
+      "name": "Chapter 36 Utah Lake Shoreline Protection Chapter 36-B Jordan River Protection Overlay Zone"
+    },
+    {
+      "code": null,
+      "name": "Legend Railroads Roads Highway Commercial Mixed Use Village Overlay"
+    }
+  ],
+  "development_standards": [],
+  "facts": [
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.lehi-ut.gov/government/public-meetings/planning/applications/",
+      "last_updated": "2026-03-11T20:42:29.750282"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.lehi-ut.gov/government/public-meetings/planning/applications/",
+      "last_updated": "2026-03-11T20:42:29.751448"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.lehi-ut.gov/government/public-meetings/planning/applications/",
+      "last_updated": "2026-03-11T20:42:29.752112"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.lehi-ut.gov/government/public-meetings/planning/applications/",
+      "last_updated": "2026-03-11T20:42:29.753035"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.lehi-ut.gov/government/public-meetings/planning/applications/",
+      "last_updated": "2026-03-11T20:42:29.753733"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.lehi-ut.gov/government/public-meetings/planning/applications/",
+      "last_updated": "2026-03-11T20:42:29.760112"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.lehi-ut.gov/government/public-meetings/planning/applications/",
+      "last_updated": "2026-03-11T20:42:29.760842"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.lehi-ut.gov/government/public-meetings/planning/applications/",
+      "last_updated": "2026-03-11T20:42:29.761560"
+    },
+    {
+      "field": "accessory dwelling",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.lehi-ut.gov/government/public-meetings/planning/applications/",
+      "last_updated": "2026-03-11T20:42:29.762324"
+    },
+    {
+      "field": "pud",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.lehi-ut.gov/government/public-meetings/planning/applications/",
+      "last_updated": "2026-03-11T20:42:29.763062"
+    },
+    {
+      "field": "overlay_name",
+      "value_text": "American Planning Association and he also led the creation of the Jordan River Overlay zone",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.lehi-ut.gov/government/public-meetings/planning/planning-division-staff/",
+      "last_updated": "2026-03-11T20:42:29.800456"
+    },
+    {
+      "field": "overlay_name",
+      "value_text": "Chapter 36 Utah Lake Shoreline Protection Chapter 36-B Jordan River Protection Overlay Zone",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.lehi-ut.gov/government/municipal-code/development-code/",
+      "last_updated": "2026-03-11T20:42:29.810436"
+    },
+    {
+      "field": "pud",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.lehi-ut.gov/government/municipal-code/development-code/",
+      "last_updated": "2026-03-11T20:42:29.811499"
+    },
+    {
+      "field": "pud",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.lehi-ut.gov/government/municipal-code/development-code/",
+      "last_updated": "2026-03-11T20:42:29.812241"
+    },
+    {
+      "field": "pud",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.lehi-ut.gov/government/municipal-code/development-code/",
+      "last_updated": "2026-03-11T20:42:29.812962"
+    },
+    {
+      "field": "pud",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.lehi-ut.gov/government/municipal-code/development-code/",
+      "last_updated": "2026-03-11T20:42:29.813633"
+    },
+    {
+      "field": "pud",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.lehi-ut.gov/government/municipal-code/development-code/",
+      "last_updated": "2026-03-11T20:42:29.814298"
+    },
+    {
+      "field": "pud",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.lehi-ut.gov/government/municipal-code/development-code/",
+      "last_updated": "2026-03-11T20:42:29.815184"
+    },
+    {
+      "field": "planning_commission",
+      "value_text": "planning_commission",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.lehi-ut.gov/government/public-meetings/planning/planning-commission/",
+      "last_updated": "2026-03-11T20:42:29.829026"
+    },
+    {
+      "field": "pud",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.lehi-ut.gov/wp-content/uploads/2013/09/Application-Fee-Schedule-1.pdf",
+      "last_updated": "2026-03-11T20:42:29.881334"
+    },
+    {
+      "field": "district_name",
+      "value_text": "Flex",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.lehi-ut.gov/wp-content/uploads/2019/10/Zoning-Map-Amendment.pdf",
+      "last_updated": "2026-03-11T20:42:29.888180"
+    },
+    {
+      "field": "planning_commission",
+      "value_text": "planning_commission",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.lehi-ut.gov/wp-content/uploads/2019/10/Zoning-Map-Amendment.pdf",
+      "last_updated": "2026-03-11T20:42:29.890806"
+    },
+    {
+      "field": "planning_commission",
+      "value_text": "planning_commission",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.lehi-ut.gov/wp-content/uploads/2019/10/Development-Code-Amendment.pdf",
+      "last_updated": "2026-03-11T20:42:29.896014"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.lehi-ut.gov/wp-content/uploads/2011/04/Lehi_Zoning1.pdf",
+      "last_updated": "2026-03-11T20:42:29.910608"
+    },
+    {
+      "field": "overlay_name",
+      "value_text": "Legend Railroads Roads Highway Commercial Mixed Use Village Overlay",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.lehi-ut.gov/wp-content/uploads/2013/09/General_Plan.pdf",
+      "last_updated": "2026-03-11T20:42:29.915676"
+    },
+    {
+      "field": "mixed use",
+      "value_text": "unknown",
+      "value_numeric": null,
+      "unit": null,
+      "source_url": "https://www.lehi-ut.gov/wp-content/uploads/2013/09/General_Plan.pdf",
+      "last_updated": "2026-03-11T20:42:29.916886"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xml:lang="en" lang="en" xmlns="http://www.w3.org/1999/xhtml">
+  <head>
+    <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+    <meta http-equiv="Content-Style-Type" content="text/css" />
+    <meta name="format-detection" content="telephone=no" />
+	<title>Title 12 STREETS, SIDEWALKS AND PUBLIC PLACES</title>
+	<link href="../../css/body.css" rel="stylesheet" type="text/css" />
+    
+    
+  </head>
+  <body>
+    <!--BeginNoIndex-->
+    <div id="navTop">
+      <a href="/UT/EagleMountain">
+        <img src="../images/toc.gif" alt="Home" border="0" />
+      </a>
+      <a href="../EagleMountain11/EagleMountain11.html">
+        <img src="../images/prev.gif" alt="Previous" border="0" />
+      </a>
+      <a href="../EagleMountain12/EagleMountain1205.html">
+        <img src="../images/next.gif" alt="Next" border="0" />
+      </a>
+    </div>
+    <!--EndNoIndex-->
+    <div id="mainContent">
+      <h1 class="Title"><a name="12"></a>Title 12<br />STREETS, SIDEWALKS AND PUBLIC PLACES</h1>
+            <p class="digTitle">Chapters:</p>
+
+            <p class="CHTOC"><a href="../EagleMountain12/EagleMountain1205.html#12.05">12.05&nbsp;&nbsp;&nbsp;&nbsp;Maintenance, Use, Operation, Snowplowing and Repair of Streets and Roads</a></p>
+
+            <p class="CHTOC"><a href="../EagleMountain12/EagleMountain1210.html#12.10">12.10&nbsp;&nbsp;&nbsp;&nbsp;Excavation</a></p>
+
+            <p class="CHTOC"><a href="../EagleMountain12/EagleMountain1215.html#12.15">12.15&nbsp;&nbsp;&nbsp;&nbsp;Damaged Public Property</a></p>
+
+            <p class="CHTOC"><a href="../EagleMountain12/EagleMountain1220.html#12.20">12.20&nbsp;&nbsp;&nbsp;&nbsp;Alternative Street Name Signs</a></p>
+
+            <p class="CHTOC"><a href="../EagleMountain12/EagleMountain1225.html#12.25">12.25&nbsp;&nbsp;&nbsp;&nbsp;Adopt-a-Street Program</a></p>
+
+            <p class="CHTOC"><a href="../EagleMountain12/EagleMountain1230.html#12.30">12.30&nbsp;&nbsp;&nbsp;&nbsp;Public Assemblies</a></p>
+
+            <p class="CHTOC"><a href="../EagleMountain12/EagleMountain1235.html#12.35">12.35&nbsp;&nbsp;&nbsp;&nbsp;Public Art</a></p>
+
+    </div>
+    <!--BeginNoIndex-->
+    <div id="navBottom">
+      <a href="/UT/EagleMountain">
+        <img src="../images/toc.gif" alt="Home" border="0" />
+      </a>
+      <a href="../EagleMountain11/EagleMountain11.html">
+        <img src="../images/prev.gif" alt="Previous" border="0" />
+      </a>
+      <a href="../EagleMountain12/EagleMountain1205.html">
+        <img src="../images/next.gif" alt="Next" border="0" />
+      </a>
+    </div>
+    <iframe src="../disclaimer.html" id="pgFooter" frameborder="0"></iframe>
+    <!--EndNoIndex-->
+  </body>
+</html>

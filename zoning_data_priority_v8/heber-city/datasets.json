@@ -1,0 +1,191 @@
+{
+  "city": "Heber City",
+  "jurisdiction": "Heber City",
+  "datasets": [
+    {
+      "type": "GIS",
+      "category": "parcel",
+      "name": "Web Map Parcels",
+      "format": "GeoJSON",
+      "features": 2000,
+      "source_url": "https://maps.wasatch.utah.gov/arcgis/rest/services/MapLayers/Web_Map_Parcels/MapServer/20",
+      "last_updated": "2026-03-11T21:59:08.133141",
+      "jurisdiction": "Heber City"
+    },
+    {
+      "type": "GIS",
+      "category": "zoning",
+      "name": "Zoning",
+      "format": "GeoJSON",
+      "features": 24,
+      "source_url": "https://services8.arcgis.com/OaQlLqKJW3ki0q5w/ArcGIS/rest/services/Heber_City_Zoning_Areas_WFL1/FeatureServer/1",
+      "last_updated": "2026-03-11T21:59:08.133146",
+      "jurisdiction": "Heber City"
+    },
+    {
+      "type": "GIS",
+      "category": "zoning",
+      "name": "Clustered_Open_Space",
+      "format": "GeoJSON",
+      "features": 6,
+      "source_url": "https://services8.arcgis.com/OaQlLqKJW3ki0q5w/arcgis/rest/services/Heber_City_Zoning_Areas_WFL1/FeatureServer/14",
+      "last_updated": "2026-03-11T21:59:08.133155",
+      "jurisdiction": "Heber City"
+    },
+    {
+      "type": "GIS",
+      "category": "zoning",
+      "name": "Residential_Commercial",
+      "format": "GeoJSON",
+      "features": 1,
+      "source_url": "https://services8.arcgis.com/OaQlLqKJW3ki0q5w/arcgis/rest/services/Heber_City_Zoning_Areas_WFL1/FeatureServer/13",
+      "last_updated": "2026-03-11T21:59:08.133159",
+      "jurisdiction": "Heber City"
+    },
+    {
+      "type": "GIS",
+      "category": "zoning",
+      "name": "Neighborhood_Infill",
+      "format": "GeoJSON",
+      "features": 1,
+      "source_url": "https://services8.arcgis.com/OaQlLqKJW3ki0q5w/arcgis/rest/services/Heber_City_Zoning_Areas_WFL1/FeatureServer/12",
+      "last_updated": "2026-03-11T21:59:08.133161",
+      "jurisdiction": "Heber City"
+    },
+    {
+      "type": "GIS",
+      "category": "zoning",
+      "name": "Airport_Overlay",
+      "format": "GeoJSON",
+      "features": 12,
+      "source_url": "https://services8.arcgis.com/OaQlLqKJW3ki0q5w/arcgis/rest/services/Heber_City_Zoning_Areas_WFL1/FeatureServer/10",
+      "last_updated": "2026-03-11T21:59:08.133162",
+      "jurisdiction": "Heber City"
+    },
+    {
+      "type": "GIS",
+      "category": "zoning",
+      "name": "Zoning",
+      "format": "GeoJSON",
+      "features": 24,
+      "source_url": "https://services8.arcgis.com/OaQlLqKJW3ki0q5w/arcgis/rest/services/Heber_City_Zoning_Areas_WFL1/FeatureServer/1",
+      "last_updated": "2026-03-11T21:59:08.133171",
+      "jurisdiction": "Heber City"
+    },
+    {
+      "type": "GIS",
+      "category": "zoning",
+      "name": "Municipalities",
+      "format": "GeoJSON",
+      "features": 5,
+      "source_url": "https://services8.arcgis.com/OaQlLqKJW3ki0q5w/arcgis/rest/services/Heber_City_Zoning_Areas_WFL1/FeatureServer/15",
+      "last_updated": "2026-03-11T21:59:08.133174",
+      "jurisdiction": "Heber City"
+    },
+    {
+      "type": "GIS",
+      "category": "zoning",
+      "name": "Clustered_Open_Space",
+      "format": "GeoJSON",
+      "features": 6,
+      "source_url": "https://services8.arcgis.com/OaQlLqKJW3ki0q5w/arcgis/rest/services/Heber_City_Zoning_Areas_WFL1_view/FeatureServer/14",
+      "last_updated": "2026-03-11T21:59:08.133175",
+      "jurisdiction": "Heber City"
+    },
+    {
+      "type": "GIS",
+      "category": "zoning",
+      "name": "Residential_Commercial",
+      "format": "GeoJSON",
+      "features": 1,
+      "source_url": "https://services8.arcgis.com/OaQlLqKJW3ki0q5w/arcgis/rest/services/Heber_City_Zoning_Areas_WFL1_view/FeatureServer/13",
+      "last_updated": "2026-03-11T21:59:08.133177",
+      "jurisdiction": "Heber City"
+    },
+    {
+      "type": "GIS",
+      "category": "zoning",
+      "name": "Neighborhood_Infill",
+      "format": "GeoJSON",
+      "features": 1,
+      "source_url": "https://services8.arcgis.com/OaQlLqKJW3ki0q5w/arcgis/rest/services/Heber_City_Zoning_Areas_WFL1_view/FeatureServer/12",
+      "last_updated": "2026-03-11T21:59:08.133178",
+      "jurisdiction": "Heber City"
+    },
+    {
+      "type": "GIS",
+      "category": "zoning",
+      "name": "Airport_Overlay",
+      "format": "GeoJSON",
+      "features": 12,
+      "source_url": "https://services8.arcgis.com/OaQlLqKJW3ki0q5w/arcgis/rest/services/Heber_City_Zoning_Areas_WFL1_view/FeatureServer/10",
+      "last_updated": "2026-03-11T21:59:08.133179",
+      "jurisdiction": "Heber City"
+    },
+    {
+      "type": "GIS",
+      "category": "zoning",
+      "name": "Zoning",
+      "format": "GeoJSON",
+      "features": 24,
+      "source_url": "https://services8.arcgis.com/OaQlLqKJW3ki0q5w/arcgis/rest/services/Heber_City_Zoning_Areas_WFL1_view/FeatureServer/1",
+      "last_updated": "2026-03-11T21:59:08.133180",
+      "jurisdiction": "Heber City"
+    },
+    {
+      "type": "Document",
+      "name": "Heber City municipal_code_html",
+      "format": "HTML",
+      "source_url": "https://codelibrary.amlegal.com/codes/hebercityut/latest/overview",
+      "last_updated": "2026-03-11T20:27:57.151250",
+      "path": "zoning_data_priority_v8/heber-city/documents/municipal_code_html_1610.html"
+    },
+    {
+      "type": "Document",
+      "name": "Heber City planning_homepage",
+      "format": "HTML",
+      "source_url": "https://www.heberut.gov/149/Planning",
+      "last_updated": "2026-03-11T20:27:56.988778",
+      "path": "zoning_data_priority_v8/heber-city/documents/planning_homepage_1609.html"
+    },
+    {
+      "type": "Document",
+      "name": "Planning Commission",
+      "format": "HTML",
+      "source_url": "https://www.heberut.gov/207/Planning-Commission",
+      "last_updated": "2026-03-11T20:27:58.953425",
+      "path": "zoning_data_priority_v8/heber-city/documents/planning_homepage_1612.html"
+    },
+    {
+      "type": "Document",
+      "name": "2024 Deadline for Planning Application Submittal",
+      "format": "PDF",
+      "source_url": "https://www.heberut.gov/DocumentCenter/View/1614/2024-Deadline-for-Planning-Application-Submittal",
+      "last_updated": "2026-03-11T20:27:59.819881",
+      "path": "zoning_data_priority_v8/heber-city/documents/planning_homepage_1613.pdf"
+    },
+    {
+      "type": "Document",
+      "name": "2023 Planning Commission Meeting Dates",
+      "format": "PDF",
+      "source_url": "https://www.heberut.gov/DocumentCenter/View/1615/2023-Planning-Commission-Meeting-Dates",
+      "last_updated": "2026-03-11T20:28:00.843036",
+      "path": "zoning_data_priority_v8/heber-city/documents/planning_homepage_1614.pdf"
+    },
+    {
+      "type": "Document",
+      "name": "Bylaws - Planning Commission - Adopted March 8, 2012 (PDF)",
+      "format": "PDF",
+      "source_url": "https://www.heberut.gov/DocumentCenter/View/418/Bylaws---Planning-Commission---Adopted-March-8-2012-PDF",
+      "last_updated": "2026-03-11T20:28:01.831286",
+      "path": "zoning_data_priority_v8/heber-city/documents/planning_homepage_1615.pdf"
+    }
+  ],
+  "counts": {
+    "districts": 0,
+    "overlays": 0,
+    "development_standards": 0,
+    "gis_layers": 13,
+    "documents": 6
+  }
+}

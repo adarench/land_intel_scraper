@@ -1,0 +1,31 @@
+{
+  "city": "Murray",
+  "city_slug": "murray",
+  "county_name": "Salt Lake",
+  "feature_count": 23,
+  "geometry_validation": {
+    "input_feature_count": 951,
+    "input_invalid_geometry_count": 1,
+    "input_polygon_feature_count": 951,
+    "output_feature_count": 23,
+    "output_invalid_geometry_count": 0,
+    "total_union_area": 0.0026722078862117123
+  },
+  "layer_sources": [
+    {
+      "category": "zoning",
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      },
+      "feature_count": 23,
+      "name": "Murray Zoning Districts",
+      "source_layer": "https://murraycemetery.org/web/rest/services/Public_Base_Layers/MapServer/8"
+    }
+  ],
+  "overlay_layers_found": 0,
+  "parcel_layers_found": 0,
+  "zoning_layers_found": 1
+}

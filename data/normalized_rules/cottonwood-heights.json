@@ -1,0 +1,63 @@
+{
+  "districts": {
+    "R-1-8": {
+      "aliases": [
+        "R-1-8 Residential Single-Family",
+        "PDD-1",
+        "PDD-1 (Walsh)"
+      ],
+      "allowed_use_types": [
+        "single_family_residential"
+      ],
+      "district": "R-1-8",
+      "height_limit_ft": 35.0,
+      "lot_coverage_max": 0.5,
+      "max_building_height_ft": 35.0,
+      "max_lot_coverage": 0.5,
+      "max_units_per_acre": 5.45,
+      "min_lot_depth_ft": null,
+      "min_lot_size_sqft": 8000.0,
+      "min_lot_width_ft": 70.0,
+      "setbacks": {
+        "front": 25.0,
+        "rear": 20.0,
+        "side": 8.0
+      },
+      "source_documents": [
+        "https://www.utah.gov/pmn/files/744489.pdf",
+        "https://www.utah.gov/pmn/files/1063193.pdf",
+        "https://www.utah.gov/pmn/sitemap/notice/542619.html"
+      ]
+    },
+    "RM": {
+      "aliases": [
+        "RM Residential Multi-Family"
+      ],
+      "allowed_use_types": [
+        "single_family_residential",
+        "two_family_residential",
+        "multifamily_residential"
+      ],
+      "district": "RM",
+      "height_limit_ft": 35.0,
+      "lot_coverage_max": 0.5,
+      "max_building_height_ft": 35.0,
+      "max_lot_coverage": 0.5,
+      "max_units_per_acre": 8.71,
+      "min_lot_depth_ft": null,
+      "min_lot_size_sqft": 10000.0,
+      "min_lot_width_ft": 65.0,
+      "setbacks": {
+        "front": 30.0,
+        "rear": 30.0,
+        "side": 10.0
+      },
+      "source_documents": [
+        "https://www.cottonwoodheights.utah.gov/home/showpublisheddocument/10129/638881694497430000",
+        "https://www.utah.gov/pmn/files/1063193.pdf"
+      ]
+    }
+  },
+  "jurisdiction": "Cottonwood Heights",
+  "jurisdiction_slug": "cottonwood-heights"
+}

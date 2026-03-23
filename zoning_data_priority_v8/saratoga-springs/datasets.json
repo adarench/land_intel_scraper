@@ -1,0 +1,81 @@
+{
+  "city": "Saratoga Springs",
+  "jurisdiction": "Saratoga Springs",
+  "datasets": [
+    {
+      "type": "GIS",
+      "category": "overlay",
+      "name": "Development_Mid_Valley_Road_Slope",
+      "format": "GeoJSON",
+      "features": 4,
+      "source_url": "https://gis.trustlands.utah.gov/hosting/rest/services/Hosted/Development_Mid_Valley_Road_Slope/FeatureServer/0",
+      "last_updated": "2026-03-11T21:56:41.931615",
+      "jurisdiction": "Saratoga Springs"
+    },
+    {
+      "type": "GIS",
+      "category": "parcel",
+      "name": "SaratogaSpringsParcels_ProjectNotice",
+      "format": "GeoJSON",
+      "features": 2000,
+      "source_url": "https://services.arcgis.com/M7jfYoTaLM0yE75d/arcgis/rest/services/SaratogaSpringsParcels_ProjectNotice/FeatureServer/0",
+      "last_updated": "2026-03-11T21:56:41.931619",
+      "jurisdiction": "Saratoga Springs"
+    },
+    {
+      "type": "GIS",
+      "category": "zoning",
+      "name": "Saratoga_Springs_Parcels_with_Zoning",
+      "format": "GeoJSON",
+      "features": 2000,
+      "source_url": "https://services.arcgis.com/M7jfYoTaLM0yE75d/arcgis/rest/services/Saratoga_Springs_Parcels_with_Zoning/FeatureServer/0",
+      "last_updated": "2026-03-11T21:56:41.931621",
+      "jurisdiction": "Saratoga Springs"
+    },
+    {
+      "type": "GIS",
+      "category": "zoning",
+      "name": "Zoning_Districts_for_City_of_Saratoga_Springs",
+      "format": "GeoJSON",
+      "features": 884,
+      "source_url": "https://services.arcgis.com/M7jfYoTaLM0yE75d/arcgis/rest/services/Zoning_Districts_for_City_of_Saratoga_Springs/FeatureServer/0",
+      "last_updated": "2026-03-11T21:56:41.931622",
+      "jurisdiction": "Saratoga Springs"
+    },
+    {
+      "type": "GIS",
+      "category": "overlay",
+      "name": "USA_Wetlands",
+      "format": "GeoJSON",
+      "features": 2000,
+      "source_url": "https://services.arcgis.com/P3ePLMYs2RVChkJx/arcgis/rest/services/USA_Wetlands/FeatureServer/0",
+      "last_updated": "2026-03-11T21:56:41.931623",
+      "jurisdiction": "Saratoga Springs"
+    },
+    {
+      "type": "GIS",
+      "category": "overlay",
+      "name": "OverlayedFeatures",
+      "format": "GeoJSON",
+      "features": 1,
+      "source_url": "https://services5.arcgis.com/sQye8uoPpk3WDpJW/arcgis/rest/services/Eagle_Mountain___Saratoga_Springs_v2/FeatureServer/0",
+      "last_updated": "2026-03-11T21:56:41.931623",
+      "jurisdiction": "Saratoga Springs"
+    },
+    {
+      "type": "Document",
+      "name": "Saratoga Springs municipal_code_html",
+      "format": "HTML",
+      "source_url": "https://codelibrary.amlegal.com/codes/saratogaspringsut/latest/overview",
+      "last_updated": "2026-03-11T20:34:19.453232",
+      "path": "zoning_data_priority_v8/saratoga-springs/documents/municipal_code_html_1848.html"
+    }
+  ],
+  "counts": {
+    "districts": 0,
+    "overlays": 0,
+    "development_standards": 0,
+    "gis_layers": 6,
+    "documents": 1
+  }
+}

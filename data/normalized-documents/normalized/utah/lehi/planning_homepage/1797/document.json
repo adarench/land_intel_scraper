@@ -1,0 +1,19 @@
+{
+  "title": "planning_homepage",
+  "document_type": "planning_homepage",
+  "metadata": {
+    "format": "pdf",
+    "page_count": 1
+  },
+  "sections": [
+    {
+      "heading": "Page 1",
+      "heading_level": 1,
+      "body_text": "Existing Mink or Hog Farms\nLehi & Saratoga Springs\n0 3,100 6,200\nFeet\nPioneer Crossing\nMain Street\n2100 N\nRedwood Road\n2300 W\n1500 N\n3600 W\nState Street",
+      "section_path": "pdf/1",
+      "section_number": null,
+      "page_start": 1,
+      "page_end": 1
+    }
+  ]
+}

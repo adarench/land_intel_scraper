@@ -1,0 +1,34 @@
+{
+  "districts": {
+    "R-1-8": {
+      "aliases": [
+        "Residential Single-Family Low Density"
+      ],
+      "allowed_use_types": [
+        "single_family_residential"
+      ],
+      "district": "R-1-8",
+      "height_limit_ft": 35.0,
+      "lot_coverage_max": 0.35,
+      "max_building_height_ft": 35.0,
+      "max_lot_coverage": 0.35,
+      "max_units_per_acre": 5.45,
+      "min_lot_depth_ft": null,
+      "min_lot_size_sqft": 8000.0,
+      "min_lot_width_ft": null,
+      "setbacks": {
+        "front": 25.0,
+        "rear": 25.0,
+        "side": 8.0
+      },
+      "source_documents": [
+        "https://www.murray.utah.gov/Archive.aspx?ADID=5003",
+        "https://www.murray.utah.gov/DocumentCenter/View/17070",
+        "https://codelibrary.amlegal.com/codes/murrayut/latest/murray_ut/0-0-0-12345",
+        "https://codelibrary.amlegal.com/codes/murrayut/latest/murray_ut/0-0-0-12422"
+      ]
+    }
+  },
+  "jurisdiction": "Murray",
+  "jurisdiction_slug": "murray"
+}

@@ -1,0 +1,181 @@
+{
+  "city": "St. George",
+  "jurisdiction": "St. George",
+  "datasets": [
+    {
+      "type": "Document",
+      "name": "St. George municipal_code_html",
+      "format": "HTML",
+      "source_url": "https://library.municode.com/ut/st._george/codes/code_of_ordinances",
+      "last_updated": "2026-03-11T20:28:04.941540",
+      "path": "zoning_data_priority_v4/st-george/documents/municipal_code_html_1618.html"
+    },
+    {
+      "type": "Document",
+      "name": "City Codes and Ordinances",
+      "format": "PDF",
+      "source_url": "http://www.codepublishing.com/UT/StGeorge/",
+      "last_updated": "2026-03-11T20:28:06.165271",
+      "path": "zoning_data_priority_v4/st-george/documents/municipal_code_pdf_1620.pdf"
+    },
+    {
+      "type": "Document",
+      "name": "St. George planning_homepage",
+      "format": "HTML",
+      "source_url": "https://www.sgcity.org/planning/",
+      "last_updated": "2026-03-11T20:28:04.441501",
+      "path": "zoning_data_priority_v4/st-george/documents/planning_homepage_1617.html"
+    },
+    {
+      "type": "Document",
+      "name": "Land Use Authority",
+      "format": "HTML",
+      "source_url": "https://www.sgcity.org/planning/government/land_use_authority.php",
+      "last_updated": "2026-03-11T20:28:06.425588",
+      "path": "zoning_data_priority_v4/st-george/documents/planning_homepage_1621.html"
+    },
+    {
+      "type": "Document",
+      "name": "ADU Application Instruction Sheet Citizenserve",
+      "format": "HTML",
+      "source_url": "https://www.sgcity.org/planning/ADU CitizenServe Instructions.pdf?t=202512091649420",
+      "last_updated": "2026-03-11T20:28:07.863798",
+      "path": "zoning_data_priority_v4/st-george/documents/planning_homepage_1622.html"
+    },
+    {
+      "type": "Document",
+      "name": "Government",
+      "format": "HTML",
+      "source_url": "https://www.sgcity.org/planning/government/index.php",
+      "last_updated": "2026-03-11T20:28:08.362879",
+      "path": "zoning_data_priority_v4/st-george/documents/planning_homepage_1623.html"
+    },
+    {
+      "type": "Document",
+      "name": "City Council Meetings",
+      "format": "HTML",
+      "source_url": "https://www.sgcity.org/planning/government/city_council/index.php",
+      "last_updated": "2026-03-11T20:28:09.431407",
+      "path": "zoning_data_priority_v4/st-george/documents/planning_homepage_1624.html"
+    },
+    {
+      "type": "Document",
+      "name": "Agendas and Minutes",
+      "format": "HTML",
+      "source_url": "https://www.sgcity.org/planning/government/city_council/agendas_and_minutes.php",
+      "last_updated": "2026-03-11T20:28:10.365243",
+      "path": "zoning_data_priority_v4/st-george/documents/planning_homepage_1625.html"
+    },
+    {
+      "type": "Document",
+      "name": "Public Comments",
+      "format": "HTML",
+      "source_url": "https://www.sgcity.org/planning/government/city_council/public_comments.php",
+      "last_updated": "2026-03-11T20:28:11.370464",
+      "path": "zoning_data_priority_v4/st-george/documents/planning_homepage_1626.html"
+    },
+    {
+      "type": "Document",
+      "name": "City Hall at Town Square",
+      "format": "HTML",
+      "source_url": "https://www.sgcity.org/planning/government/city_hall_at_town_square.php",
+      "last_updated": "2026-03-11T20:28:12.401601",
+      "path": "zoning_data_priority_v4/st-george/documents/planning_homepage_1627.html"
+    },
+    {
+      "type": "Document",
+      "name": "City News",
+      "format": "HTML",
+      "source_url": "https://www.sgcity.org/planning/government/city_news/index.php",
+      "last_updated": "2026-03-11T20:28:13.415902",
+      "path": "zoning_data_priority_v4/st-george/documents/planning_homepage_1628.html"
+    },
+    {
+      "type": "Document",
+      "name": "Inside St. George",
+      "format": "HTML",
+      "source_url": "https://www.sgcity.org/planning/government/city_news/inside_st_george.php",
+      "last_updated": "2026-03-11T20:28:14.468648",
+      "path": "zoning_data_priority_v4/st-george/documents/planning_homepage_1629.html"
+    },
+    {
+      "type": "Document",
+      "name": "Inside St. George Newsletter",
+      "format": "HTML",
+      "source_url": "https://www.sgcity.org/planning/government/city_news/inside_st_george_newsletter.php",
+      "last_updated": "2026-03-11T20:28:15.476078",
+      "path": "zoning_data_priority_v4/st-george/documents/planning_homepage_1630.html"
+    },
+    {
+      "type": "Document",
+      "name": "Press Releases",
+      "format": "HTML",
+      "source_url": "https://www.sgcity.org/planning/government/city_news/press_releases.php",
+      "last_updated": "2026-03-11T20:28:16.486513",
+      "path": "zoning_data_priority_v4/st-george/documents/planning_homepage_1631.html"
+    },
+    {
+      "type": "Document",
+      "name": "Opt-In For City Alerts",
+      "format": "HTML",
+      "source_url": "https://www.sgcity.org/planning/e-notify/index.php",
+      "last_updated": "2026-03-11T20:28:17.441391",
+      "path": "zoning_data_priority_v4/st-george/documents/planning_homepage_1632.html"
+    },
+    {
+      "type": "Document",
+      "name": "Contact the City",
+      "format": "HTML",
+      "source_url": "https://www.sgcity.org/planning/government/contact_the_city/index.php",
+      "last_updated": "2026-03-11T20:28:18.480421",
+      "path": "zoning_data_priority_v4/st-george/documents/planning_homepage_1633.html"
+    },
+    {
+      "type": "Document",
+      "name": "City Directory",
+      "format": "HTML",
+      "source_url": "https://www.sgcity.org/planning/government/contact_the_city/city_contact_directory.php",
+      "last_updated": "2026-03-11T20:28:19.416329",
+      "path": "zoning_data_priority_v4/st-george/documents/planning_homepage_1634.html"
+    },
+    {
+      "type": "Document",
+      "name": "Facility Directory",
+      "format": "HTML",
+      "source_url": "https://www.sgcity.org/planning/government/contact_the_city/facility_directory/index.php",
+      "last_updated": "2026-03-11T20:28:20.417110",
+      "path": "zoning_data_priority_v4/st-george/documents/planning_homepage_1635.html"
+    },
+    {
+      "type": "Document",
+      "name": "Report an Issue or Outage",
+      "format": "HTML",
+      "source_url": "https://www.sgcity.org/planning/government/contact_the_city/report_an_issue.php",
+      "last_updated": "2026-03-06T21:36:30.964089",
+      "path": "zoning_data_priority_v4/st-george/documents/planning_homepage_881.html"
+    },
+    {
+      "type": "Document",
+      "name": "Mayor and Council Members",
+      "format": "HTML",
+      "source_url": "https://www.sgcity.org/planning/government/mayor_and_council/index.php",
+      "last_updated": "2026-03-06T21:36:31.379716",
+      "path": "zoning_data_priority_v4/st-george/documents/planning_homepage_882.html"
+    },
+    {
+      "type": "Document",
+      "name": "Mayor Jimmie Hughes",
+      "format": "HTML",
+      "source_url": "https://www.sgcity.org/planning/government/mayor_and_council/mayor_jimmie_hughes.php",
+      "last_updated": "2026-03-06T21:36:31.764319",
+      "path": "zoning_data_priority_v4/st-george/documents/planning_homepage_883.html"
+    }
+  ],
+  "counts": {
+    "districts": 0,
+    "overlays": 0,
+    "development_standards": 0,
+    "gis_layers": 0,
+    "documents": 21
+  }
+}

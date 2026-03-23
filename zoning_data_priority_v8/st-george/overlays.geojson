@@ -1,0 +1,14 @@
+{
+  "type": "FeatureCollection",
+  "features": [],
+  "metadata": [
+    {
+      "layer_name": "0",
+      "feature_count": 0,
+      "geometry_type": null,
+      "spatial_reference": null,
+      "service_url": "http://services.arcgis.com/7kZ9ejBkXzDTCStF/arcgis/rest/services/CALGARY_FLOOD_100YR/FeatureServer/0",
+      "layer_url": "http://services.arcgis.com/7kZ9ejBkXzDTCStF/arcgis/rest/services/CALGARY_FLOOD_100YR/FeatureServer/0"
+    }
+  ]
+}

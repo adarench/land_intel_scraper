@@ -1,0 +1,429 @@
+[
+  {
+    "source_layer": "https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/NLS_LandUseService/FeatureServer/0",
+    "label": "core_zoning",
+    "confidence": 0.9,
+    "reason": "Polygon land use layer with zoning-related fields and descriptions",
+    "method": "llm"
+  },
+  {
+    "source_layer": "https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/NLS_LandUseService/FeatureServer/1",
+    "label": "overlay_regulatory",
+    "confidence": 0.85,
+    "reason": "General Plan Overlays layer indicating overlay regulatory zones",
+    "method": "llm"
+  },
+  {
+    "source_layer": "https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/NLS_LandUseService/FeatureServer/10",
+    "label": "core_zoning",
+    "confidence": 0.8,
+    "reason": "Polygon zoning layer with development acreage and planning data",
+    "method": "llm"
+  },
+  {
+    "source_layer": "https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/NLS_LandUseService/FeatureServer/11",
+    "label": "core_zoning",
+    "confidence": 0.8,
+    "reason": "Future zoning plan polygon layer with development acreage",
+    "method": "llm"
+  },
+  {
+    "source_layer": "https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/NLS_LandUseService/FeatureServer/12",
+    "label": "core_zoning",
+    "confidence": 0.8,
+    "reason": "Urbanization polygon layer related to zoning and land development",
+    "method": "llm"
+  },
+  {
+    "source_layer": "https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/NLS_LandUseService/FeatureServer/13",
+    "label": "core_zoning",
+    "confidence": 0.8,
+    "reason": "Future urbanization polygon layer relevant to zoning",
+    "method": "llm"
+  },
+  {
+    "source_layer": "https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/NLS_LandUseService/FeatureServer/14",
+    "label": "uncertain",
+    "confidence": 0.4,
+    "reason": "Polyline delay levels likely related to traffic, not zoning",
+    "method": "llm"
+  },
+  {
+    "source_layer": "https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/NLS_LandUseService/FeatureServer/2",
+    "label": "core_zoning",
+    "confidence": 0.9,
+    "reason": "General Plan polygon layer with zoning codes and descriptions",
+    "method": "llm"
+  },
+  {
+    "source_layer": "https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/NLS_LandUseService/FeatureServer/5",
+    "label": "core_zoning",
+    "confidence": 0.75,
+    "reason": "Land use polygon overlay with zoning-related attributes",
+    "method": "llm"
+  },
+  {
+    "source_layer": "https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/NLS_LandUseService/FeatureServer/6",
+    "label": "core_zoning",
+    "confidence": 0.75,
+    "reason": "Land use polygon layer with zoning attributes",
+    "method": "llm"
+  },
+  {
+    "source_layer": "https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/NLS_LandUseService/FeatureServer/7",
+    "label": "uncertain",
+    "confidence": 0.4,
+    "reason": "Polyline delay levels related to traffic, not zoning",
+    "method": "llm"
+  },
+  {
+    "source_layer": "https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/NLS_LandUseService/FeatureServer/8",
+    "label": "uncertain",
+    "confidence": 0.4,
+    "reason": "Polyline delay levels related to traffic, not zoning",
+    "method": "llm"
+  },
+  {
+    "source_layer": "https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/NLS_LandUseService/FeatureServer/9",
+    "label": "core_zoning",
+    "confidence": 0.85,
+    "reason": "Polygon land use layer with general land use classifications",
+    "method": "llm"
+  },
+  {
+    "source_layer": "https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/NLS_LocalTransportationPlans/FeatureServer/0",
+    "label": "uncertain",
+    "confidence": 0.3,
+    "reason": "Transportation project polyline, not directly zoning",
+    "method": "llm"
+  },
+  {
+    "source_layer": "https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/NLS_LocalTransportationPlans/FeatureServer/1",
+    "label": "uncertain",
+    "confidence": 0.3,
+    "reason": "Transportation plan polyline, not zoning",
+    "method": "llm"
+  },
+  {
+    "source_layer": "https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/NLS_LocalTransportationPlans/FeatureServer/10",
+    "label": "uncertain",
+    "confidence": 0.3,
+    "reason": "Point transit project, not zoning",
+    "method": "llm"
+  },
+  {
+    "source_layer": "https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/NLS_LocalTransportationPlans/FeatureServer/11",
+    "label": "uncertain",
+    "confidence": 0.3,
+    "reason": "Transit line polyline, not zoning",
+    "method": "llm"
+  },
+  {
+    "source_layer": "https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/NLS_LocalTransportationPlans/FeatureServer/12",
+    "label": "uncertain",
+    "confidence": 0.3,
+    "reason": "Point transit project, not zoning",
+    "method": "llm"
+  },
+  {
+    "source_layer": "https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/NLS_LocalTransportationPlans/FeatureServer/13",
+    "label": "uncertain",
+    "confidence": 0.3,
+    "reason": "Potential alignments polyline, not zoning",
+    "method": "llm"
+  },
+  {
+    "source_layer": "https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/NLS_LocalTransportationPlans/FeatureServer/14",
+    "label": "uncertain",
+    "confidence": 0.3,
+    "reason": "Transit route polyline, not zoning",
+    "method": "llm"
+  },
+  {
+    "source_layer": "https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/NLS_LocalTransportationPlans/FeatureServer/15",
+    "label": "uncertain",
+    "confidence": 0.3,
+    "reason": "Transportation plan polyline, not zoning",
+    "method": "llm"
+  },
+  {
+    "source_layer": "https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/NLS_LocalTransportationPlans/FeatureServer/17",
+    "label": "uncertain",
+    "confidence": 0.3,
+    "reason": "Transportation polyline, not zoning",
+    "method": "llm"
+  },
+  {
+    "source_layer": "https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/NLS_LocalTransportationPlans/FeatureServer/19",
+    "label": "uncertain",
+    "confidence": 0.3,
+    "reason": "Polyline notes about commercial centers, not zoning",
+    "method": "llm"
+  },
+  {
+    "source_layer": "https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/NLS_LocalTransportationPlans/FeatureServer/2",
+    "label": "uncertain",
+    "confidence": 0.3,
+    "reason": "Transportation polyline, not zoning",
+    "method": "llm"
+  },
+  {
+    "source_layer": "https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/NLS_LocalTransportationPlans/FeatureServer/20",
+    "label": "uncertain",
+    "confidence": 0.3,
+    "reason": "Potential highway solutions polyline, not zoning",
+    "method": "llm"
+  },
+  {
+    "source_layer": "https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/NLS_LocalTransportationPlans/FeatureServer/21",
+    "label": "overlay_regulatory",
+    "confidence": 0.8,
+    "reason": "Transportation plan polyline layer likely used for overlay regulatory planning",
+    "method": "llm"
+  },
+  {
+    "source_layer": "https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/NLS_LocalTransportationPlans/FeatureServer/22",
+    "label": "overlay_regulatory",
+    "confidence": 0.8,
+    "reason": "Transit solutions polyline layer likely used for overlay regulatory transit planning",
+    "method": "llm"
+  },
+  {
+    "source_layer": "https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/NLS_LocalTransportationPlans/FeatureServer/3",
+    "label": "overlay_regulatory",
+    "confidence": 0.85,
+    "reason": "Detailed transportation plan polyline with road attributes used for overlay regulatory",
+    "method": "llm"
+  },
+  {
+    "source_layer": "https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/NLS_LocalTransportationPlans/FeatureServer/5",
+    "label": "overlay_regulatory",
+    "confidence": 0.8,
+    "reason": "Regional grid polyline layer with road project attributes for overlay regulatory",
+    "method": "llm"
+  },
+  {
+    "source_layer": "https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/NLS_LocalTransportationPlans/FeatureServer/6",
+    "label": "overlay_regulatory",
+    "confidence": 0.75,
+    "reason": "Linear transit project polyline layer for overlay regulatory transit planning",
+    "method": "llm"
+  },
+  {
+    "source_layer": "https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/NorthLakeshoreWetlands/FeatureServer/0",
+    "label": "overlay_regulatory",
+    "confidence": 0.7,
+    "reason": "Transit plan polyline likely overlay regulatory for transportation",
+    "method": "llm"
+  },
+  {
+    "source_layer": "https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/NorthLakeshoreWetlands/FeatureServer/1",
+    "label": "overlay_regulatory",
+    "confidence": 0.9,
+    "reason": "Wetlands polygon layer used as overlay regulatory environmental constraint",
+    "method": "llm"
+  },
+  {
+    "source_layer": "https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/NorthLakeshoreWetlands/FeatureServer/2",
+    "label": "overlay_regulatory",
+    "confidence": 0.9,
+    "reason": "Wetland locations polygon layer for overlay regulatory environmental protection",
+    "method": "llm"
+  },
+  {
+    "source_layer": "https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/NorthLakeshoreWetlands/FeatureServer/3",
+    "label": "overlay_regulatory",
+    "confidence": 0.85,
+    "reason": "Soils polygon layer likely used for overlay regulatory environmental constraints",
+    "method": "llm"
+  },
+  {
+    "source_layer": "https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/NorthLakeshoreWetlands/FeatureServer/4",
+    "label": "overlay_regulatory",
+    "confidence": 0.85,
+    "reason": "Aquatic resources polygon layer for overlay regulatory environmental protection",
+    "method": "llm"
+  },
+  {
+    "source_layer": "https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/NorthLakeshoreWetlands/FeatureServer/5",
+    "label": "overlay_regulatory",
+    "confidence": 0.7,
+    "reason": "Modified alignments polyline likely overlay regulatory for planning",
+    "method": "llm"
+  },
+  {
+    "source_layer": "https://services.arcgis.com/xGNWaeXY0POVazgT/arcgis/rest/services/Addressing_WFL1/FeatureServer/8",
+    "label": "parcel",
+    "confidence": 0.9,
+    "reason": "Polygon layer of address system quadrants used for parcel or zoning boundaries",
+    "method": "llm"
+  },
+  {
+    "source_layer": "https://services1.arcgis.com/9DapJHuwsEakbYuW/arcgis/rest/services/December2022GeneralAnalysis2/FeatureServer/0",
+    "label": "uncertain",
+    "confidence": 0.3,
+    "reason": "Point layer of voting centers/dropboxes not relevant for zoning",
+    "method": "llm"
+  },
+  {
+    "source_layer": "https://services1.arcgis.com/9DapJHuwsEakbYuW/arcgis/rest/services/December2022GeneralAnalysis2/FeatureServer/13",
+    "label": "uncertain",
+    "confidence": 0.2,
+    "reason": "Tabular voter data with no geometry not relevant for zoning",
+    "method": "llm"
+  },
+  {
+    "source_layer": "https://services1.arcgis.com/9DapJHuwsEakbYuW/arcgis/rest/services/December2022GeneralAnalysis2/FeatureServer/17",
+    "label": "uncertain",
+    "confidence": 0.2,
+    "reason": "Tabular precinct voting locations data not relevant for zoning",
+    "method": "llm"
+  },
+  {
+    "source_layer": "https://services1.arcgis.com/9DapJHuwsEakbYuW/arcgis/rest/services/December2022GeneralAnalysis2/FeatureServer/18",
+    "label": "uncertain",
+    "confidence": 0.2,
+    "reason": "Tabular precinct voting locations data not relevant for zoning",
+    "method": "llm"
+  },
+  {
+    "source_layer": "https://services1.arcgis.com/9DapJHuwsEakbYuW/arcgis/rest/services/December2022GeneralAnalysis2/FeatureServer/2",
+    "label": "overlay_regulatory",
+    "confidence": 0.7,
+    "reason": "Voting precinct polygons may be used as overlay regulatory boundaries",
+    "method": "llm"
+  },
+  {
+    "source_layer": "https://services1.arcgis.com/9DapJHuwsEakbYuW/arcgis/rest/services/December2022GeneralAnalysis2/FeatureServer/21",
+    "label": "uncertain",
+    "confidence": 0.2,
+    "reason": "Tabular voter data not relevant for zoning",
+    "method": "llm"
+  },
+  {
+    "source_layer": "https://services1.arcgis.com/9DapJHuwsEakbYuW/arcgis/rest/services/December2022GeneralAnalysis2/FeatureServer/23",
+    "label": "uncertain",
+    "confidence": 0.2,
+    "reason": "Point voter address data not relevant for zoning",
+    "method": "llm"
+  },
+  {
+    "source_layer": "https://services1.arcgis.com/9DapJHuwsEakbYuW/arcgis/rest/services/December2022GeneralAnalysis2/FeatureServer/24",
+    "label": "uncertain",
+    "confidence": 0.2,
+    "reason": "Point voter address data not relevant for zoning",
+    "method": "llm"
+  },
+  {
+    "source_layer": "https://services1.arcgis.com/9DapJHuwsEakbYuW/arcgis/rest/services/December2022GeneralAnalysis2/FeatureServer/25",
+    "label": "uncertain",
+    "confidence": 0.2,
+    "reason": "Point voter address data not relevant for zoning",
+    "method": "llm"
+  },
+  {
+    "source_layer": "https://services1.arcgis.com/9DapJHuwsEakbYuW/arcgis/rest/services/December2022GeneralAnalysis2/FeatureServer/26",
+    "label": "uncertain",
+    "confidence": 0.2,
+    "reason": "Point voter address data not relevant for zoning",
+    "method": "llm"
+  },
+  {
+    "source_layer": "https://services1.arcgis.com/9DapJHuwsEakbYuW/arcgis/rest/services/December2022GeneralAnalysis2/FeatureServer/27",
+    "label": "uncertain",
+    "confidence": 0.2,
+    "reason": "Point voter address data not relevant for zoning",
+    "method": "llm"
+  },
+  {
+    "source_layer": "https://services1.arcgis.com/9DapJHuwsEakbYuW/arcgis/rest/services/December2022GeneralAnalysis2/FeatureServer/28",
+    "label": "uncertain",
+    "confidence": 0.2,
+    "reason": "Point voter address data not relevant for zoning",
+    "method": "llm"
+  },
+  {
+    "source_layer": "https://services1.arcgis.com/9DapJHuwsEakbYuW/arcgis/rest/services/December2022GeneralAnalysis2/FeatureServer/29",
+    "label": "uncertain",
+    "confidence": 0.2,
+    "reason": "Point voter address data not relevant for zoning",
+    "method": "llm"
+  },
+  {
+    "source_layer": "https://services1.arcgis.com/9DapJHuwsEakbYuW/arcgis/rest/services/December2022GeneralAnalysis2/FeatureServer/3",
+    "label": "core_zoning",
+    "confidence": 0.9,
+    "reason": "Polygon layer named MunicipalBoundary likely defines jurisdictional boundaries relevant for zoning.",
+    "method": "llm"
+  },
+  {
+    "source_layer": "https://services1.arcgis.com/9DapJHuwsEakbYuW/arcgis/rest/services/December2022GeneralAnalysis2/FeatureServer/32",
+    "label": "uncertain",
+    "confidence": 0.3,
+    "reason": "Point layer of voter addresses not directly related to zoning or parcels.",
+    "method": "llm"
+  },
+  {
+    "source_layer": "https://services1.arcgis.com/9DapJHuwsEakbYuW/arcgis/rest/services/December2022GeneralAnalysis2/FeatureServer/34",
+    "label": "uncertain",
+    "confidence": 0.3,
+    "reason": "Point layer of voter addresses not directly related to zoning or parcels.",
+    "method": "llm"
+  },
+  {
+    "source_layer": "https://services1.arcgis.com/9DapJHuwsEakbYuW/arcgis/rest/services/December2022GeneralAnalysis2/FeatureServer/36",
+    "label": "uncertain",
+    "confidence": 0.3,
+    "reason": "Point layer of voter addresses not directly related to zoning or parcels.",
+    "method": "llm"
+  },
+  {
+    "source_layer": "https://services1.arcgis.com/9DapJHuwsEakbYuW/arcgis/rest/services/December2022GeneralAnalysis2/FeatureServer/38",
+    "label": "uncertain",
+    "confidence": 0.3,
+    "reason": "Point layer of voter addresses not directly related to zoning or parcels.",
+    "method": "llm"
+  },
+  {
+    "source_layer": "https://services1.arcgis.com/9DapJHuwsEakbYuW/arcgis/rest/services/December2022GeneralAnalysis2/FeatureServer/40",
+    "label": "uncertain",
+    "confidence": 0.3,
+    "reason": "Point layer of voter addresses not directly related to zoning or parcels.",
+    "method": "llm"
+  },
+  {
+    "source_layer": "https://services1.arcgis.com/9DapJHuwsEakbYuW/arcgis/rest/services/December2022GeneralAnalysis2/FeatureServer/41",
+    "label": "uncertain",
+    "confidence": 0.3,
+    "reason": "Point layer of voter addresses not directly related to zoning or parcels.",
+    "method": "llm"
+  },
+  {
+    "source_layer": "https://services1.arcgis.com/9DapJHuwsEakbYuW/arcgis/rest/services/December2022GeneralAnalysis2/FeatureServer/42",
+    "label": "uncertain",
+    "confidence": 0.2,
+    "reason": "Polygon layer of voting precincts focused on election data, not zoning.",
+    "method": "llm"
+  },
+  {
+    "source_layer": "https://services1.arcgis.com/9DapJHuwsEakbYuW/arcgis/rest/services/December2022GeneralAnalysis2/FeatureServer/43",
+    "label": "uncertain",
+    "confidence": 0.2,
+    "reason": "Polygon layer of vote centers, unrelated to zoning or land development.",
+    "method": "llm"
+  },
+  {
+    "source_layer": "https://services1.arcgis.com/9DapJHuwsEakbYuW/arcgis/rest/services/December2022GeneralAnalysis2/FeatureServer/44",
+    "label": "uncertain",
+    "confidence": 0.2,
+    "reason": "Polygon layer with voting percentages, unrelated to zoning.",
+    "method": "llm"
+  },
+  {
+    "source_layer": "https://services1.arcgis.com/9DapJHuwsEakbYuW/arcgis/rest/services/December2022GeneralAnalysis2/FeatureServer/6",
+    "label": "uncertain",
+    "confidence": 0.3,
+    "reason": "Point layer of early voters, unrelated to zoning or parcels.",
+    "method": "llm"
+  }
+]

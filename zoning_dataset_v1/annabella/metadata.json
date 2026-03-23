@@ -1,0 +1,48 @@
+{
+  "city": "Annabella",
+  "city_slug": "annabella",
+  "county_name": "Sevier",
+  "zoning_layers_found": 3,
+  "overlay_layers_found": 0,
+  "parcel_layers_found": 0,
+  "feature_count": 2046,
+  "layer_sources": [
+    {
+      "name": "Roads",
+      "category": "zoning",
+      "source_layer": "https://services1.arcgis.com/99lidPhWCzftIe9K/ArcGIS/rest/services/UtahRoads/FeatureServer/0",
+      "feature_count": 2000,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Zoning",
+      "category": "zoning",
+      "source_layer": "https://services3.arcgis.com/9FIvW0PuNdKjEDaz/arcgis/rest/services/Annabella_Town_Zoning/FeatureServer/0",
+      "feature_count": 3,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    },
+    {
+      "name": "Voting Precincts Viewable",
+      "category": "zoning",
+      "source_layer": "https://services6.arcgis.com/yVGfJlcJzFU5V5RT/arcgis/rest/services/SevierCountyVotingPrecinctsOFFICIAL_PuplicView/FeatureServer/0",
+      "feature_count": 43,
+      "crs": {
+        "type": "name",
+        "properties": {
+          "name": "EPSG:4326"
+        }
+      }
+    }
+  ],
+  "documents": []
+}

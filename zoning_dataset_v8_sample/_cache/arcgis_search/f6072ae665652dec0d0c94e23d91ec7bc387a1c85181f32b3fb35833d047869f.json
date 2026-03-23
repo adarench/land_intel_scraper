@@ -1,0 +1,1 @@
+{"currentVersion": 11.4, "folders": [], "services": [{"name": "Health/InspectionZones", "type": "MapServer"}, {"name": "Health/SepticTanks", "type": "FeatureServer"}, {"name": "Health/SepticTanks", "type": "MapServer"}]}
