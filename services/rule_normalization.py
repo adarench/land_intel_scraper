@@ -233,6 +233,25 @@ def _missing_layout_fields(
     return missing
 
 
+def _rule_completeness_ratio(
+    *,
+    min_lot_size_sqft: Optional[float],
+    max_units_per_acre: Optional[float],
+    setbacks: dict[str, Optional[float]],
+    lot_coverage_limit: Optional[float],
+    max_lot_coverage: Optional[float],
+) -> float:
+    checks = [
+        min_lot_size_sqft is not None,
+        max_units_per_acre is not None,
+        setbacks.get("front") is not None,
+        setbacks.get("side") is not None,
+        setbacks.get("rear") is not None,
+        lot_coverage_limit is not None or max_lot_coverage is not None,
+    ]
+    return sum(1 for item in checks if item) / len(checks)
+
+
 def normalize_zoning_rules(match: OverlayMatch) -> dict[str, Any]:
     normalized_rule_record, normalized_rule_source = lookup_normalized_rule(
         match.jurisdiction,
@@ -257,6 +276,28 @@ def normalize_zoning_rules(match: OverlayMatch) -> dict[str, Any]:
         }
         rule_record = merged
         rule_source = normalized_rule_source
+
+    actual_min_lot_size_sqft = _normalize_lot_size_sqft(
+        _first_present(
+            rule_record,
+            "min_lot_size_sqft",
+            "minimum_lot_size_sqft",
+            "minimum parcel area",
+            "minimum lot size",
+            "MIN_LOTSIZ",
+            "MIN_LOT_SIZE",
+        )
+    )
+    actual_max_units = _coerce_float(
+        _first_present(rule_record, "max_units_per_acre", "density", "DENSITY", "MAX_DENSITY", "UNIT_RATE")
+    )
+    actual_setbacks = _normalize_setbacks(rule_record)
+    actual_lot_coverage_limit = _normalize_lot_coverage(
+        _first_present(rule_record, "lot_coverage_limit", "lot_coverage_max", "MAX_LOT_CO")
+    )
+    actual_max_lot_coverage = _normalize_lot_coverage(
+        _first_present(rule_record, "max_lot_coverage", "lot_coverage_limit", "lot_coverage_max", "MAX_LOT_CO")
+    )
 
     min_lot_size_sqft = _normalize_lot_size_sqft(
         _first_present(
@@ -315,6 +356,11 @@ def normalize_zoning_rules(match: OverlayMatch) -> dict[str, Any]:
         max_units_per_acre=max_units,
         setbacks=setbacks,
     )
+    actual_missing_layout_fields = _missing_layout_fields(
+        min_lot_size_sqft=actual_min_lot_size_sqft,
+        max_units_per_acre=actual_max_units,
+        setbacks=actual_setbacks,
+    )
     usability_hints = district_usability_hints(
         match.jurisdiction,
         match.district,
@@ -327,6 +373,14 @@ def normalize_zoning_rules(match: OverlayMatch) -> dict[str, Any]:
         usability_class = "partially_usable"
     else:
         usability_class = "non_usable"
+    rule_completeness = _rule_completeness_ratio(
+        min_lot_size_sqft=actual_min_lot_size_sqft,
+        max_units_per_acre=actual_max_units,
+        setbacks=actual_setbacks,
+        lot_coverage_limit=actual_lot_coverage_limit,
+        max_lot_coverage=actual_max_lot_coverage,
+    )
+    legal_reliability = not actual_missing_layout_fields
 
     logger.debug(
         "zoning_rule_normalization_completed",
@@ -359,6 +413,9 @@ def normalize_zoning_rules(match: OverlayMatch) -> dict[str, Any]:
         "dataset_path": str(match.dataset_dir),
         "district_name": match.district_name or rule_record.get("district_name") or rule_record.get("DESCRIPTION"),
         "rule_source": derived_from,
+        "source_type": "real_lookup",
+        "rule_completeness": rule_completeness,
+        "legal_reliability": legal_reliability,
         "usability_class": usability_class,
         "available_rule_fields": available_rule_fields,
         "missing_layout_fields": missing_layout_fields,

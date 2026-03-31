@@ -1,0 +1,481 @@
+{
+  "districts": {
+    "A": {
+      "aliases": [],
+      "allowed_use_types": [
+        "single_family_residential"
+      ],
+      "district": "A",
+      "height_limit_ft": 30.0,
+      "lot_coverage_max": null,
+      "max_building_height_ft": 30.0,
+      "max_lot_coverage": null,
+      "max_units_per_acre": 2.0,
+      "min_lot_depth_ft": null,
+      "min_lot_size_sqft": 21780.0,
+      "min_lot_width_ft": 100.0,
+      "setbacks": {
+        "front": 30.0,
+        "rear": 30.0,
+        "side": 10.0
+      },
+      "source_documents": [
+        "https://westvalleycity.municipal.codes/Code/7-6-202"
+      ]
+    },
+    "A-1": {
+      "aliases": [],
+      "allowed_use_types": [
+        "single_family_residential"
+      ],
+      "district": "A-1",
+      "height_limit_ft": 30.0,
+      "lot_coverage_max": null,
+      "max_building_height_ft": 30.0,
+      "max_lot_coverage": null,
+      "max_units_per_acre": 1.0,
+      "min_lot_depth_ft": null,
+      "min_lot_size_sqft": 43560.0,
+      "min_lot_width_ft": 100.0,
+      "setbacks": {
+        "front": 30.0,
+        "rear": 30.0,
+        "side": 10.0
+      },
+      "source_documents": [
+        "https://westvalleycity.municipal.codes/Code/7-6-202"
+      ]
+    },
+    "A-2": {
+      "aliases": [],
+      "allowed_use_types": [
+        "single_family_residential"
+      ],
+      "district": "A-2",
+      "height_limit_ft": 30.0,
+      "lot_coverage_max": null,
+      "max_building_height_ft": 30.0,
+      "max_lot_coverage": null,
+      "max_units_per_acre": 0.5,
+      "min_lot_depth_ft": null,
+      "min_lot_size_sqft": 87120.0,
+      "min_lot_width_ft": 100.0,
+      "setbacks": {
+        "front": 30.0,
+        "rear": 30.0,
+        "side": 10.0
+      },
+      "source_documents": [
+        "https://westvalleycity.municipal.codes/Code/7-6-202"
+      ]
+    },
+    "R-1-10": {
+      "aliases": [],
+      "allowed_use_types": [
+        "single_family_residential"
+      ],
+      "district": "R-1-10",
+      "height_limit_ft": 30.0,
+      "lot_coverage_max": null,
+      "max_building_height_ft": 30.0,
+      "max_lot_coverage": null,
+      "max_units_per_acre": 4.36,
+      "min_lot_depth_ft": null,
+      "min_lot_size_sqft": 10000.0,
+      "min_lot_width_ft": 90.0,
+      "setbacks": {
+        "front": 30.0,
+        "rear": 20.0,
+        "side": 8.0
+      },
+      "source_documents": [
+        "https://westvalleycity.municipal.codes/Code/7-6-202"
+      ]
+    },
+    "R-1-12": {
+      "aliases": [],
+      "allowed_use_types": [
+        "single_family_residential"
+      ],
+      "district": "R-1-12",
+      "height_limit_ft": 30.0,
+      "lot_coverage_max": null,
+      "max_building_height_ft": 30.0,
+      "max_lot_coverage": null,
+      "max_units_per_acre": 3.63,
+      "min_lot_depth_ft": null,
+      "min_lot_size_sqft": 12000.0,
+      "min_lot_width_ft": 90.0,
+      "setbacks": {
+        "front": 30.0,
+        "rear": 30.0,
+        "side": 10.0
+      },
+      "source_documents": [
+        "https://westvalleycity.municipal.codes/Code/7-6-202"
+      ]
+    },
+    "R-1-20": {
+      "aliases": [],
+      "allowed_use_types": [
+        "single_family_residential"
+      ],
+      "district": "R-1-20",
+      "height_limit_ft": 30.0,
+      "lot_coverage_max": null,
+      "max_building_height_ft": 30.0,
+      "max_lot_coverage": null,
+      "max_units_per_acre": 2.18,
+      "min_lot_depth_ft": null,
+      "min_lot_size_sqft": 20000.0,
+      "min_lot_width_ft": 100.0,
+      "setbacks": {
+        "front": 30.0,
+        "rear": 30.0,
+        "side": 10.0
+      },
+      "source_documents": [
+        "https://westvalleycity.municipal.codes/Code/7-6-202"
+      ]
+    },
+    "R-1-4": {
+      "aliases": [],
+      "allowed_use_types": [
+        "single_family_residential"
+      ],
+      "district": "R-1-4",
+      "height_limit_ft": 30.0,
+      "lot_coverage_max": null,
+      "max_building_height_ft": 30.0,
+      "max_lot_coverage": null,
+      "max_units_per_acre": 10.89,
+      "min_lot_depth_ft": null,
+      "min_lot_size_sqft": 4000.0,
+      "min_lot_width_ft": 50.0,
+      "setbacks": {
+        "front": 25.0,
+        "rear": 20.0,
+        "side": 0.0
+      },
+      "source_documents": [
+        "https://westvalleycity.municipal.codes/Code/7-6-202"
+      ]
+    },
+    "R-1-6": {
+      "aliases": [],
+      "allowed_use_types": [
+        "single_family_residential"
+      ],
+      "district": "R-1-6",
+      "height_limit_ft": 30.0,
+      "lot_coverage_max": null,
+      "max_building_height_ft": 30.0,
+      "max_lot_coverage": null,
+      "max_units_per_acre": 7.26,
+      "min_lot_depth_ft": null,
+      "min_lot_size_sqft": 6000.0,
+      "min_lot_width_ft": 65.0,
+      "setbacks": {
+        "front": 25.0,
+        "rear": 20.0,
+        "side": 6.0
+      },
+      "source_documents": [
+        "https://westvalleycity.municipal.codes/Code/7-6-202"
+      ]
+    },
+    "R-1-7": {
+      "aliases": [
+        "R17000"
+      ],
+      "allowed_use_types": [
+        "single_family_residential"
+      ],
+      "district": "R-1-7",
+      "height_limit_ft": 30.0,
+      "lot_coverage_max": null,
+      "max_building_height_ft": 30.0,
+      "max_lot_coverage": null,
+      "max_units_per_acre": 6.22,
+      "min_lot_depth_ft": null,
+      "min_lot_size_sqft": 7000.0,
+      "min_lot_width_ft": 70.0,
+      "setbacks": {
+        "front": 25.0,
+        "rear": 20.0,
+        "side": 8.0
+      },
+      "source_documents": [
+        "https://westvalleycity.municipal.codes/Code/7-6-202"
+      ]
+    },
+    "R-1-8": {
+      "aliases": [
+        "R-1-8, RS",
+        "R18"
+      ],
+      "allowed_use_types": [
+        "single_family_residential"
+      ],
+      "district": "R-1-8",
+      "height_limit_ft": 30.0,
+      "lot_coverage_max": null,
+      "max_building_height_ft": 30.0,
+      "max_lot_coverage": null,
+      "max_units_per_acre": 5.45,
+      "min_lot_depth_ft": null,
+      "min_lot_size_sqft": 8000.0,
+      "min_lot_width_ft": 80.0,
+      "setbacks": {
+        "front": 25.0,
+        "rear": 20.0,
+        "side": 8.0
+      },
+      "source_documents": [
+        "https://westvalleycity.municipal.codes/Code/7-6-202"
+      ]
+    },
+    "R-1-8DP": {
+      "aliases": [
+        "R-1-8",
+        "R-1-8, RS"
+      ],
+      "allowed_use_types": [
+        "single_family_residential"
+      ],
+      "district": "R-1-8DP",
+      "height_limit_ft": 30.0,
+      "lot_coverage_max": null,
+      "max_building_height_ft": 30.0,
+      "max_lot_coverage": null,
+      "max_units_per_acre": 5.45,
+      "min_lot_depth_ft": null,
+      "min_lot_size_sqft": 8000.0,
+      "min_lot_width_ft": 80.0,
+      "setbacks": {
+        "front": 25.0,
+        "rear": 20.0,
+        "side": 8.0
+      },
+      "source_documents": [
+        "https://westvalleycity.municipal.codes/Code/7-6-202"
+      ]
+    },
+    "R-2-6.5": {
+      "aliases": [],
+      "allowed_use_types": [
+        "single_family_residential",
+        "two_family_residential",
+        "duplex"
+      ],
+      "district": "R-2-6.5",
+      "height_limit_ft": 35.0,
+      "lot_coverage_max": null,
+      "max_building_height_ft": 35.0,
+      "max_lot_coverage": null,
+      "max_units_per_acre": 6.7,
+      "min_lot_depth_ft": null,
+      "min_lot_size_sqft": 6500.0,
+      "min_lot_width_ft": 60.0,
+      "setbacks": {
+        "front": 25.0,
+        "rear": 20.0,
+        "side": 8.0
+      },
+      "source_documents": [
+        "https://westvalleycity.municipal.codes/Code/7-6-202"
+      ]
+    },
+    "R-2-8": {
+      "aliases": [],
+      "allowed_use_types": [
+        "single_family_residential",
+        "two_family_residential",
+        "duplex"
+      ],
+      "district": "R-2-8",
+      "height_limit_ft": 35.0,
+      "lot_coverage_max": null,
+      "max_building_height_ft": 35.0,
+      "max_lot_coverage": null,
+      "max_units_per_acre": 5.45,
+      "min_lot_depth_ft": null,
+      "min_lot_size_sqft": 8000.0,
+      "min_lot_width_ft": 80.0,
+      "setbacks": {
+        "front": 25.0,
+        "rear": 20.0,
+        "side": 8.0
+      },
+      "source_documents": [
+        "https://westvalleycity.municipal.codes/Code/7-6-202"
+      ]
+    },
+    "R-4-8.5": {
+      "aliases": [
+        "R-4"
+      ],
+      "allowed_use_types": [
+        "multifamily_residential"
+      ],
+      "district": "R-4-8.5",
+      "height_limit_ft": 35.0,
+      "lot_coverage_max": null,
+      "max_building_height_ft": 35.0,
+      "max_lot_coverage": null,
+      "max_units_per_acre": 4.84,
+      "min_lot_depth_ft": null,
+      "min_lot_size_sqft": 9000.0,
+      "min_lot_width_ft": 80.0,
+      "setbacks": {
+        "front": 25.0,
+        "rear": 30.0,
+        "side": 10.0
+      },
+      "source_documents": [
+        "https://westvalleycity.municipal.codes/Code/7-6-202"
+      ]
+    },
+    "RB": {
+      "aliases": [],
+      "allowed_use_types": [
+        "single_family_residential",
+        "residential_business"
+      ],
+      "district": "RB",
+      "height_limit_ft": 35.0,
+      "lot_coverage_max": null,
+      "max_building_height_ft": 35.0,
+      "max_lot_coverage": null,
+      "max_units_per_acre": 5.45,
+      "min_lot_depth_ft": null,
+      "min_lot_size_sqft": 8000.0,
+      "min_lot_width_ft": 70.0,
+      "setbacks": {
+        "front": 25.0,
+        "rear": 20.0,
+        "side": 10.0
+      },
+      "source_documents": [
+        "https://westvalleycity.municipal.codes/Code/7-6-202"
+      ]
+    },
+    "RE": {
+      "aliases": [],
+      "allowed_use_types": [
+        "single_family_residential"
+      ],
+      "district": "RE",
+      "height_limit_ft": 30.0,
+      "lot_coverage_max": null,
+      "max_building_height_ft": 30.0,
+      "max_lot_coverage": null,
+      "max_units_per_acre": 3.63,
+      "min_lot_depth_ft": null,
+      "min_lot_size_sqft": 12000.0,
+      "min_lot_width_ft": 100.0,
+      "setbacks": {
+        "front": 30.0,
+        "rear": 30.0,
+        "side": 10.0
+      },
+      "source_documents": [
+        "https://westvalleycity.municipal.codes/Code/7-6-202"
+      ]
+    },
+    "RM": {
+      "aliases": [],
+      "allowed_use_types": [
+        "multifamily_residential"
+      ],
+      "district": "RM",
+      "height_limit_ft": 75.0,
+      "lot_coverage_max": null,
+      "max_building_height_ft": 75.0,
+      "max_lot_coverage": null,
+      "max_units_per_acre": 2.18,
+      "min_lot_depth_ft": null,
+      "min_lot_size_sqft": 20000.0,
+      "min_lot_width_ft": 100.0,
+      "setbacks": {
+        "front": 25.0,
+        "rear": 20.0,
+        "side": 10.0
+      },
+      "source_documents": [
+        "https://westvalleycity.municipal.codes/Code/7-6-202"
+      ]
+    },
+    "RMH": {
+      "aliases": [],
+      "allowed_use_types": [
+        "manufactured_housing"
+      ],
+      "district": "RMH",
+      "height_limit_ft": 12.0,
+      "lot_coverage_max": null,
+      "max_building_height_ft": 12.0,
+      "max_lot_coverage": null,
+      "max_units_per_acre": 0.2,
+      "min_lot_depth_ft": null,
+      "min_lot_size_sqft": 217800.0,
+      "min_lot_width_ft": null,
+      "setbacks": {
+        "front": 25.0,
+        "rear": 10.0,
+        "side": 7.5
+      },
+      "source_documents": [
+        "https://westvalleycity.municipal.codes/Code/7-6-202"
+      ]
+    },
+    "RS": {
+      "aliases": [
+        "R-1-8, RS"
+      ],
+      "allowed_use_types": [
+        "single_family_residential"
+      ],
+      "district": "RS",
+      "height_limit_ft": 30.0,
+      "lot_coverage_max": null,
+      "max_building_height_ft": 30.0,
+      "max_lot_coverage": null,
+      "max_units_per_acre": 5.45,
+      "min_lot_depth_ft": null,
+      "min_lot_size_sqft": 8000.0,
+      "min_lot_width_ft": 80.0,
+      "setbacks": {
+        "front": 25.0,
+        "rear": 20.0,
+        "side": 8.0
+      },
+      "source_documents": [
+        "https://westvalleycity.municipal.codes/Code/7-6-202"
+      ]
+    },
+    "SH": {
+      "aliases": [],
+      "allowed_use_types": null,
+      "district": "SH",
+      "height_limit_ft": 36.0,
+      "lot_coverage_max": null,
+      "max_building_height_ft": 36.0,
+      "max_lot_coverage": null,
+      "max_units_per_acre": 2.18,
+      "min_lot_depth_ft": null,
+      "min_lot_size_sqft": 20000.0,
+      "min_lot_width_ft": 100.0,
+      "setbacks": {
+        "front": 25.0,
+        "rear": 20.0,
+        "side": 10.0
+      },
+      "source_documents": [
+        "https://westvalleycity.municipal.codes/Code/7-6-202"
+      ]
+    }
+  },
+  "jurisdiction": "West Valley City",
+  "jurisdiction_slug": "west-valley-city"
+}

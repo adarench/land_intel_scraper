@@ -1,0 +1,28 @@
+{
+  "city": "West Valley City",
+  "city_slug": "west-valley-city",
+  "county_name": "Salt Lake",
+  "feature_count": 497,
+  "geometry_validation": {
+    "input_feature_count": 497,
+    "input_invalid_geometry_count": 0,
+    "input_polygon_feature_count": 497,
+    "output_feature_count": 497,
+    "output_invalid_geometry_count": 0
+  },
+  "layer_sources": [
+    {
+      "category": "zoning",
+      "crs": {
+        "properties": {
+          "name": "EPSG:4326"
+        },
+        "type": "name"
+      },
+      "feature_count": 497,
+      "name": "West Valley City Zoning",
+      "source_layer": "https://gisserver.wvc-ut.gov/server/rest/services/CityWebsite/ZoningSymbols_ZoningCityWebsite/MapServer/0"
+    }
+  ],
+  "source_type": "arcgis_rest"
+}
