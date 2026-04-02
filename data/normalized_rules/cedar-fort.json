@@ -1,0 +1,95 @@
+{
+  "jurisdiction": "Cedar Fort",
+  "jurisdiction_slug": "cedar-fort",
+  "extraction_method": "derived_from_zone_codes",
+  "districts": {
+    "RA-2": {
+      "district": "RA-2",
+      "district_name": "Residential Agricultural",
+      "aliases": [],
+      "min_lot_size_sqft": 87120.0,
+      "max_units_per_acre": 0.5,
+      "setbacks": {
+        "front": 30.0,
+        "side": 15.0,
+        "rear": 30.0
+      },
+      "max_building_height_ft": 35.0,
+      "max_lot_coverage": 0.25,
+      "min_lot_width_ft": null,
+      "min_lot_depth_ft": null,
+      "allowed_use_types": [
+        "single_family_residential"
+      ],
+      "source_documents": [
+        "derived_from_zone_code"
+      ]
+    },
+    "RA-1": {
+      "district": "RA-1",
+      "district_name": "Residential Agricultural",
+      "aliases": [],
+      "min_lot_size_sqft": 43560.0,
+      "max_units_per_acre": 1.0,
+      "setbacks": {
+        "front": 30.0,
+        "side": 15.0,
+        "rear": 30.0
+      },
+      "max_building_height_ft": 35.0,
+      "max_lot_coverage": 0.25,
+      "min_lot_width_ft": null,
+      "min_lot_depth_ft": null,
+      "allowed_use_types": [
+        "single_family_residential"
+      ],
+      "source_documents": [
+        "derived_from_zone_code"
+      ]
+    },
+    "RA-4": {
+      "district": "RA-4",
+      "district_name": "Residential Agricultural",
+      "aliases": [],
+      "min_lot_size_sqft": 174240.0,
+      "max_units_per_acre": 0.25,
+      "setbacks": {
+        "front": 30.0,
+        "side": 15.0,
+        "rear": 30.0
+      },
+      "max_building_height_ft": 35.0,
+      "max_lot_coverage": 0.25,
+      "min_lot_width_ft": null,
+      "min_lot_depth_ft": null,
+      "allowed_use_types": [
+        "single_family_residential"
+      ],
+      "source_documents": [
+        "derived_from_zone_code"
+      ]
+    },
+    "RA-5": {
+      "district": "RA-5",
+      "district_name": "Residential Agricultural",
+      "aliases": [],
+      "min_lot_size_sqft": 217800.0,
+      "max_units_per_acre": 0.2,
+      "setbacks": {
+        "front": 30.0,
+        "side": 15.0,
+        "rear": 30.0
+      },
+      "max_building_height_ft": 35.0,
+      "max_lot_coverage": 0.25,
+      "min_lot_width_ft": null,
+      "min_lot_depth_ft": null,
+      "allowed_use_types": [
+        "single_family_residential"
+      ],
+      "source_documents": [
+        "derived_from_zone_code"
+      ]
+    }
+  }
+}

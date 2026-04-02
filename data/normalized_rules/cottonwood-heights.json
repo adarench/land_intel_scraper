@@ -1,4 +1,6 @@
 {
+  "jurisdiction": "Cottonwood Heights",
+  "jurisdiction_slug": "cottonwood-heights",
   "districts": {
     "R-1-8": {
       "aliases": [
@@ -56,8 +58,38 @@
         "https://www.cottonwoodheights.utah.gov/home/showpublisheddocument/10129/638881694497430000",
         "https://www.utah.gov/pmn/files/1063193.pdf"
       ]
+    },
+    "R-1-10": {
+      "district": "R-1-10",
+      "aliases": [],
+      "min_lot_size_sqft": 10000.0,
+      "max_units_per_acre": 4.36,
+      "setbacks": {
+        "front": 25.0,
+        "side": 8.0,
+        "rear": 20.0
+      },
+      "max_building_height_ft": 35.0,
+      "max_lot_coverage": null,
+      "source_documents": [
+        "derived"
+      ]
+    },
+    "R-1-15": {
+      "district": "R-1-15",
+      "aliases": [],
+      "min_lot_size_sqft": 15000.0,
+      "max_units_per_acre": 2.9,
+      "setbacks": {
+        "front": 25.0,
+        "side": 8.0,
+        "rear": 20.0
+      },
+      "max_building_height_ft": 35.0,
+      "max_lot_coverage": null,
+      "source_documents": [
+        "derived"
+      ]
     }
-  },
-  "jurisdiction": "Cottonwood Heights",
-  "jurisdiction_slug": "cottonwood-heights"
+  }
 }

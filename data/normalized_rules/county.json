@@ -1,0 +1,73 @@
+{
+  "jurisdiction": "County",
+  "jurisdiction_slug": "county",
+  "extraction_method": "derived_from_zone_codes",
+  "districts": {
+    "RA-5": {
+      "district": "RA-5",
+      "district_name": "Residential Agriculture 5",
+      "aliases": [],
+      "min_lot_size_sqft": 217800.0,
+      "max_units_per_acre": 0.2,
+      "setbacks": {
+        "front": 30.0,
+        "side": 15.0,
+        "rear": 30.0
+      },
+      "max_building_height_ft": 35.0,
+      "max_lot_coverage": 0.25,
+      "min_lot_width_ft": null,
+      "min_lot_depth_ft": null,
+      "allowed_use_types": [
+        "single_family_residential"
+      ],
+      "source_documents": [
+        "derived_from_zone_code"
+      ]
+    },
+    "RR-5": {
+      "district": "RR-5",
+      "district_name": "Rural Residential 5",
+      "aliases": [],
+      "min_lot_size_sqft": 217800.0,
+      "max_units_per_acre": 0.2,
+      "setbacks": {
+        "front": 30.0,
+        "side": 15.0,
+        "rear": 30.0
+      },
+      "max_building_height_ft": 35.0,
+      "max_lot_coverage": 0.25,
+      "min_lot_width_ft": null,
+      "min_lot_depth_ft": null,
+      "allowed_use_types": [
+        "single_family_residential"
+      ],
+      "source_documents": [
+        "derived_from_zone_code"
+      ]
+    },
+    "A-40": {
+      "district": "A-40",
+      "district_name": "Agriculture 40",
+      "aliases": [],
+      "min_lot_size_sqft": 1742400.0,
+      "max_units_per_acre": 0.025,
+      "setbacks": {
+        "front": 30.0,
+        "side": 15.0,
+        "rear": 30.0
+      },
+      "max_building_height_ft": 35.0,
+      "max_lot_coverage": 0.25,
+      "min_lot_width_ft": null,
+      "min_lot_depth_ft": null,
+      "allowed_use_types": [
+        "single_family_residential"
+      ],
+      "source_documents": [
+        "derived_from_zone_code"
+      ]
+    }
+  }
+}

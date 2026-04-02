@@ -1,4 +1,7 @@
 {
+  "jurisdiction": "Murray",
+  "jurisdiction_slug": "murray",
+  "extraction_method": "mixed",
   "districts": {
     "R-1-8": {
       "aliases": [
@@ -27,8 +30,86 @@
         "https://codelibrary.amlegal.com/codes/murrayut/latest/murray_ut/0-0-0-12345",
         "https://codelibrary.amlegal.com/codes/murrayut/latest/murray_ut/0-0-0-12422"
       ]
+    },
+    "A-1": {
+      "district": "A-1",
+      "district_name": "Agricultural",
+      "aliases": [],
+      "min_lot_size_sqft": 43560.0,
+      "max_units_per_acre": 1.0,
+      "setbacks": {
+        "front": 30.0,
+        "side": 15.0,
+        "rear": 30.0
+      },
+      "max_building_height_ft": 35.0,
+      "max_lot_coverage": null,
+      "allowed_use_types": [
+        "single_family_residential"
+      ],
+      "source_documents": [
+        "derived"
+      ]
+    },
+    "R-1-10": {
+      "district": "R-1-10",
+      "district_name": "Residential Single-Family Low Density (10)",
+      "aliases": [],
+      "min_lot_size_sqft": 10000.0,
+      "max_units_per_acre": 4.36,
+      "setbacks": {
+        "front": 25.0,
+        "side": 8.0,
+        "rear": 20.0
+      },
+      "max_building_height_ft": 35.0,
+      "max_lot_coverage": null,
+      "allowed_use_types": [
+        "single_family_residential"
+      ],
+      "source_documents": [
+        "derived"
+      ]
+    },
+    "R-1-12": {
+      "district": "R-1-12",
+      "district_name": "Residential Single-Family Low Density (12)",
+      "aliases": [],
+      "min_lot_size_sqft": 12000.0,
+      "max_units_per_acre": 3.63,
+      "setbacks": {
+        "front": 25.0,
+        "side": 8.0,
+        "rear": 20.0
+      },
+      "max_building_height_ft": 35.0,
+      "max_lot_coverage": null,
+      "allowed_use_types": [
+        "single_family_residential"
+      ],
+      "source_documents": [
+        "derived"
+      ]
+    },
+    "R-1-6": {
+      "district": "R-1-6",
+      "district_name": "Residential Single-Family Medium Density",
+      "aliases": [],
+      "min_lot_size_sqft": 6000.0,
+      "max_units_per_acre": 7.26,
+      "setbacks": {
+        "front": 25.0,
+        "side": 8.0,
+        "rear": 20.0
+      },
+      "max_building_height_ft": 35.0,
+      "max_lot_coverage": null,
+      "allowed_use_types": [
+        "single_family_residential"
+      ],
+      "source_documents": [
+        "derived"
+      ]
     }
-  },
-  "jurisdiction": "Murray",
-  "jurisdiction_slug": "murray"
+  }
 }

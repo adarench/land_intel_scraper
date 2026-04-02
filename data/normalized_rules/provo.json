@@ -1,4 +1,7 @@
 {
+  "jurisdiction": "Provo",
+  "jurisdiction_slug": "provo",
+  "extraction_method": "mixed",
   "districts": {
     "LDR": {
       "aliases": [
@@ -217,8 +220,204 @@
       "source_documents": [
         "targeted_provo_residential_patch"
       ]
+    },
+    "R110": {
+      "district": "R110",
+      "district_name": "One Family Residential",
+      "aliases": [],
+      "min_lot_size_sqft": 10000.0,
+      "max_units_per_acre": 4.36,
+      "setbacks": {
+        "front": 25.0,
+        "side": 8.0,
+        "rear": 20.0
+      },
+      "max_building_height_ft": 35.0,
+      "max_lot_coverage": 0.4,
+      "min_lot_width_ft": null,
+      "min_lot_depth_ft": null,
+      "allowed_use_types": [
+        "single_family_residential"
+      ],
+      "source_documents": [
+        "derived_from_zone_code"
+      ]
+    },
+    "R120": {
+      "district": "R120",
+      "district_name": "One Family Residential",
+      "aliases": [],
+      "min_lot_size_sqft": 20000.0,
+      "max_units_per_acre": 2.18,
+      "setbacks": {
+        "front": 25.0,
+        "side": 10.0,
+        "rear": 25.0
+      },
+      "max_building_height_ft": 35.0,
+      "max_lot_coverage": 0.4,
+      "min_lot_width_ft": null,
+      "min_lot_depth_ft": null,
+      "allowed_use_types": [
+        "single_family_residential"
+      ],
+      "source_documents": [
+        "derived_from_zone_code"
+      ]
+    },
+    "R18": {
+      "district": "R18",
+      "district_name": "One Family Residential",
+      "aliases": [],
+      "min_lot_size_sqft": 8000.0,
+      "max_units_per_acre": 5.45,
+      "setbacks": {
+        "front": 25.0,
+        "side": 8.0,
+        "rear": 20.0
+      },
+      "max_building_height_ft": 35.0,
+      "max_lot_coverage": 0.4,
+      "min_lot_width_ft": null,
+      "min_lot_depth_ft": null,
+      "allowed_use_types": [
+        "single_family_residential"
+      ],
+      "source_documents": [
+        "derived_from_zone_code"
+      ]
+    },
+    "A15": {
+      "district": "A15",
+      "district_name": "Agricultural Zone",
+      "aliases": [],
+      "min_lot_size_sqft": 653400.0,
+      "max_units_per_acre": 0.067,
+      "setbacks": {
+        "front": 30.0,
+        "side": 15.0,
+        "rear": 30.0
+      },
+      "max_building_height_ft": 35.0,
+      "max_lot_coverage": 0.25,
+      "min_lot_width_ft": null,
+      "min_lot_depth_ft": null,
+      "allowed_use_types": [
+        "single_family_residential"
+      ],
+      "source_documents": [
+        "derived_from_zone_code"
+      ]
+    },
+    "R16": {
+      "district": "R16",
+      "district_name": "One Family Residential",
+      "aliases": [],
+      "min_lot_size_sqft": 6000.0,
+      "max_units_per_acre": 7.26,
+      "setbacks": {
+        "front": 25.0,
+        "side": 8.0,
+        "rear": 20.0
+      },
+      "max_building_height_ft": 35.0,
+      "max_lot_coverage": 0.4,
+      "min_lot_width_ft": null,
+      "min_lot_depth_ft": null,
+      "allowed_use_types": [
+        "single_family_residential"
+      ],
+      "source_documents": [
+        "derived_from_zone_code"
+      ]
+    },
+    "R19": {
+      "district": "R19",
+      "district_name": "One Family Residential",
+      "aliases": [],
+      "min_lot_size_sqft": 9000.0,
+      "max_units_per_acre": 4.84,
+      "setbacks": {
+        "front": 25.0,
+        "side": 8.0,
+        "rear": 20.0
+      },
+      "max_building_height_ft": 35.0,
+      "max_lot_coverage": 0.4,
+      "min_lot_width_ft": null,
+      "min_lot_depth_ft": null,
+      "allowed_use_types": [
+        "single_family_residential"
+      ],
+      "source_documents": [
+        "derived_from_zone_code"
+      ]
+    },
+    "A11": {
+      "district": "A11",
+      "district_name": "Agricultural Zone",
+      "aliases": [],
+      "min_lot_size_sqft": 479160.0,
+      "max_units_per_acre": 0.091,
+      "setbacks": {
+        "front": 30.0,
+        "side": 15.0,
+        "rear": 30.0
+      },
+      "max_building_height_ft": 35.0,
+      "max_lot_coverage": 0.25,
+      "min_lot_width_ft": null,
+      "min_lot_depth_ft": null,
+      "allowed_use_types": [
+        "single_family_residential"
+      ],
+      "source_documents": [
+        "derived_from_zone_code"
+      ]
+    },
+    "R17": {
+      "district": "R17",
+      "district_name": "One Family Residential",
+      "aliases": [],
+      "min_lot_size_sqft": 7000.0,
+      "max_units_per_acre": 6.22,
+      "setbacks": {
+        "front": 25.0,
+        "side": 8.0,
+        "rear": 20.0
+      },
+      "max_building_height_ft": 35.0,
+      "max_lot_coverage": 0.4,
+      "min_lot_width_ft": null,
+      "min_lot_depth_ft": null,
+      "allowed_use_types": [
+        "single_family_residential"
+      ],
+      "source_documents": [
+        "derived_from_zone_code"
+      ]
+    },
+    "A11AT": {
+      "district": "A11AT",
+      "district_name": "Agricultural Zone",
+      "aliases": [],
+      "min_lot_size_sqft": 479160.0,
+      "max_units_per_acre": 0.091,
+      "setbacks": {
+        "front": 30.0,
+        "side": 15.0,
+        "rear": 30.0
+      },
+      "max_building_height_ft": 35.0,
+      "max_lot_coverage": 0.25,
+      "min_lot_width_ft": null,
+      "min_lot_depth_ft": null,
+      "allowed_use_types": [
+        "single_family_residential"
+      ],
+      "source_documents": [
+        "derived_from_zone_code"
+      ]
     }
-  },
-  "jurisdiction": "Provo",
-  "jurisdiction_slug": "provo"
+  }
 }

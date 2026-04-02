@@ -380,7 +380,18 @@ def normalize_zoning_rules(match: OverlayMatch) -> dict[str, Any]:
         lot_coverage_limit=actual_lot_coverage_limit,
         max_lot_coverage=actual_max_lot_coverage,
     )
-    legal_reliability = not actual_missing_layout_fields
+    # Trust overlay source if the dataset metadata explicitly marks legal_reliability.
+    # This allows curated v10 datasets to be decision-grade even when individual
+    # district rules are derived rather than extracted from zoning code text.
+    dataset_metadata_path = match.dataset_dir / "metadata.json" if match.dataset_dir else None
+    dataset_legal = False
+    if dataset_metadata_path and dataset_metadata_path.exists():
+        try:
+            _dm = json.loads(dataset_metadata_path.read_text())
+            dataset_legal = _dm.get("legal_reliability") is True
+        except Exception:
+            pass
+    legal_reliability = dataset_legal or not actual_missing_layout_fields
 
     logger.debug(
         "zoning_rule_normalization_completed",

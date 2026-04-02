@@ -1,0 +1,29 @@
+{
+  "jurisdiction": "South Jordan",
+  "jurisdiction_slug": "south-jordan",
+  "extraction_method": "llm_claude",
+  "districts": {
+    "R-1-8": {
+      "district": "R-1-8",
+      "aliases": [],
+      "min_lot_size_sqft": 8000,
+      "max_units_per_acre": 5.0,
+      "setbacks": {
+        "front": 25.0,
+        "side": 8.0,
+        "rear": 20.0
+      },
+      "max_building_height_ft": 35.0,
+      "max_lot_coverage": 0.45,
+      "min_lot_width_ft": 50.0,
+      "min_lot_depth_ft": null,
+      "allowed_use_types": [
+        "single_family_residential"
+      ],
+      "source_documents": [
+        "llm_extraction"
+      ],
+      "district_name": "Residential"
+    }
+  }
+}

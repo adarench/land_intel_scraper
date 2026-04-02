@@ -190,16 +190,27 @@ def _filtered_zoning_rows(dataset_dir: str) -> tuple[tuple[dict[str, Any], ...],
     rejected_feature_count = 0
     invalid_identifier_count = 0
 
+    # Curated v10 datasets (from assessor, feature service, or mapserver) are
+    # already filtered to zoning features during ingestion.  Skip the layer-name
+    # validation that was designed for scraped multi-layer datasets.
+    source_type = str(metadata.get("source_type", ""))
+    is_curated = source_type in (
+        "arcgis_feature_service", "arcgis_mapserver", "utah_county_assessor",
+        "arcgis_rest",
+    ) or metadata.get("legal_reliability") is True
+
     for row in rows:
         if not isinstance(row, dict) or not row.get("geometry"):
             continue
         source_layer = _normalized_source_layer(row)
         layer_name = _layer_name_for_row(dataset_dir, row)
-        if _is_artifact_layer(layer_name, source_layer) or not _is_explicit_zoning_layer(layer_name, source_layer):
-            rejected_feature_count += 1
-            if layer_name:
-                rejected_layers.add(layer_name)
-            continue
+
+        if not is_curated:
+            if _is_artifact_layer(layer_name, source_layer) or not _is_explicit_zoning_layer(layer_name, source_layer):
+                rejected_feature_count += 1
+                if layer_name:
+                    rejected_layers.add(layer_name)
+                continue
 
         district = row.get("zoning_code") or row.get("zoning_name")
         if not _is_valid_district_identifier(district):

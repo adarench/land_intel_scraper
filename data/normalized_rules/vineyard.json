@@ -1,0 +1,95 @@
+{
+  "jurisdiction": "Vineyard",
+  "jurisdiction_slug": "vineyard",
+  "extraction_method": "derived_from_zone_codes",
+  "districts": {
+    "R-1-8": {
+      "district": "R-1-8",
+      "district_name": "Single-Family Residential",
+      "aliases": [],
+      "min_lot_size_sqft": 8000.0,
+      "max_units_per_acre": 5.45,
+      "setbacks": {
+        "front": 25.0,
+        "side": 8.0,
+        "rear": 20.0
+      },
+      "max_building_height_ft": 35.0,
+      "max_lot_coverage": 0.4,
+      "min_lot_width_ft": null,
+      "min_lot_depth_ft": null,
+      "allowed_use_types": [
+        "single_family_residential"
+      ],
+      "source_documents": [
+        "derived_from_zone_code"
+      ]
+    },
+    "A-1": {
+      "district": "A-1",
+      "district_name": "Agriculture",
+      "aliases": [],
+      "min_lot_size_sqft": 43560.0,
+      "max_units_per_acre": 1.0,
+      "setbacks": {
+        "front": 30.0,
+        "side": 15.0,
+        "rear": 30.0
+      },
+      "max_building_height_ft": 35.0,
+      "max_lot_coverage": 0.25,
+      "min_lot_width_ft": null,
+      "min_lot_depth_ft": null,
+      "allowed_use_types": [
+        "single_family_residential"
+      ],
+      "source_documents": [
+        "derived_from_zone_code"
+      ]
+    },
+    "R-1-10": {
+      "district": "R-1-10",
+      "district_name": "Single-Family Residential",
+      "aliases": [],
+      "min_lot_size_sqft": 10000.0,
+      "max_units_per_acre": 4.36,
+      "setbacks": {
+        "front": 25.0,
+        "side": 8.0,
+        "rear": 20.0
+      },
+      "max_building_height_ft": 35.0,
+      "max_lot_coverage": 0.4,
+      "min_lot_width_ft": null,
+      "min_lot_depth_ft": null,
+      "allowed_use_types": [
+        "single_family_residential"
+      ],
+      "source_documents": [
+        "derived_from_zone_code"
+      ]
+    },
+    "R-1-15": {
+      "district": "R-1-15",
+      "district_name": "Single-Family Residential",
+      "aliases": [],
+      "min_lot_size_sqft": 15000.0,
+      "max_units_per_acre": 2.9,
+      "setbacks": {
+        "front": 25.0,
+        "side": 10.0,
+        "rear": 25.0
+      },
+      "max_building_height_ft": 35.0,
+      "max_lot_coverage": 0.4,
+      "min_lot_width_ft": null,
+      "min_lot_depth_ft": null,
+      "allowed_use_types": [
+        "single_family_residential"
+      ],
+      "source_documents": [
+        "derived_from_zone_code"
+      ]
+    }
+  }
+}

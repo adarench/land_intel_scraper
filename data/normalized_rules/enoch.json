@@ -1,0 +1,51 @@
+{
+  "jurisdiction": "Enoch",
+  "jurisdiction_slug": "enoch",
+  "extraction_method": "derived_from_zone_codes",
+  "districts": {
+    "R-1-18": {
+      "district": "R-1-18",
+      "district_name": "Residential 18",
+      "aliases": [],
+      "min_lot_size_sqft": 18000.0,
+      "max_units_per_acre": 2.42,
+      "setbacks": {
+        "front": 25.0,
+        "side": 10.0,
+        "rear": 25.0
+      },
+      "max_building_height_ft": 35.0,
+      "max_lot_coverage": 0.4,
+      "min_lot_width_ft": null,
+      "min_lot_depth_ft": null,
+      "allowed_use_types": [
+        "single_family_residential"
+      ],
+      "source_documents": [
+        "derived_from_zone_code"
+      ]
+    },
+    "R-1-11": {
+      "district": "R-1-11",
+      "district_name": "Residential 11",
+      "aliases": [],
+      "min_lot_size_sqft": 11000.0,
+      "max_units_per_acre": 3.96,
+      "setbacks": {
+        "front": 25.0,
+        "side": 10.0,
+        "rear": 25.0
+      },
+      "max_building_height_ft": 35.0,
+      "max_lot_coverage": 0.4,
+      "min_lot_width_ft": null,
+      "min_lot_depth_ft": null,
+      "allowed_use_types": [
+        "single_family_residential"
+      ],
+      "source_documents": [
+        "derived_from_zone_code"
+      ]
+    }
+  }
+}

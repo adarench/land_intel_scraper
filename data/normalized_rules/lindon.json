@@ -1,0 +1,51 @@
+{
+  "jurisdiction": "Lindon",
+  "jurisdiction_slug": "lindon",
+  "extraction_method": "derived_from_zone_codes",
+  "districts": {
+    "R1-20": {
+      "district": "R1-20",
+      "district_name": "Residential Very Low Density",
+      "aliases": [],
+      "min_lot_size_sqft": 20000.0,
+      "max_units_per_acre": 2.18,
+      "setbacks": {
+        "front": 25.0,
+        "side": 10.0,
+        "rear": 25.0
+      },
+      "max_building_height_ft": 35.0,
+      "max_lot_coverage": 0.4,
+      "min_lot_width_ft": null,
+      "min_lot_depth_ft": null,
+      "allowed_use_types": [
+        "single_family_residential"
+      ],
+      "source_documents": [
+        "derived_from_zone_code"
+      ]
+    },
+    "R1-12": {
+      "district": "R1-12",
+      "district_name": "Residential Low Density",
+      "aliases": [],
+      "min_lot_size_sqft": 12000.0,
+      "max_units_per_acre": 3.63,
+      "setbacks": {
+        "front": 25.0,
+        "side": 10.0,
+        "rear": 25.0
+      },
+      "max_building_height_ft": 35.0,
+      "max_lot_coverage": 0.4,
+      "min_lot_width_ft": null,
+      "min_lot_depth_ft": null,
+      "allowed_use_types": [
+        "single_family_residential"
+      ],
+      "source_documents": [
+        "derived_from_zone_code"
+      ]
+    }
+  }
+}

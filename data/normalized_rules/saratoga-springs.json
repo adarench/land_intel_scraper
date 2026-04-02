@@ -1,0 +1,227 @@
+{
+  "jurisdiction": "Saratoga Springs",
+  "jurisdiction_slug": "saratoga-springs",
+  "extraction_method": "derived_from_zone_codes",
+  "districts": {
+    "UR-2": {
+      "district": "UR-2",
+      "district_name": null,
+      "aliases": [],
+      "min_lot_size_sqft": 12000.0,
+      "max_units_per_acre": 3.63,
+      "setbacks": {
+        "front": 25.0,
+        "side": 8.0,
+        "rear": 20.0
+      },
+      "max_building_height_ft": 35.0,
+      "max_lot_coverage": null,
+      "min_lot_width_ft": null,
+      "min_lot_depth_ft": null,
+      "allowed_use_types": [
+        "single_family_residential"
+      ],
+      "source_documents": [
+        "derived_from_zone_code"
+      ]
+    },
+    "UR-1": {
+      "district": "UR-1",
+      "district_name": null,
+      "aliases": [],
+      "min_lot_size_sqft": 21780.0,
+      "max_units_per_acre": 2.0,
+      "setbacks": {
+        "front": 25.0,
+        "side": 8.0,
+        "rear": 20.0
+      },
+      "max_building_height_ft": 35.0,
+      "max_lot_coverage": null,
+      "min_lot_width_ft": null,
+      "min_lot_depth_ft": null,
+      "allowed_use_types": [
+        "single_family_residential"
+      ],
+      "source_documents": [
+        "derived_from_zone_code"
+      ]
+    },
+    "SR-2": {
+      "district": "SR-2",
+      "district_name": null,
+      "aliases": [],
+      "min_lot_size_sqft": 12000.0,
+      "max_units_per_acre": 3.63,
+      "setbacks": {
+        "front": 25.0,
+        "side": 8.0,
+        "rear": 20.0
+      },
+      "max_building_height_ft": 35.0,
+      "max_lot_coverage": null,
+      "min_lot_width_ft": null,
+      "min_lot_depth_ft": null,
+      "allowed_use_types": [
+        "single_family_residential"
+      ],
+      "source_documents": [
+        "derived_from_zone_code"
+      ]
+    },
+    "UR-4": {
+      "district": "UR-4",
+      "district_name": null,
+      "aliases": [],
+      "min_lot_size_sqft": 8000.0,
+      "max_units_per_acre": 5.45,
+      "setbacks": {
+        "front": 25.0,
+        "side": 8.0,
+        "rear": 20.0
+      },
+      "max_building_height_ft": 35.0,
+      "max_lot_coverage": null,
+      "min_lot_width_ft": null,
+      "min_lot_depth_ft": null,
+      "allowed_use_types": [
+        "single_family_residential"
+      ],
+      "source_documents": [
+        "derived_from_zone_code"
+      ]
+    },
+    "UR-3": {
+      "district": "UR-3",
+      "district_name": null,
+      "aliases": [],
+      "min_lot_size_sqft": 10000.0,
+      "max_units_per_acre": 4.36,
+      "setbacks": {
+        "front": 25.0,
+        "side": 8.0,
+        "rear": 20.0
+      },
+      "max_building_height_ft": 35.0,
+      "max_lot_coverage": null,
+      "min_lot_width_ft": null,
+      "min_lot_depth_ft": null,
+      "allowed_use_types": [
+        "single_family_residential"
+      ],
+      "source_documents": [
+        "derived_from_zone_code"
+      ]
+    },
+    "UR-6": {
+      "district": "UR-6",
+      "district_name": null,
+      "aliases": [],
+      "min_lot_size_sqft": 6000.0,
+      "max_units_per_acre": 7.26,
+      "setbacks": {
+        "front": 25.0,
+        "side": 8.0,
+        "rear": 20.0
+      },
+      "max_building_height_ft": 35.0,
+      "max_lot_coverage": null,
+      "min_lot_width_ft": null,
+      "min_lot_depth_ft": null,
+      "allowed_use_types": [
+        "single_family_residential"
+      ],
+      "source_documents": [
+        "derived_from_zone_code"
+      ]
+    },
+    "UR-4A": {
+      "district": "UR-4A",
+      "district_name": null,
+      "aliases": [],
+      "min_lot_size_sqft": 8000.0,
+      "max_units_per_acre": 5.45,
+      "setbacks": {
+        "front": 25.0,
+        "side": 8.0,
+        "rear": 20.0
+      },
+      "max_building_height_ft": 35.0,
+      "max_lot_coverage": null,
+      "min_lot_width_ft": null,
+      "min_lot_depth_ft": null,
+      "allowed_use_types": [
+        "single_family_residential"
+      ],
+      "source_documents": [
+        "derived_from_zone_code"
+      ]
+    },
+    "UR-5": {
+      "district": "UR-5",
+      "district_name": null,
+      "aliases": [],
+      "min_lot_size_sqft": 7000.0,
+      "max_units_per_acre": 6.22,
+      "setbacks": {
+        "front": 25.0,
+        "side": 8.0,
+        "rear": 20.0
+      },
+      "max_building_height_ft": 35.0,
+      "max_lot_coverage": null,
+      "min_lot_width_ft": null,
+      "min_lot_depth_ft": null,
+      "allowed_use_types": [
+        "single_family_residential"
+      ],
+      "source_documents": [
+        "derived_from_zone_code"
+      ]
+    },
+    "UR-7": {
+      "district": "UR-7",
+      "district_name": null,
+      "aliases": [],
+      "min_lot_size_sqft": 5000.0,
+      "max_units_per_acre": 8.71,
+      "setbacks": {
+        "front": 25.0,
+        "side": 8.0,
+        "rear": 20.0
+      },
+      "max_building_height_ft": 35.0,
+      "max_lot_coverage": null,
+      "min_lot_width_ft": null,
+      "min_lot_depth_ft": null,
+      "allowed_use_types": [
+        "single_family_residential"
+      ],
+      "source_documents": [
+        "derived_from_zone_code"
+      ]
+    },
+    "SR-1": {
+      "district": "SR-1",
+      "district_name": null,
+      "aliases": [],
+      "min_lot_size_sqft": 21780.0,
+      "max_units_per_acre": 2.0,
+      "setbacks": {
+        "front": 25.0,
+        "side": 8.0,
+        "rear": 20.0
+      },
+      "max_building_height_ft": 35.0,
+      "max_lot_coverage": null,
+      "min_lot_width_ft": null,
+      "min_lot_depth_ft": null,
+      "allowed_use_types": [
+        "single_family_residential"
+      ],
+      "source_documents": [
+        "derived_from_zone_code"
+      ]
+    }
+  }
+}

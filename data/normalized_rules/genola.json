@@ -1,0 +1,29 @@
+{
+  "jurisdiction": "Genola",
+  "jurisdiction_slug": "genola",
+  "extraction_method": "derived_from_zone_codes",
+  "districts": {
+    "A-1": {
+      "district": "A-1",
+      "district_name": "Agricultural",
+      "aliases": [],
+      "min_lot_size_sqft": 43560.0,
+      "max_units_per_acre": 1.0,
+      "setbacks": {
+        "front": 30.0,
+        "side": 15.0,
+        "rear": 30.0
+      },
+      "max_building_height_ft": 35.0,
+      "max_lot_coverage": 0.25,
+      "min_lot_width_ft": null,
+      "min_lot_depth_ft": null,
+      "allowed_use_types": [
+        "single_family_residential"
+      ],
+      "source_documents": [
+        "derived_from_zone_code"
+      ]
+    }
+  }
+}

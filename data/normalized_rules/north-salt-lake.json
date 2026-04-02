@@ -1,0 +1,117 @@
+{
+  "jurisdiction": "North Salt Lake",
+  "jurisdiction_slug": "north-salt-lake",
+  "extraction_method": "derived_from_zone_codes",
+  "districts": {
+    "RM-7": {
+      "district": "RM-7",
+      "district_name": null,
+      "aliases": [],
+      "min_lot_size_sqft": 6223,
+      "max_units_per_acre": 7.0,
+      "setbacks": {
+        "front": 15.0,
+        "side": 5.0,
+        "rear": 15.0
+      },
+      "max_building_height_ft": 35.0,
+      "max_lot_coverage": null,
+      "min_lot_width_ft": null,
+      "min_lot_depth_ft": null,
+      "allowed_use_types": [
+        "multifamily_residential"
+      ],
+      "source_documents": [
+        "derived_from_zone_code"
+      ]
+    },
+    "R1-7": {
+      "district": "R1-7",
+      "district_name": null,
+      "aliases": [],
+      "min_lot_size_sqft": 7000.0,
+      "max_units_per_acre": 6.22,
+      "setbacks": {
+        "front": 25.0,
+        "side": 8.0,
+        "rear": 20.0
+      },
+      "max_building_height_ft": 35.0,
+      "max_lot_coverage": 0.4,
+      "min_lot_width_ft": null,
+      "min_lot_depth_ft": null,
+      "allowed_use_types": [
+        "single_family_residential"
+      ],
+      "source_documents": [
+        "derived_from_zone_code"
+      ]
+    },
+    "RM-20": {
+      "district": "RM-20",
+      "district_name": null,
+      "aliases": [],
+      "min_lot_size_sqft": 2178,
+      "max_units_per_acre": 20.0,
+      "setbacks": {
+        "front": 15.0,
+        "side": 5.0,
+        "rear": 15.0
+      },
+      "max_building_height_ft": 35.0,
+      "max_lot_coverage": null,
+      "min_lot_width_ft": null,
+      "min_lot_depth_ft": null,
+      "allowed_use_types": [
+        "multifamily_residential"
+      ],
+      "source_documents": [
+        "derived_from_zone_code"
+      ]
+    },
+    "R1-10": {
+      "district": "R1-10",
+      "district_name": null,
+      "aliases": [],
+      "min_lot_size_sqft": 10000.0,
+      "max_units_per_acre": 4.36,
+      "setbacks": {
+        "front": 25.0,
+        "side": 8.0,
+        "rear": 20.0
+      },
+      "max_building_height_ft": 35.0,
+      "max_lot_coverage": 0.4,
+      "min_lot_width_ft": null,
+      "min_lot_depth_ft": null,
+      "allowed_use_types": [
+        "single_family_residential"
+      ],
+      "source_documents": [
+        "derived_from_zone_code"
+      ]
+    },
+    "R1-12": {
+      "district": "R1-12",
+      "district_name": null,
+      "aliases": [],
+      "min_lot_size_sqft": 12000.0,
+      "max_units_per_acre": 3.63,
+      "setbacks": {
+        "front": 25.0,
+        "side": 10.0,
+        "rear": 25.0
+      },
+      "max_building_height_ft": 35.0,
+      "max_lot_coverage": 0.4,
+      "min_lot_width_ft": null,
+      "min_lot_depth_ft": null,
+      "allowed_use_types": [
+        "single_family_residential"
+      ],
+      "source_documents": [
+        "derived_from_zone_code"
+      ]
+    }
+  }
+}

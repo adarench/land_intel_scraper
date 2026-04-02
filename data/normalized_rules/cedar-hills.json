@@ -1,0 +1,117 @@
+{
+  "jurisdiction": "Cedar Hills",
+  "jurisdiction_slug": "cedar-hills",
+  "extraction_method": "derived_from_zone_codes",
+  "districts": {
+    "PR 2.2": {
+      "district": "PR 2.2",
+      "district_name": "Planned Residential",
+      "aliases": [],
+      "min_lot_size_sqft": 19800,
+      "max_units_per_acre": 2.2,
+      "setbacks": {
+        "front": 20.0,
+        "side": 8.0,
+        "rear": 20.0
+      },
+      "max_building_height_ft": 35.0,
+      "max_lot_coverage": null,
+      "min_lot_width_ft": null,
+      "min_lot_depth_ft": null,
+      "allowed_use_types": [
+        "single_family_residential"
+      ],
+      "source_documents": [
+        "derived_from_zone_code"
+      ]
+    },
+    "PR 3.4": {
+      "district": "PR 3.4",
+      "district_name": "Planned Residential",
+      "aliases": [],
+      "min_lot_size_sqft": 12812,
+      "max_units_per_acre": 3.4,
+      "setbacks": {
+        "front": 20.0,
+        "side": 8.0,
+        "rear": 20.0
+      },
+      "max_building_height_ft": 35.0,
+      "max_lot_coverage": null,
+      "min_lot_width_ft": null,
+      "min_lot_depth_ft": null,
+      "allowed_use_types": [
+        "single_family_residential"
+      ],
+      "source_documents": [
+        "derived_from_zone_code"
+      ]
+    },
+    "R-1-15000": {
+      "district": "R-1-15000",
+      "district_name": "Residential",
+      "aliases": [],
+      "min_lot_size_sqft": 15000.0,
+      "max_units_per_acre": 2.9,
+      "setbacks": {
+        "front": 25.0,
+        "side": 10.0,
+        "rear": 25.0
+      },
+      "max_building_height_ft": 35.0,
+      "max_lot_coverage": 0.4,
+      "min_lot_width_ft": null,
+      "min_lot_depth_ft": null,
+      "allowed_use_types": [
+        "single_family_residential"
+      ],
+      "source_documents": [
+        "derived_from_zone_code"
+      ]
+    },
+    "R-1-20000": {
+      "district": "R-1-20000",
+      "district_name": "Residential",
+      "aliases": [],
+      "min_lot_size_sqft": 20000.0,
+      "max_units_per_acre": 2.18,
+      "setbacks": {
+        "front": 25.0,
+        "side": 10.0,
+        "rear": 25.0
+      },
+      "max_building_height_ft": 35.0,
+      "max_lot_coverage": 0.4,
+      "min_lot_width_ft": null,
+      "min_lot_depth_ft": null,
+      "allowed_use_types": [
+        "single_family_residential"
+      ],
+      "source_documents": [
+        "derived_from_zone_code"
+      ]
+    },
+    "R-1-11000": {
+      "district": "R-1-11000",
+      "district_name": "Residential",
+      "aliases": [],
+      "min_lot_size_sqft": 11000.0,
+      "max_units_per_acre": 3.96,
+      "setbacks": {
+        "front": 25.0,
+        "side": 10.0,
+        "rear": 25.0
+      },
+      "max_building_height_ft": 35.0,
+      "max_lot_coverage": 0.4,
+      "min_lot_width_ft": null,
+      "min_lot_depth_ft": null,
+      "allowed_use_types": [
+        "single_family_residential"
+      ],
+      "source_documents": [
+        "derived_from_zone_code"
+      ]
+    }
+  }
+}

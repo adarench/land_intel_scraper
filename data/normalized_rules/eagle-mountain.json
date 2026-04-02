@@ -1,0 +1,348 @@
+{
+  "jurisdiction": "Eagle Mountain",
+  "jurisdiction_slug": "eagle-mountain",
+  "extraction_method": "llm_claude",
+  "districts": {
+    "RA1": {
+      "district": "RA1",
+      "aliases": [],
+      "min_lot_size_sqft": 217800,
+      "max_units_per_acre": 0.2,
+      "setbacks": {
+        "front": 35,
+        "side": 20,
+        "rear": 35,
+        "street_side": 25,
+        "front_garage": 45
+      },
+      "max_building_height_ft": 35,
+      "max_lot_coverage": null,
+      "min_lot_width_ft": 150,
+      "min_lot_depth_ft": null,
+      "allowed_use_types": [
+        "Single-Family Dwelling",
+        "Accessory Dwelling Unit (Attached)",
+        "Accessory Dwelling Unit (Detached)",
+        "Home Business",
+        "Assisted Living Facility (S)",
+        "Plant and Tree Nursery/Garden Center (S)",
+        "Public Parks, Trails, and Recreation",
+        "Religious or Cultural Meeting Halls (S)",
+        "Public/Charter School (S)",
+        "Private School (S)"
+      ],
+      "source_documents": [
+        "llm_extraction"
+      ],
+      "district_name": "Residential Agriculture 1 (Ag/Rural Density 1)"
+    },
+    "RA2": {
+      "district": "RA2",
+      "aliases": [],
+      "min_lot_size_sqft": 108900,
+      "max_units_per_acre": 0.4,
+      "setbacks": {
+        "front": 35,
+        "side": 20,
+        "rear": 35,
+        "street_side": 25,
+        "front_garage": 45
+      },
+      "max_building_height_ft": 35,
+      "max_lot_coverage": null,
+      "min_lot_width_ft": 150,
+      "min_lot_depth_ft": null,
+      "allowed_use_types": [
+        "Single-Family Dwelling",
+        "Accessory Dwelling Unit (Attached)",
+        "Accessory Dwelling Unit (Detached)",
+        "Home Business",
+        "Assisted Living Facility (S)",
+        "Plant and Tree Nursery/Garden Center (S)",
+        "Public Parks, Trails, and Recreation",
+        "Religious or Cultural Meeting Halls (S)",
+        "Public/Charter School (S)",
+        "Private School (S)"
+      ],
+      "source_documents": [
+        "llm_extraction"
+      ],
+      "district_name": "Residential Agriculture 2 (Ag/Rural Density 1)"
+    },
+    "RD1": {
+      "district": "RD1",
+      "aliases": [],
+      "min_lot_size_sqft": 43560,
+      "max_units_per_acre": 1.0,
+      "setbacks": {
+        "front": 30,
+        "side": 15,
+        "rear": 35,
+        "street_side": 25,
+        "front_garage": 40
+      },
+      "max_building_height_ft": 35,
+      "max_lot_coverage": null,
+      "min_lot_width_ft": 125,
+      "min_lot_depth_ft": null,
+      "allowed_use_types": [
+        "Single-Family Dwelling",
+        "Accessory Dwelling Unit (Attached)",
+        "Accessory Dwelling Unit (Detached)",
+        "Home Business",
+        "Assisted Living Facility (S)",
+        "Plant and Tree Nursery/Garden Center (S)",
+        "Public Parks, Trails, and Recreation",
+        "Religious or Cultural Meeting Halls (S)",
+        "Public/Charter School (S)",
+        "Private School (S)"
+      ],
+      "source_documents": [
+        "llm_extraction"
+      ],
+      "district_name": "Residential Density 1 (Ag/Rural Density 2)"
+    },
+    "RD2": {
+      "district": "RD2",
+      "aliases": [],
+      "min_lot_size_sqft": 21780,
+      "max_units_per_acre": 2.0,
+      "setbacks": {
+        "front": 25,
+        "side": 10,
+        "rear": 35,
+        "street_side": 25,
+        "front_garage": 30
+      },
+      "max_building_height_ft": 35,
+      "max_lot_coverage": null,
+      "min_lot_width_ft": 100,
+      "min_lot_depth_ft": null,
+      "allowed_use_types": [
+        "Single-Family Dwelling",
+        "Accessory Dwelling Unit (Attached)",
+        "Accessory Dwelling Unit (Detached)",
+        "Home Business",
+        "Public Parks, Trails, and Recreation",
+        "Religious or Cultural Meeting Halls (S)",
+        "Public/Charter School (S)"
+      ],
+      "source_documents": [
+        "llm_extraction"
+      ],
+      "district_name": "Residential Density 2 (Ag/Rural Density 2)"
+    },
+    "FR": {
+      "district": "FR",
+      "aliases": [],
+      "min_lot_size_sqft": 10890,
+      "max_units_per_acre": 4.0,
+      "setbacks": {
+        "front": 25,
+        "side": 10,
+        "rear": 35,
+        "street_side": 15,
+        "front_garage": 25
+      },
+      "max_building_height_ft": 35,
+      "max_lot_coverage": null,
+      "min_lot_width_ft": 90,
+      "min_lot_depth_ft": null,
+      "allowed_use_types": [
+        "Single-Family Dwelling",
+        "Accessory Dwelling Unit (Attached)",
+        "Accessory Dwelling Unit (Detached)",
+        "Home Business",
+        "Public Parks, Trails, and Recreation",
+        "Religious or Cultural Meeting Halls (S)",
+        "Public/Charter School (S)"
+      ],
+      "source_documents": [
+        "llm_extraction"
+      ],
+      "district_name": "Foothill Residential"
+    },
+    "R1": {
+      "district": "R1",
+      "aliases": [],
+      "min_lot_size_sqft": 10890,
+      "max_units_per_acre": 4.0,
+      "setbacks": {
+        "front": 25,
+        "side": 10,
+        "rear": 25,
+        "street_side": 15,
+        "front_garage": 25
+      },
+      "max_building_height_ft": 35,
+      "max_lot_coverage": null,
+      "min_lot_width_ft": 85,
+      "min_lot_depth_ft": null,
+      "allowed_use_types": [
+        "Single-Family Dwelling",
+        "Accessory Dwelling Unit (Attached)",
+        "Accessory Dwelling Unit (Detached)",
+        "Home Business",
+        "Public Parks, Trails, and Recreation",
+        "Religious or Cultural Meeting Halls (S)",
+        "Public/Charter School (S)"
+      ],
+      "source_documents": [
+        "llm_extraction"
+      ],
+      "district_name": "Residential 1 (Neighborhood Residential 1)"
+    },
+    "R2": {
+      "district": "R2",
+      "aliases": [],
+      "min_lot_size_sqft": 8000,
+      "max_units_per_acre": 5.45,
+      "setbacks": {
+        "front": 25,
+        "side": 8,
+        "rear": 20,
+        "street_side": 15,
+        "front_garage": 25
+      },
+      "max_building_height_ft": 35,
+      "max_lot_coverage": null,
+      "min_lot_width_ft": 80,
+      "min_lot_depth_ft": null,
+      "allowed_use_types": [
+        "Single-Family Dwelling",
+        "Accessory Dwelling Unit (Attached)",
+        "Accessory Dwelling Unit (Detached)",
+        "Home Business",
+        "Public Parks, Trails, and Recreation",
+        "Religious or Cultural Meeting Halls (S)",
+        "Public/Charter School (S)"
+      ],
+      "source_documents": [
+        "llm_extraction"
+      ],
+      "district_name": "Residential 2 (Neighborhood Residential 1)"
+    },
+    "R3": {
+      "district": "R3",
+      "aliases": [],
+      "min_lot_size_sqft": 6500,
+      "max_units_per_acre": 6.7,
+      "setbacks": {
+        "front": 15,
+        "side": 8,
+        "rear": 20,
+        "street_side": 15,
+        "front_garage": 22
+      },
+      "max_building_height_ft": 35,
+      "max_lot_coverage": null,
+      "min_lot_width_ft": 62,
+      "min_lot_depth_ft": null,
+      "allowed_use_types": [
+        "Single-Family Dwelling",
+        "Accessory Dwelling Unit (Attached)",
+        "Accessory Dwelling Unit (Detached, >= 8,000 sqft lot)",
+        "Home Business",
+        "Public Parks, Trails, and Recreation",
+        "Religious or Cultural Meeting Halls (S)",
+        "Public/Charter School (S)"
+      ],
+      "source_documents": [
+        "llm_extraction"
+      ],
+      "district_name": "Residential 3 (Neighborhood Residential 1)"
+    },
+    "RC": {
+      "district": "RC",
+      "aliases": [],
+      "min_lot_size_sqft": 4500,
+      "max_units_per_acre": 9.68,
+      "setbacks": {
+        "front": 15,
+        "side": 8,
+        "rear": 20,
+        "street_side": 15,
+        "front_garage": 22
+      },
+      "max_building_height_ft": 35,
+      "max_lot_coverage": null,
+      "min_lot_width_ft": 58,
+      "min_lot_depth_ft": null,
+      "allowed_use_types": [
+        "Single-Family Dwelling",
+        "Accessory Dwelling Unit (Attached)",
+        "Accessory Dwelling Unit (Detached, >= 8,000 sqft lot)",
+        "Home Business",
+        "Public Parks, Trails, and Recreation",
+        "Religious or Cultural Meeting Halls (S)",
+        "Public/Charter School (S)"
+      ],
+      "source_documents": [
+        "llm_extraction"
+      ],
+      "district_name": "Residential Compact (Neighborhood Residential 2)"
+    },
+    "MF1": {
+      "district": "MF1",
+      "aliases": [],
+      "min_lot_size_sqft": null,
+      "max_units_per_acre": 10,
+      "setbacks": {
+        "front": 15,
+        "side": null,
+        "side_between_buildings": 15,
+        "rear": null,
+        "rear_between_buildings": 30,
+        "street_side": 15,
+        "front_garage": 22
+      },
+      "max_building_height_ft": 35,
+      "max_lot_coverage": null,
+      "min_lot_width_ft": null,
+      "min_lot_depth_ft": null,
+      "allowed_use_types": [
+        "Multifamily Dwelling (<= 6 units/building)",
+        "Assisted Living Facility (S)",
+        "Home Business",
+        "Public Parks, Trails, and Recreation",
+        "Religious or Cultural Meeting Halls (S)",
+        "Public/Charter School (S)"
+      ],
+      "source_documents": [
+        "llm_extraction"
+      ],
+      "district_name": "Multifamily 1 (Neighborhood Residential 2)"
+    },
+    "MF2": {
+      "district": "MF2",
+      "aliases": [],
+      "min_lot_size_sqft": null,
+      "max_units_per_acre": 20,
+      "setbacks": {
+        "front": 15,
+        "side": null,
+        "side_between_buildings": 20,
+        "rear": null,
+        "rear_between_buildings": 30,
+        "street_side": 15,
+        "front_garage": 22
+      },
+      "max_building_height_ft": 35,
+      "max_lot_coverage": null,
+      "min_lot_width_ft": null,
+      "min_lot_depth_ft": null,
+      "allowed_use_types": [
+        "Multifamily Dwelling (<= 12 units/building)",
+        "Assisted Living Facility (S)",
+        "Home Business",
+        "Public Parks, Trails, and Recreation",
+        "Religious or Cultural Meeting Halls (S)",
+        "Public/Charter School (S)"
+      ],
+      "source_documents": [
+        "llm_extraction"
+      ],
+      "district_name": "Multifamily 2 (Neighborhood Residential 3)"
+    }
+  }
+}

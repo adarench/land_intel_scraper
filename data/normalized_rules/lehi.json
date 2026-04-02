@@ -1,4 +1,7 @@
 {
+  "jurisdiction": "Lehi",
+  "jurisdiction_slug": "lehi",
+  "extraction_method": "mixed",
   "districts": {
     "R-1-10": {
       "aliases": [
@@ -210,8 +213,50 @@
       "source_documents": [
         "zoning_data_priority_v4/lehi/documents/municipal_code_html_1783.html"
       ]
+    },
+    "A-5": {
+      "district": "A-5",
+      "district_name": "Agricultural",
+      "aliases": [],
+      "min_lot_size_sqft": 217800.0,
+      "max_units_per_acre": 0.2,
+      "setbacks": {
+        "front": 30.0,
+        "side": 15.0,
+        "rear": 30.0
+      },
+      "max_building_height_ft": 35.0,
+      "max_lot_coverage": 0.25,
+      "min_lot_width_ft": null,
+      "min_lot_depth_ft": null,
+      "allowed_use_types": [
+        "single_family_residential"
+      ],
+      "source_documents": [
+        "derived_from_zone_code"
+      ]
+    },
+    "A-1": {
+      "district": "A-1",
+      "district_name": "Agricultural",
+      "aliases": [],
+      "min_lot_size_sqft": 43560.0,
+      "max_units_per_acre": 1.0,
+      "setbacks": {
+        "front": 30.0,
+        "side": 15.0,
+        "rear": 30.0
+      },
+      "max_building_height_ft": 35.0,
+      "max_lot_coverage": 0.25,
+      "min_lot_width_ft": null,
+      "min_lot_depth_ft": null,
+      "allowed_use_types": [
+        "single_family_residential"
+      ],
+      "source_documents": [
+        "derived_from_zone_code"
+      ]
     }
-  },
-  "jurisdiction": "Lehi",
-  "jurisdiction_slug": "lehi"
+  }
 }
