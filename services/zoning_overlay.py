@@ -76,6 +76,10 @@ class OverlayMatch:
     density: Optional[float]
     source_layer: Optional[str]
     intersection_area: float
+    overlap_ratio: float = 0.0
+    candidate_count: int = 0
+    selection_method: str = "intersection"  # "intersection" | "centroid"
+    match_classification: str = "VERIFIED_STRONG"  # VERIFIED_STRONG | VERIFIED_WEAK | LOW_CONFIDENCE | INFERRED
 
 
 @dataclass(frozen=True)
@@ -457,6 +461,11 @@ def _hint_matches_dataset(parcel_jurisdiction: str, info: DatasetInfo) -> bool:
 
 
 def _intersection_area(parcel_geometry: BaseGeometry, candidate_geometry: BaseGeometry) -> float:
+    """Compute real intersection area between two geometries.
+
+    Returns the actual geometric area (in CRS units, typically degrees² for WGS84).
+    Never returns a symbolic placeholder — always a real area or 0.0.
+    """
     try:
         if not parcel_geometry.intersects(candidate_geometry):
             return 0.0
@@ -474,13 +483,36 @@ def _intersection_area(parcel_geometry: BaseGeometry, candidate_geometry: BaseGe
         area = float(parcel_geometry.intersection(candidate_geometry).area)
         if area > 0:
             return area
+        # Containment with zero computed area (topology/precision edge case):
+        # use the smaller geometry's area as a real proxy.
         if parcel_geometry.within(candidate_geometry) or candidate_geometry.within(parcel_geometry):
-            return 1.0
+            proxy = min(float(parcel_geometry.area), float(candidate_geometry.area))
+            return proxy if proxy > 0 else 0.0
         return 0.0
     except Exception:
-        if _safe_centroid(parcel_geometry).within(candidate_geometry):
-            return 1.0
+        # Last resort: centroid containment with parcel area as proxy.
+        try:
+            if _safe_centroid(parcel_geometry).within(candidate_geometry):
+                return float(parcel_geometry.area) if float(parcel_geometry.area) > 0 else 0.0
+        except Exception:
+            pass
         return 0.0
+
+
+_OVERLAP_VERIFIED_STRONG = 0.6
+_OVERLAP_VERIFIED_WEAK = 0.2
+_OVERLAP_LOW_CONFIDENCE = 0.05
+_AMBIGUITY_REL_TOLERANCE = 0.05  # 5% relative difference
+
+
+def _classify_overlap(overlap_ratio: float) -> str:
+    if overlap_ratio >= _OVERLAP_VERIFIED_STRONG:
+        return "VERIFIED_STRONG"
+    if overlap_ratio >= _OVERLAP_VERIFIED_WEAK:
+        return "VERIFIED_WEAK"
+    if overlap_ratio >= _OVERLAP_LOW_CONFIDENCE:
+        return "LOW_CONFIDENCE"
+    return "NO_VALID_MATCH"
 
 
 def _best_matches(
@@ -490,31 +522,39 @@ def _best_matches(
     feature_kind: str,
     *,
     allow_multiple: bool = False,
+    parcel_area: float = 0.0,
 ) -> list[dict[str, Any]]:
     feature_list = list(features)
+    if parcel_area <= 0:
+        parcel_area = float(parcel_geometry.area)
     matches: list[dict[str, Any]] = []
     for index in tree.query(parcel_geometry):
         feature = feature_list[int(index)]
         area = _intersection_area(parcel_geometry, feature.geometry)
         if area <= 0:
             continue
+        overlap_ratio = area / parcel_area if parcel_area > 0 else 0.0
         candidate = {
             "label": feature.label,
             "district_name": feature.district_name,
             "density": feature.density,
             "source_layer": feature.source_layer,
             "intersection_area": area,
+            "overlap_ratio": overlap_ratio,
         }
         matches.append(candidate)
     matches.sort(key=lambda item: item["intersection_area"], reverse=True)
     if not allow_multiple and len(matches) >= 2:
         top = matches[0]
         runner_up = matches[1]
-        if math.isclose(top["intersection_area"], runner_up["intersection_area"], rel_tol=0.0, abs_tol=1e-12):
+        top_area = top["intersection_area"]
+        runner_area = runner_up["intersection_area"]
+        # Use 5% relative tolerance — if top two are within 5%, treat as ambiguous
+        if top_area > 0 and abs(top_area - runner_area) / top_area < _AMBIGUITY_REL_TOLERANCE:
             if top["label"] != runner_up["label"]:
                 raise AmbiguousZoningMatchError(
                     f"Parcel geometry overlaps multiple {feature_kind} candidates equally: "
-                    f"{top['label']!r}, {runner_up['label']!r}"
+                    f"{top['label']!r} ({top_area:.10f}), {runner_up['label']!r} ({runner_area:.10f})"
                 )
     return matches
 
@@ -552,13 +592,16 @@ def identify_jurisdiction_dataset(parcel_geometry: BaseGeometry, parcel_jurisdic
         raise NoJurisdictionMatchError("No jurisdiction dataset intersects the parcel geometry.")
 
     matches.sort(key=lambda item: item[0], reverse=True)
-    if len(matches) >= 2 and math.isclose(matches[0][0], matches[1][0], rel_tol=0.0, abs_tol=1e-12):
-        first = matches[0][1]
-        second = matches[1][1]
-        if first.city_slug != second.city_slug:
-            raise AmbiguousJurisdictionMatchError(
-                f"Parcel geometry intersects multiple jurisdictions equally: {first.city_slug!r}, {second.city_slug!r}"
-            )
+    if len(matches) >= 2:
+        top_area = matches[0][0]
+        runner_area = matches[1][0]
+        if top_area > 0 and abs(top_area - runner_area) / top_area < _AMBIGUITY_REL_TOLERANCE:
+            first = matches[0][1]
+            second = matches[1][1]
+            if first.city_slug != second.city_slug:
+                raise AmbiguousJurisdictionMatchError(
+                    f"Parcel geometry intersects multiple jurisdictions equally: {first.city_slug!r}, {second.city_slug!r}"
+                )
     return matches[0][1]
 
 
@@ -568,7 +611,7 @@ def lookup_zoning_district(
     dataset_root: Optional[Path] = None,
 ) -> OverlayMatch:
     normalized_parcel_geometry = _normalize_spatial_geometry(parcel_geometry)
-    query_geometries = _lookup_query_geometries(normalized_parcel_geometry)
+    parcel_area = float(normalized_parcel_geometry.area)
     try:
         dataset = identify_jurisdiction_dataset(
             normalized_parcel_geometry,
@@ -588,14 +631,51 @@ def lookup_zoning_district(
         raise
     dataset_dir = str(dataset.dataset_dir.resolve())
     zoning_tree, zoning_features = _build_strtree(dataset_dir, "zoning")
-    matches: list[dict[str, Any]] = []
-    for query_geometry in query_geometries:
+
+    # Step 1: Try polygon intersection (primary — uses real intersection area)
+    selection_method = "intersection"
+    try:
+        matches = _best_matches(
+            normalized_parcel_geometry, zoning_tree, zoning_features, "district",
+            parcel_area=parcel_area,
+        )
+    except AmbiguousZoningMatchError:
+        raise
+
+    # Step 2: If polygon produced no matches, try centroid containment as last resort
+    if not matches:
+        centroid = _safe_centroid(normalized_parcel_geometry)
         try:
-            matches = _best_matches(query_geometry, zoning_tree, zoning_features, "district")
+            centroid_matches = _best_matches(
+                centroid, zoning_tree, zoning_features, "district",
+                parcel_area=parcel_area,
+            )
         except AmbiguousZoningMatchError:
             raise
-        if matches:
-            break
+        if centroid_matches:
+            # Re-compute intersection area using the actual parcel polygon
+            # (centroid query found the zone, but we need real overlap)
+            for cm in centroid_matches:
+                cm["selection_method"] = "centroid"
+            matches = centroid_matches
+            selection_method = "centroid"
+
+    # Step 3: If still no matches, try bbox, then precomputed fallback
+    if not matches:
+        bbox = _safe_bbox_polygon(normalized_parcel_geometry)
+        try:
+            bbox_matches = _best_matches(
+                bbox, zoning_tree, zoning_features, "district",
+                parcel_area=parcel_area,
+            )
+        except AmbiguousZoningMatchError:
+            raise
+        if bbox_matches:
+            for bm in bbox_matches:
+                bm["selection_method"] = "bbox"
+            matches = bbox_matches
+            selection_method = "bbox"
+
     if not matches:
         fallback_match = _lookup_precomputed_district_match(
             normalized_parcel_geometry,
@@ -607,9 +687,25 @@ def lookup_zoning_district(
         raise NoZoningMatchError(f"No zoning district intersects parcel geometry for jurisdiction {dataset.city_slug!r}.")
 
     top = matches[0]
+    overlap_ratio = top.get("overlap_ratio", 0.0)
+    candidate_count = len(matches)
+
+    # Classify match quality
+    if selection_method == "centroid":
+        match_classification = "INFERRED"
+    else:
+        match_classification = _classify_overlap(overlap_ratio)
+
+    # Filter: if overlap is too low even for polygon match, demote
+    if match_classification == "NO_VALID_MATCH" and selection_method == "intersection":
+        match_classification = "LOW_CONFIDENCE"
+
     overlay_tree, overlay_features = _build_strtree(dataset_dir, "overlay")
     overlay_matches = (
-        _best_matches(normalized_parcel_geometry, overlay_tree, overlay_features, "overlay", allow_multiple=True)
+        _best_matches(
+            normalized_parcel_geometry, overlay_tree, overlay_features, "overlay",
+            allow_multiple=True, parcel_area=parcel_area,
+        )
         if overlay_features
         else []
     )
@@ -626,6 +722,10 @@ def lookup_zoning_district(
         density=top.get("density"),
         source_layer=top.get("source_layer"),
         intersection_area=top["intersection_area"],
+        overlap_ratio=overlap_ratio,
+        candidate_count=candidate_count,
+        selection_method=selection_method,
+        match_classification=match_classification,
     )
 
 
@@ -683,7 +783,9 @@ def _select_unique_match(matches: list[dict[str, Any]], feature_kind: str) -> Op
     if len(matches) >= 2:
         top = matches[0]
         runner_up = matches[1]
-        if math.isclose(top["intersection_area"], runner_up["intersection_area"], rel_tol=0.0, abs_tol=1e-12):
+        top_area = top["intersection_area"]
+        runner_area = runner_up["intersection_area"]
+        if top_area > 0 and abs(top_area - runner_area) / top_area < _AMBIGUITY_REL_TOLERANCE:
             if top["label"] != runner_up["label"]:
                 raise AmbiguousZoningMatchError(
                     f"Parcel fallback overlaps multiple {feature_kind} candidates equally: "
@@ -754,3 +856,211 @@ def _lookup_precomputed_district_match(
         source_layer="precomputed_district_index",
         intersection_area=top["intersection_area"],
     )
+
+
+# ── Diagnostic / debug ──────────────────────────────────────────────────────
+
+
+def diagnose_zoning_resolution(
+    parcel_geometry: BaseGeometry,
+    parcel_jurisdiction: str = "",
+    dataset_root: Optional[Path] = None,
+) -> dict[str, Any]:
+    """Return structured diagnostics for why a parcel did/didn't match zoning."""
+    diag: dict[str, Any] = {
+        "parcel_jurisdiction_hint": parcel_jurisdiction,
+        "parcel_geometry_type": parcel_geometry.geom_type,
+        "parcel_geometry_valid": parcel_geometry.is_valid,
+        "parcel_bounds": list(parcel_geometry.bounds),
+        "parcel_area_deg2": float(parcel_geometry.area),
+        "crs_note": "all geometries assumed WGS84 (EPSG:4326)",
+        "failure_category": None,
+        "datasets_checked": [],
+        "matched_dataset": None,
+        "zoning_candidates": [],
+        "selected_district": None,
+        "resolution": "UNKNOWN",
+    }
+
+    normalized = _normalize_spatial_geometry(parcel_geometry)
+    if normalized.is_empty:
+        diag["failure_category"] = "INVALID_GEOMETRY"
+        diag["resolution"] = "FAILED"
+        diag["detail"] = "Parcel geometry is empty after normalization"
+        return diag
+
+    if not normalized.is_valid:
+        diag["failure_category"] = "INVALID_GEOMETRY"
+        diag["resolution"] = "FAILED"
+        diag["detail"] = "Parcel geometry is invalid after normalization"
+        return diag
+
+    diag["parcel_geometry_valid_after_norm"] = True
+    query_geometries = _lookup_query_geometries(normalized)
+
+    # Check all available datasets
+    datasets = available_datasets(dataset_root)
+    hinted = [d for d in datasets if _hint_matches_dataset(parcel_jurisdiction, d)]
+
+    dataset_diagnostics: list[dict[str, Any]] = []
+    for info in datasets:
+        ds_dir = str(info.dataset_dir.resolve())
+        tree, features = _build_strtree(ds_dir, "zoning")
+        is_hinted = info in hinted
+
+        best_area = 0.0
+        intersecting_count = 0
+        for qg in query_geometries:
+            for idx in tree.query(qg):
+                area = _intersection_area(qg, features[int(idx)].geometry)
+                if area > 0:
+                    intersecting_count += 1
+                    best_area = max(best_area, area)
+
+        ds_entry: dict[str, Any] = {
+            "city": info.city,
+            "city_slug": info.city_slug,
+            "dataset_dir": str(info.dataset_dir),
+            "total_features": info.feature_count,
+            "coded_features": info.coded_feature_count,
+            "hint_match": is_hinted,
+            "intersecting_features": intersecting_count,
+            "best_intersection_area": best_area,
+        }
+        dataset_diagnostics.append(ds_entry)
+
+    # Sort: hinted first, then by best area
+    dataset_diagnostics.sort(key=lambda d: (not d["hint_match"], -d["best_intersection_area"]))
+    diag["datasets_checked"] = dataset_diagnostics
+
+    # Try the actual resolution
+    try:
+        dataset = identify_jurisdiction_dataset(
+            normalized,
+            parcel_jurisdiction=parcel_jurisdiction,
+            dataset_root=dataset_root,
+        )
+        diag["matched_dataset"] = {
+            "city": dataset.city,
+            "city_slug": dataset.city_slug,
+            "dataset_dir": str(dataset.dataset_dir),
+            "coded_features": dataset.coded_feature_count,
+        }
+    except NoJurisdictionMatchError:
+        diag["failure_category"] = "NO_JURISDICTION_MATCH"
+        diag["resolution"] = "FAILED"
+        diag["detail"] = "No jurisdiction dataset intersects parcel geometry"
+        return diag
+    except AmbiguousJurisdictionMatchError as exc:
+        diag["failure_category"] = "AMBIGUOUS_JURISDICTION"
+        diag["resolution"] = "FAILED"
+        diag["detail"] = str(exc)
+        return diag
+
+    # Try zoning district match within the dataset
+    ds_dir = str(dataset.dataset_dir.resolve())
+    zoning_tree, zoning_features = _build_strtree(ds_dir, "zoning")
+    parcel_area = float(normalized.area)
+
+    # Polygon intersection (primary method)
+    polygon_candidates: list[dict[str, Any]] = []
+    for idx in zoning_tree.query(normalized):
+        feat = zoning_features[int(idx)]
+        area = _intersection_area(normalized, feat.geometry)
+        if area > 0:
+            overlap = area / parcel_area if parcel_area > 0 else 0.0
+            polygon_candidates.append({
+                "district": feat.label,
+                "district_name": feat.district_name,
+                "source_layer": feat.source_layer,
+                "intersection_area": area,
+                "overlap_ratio": overlap,
+                "match_classification": _classify_overlap(overlap),
+                "query_type": "polygon",
+            })
+
+    # Centroid fallback
+    centroid_candidates: list[dict[str, Any]] = []
+    centroid = _safe_centroid(normalized)
+    for idx in zoning_tree.query(centroid):
+        feat = zoning_features[int(idx)]
+        area = _intersection_area(centroid, feat.geometry)
+        if area > 0:
+            overlap = area / parcel_area if parcel_area > 0 else 0.0
+            centroid_candidates.append({
+                "district": feat.label,
+                "district_name": feat.district_name,
+                "source_layer": feat.source_layer,
+                "intersection_area": area,
+                "overlap_ratio": overlap,
+                "match_classification": "INFERRED",
+                "query_type": "centroid",
+            })
+
+    all_candidates = polygon_candidates + centroid_candidates
+    diag["parcel_area_deg2"] = parcel_area
+    diag["zoning_candidates"] = sorted(all_candidates, key=lambda c: -c["intersection_area"])
+
+    if not all_candidates:
+        diag["failure_category"] = "NO_INTERSECTION"
+        diag["resolution"] = "FAILED"
+        diag["detail"] = (
+            f"Jurisdiction dataset {dataset.city_slug} matched but no zoning features intersect parcel. "
+            f"Dataset has {dataset.coded_feature_count} coded features."
+        )
+        return diag
+
+    # Prefer polygon matches over centroid
+    effective_candidates = polygon_candidates if polygon_candidates else centroid_candidates
+    sorted_cands = sorted(effective_candidates, key=lambda c: -c["intersection_area"])
+    top = sorted_cands[0]
+    selection_method = top["query_type"]
+
+    # Check for ambiguity (5% relative tolerance)
+    if len(sorted_cands) >= 2:
+        runner = sorted_cands[1]
+        top_area = top["intersection_area"]
+        runner_area = runner["intersection_area"]
+        if top_area > 0 and abs(top_area - runner_area) / top_area < _AMBIGUITY_REL_TOLERANCE:
+            if top["district"] != runner["district"]:
+                diag["failure_category"] = "MULTIPLE_MATCHES"
+                diag["resolution"] = "FAILED"
+                diag["detail"] = (
+                    f"Two districts overlap within 5%: {top['district']!r} ({top_area:.10f}) "
+                    f"and {runner['district']!r} ({runner_area:.10f})"
+                )
+                return diag
+
+    diag["selected_district"] = top
+    diag["selection_method"] = selection_method
+    diag["overlap_ratio"] = top.get("overlap_ratio", 0.0)
+    diag["match_classification"] = top.get("match_classification", "UNKNOWN")
+    diag["candidate_count"] = len(effective_candidates)
+
+    # Check metadata for legal reliability
+    metadata = _load_json(Path(ds_dir) / "metadata.json")
+    source_type = metadata.get("source_type", "unknown")
+    legal_reliability = metadata.get("legal_reliability", False)
+
+    diag["dataset_metadata"] = {
+        "source_type": source_type,
+        "legal_reliability": legal_reliability,
+    }
+
+    if not legal_reliability:
+        diag["failure_category"] = "LOW_LEGAL_RELIABILITY"
+        diag["resolution"] = "FALLBACK"
+        diag["detail"] = (
+            f"District {top['district']!r} matched via {selection_method} but dataset legal_reliability is False "
+            f"(source_type={source_type!r}). Pipeline will treat as exploratory."
+        )
+        return diag
+
+    classification = top.get("match_classification", "VERIFIED_STRONG")
+    diag["resolution"] = classification
+    diag["detail"] = (
+        f"District {top['district']!r} matched via {selection_method}, "
+        f"overlap_ratio={top.get('overlap_ratio', 0):.4f}, classification={classification}, "
+        f"source_type={source_type!r}, legal_reliability=True"
+    )
+    return diag

@@ -432,4 +432,9 @@ def normalize_zoning_rules(match: OverlayMatch) -> dict[str, Any]:
         "missing_layout_fields": missing_layout_fields,
         "usability_reason_codes": usability_hints["reason_codes"],
         "conditional_constraints": usability_hints["conditional_constraints"],
+        "intersection_area": match.intersection_area,
+        "overlap_ratio": getattr(match, "overlap_ratio", 0.0),
+        "candidate_count": getattr(match, "candidate_count", 0),
+        "selection_method": getattr(match, "selection_method", "intersection"),
+        "match_classification": getattr(match, "match_classification", "VERIFIED_STRONG"),
     }
